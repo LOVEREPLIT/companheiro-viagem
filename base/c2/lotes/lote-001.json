@@ -1,0 +1,223 @@
+[
+  {
+    "entidade": "cml:pat:11:200",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "A fundação deste convento e igreja remonta ao séc. XVII, por iniciativa de um príncipe cristão do Ceilão, D. João de Cândia.",
+          "10": "Este imóvel, refletindo a traça singela das casas fransciscanas, apresenta planta em forma de U, sendo composto por três paralelepípedos, constituindo a igreja, localizada a Poente, com a cabeceira voltada a Sul, a maior das actuais três alas.",
+          "11": "A classificação como Monumento de Interesse Público diz respeito apenas à Igreja de Nossa Senhora da Porta do Céu.",
+          "2": "Destronado dos seus domínios, ficou sob proteção dos frades franciscanos.",
+          "3": "Em 1625 recebeu as ordens sacras em Madrid, obtendo uma pensão eclesiástica de Filipe, rei de Espanha e de Portugal.",
+          "4": "Já em Lisboa, instituiu a Irmandade de Nossa Senhora da Porta do Céu, desconhecendo-se a data certa da fundação do convento sob a mesma invocação, em Telheiras, e que foi doado aos franciscanos.",
+          "5": "Decorrido mais de um século sobre a morte do fundador (1642), o edifício foi destruído pelo Terramoto de 1755.",
+          "6": "A sua reconstrução ficou concluída em 1768, reaproveitando-se muito da primitiva igreja de gosto tardo-maneirista.",
+          "7": "A partir do séc. XIX, tanto o convento como a igreja sofreram várias vicissitudes: em 1833, durante as guerras liberais, o convento foi ocupado pelas tropas do Marechal Saldanha e o seu recheio delapidado; em 1834, com a extinção das ordens religiosas, veio à posse do Estado e, em 1837, foi vendido em hasta pública, juntamente com a cerca; em 1910, a igreja foi encerrada e transformada em oficina de serralharia, enquanto que as dependências conventuais foram transformadas em taberna e habitação.",
+          "8": "A igreja voltou a reabrir ao culto em 1941, após obras de restauro.",
+          "9": "Em 2004 passou a ser igreja matriz paroquial com a criação da Paróquia de Telheiras."
+        },
+        "ref": "11:200"
+      }
+    ],
+    "legenda": null,
+    "nome": "Igreja de Nossa Senhora da Porta do Céu (Igreja Paroquial de Telheiras)",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "cml:pat:11:208",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "Edificada, provavelmente, no início do séc. XVII, foi reconstruída no séc. XVIII e sofreu alterações no séc. XIX.",
+          "2": "Classificada como Imóvel de Interesse Público por si própria, principalmente devido ao importante acervo de azulejaria que encerra, é uma das antigas quintas de recreio que integram o Paço do Lumiar.",
+          "3": "A sua fachada, revestida com azulejos do séc. XIX, apresenta um programa arquitectónico muito singelo, que contrasta com a riqueza do seu património azulejar, datado da 1ª metade do século XVIII, oriundo da Fábrica do Rato, evidenciando cenas de caçadas, de festas, de motivos religiosos e cenas de interior e de galanteio, apontamentos que podemos observar nas galerias e espaldares dos bancos, nos alegretes, molduras, colunas, medalhões capitéis e pérgula existentes no jardim.",
+          "4": "Encontra-se aí instalado o Colégio Manuel Bernardes."
+        },
+        "ref": "11:208"
+      }
+    ],
+    "legenda": null,
+    "nome": "Quinta dos Azulejos, na parte em que existem espécies cerâmicas do século XVIII",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "cml:pat:11:2257",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "Este palácio, edificado sobre o antigo Paço de D. Afonso Sanches, após o terramoto de 1755, traduz uma arquitetura de influência pombalina.",
+          "10": "Este último, destruído por um incêndio, em 1970, foi recuperado segundo projeto do arq. Joaquim Cabeça Padrão, que conseguiu um raro equilíbrio ao conciliar a recuperação das fachadas do séc. XVIII com o programa de interior de um museu moderno, nomeadamente o Museu Nacional do Teatro, criado oficialmente em 1982, por iniciativa de Vítor Pavão dos Santos, e inaugurado em 1985 neste edifício.",
+          "11": "O seu espólio documenta a evolução do Teatro e do espetáculo em Portugal, nos sécs.",
+          "12": "XIX e XX, com destaque para maquetas de cenários, trajes e adereços de cena, figurinos, desenhos, pinturas, esculturas, caricaturas, fotografias, programas, postais, folhas de música, além de todo o tipo de objetos que tenham pertencido ou tenham a ver com gente do palco.",
+          "13": "Este conjunto formado pelo Palácio do Monteiro-Mor, edifícios anexos, jardins, parque e terrenos anexos encontra-se classificado como Imóvel de Interesse Público, fazendo ainda parte do Paço do Lumiar, classificado como Conjunto de Interesse Público.",
+          "2": "Tendo conhecido acrescentos e obras ao longo do séc. XIX, apresenta caraterísticas neoclássicas e românticas.",
+          "3": "Após a recuperação do edifício e do património paisagístico envolvente, nomeadamente a Quinta do Monteiro-Mor/Quinta do Marquês de Angeja, acolheu o Museu Nacional do Traje, inaugurado em 1977.",
+          "4": "No interior destacam-se os tetos de masseira em estilo rococó, estuques, pinturas ornamentais e alguns silhares de azulejos setecentistas, para além do acervo do Museu: tecidos dos sécs.",
+          "5": "IV a XIX, salientando-se os tecidos coptas; indumentária civil dos sécs.",
+          "6": "XIV a XX, com especial relevo para o traje da corte de meados do séc. XVIII e traje Império; trajes populares, brinquedos e bonecas dos sécs.",
+          "7": "XIX e XX em sistema rotativo de exposições temporárias; e uma secção de tecelagem e estamparia manual em exibição permanente.",
+          "8": "No prolongamento do edifício, o Parque do Monteiro-Mor, projetado possivelmente pelo botânico italiano Domenico Vandelli, inclui um jardim botânico, um roseiral, uma vasta área florestal, com bosquetes de espécies exóticas e indígenas, horta, pomar e prados.",
+          "9": "Na propriedade original e em terrenos vizinhos ao Palácio Angeja-Palmela, podemos encontrar o Palácio do Monteiro-Mor, um solar de veraneio setecentista."
+        },
+        "ref": "11:2257"
+      }
+    ],
+    "legenda": null,
+    "nome": "Palácio do Monteiro-Mor, edifícios anexos, jardins, parque e terrenos anexos",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "cml:top:1024",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "S. João da Mata nasceu em França em 1160, os últimos anos passou-os em Roma a conseguir ajudas para os pobres e morreu no ano 1213."
+        },
+        "ref": "1024"
+      }
+    ],
+    "legenda": null,
+    "nome": "Largo de São João da Mata",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1028",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O topónimo Largo do General Sousa Brandão veio substituir o Largo do Calhariz de Benfica (que antes fora Largo do Visconde do Calhariz de Benfica) e, por este mesmo edital de 1926, foram atribuídos nesta zona do Calhariz de Benfica os nomes de três intervenientes na primeira tentativa de implantação da República, o 31 de Janeiro de 1890 – o actor Miguel Verdial, o Sargento Abílio e o Abade Pais – assim como o republicano Cecílio de Sousa, num arruamento das freguesias das Mercês e São Mamede.",
+          "10": "Com Vieira da Silva e Lopes de Mendonça fundou o jornal «O Eco dos Operários» e contribuiu para a fundação das primeiras associações operárias em Lisboa e Porto, como a Fraternidade Operária, a Cooperativa Indústria Social, a Caixa de Crédito Industrial bem como fundou directamente a Associação dos Operários, o Centro Promotor das Classes Laboriosas e o Banco do Povo, para proteger os pequenos industriais.",
+          "11": "Sousa Brandão pode também ser considerado um dos pioneiros da propaganda republicana em Portugal, já que com Casimiro Gomes e Felizardo Lima, entre outros, nos finais de 1869 e inícios de 1870 fundaram em Lisboa um centro democrático que teve como órgão difusor a folha «A República Federal», época em que se começou a organizar um núcleo de imprensa democrática nas três maiores cidades portuguesas, surgindo no Porto o bissemanário «Gazeta Democrática» com Guilherme Braga e o semanário «O Trabalho» em Coimbra, com Manuel Emídio Garcia.",
+          "12": "Colaborou também no «Progresso» e publicou em 1857 «Economia Social.",
+          "13": "Primeira Parte.",
+          "14": "O trabalho».",
+          "2": "As denominações anteriores que foram modificadas por este Edital de 1926 não eram até então oficiais no concelho de Lisboa.",
+          "3": "O homenageado é Francisco Maria de Sousa Brandão (Santa Maria da Feira-Mosteiró- Casa da Murtosa/11-05-1818 – 26-05-1892/Lisboa), oficial do exército e engenheiro, combatente das Campanhas da Liberdade e republicano.",
+          "4": "Cursou humanidades no seminário de Lamego e talvez por provir de uma família com tradições liberais logo aos 15 anos, corria o ano de 1833, saiu de casa, atravessou as linhas do Porto e apresentou-se no quartel-general constitucional a 26 de Fevereiro de 1834, tendo o seu 1º baptismo de fogo no combate de Santo Tirso de 20 de Março.",
+          "5": "Entrou em todos os recontros até 16 de Maio, foi ferido na batalha de Asseiceira e fez parte das tropas liberais que marcharam até Estremoz.",
+          "6": "Terminada a campanha prosseguiu estudos na Academia Politécnica do Porto (entre 1837 e 1840) e no curso de Estado-Maior da Escola do Exército em Lisboa (até 1842).",
+          "7": "Em 1846 participou também nas lutas armadas entre cartista e cabralistas, acompanhando em Dezembro de 1846 José Estêvão, Passos e César de Vasconcelos a combater em Torres Vedras, onde saíram perdedores e Sousa Brandão emigrou para Espanha e depois, para Paris, onde se tornou engenheiro civil na Escola de Pontes e Calçadas e assistiu em 1848 à proclamação da República Francesa.",
+          "8": "Regressado a Portugal em 1849 foi nomeado director de Obras Públicas nos distritos de Viseu, Vila Real e Bragança, e esteve na génese da linha férrea portuguesa como presidente da comissão encarregada de estudar o traçado da linha do Norte, estudos das linhas do Douro, Minho, Beira Alta, Beira Baixa, ligação de Coimbra ao Porto e de Lisboa a Santarém.",
+          "9": "Na política, Sousa Brandão foi eleito deputado pelo círculo da Feira (1865 – 1868) e pertencia com Elias Garcia, Gilberto Rola e Saraiva de Carvalho ao grupo do Pátio do Salema e assim foi um dos fundadores em 1876 do Partido Republicano, a cujo directório pertenceu logo em 03-04-1876 e outra vez em 22-12-1887, assim como a partir de Janeiro de 1891 passou a integrar a denominada Junta Consultiva do Partido."
+        },
+        "ref": "1028"
+      }
+    ],
+    "legenda": "Engenheiro 1818-1892",
+    "nome": "Largo do General Sousa Brandão",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1029",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por Edital de 18/06/1926 foi atribuído o Beco Pato Moniz no troço do Beco da Saúde que tinha os prédios com os nºs 13 a 21 e 34 e 36.",
+          "2": "Por este mesmo edital foram atribuídos na mesma zona o nome dos também escritores, José Agostinho de Macedo e Curvo Semedo, de três intervenientes no 31 de Janeiro de 1891 – Abade Pais, Sargento Abílio e Miguel Verdial – e do republicano General Sousa Brandão, para além do compositor Marques Lésbio e do pintor Francisco Resende.",
+          "3": "As denominações anteriores que foram modificadas por este Edital não eram até então oficiais.",
+          "4": "Nuno Álvares Pereira Pato Moniz, foi um escritor nascido na zona do Arco do Cego(Lisboa/18.09.1781 - 24.12.1826/ Cabo Verde) que faleceu no desterro a que o condenaram após a Vilafrancada (1823) por ser liberal.",
+          "5": "Como nobre que era estudou Letras no Convento de S. Vicente de Fora e foi amigo de Bocage, acompanhando-o na boémia e na polémica com José Agostinho de Macedo, que até ridicularizou no poema «A Agostinheida» (1817).",
+          "6": "Como poeta publicou «Congratulação à Pátria» (1808), a sátira «Elmiro», «Ode Pindárica a Wellington» (1813) e como dramaturgo «A Queda do Despotismo» (1809), «A Estância do Fado» (1810) e «O Trono» (1812).",
+          "7": "Pato Moniz lançou ainda o jornal «O Português Constitucional» e foi deputado."
+        },
+        "ref": "1029"
+      }
+    ],
+    "legenda": "Escritor - 1781-1826",
+    "nome": "Beco Pato Moniz",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:108",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por sugestão do seu genro, Fernando José dos Santos, foi o comandante interino do Batalhão de Sapadores Bombeiros João Baptista Ribeiro (1859 – 1929) inserido na toponímia de Lisboa, na que era a Rua B à Quinta do Charquinho."
+        },
+        "ref": "108"
+      }
+    ],
+    "legenda": "Ajudante do Corpo de Bombeiros - 1859 - 1929",
+    "nome": "Rua João Baptista Ribeiro",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1096",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Helena Augusta Teixeira de Aragão Breia (Lisboa/1880 - 1961/Lisboa) foi escritora e jornalista que também usou o pseudónimo de Agarena de Leão.",
+          "2": "Dirigiu a revista «Modas e Bordados» e depois, fundou e dirigiu a «Eva» e «Fémina».",
+          "3": "A partir de 1933 foi redactora de «o Mundo», colaborou em vários outros jornais e revistas e foi tradutora da Agência Portuguesa de Revistas."
+        },
+        "ref": "1096"
+      }
+    ],
+    "legenda": "Escritora e Jornalista - 1880-1961",
+    "nome": "Rua Helena de Aragão",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1097",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A designação anterior da Rua André de Resende era a de Rua A à Rua da Venezuela e foi-lhe atribuído o nome de André de Resende, Não está suficientemente averiguada a data do seu nascimento mas sabe-se que morreu a 9 de Setembro de 1573.",
+          "10": "Deixou muitas obras manuscritas das quais de destacam: Crónica Lusitana; Crónica de D. Afonso Henriques; Instituição da Ordem de Avis; Concilium Olysiponense; tradução do Livro de Arquitectura, de Leão Baptista; o livro em latim sobre os monumentos romanos da Lusitânia; o tratado De Jure Itálico e outras obras de cariz poético, epístolas e orações em português e latim, entre outras.",
+          "11": "Morreu já com uma idade avançada e foi sepultado no claustro do antigo convento de S. Domingos em Évora.",
+          "12": "Em 1839, por iniciativa da Câmara Municipal, as suas cinzas foram transladadas para um novo jazigo.",
+          "13": "Nesta data foram também atribuídos outros topónimos a humanistas e escritores do Séc. XVI e XVII, como Cid dos Santos, Médico; Armando de Lucena, Pintor; César Nogueira, Publicista e Historiador; Alexandre Vieira, Sindicalista e Historiador; Pinto Quartin, Jornalista; Mem de Sá, Governador do Brasil; Dom Luís da Cunha, Diplomata; Garcia de Resende, Escritor; André de Resende, Humanista, Acúrsio Pereira, Jornalista; Cândido de Oliveira, Jornalista.",
+          "2": "Era filho de Pêro Vaz de Resende e de Ângela Leonor de Góis.",
+          "3": "Ficou órfão do pai com apenas dois anos de idade e foi sua mãe que o acompanhou na educação e fê-lo ingressar na Ordem de S. Domingos, onde os Padres-Mestres resolveram completar a sua educação nas universidades espanholas.",
+          "4": "Doutorou-se em Salamanca e passou então para a Universidade de Paris.",
+          "5": "Regressou a Portugal por altura da morte de sua mãe.",
+          "6": "Em 1534 pronunciou a oração de sapiência na abertura da Universidade de Lisboa, mas nesta altura era grande a hostilidade para consigo da nobreza da corte de D. João III devido aos contactos que tinha mantido no estrangeiro com Erasmo e Nicolau Clenardo.",
+          "7": "Vai mudar-se para Évora sua terra natal, e ai passa a dedicar-se aos estudos arqueológicos.",
+          "8": "André de Resende fez os primeiros estudos dos monumentos epigráficos da época romana em Portugal.",
+          "9": "Em 1566, o Cardeal D. Henrique encarregou-o de elaborar os decretos do Concílio provincial que se realizou em Lisboa."
+        },
+        "ref": "1097"
+      }
+    ],
+    "legenda": "Humanista - Século XVI",
+    "nome": "Rua André de Resende",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1098",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Rua das Garridas, com início na Rua da Venezuela e fim na Alameda Padre Álvaro Proença, foi atribuída por Edital municipal de 05-08-1957, na Era a Rua 1 da planta de Urbanização do Bairro de Casas Económicas de Benfica (Bairro Santa Cruz de Benfica).",
+          "2": "Sobre esta atribuição, pode-se constatar na acta da reunião da Comissão Consultiva Municipal de Toponímia de 22-02-1957, o seguinte: « Processo nº 18865/56 – Relativo às denominações que deverão designar os arruamentos do novo bairro das casas económicas de Benfica.",
+          "3": "Depois de várias considerações a Comissão emitiu o parecer de que em virtude do bairro se encontrar dividido em dois grupos, separados pelo parque Silva Porto, que as ruas transversais do grupo à direita daquele Parque, sejam designados com números impares, a exemplo do que se tem feito para outros bairros de casas económicas; e que às quatro artérias principais, ou sejam as ruas um, e A, junto ao parque, e ruas sete, e A, junto à Estrada Militar, se atribuam, respectivamente, os nomes de Rua das Garridas; Rua do Parque; Rua da Casquilha, e Rua da Várzea.» Perante estes factos e desconhecendo-se a data de fixação na memória de Lisboa da Estrada das Garridas pode supôr-se que esta seja a mais antiga e que a Rua das Garridas retire dela o topónimo, dada a proximidade.",
+          "4": "Sabendo-se ainda que existiu no local uma Quinta das Garridas também se pode colocar a hipótese de derivar desta a origem do topónimo."
+        },
+        "ref": "1098"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua das Garridas",
+    "tipo": "via"
+  }
+]

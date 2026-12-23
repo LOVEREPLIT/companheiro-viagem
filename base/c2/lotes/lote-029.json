@@ -1,0 +1,296 @@
+[
+  {
+    "entidade": "cml:top:3420",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Faz referência ao Paço do Lumiar, chamado no início, Paço do Infante D. Afonso Sanches, que no reinado de D. Afonso IV tomou esta designação, a qual acabou por abranger a povoação vizinha."
+        },
+        "ref": "3420"
+      }
+    ],
+    "legenda": null,
+    "nome": "Estrada do Paço do Lumiar",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3431",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Com a legenda «Músico/1890 - 1955», perpetua-se na memória da cidade o compositor alfacinha, cujas primeiras composições datam dos seus 9 anos de idade e se dedicou à música coral sinfónica, orquestral, concertante, de câmara, de piano, de órgão, vocal e religiosa.",
+          "2": "Numa primeira fase, a obra de Luís de Freitas Branco reflecte as inovações harmónicas do impressionismo e do expressionismo e, na segunda, junta-lhe um neoclassicismo de raiz beethoveniana.",
+          "3": "De 1910 a 1915 aperfeiçou-se no estrangeiro e a partir do ano seguinte passou a docente no Conservatório Nacional de Lisboa, onde foi sub-director.",
+          "4": "Sucedeu a Tomás Borba na direcção artística da Academia de Amadores de Música em 1952, fundou e dirigiu a revista Arte Musical, bem como a Gazeta Musical.",
+          "5": "Publicou ainda as seguintes obras teóricas: A Música em Portugal (1928), Acústica e História da Música (1930), Tratado de Harmonia (1930), Vida de Beethoven (1943), A Personalidade de Beethoven (1947)."
+        },
+        "ref": "3431"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Luiz Maria da Costa de Freitas Branco OSE (Santa Catarina, Lisboa, 12 de outubro de 1890 — Mercês, Lisboa, 27 de novembro de 1955) foi um compositor português e uma das mais importantes figuras da cultura portuguesa do século XX."
+        },
+        "ref": "Luís de Freitas Branco"
+      }
+    ],
+    "legenda": "Músico 1890 - 1955",
+    "nome": "Rua Luís de Freitas Branco",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:348",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por sugestão do Presidente da CML, Santos e Castro, foi o nome da Silva Tavares consagrado na toponímia de Lisboa, na Rua B do plano de Urbanização da Tobis Portuguesa conjuntamente com o troço da Rua A que lhe fica paralelo, por Edital de 01/02/1972.",
+          "2": "Mais tarde, por edital de 29/02/1988, a Rua II à Rua Silva Tavares também foi incorporada neste arruamento.",
+          "3": "João da Silva Tavares (Estremoz/27.06.1893 – 03.06.1964/Lisboa) foi o chefe da Secção de Coordenação de Programas da Emissora Nacional, de 1934 a 1963 mas também se distinguiu como poeta e dramaturgo.",
+          "4": "Silva Tavares começou com a poesia, publicando em 1911 “Nuvens”, a que se seguiram «Luz Poeirenta” (1916), “Poemas do Olimpo” (1917), “Claustro” (1918), “Gente Humilde” (1934) e “Viagem à Minha Infância” (1950).",
+          "5": "Fez ainda diversas letras de fados para Amália (Céu da Minha Rua, Elogio do Xaile ou Que Deus me perdoe) e Alfredo Marceneiro (A Casa da Mariquinhas, Mariquinhas 50 Anos depois e Fado da Balada).",
+          "6": "E foi também o autor de cerca de 90 peças de teatro de vários géneros, desde a ópera à farsa, sendo de destacar ter composto o libreto da ópera D. João IV, da autoria de Rui Coelho, estreada em 1940 e, em verso, “Vasco da Gama” (1922) e o “Auto da Fundação das Caldas da Rainha” (1935)."
+        },
+        "ref": "348"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "João Silva Tavares (Estremoz, 25 de Junho de 1893 - Lisboa, 3 de Junho de 1964) foi um poeta, escritor, letrista e dramaturgo português.",
+          "2": "É autor de várias canções de sucesso, tais como A Casa da Mariquinhas e Fado da Rusga.",
+          "3": "É também autor da letra da canção A Minha casinha, cuja versão dos Xutos e Pontapés foi adoptada como o hino não oficial da selecção portuguesa de futebol."
+        },
+        "ref": "João Silva Tavares"
+      }
+    ],
+    "legenda": "Poeta 1893 - 1964",
+    "nome": "Rua Silva Tavares",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:349",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O filósofo José Marinho desde o Edital de 04/12/1981 dá nome à Rua C à Avenida do Uruguai, em Benfica, na sequência do parecer favorável da Comissão Municipal de Toponímia à proposta de o homenagear aprovada em reunião de Câmara de 13 de Abril de 1981.",
+          "10": "Volta a estar perto de Álvaro Ribeiro, e a animar com ele tertúlias filosóficas nos cafés da cidade, criando o grupo de Filosofia Portuguesa que incluía nomes como Afonso Botelho, António Quadros, Dalila Pereira da Costa ou Orlando Vitorino.",
+          "11": "Nesta altura concluiu a obra sobre Leonardo Coimbra que havia começado em 1932, mas que apenas publicará em 1945 sob o título O Pensamento Filosófico de Leonardo Coimbra.",
+          "12": "Entre 1947 e 1954 escreveu, por sugestão de Hernâni Cidade, Nova Interpretação do Sebastianismo e, no ano de 1961 publicou uma das suas maiores obras, sob o título Teoria do Ser e da Verdade, procurando evidenciar os pressupostos ontológicos da Filosofia enquanto processo de libertação espiritual.",
+          "13": "Em 1963, Delfim Santos convidou-o para integrar o Centro de Investigação Pedagógica da Fundação Calouste Gulbenkian e, aí permaneceu até à sua morte.",
+          "14": "Em 1964, deu à estampa Elementos para uma Antropologia Situada e, em 1972 apresentou Filosofia, Ensino ou Iniciação?.",
+          "15": "Em 1976 foi ainda editada, a título póstumo, a sua Verdade, Condição e Destino no Pensamento Português Contemporâneo.",
+          "2": "José Carlos de Araújo Marinho (Porto/01.02.1904 – 05.08.1975/Lisboa) foi um dos grandes pensadores de Portugal que defendeu que a independência política de Portugal dependia fundamentalmente da independência da Cultura Portuguesa.",
+          "3": "Licenciado em Filologia Românica pela Universidade do Porto, com a tese Ensaio sobre Teixeira de Pascoaes, frequentou também algumas cadeiras de Filosofia onde foi aluno de Leonardo Coimbra e, colega de Álvaro Ribeiro, Delfim Santos, Agostinho da Silva ou Adolfo Casais Monteiro.",
+          "4": "Participou nas tertúlias dos cafés do Porto, em torno de Leonardo Coimbra, Hernâni Cidade ou Luís Cardim, partilhando o ideário da chamada Renascença Portuguesa.",
+          "5": "Em 1925, tornou-se professor de liceu, de Português, Francês e Filosofia, primeiro no Porto, depois em Faro e finalmente, em Viseu.",
+          "6": "Em 1928 foi para Coimbra, para frequentar a Escola Normal Superior, a fim de se tornar efectivo nos quadros dos professores de liceu.",
+          "7": "No ano de 1930, a 30 de Julho, após ter realizado o estágio pedagógico no Liceu Pedro Nunes em Lisboa, é aprovado no Exame de Estado com a tese «Teoria e Metodologia do ensino do Português e do Francês», com 19 valores.",
+          "8": "Em 1932 termina Aforismos sobre o Que Mais Importa, que havia começado no ano de 1924 e, em 1936, é afastado do ensino por questões de ordem política e, é preso no Aljube.",
+          "9": "Em 1940 passa a viver em Lisboa, trabalhando como tradutor e colaborando em jornais e revistas, ao mesmo tempo que dá lições particulares a estudantes liceais."
+        },
+        "ref": "349"
+      }
+    ],
+    "legenda": "Filósofo e professor - 1904 - 1975",
+    "nome": "Rua José Marinho",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3502",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Poeta por paixão e funcionário público por profissão, Eugénio de Andrade permanece em Lisboa a dar nome a uma Avenida, desde o ano do seu falecimento.",
+          "10": "Eugénio de Andrade foi distinguido com o Prémio da Associação Internacional de Críticos Literários (1986), o Prémio D. Dinis (1988), o Grande Prémio de Poesia da Associação Portuguesa de Escritores (1989), o Prémio Camões (2001) e o prémio de poesia do Pen Clube Português (2003), para além de ter sido galardoado com a Ordem Militar de Santiago da Espada (1982) e a Grã-Cruz da Ordem de Mérito (1989).",
+          "11": "Na Quinta das Conchas podemos ver a Avenida Eugénio de Andrade que a ela encostada, ao contrário do poema dele que reproduzimos: Passamos pelas coisas sem as ver, gastos, como animais envelhecidos: se alguém chama por nós não respondemos, se alguém nos pede amor não estremecemos, como frutos de sombra sem sabor, vamos caindo ao chão, apodrecidos. [PM] FONTES E BIBLIOGRAFIA: .",
+          "12": "Editais municipais .",
+          "13": "Atas da Comissão Municipal de Toponímia .",
+          "14": "Processo de atribuição de topónimo",
+          "2": "Falecido a 13 de junho de 2005, este poeta de grande prestígio nacional e internacional recebeu um Voto de Pesar da edilidade lisboeta e a atribuição do seu nome à Rua H 1 do Plano de Urbanização no Alto do Lumiar, pelo Edital de 6 de outubro de 2005.",
+          "3": "De seu nome próprio José Fontinhas (Fundão – Póvoa da Atalaia/19.01.1923 – 13.06.2005/Porto) fixou-se em Lisboa logo aos 10 anos, quando a sua mãe se separou do seu pai e, assim frequentou o Liceu Passos Manuel e a Escola Técnica Machado de Castro e, por cá viveu 17 anos, com uma interrupção de 1943 a 1946, em Coimbra.",
+          "4": "Com o serviço militar cumprido tornou-se funcionário público a partir de 1947 e durante 35 anos, como Inspetor Administrativo dos Serviços Médico-Sociais.",
+          "5": "Uma transferência de serviço obrigou-o a instalar-se no Porto em 1950 onde ficou a viver, distanciando-se da vida social, literária ou mundana, tendo o próprio justificado as suas raras aparições públicas com «essa debilidade do coração que é a amizade».",
+          "6": "Começou a escrever poemas aos 13 anos e, em 1938 chegou mesmo a enviar uma carta com três ou quatro poemas seus a António Botto e, no ano seguinte publicou o seu poema «Narciso» mas o poeta já com o pseudónimo de Eugénio de Andrade nasce a partir de 1942 com o livro Adolescente, conseguindo consagração em 1948, com a publicação de As mãos e os frutos, com aplausos de críticos como Jorge de Sena ou Vitorino Nemésio.",
+          "7": "A obra poética de Eugénio de Andrade é essencialmente lírica e entre as dezenas de obras que publicou destacam-se na poesia, Os amantes sem dinheiro (1950), As palavras interditas (1951), Escrita da Terra (1974), Matéria Solar (1980), Rente ao dizer (1992), Ofício da paciência (1994), O sal da língua (1995), Os lugares do lume (1998), Os sulcos da sede (2003) e, em prosa Os afluentes do silêncio (1968), Rosto precário (1979) e À sombra da memória (1993), além das histórias infantis como História da égua branca (1977) e Aquela nuvem e as outras (1986).",
+          "8": "Foi publicado em 20 línguas e em 20 países como a Espanha, França, Itália, Alemanha, Luxemburgo, México, Venezuela, China, ou Estados Unidos da América, o que torna Eugénio de Andrade, a par de Pessoa , o poeta português mais divulgado no mundo.",
+          "9": "Foi ainda o tradutor de obras dos espanhóis Federico García Lorca e Antonio Buero Vallejo, da poetisa grega clássica Safo, do grego moderno Yannis Ritsos, do francês René Chair e do argentino Jorge Luis Borges."
+        },
+        "ref": "3502"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Eugénio de Andrade, pseudónimo de José Fontinhas GOSE • GCM (Fundão, Póvoa de Atalaia, 19 de janeiro de 1923 – Porto, 13 de junho de 2005) foi um poeta português."
+        },
+        "ref": "Eugénio de Andrade"
+      }
+    ],
+    "legenda": "Poeta 1923-2005",
+    "nome": "Avenida Eugénio de Andrade",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3503",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Álvaro Barreirinhas Cunhal (Coimbra/10.11.1913 – 13.06.2005/Lisboa) foi uma das figuras mais marcantes do século XX português, a quem se deve uma intervenção notável na vida política, económica, social e cultural do seu tempo, quer a nível nacional quer internacional.",
+          "10": "Também se destacou no plano das artes plásticas, da reflexão teórica sobre a estética e a criação cultural, e do ensaio político e ideológico, sobre temas tão diversos como o aborto, a História de Portugal, ou a questão agrária.",
+          "11": "Após moção do Gabinete dos Vereadores do PCP, da Câmara Municipal de Lisboa, aprovada na reunião de Câmara de 22 de junho de 2005, propondo a homenagem na toponímia da cidade a Álvaro Cunhal, a Comissão Municipal de Toponímia, na sua reunião de 27 de setembro de 2005, foi de parecer de atribuir o seu nome na antiga Avenida 1, na freguesia do Lumiar, atribuindo-lhe o topónimo “Avenida Álvaro Cunhal” com a legenda “Político 1913-2005”.",
+          "12": "A atribuição foi oficializada pelo edital 92/2005, pelo qual foram de igual modo homenageados Eugénio de Andrade, Carlos Paredes e Vasco Gonçalves.",
+          "13": "Posteriormente por edital de 20/2009, o topónimo foi alterado para “Avenida Álvaro Cunhal” com a legenda “Secretário-Geral do Partido Comunista Português 1913-2005”.",
+          "2": "Álvaro Cunhal foi eleito Secretário-geral do Partido Comunista Português em março de 1961, dedicando-se à luta pela causa dos trabalhadores, pela liberdade e democracia, pelas transformações revolucionárias de Abril e pela defesa de uma sociedade livre da exploração e da opressão.",
+          "3": "A sua vida foi um exemplo de coerência e referência pela resistência ao fascismo.",
+          "4": "Devido ao empenhamento e coragem no combate revolucionário ao regime fascista, foi forçado a viver vários anos na clandestinidade e sofreu a tortura e o isolamento nas cadeias do regime.",
+          "5": "A sua contribuição e participação foram essenciais para a definição da orientação, tarefas e ação política do PCP, no âmbito da criação de condições para a Revolução.",
+          "6": "Após o derrubamento da ditadura fascista em 25 de Abril de 1974, foi Ministro sem Pasta nos primeiros Governos Provisórios, foi eleito deputado à Assembleia Constituinte, em 1975, e à Assembleia da República, nas eleições realizadas entre 1975 e 1987 e foi membro do Conselho de Estado de 1982 a 1992.",
+          "7": "Álvaro Cunhal foi também um apaixonado pela criação artística.",
+          "8": "No plano da literatura, sob o pseudónimo Manuel Tiago, publicou, entre outras, as obras, “Até Amanhã, Camaradas” e “Cinco Dias; Cinco Noites”.",
+          "9": "Traduziu “Rei Lear”, de Shakespeare."
+        },
+        "ref": "3503"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Álvaro Barreirinhas Cunhal (Sé Nova, Coimbra, 10 de Novembro de 1913 – São Jorge de Arroios, Lisboa, 13 de Junho de 2005) foi um político e escritor português, conhecido por ter sido opositor do Estado Novo e ter dedicado a vida ao ideal comunista e ao Partido Comunista Português (PCP).",
+          "2": "É descrito como uma das maiores personalidades políticas e intelectuais de Portugal do século XX, assim como do movimento comunista internacional."
+        },
+        "ref": "Álvaro Cunhal"
+      }
+    ],
+    "legenda": "Político 1913-2005 rectificado para Secretário-Geral do Partido Comunista Português",
+    "nome": "Avenida Álvaro Cunhal",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3504",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Como se fosse o braço de uma guitarra portuguesa está a Avenida Carlos Paredes, sendo o corpo do instrumento os arruamentos com topónimos ligados à música, de ambos os lados, e a Alameda da Música um dedo a tanger as cordas.",
+          "10": "Acrescem ainda os seguintes: acompanhou Ary dos Santos a declamar poemas (1969) ; foi produtor, diretor musical e acompanhador em Meu País (1971) da cantora Cecília de Melo; É preciso um País (1974), música com poemas de Manuel Alegre declamados pelo poeta; colabora em Que Nunca Mais (1975) de Adriano Correia de Oliveira; Invenções Livres (1986) em dueto com o piano de António Vitorino de Almeida; Dialogues (1990) em dueto com o contrabaixista de jazz Charlie Haden; participação especial no disco dos Madredeus, gravado ao vivo no Coliseu dos Recreios (1992).",
+          "11": "Para o cinema entrou em 1960, ao compor a banda sonora da curta-metragem Rendas de Metais Preciosos de Cândido Costa Pinto, a que seguiu dois anos depois o êxito de Os Verdes Anos para o realizador Paulo Rocha, de que sairá também um EP no mesmo ano de 1962.",
+          "12": "E durante está década foi pródigo em ligar-se ao cinema novo português ao compor para filmes de outros cineastas como Pierre Kast (P.X.O., 1962), Jorge Brun do Canto (Fado corrido, 1964), Manoel de Oliveira (As pinturas do meu irmão Júlio,1965), Paulo Rocha (Mudar de vida, 1966), António de Macedo (Crónica do esforço perdido, 1966), José Fonseca e Costa (A cidade, 1968; The Columbus route, 1969), Manuel Guimarães (Tráfego e estiva, 1968) ou Augusto Cabrita ( ,olini o convidou para musicar um filme seu mas a morte do realizar inviabilizou o intento.",
+          "13": "Mas Paredes também compôs para teatro: na histórica encenação de Fernando Gusmão para o Teatro Moderno de Lisboa (1964);nas Bodas de Sangue do CITAC; em A Casa de Bernarda Alba pelo Teatro Experimental de Cascais; em O avançado centro morreu ao amanhecer encenada pelo Grupo de Teatro de Campolide (1971), mantendo até 1977 colaboração com este Grupo; O Avarento produzida pelo Teatro Na Caixa (1984).",
+          "14": "Vasco Wallenkamp também usou a música de Paredes para criar o bailado Danças para Uma Guitarra (1982).",
+          "15": "Após o 25 de Abril de 1974, Carlos Paredes foi reintegrado nos quadros do Hospital de S. José e o anúncio televisivo diário das primeiras eleições livres para a Assembleia Constituinte tinha música sua.",
+          "16": "A última actuação em público de Carlos Paredes foi em Outubro de 1993, na Aula Magna da Reitoria da Universidade de Lisboa, acompanhado por Luísa Amaro.",
+          "17": "Ao longo da sua carreira acumulou o Prémio da Casa da Imprensa como Solista (1961), o Prémio da Casa da Imprensa para Música Ligeira e o Prémio Consagração de Carreira (1981), o Troféu Nova Gente, o Troféu Prestígio do Jornal Sete e o Prémio Bordalo da Casa da Imprensa (todos em 1984 ), o Prémio Antena Um em 1987 e em 1988, bem como feito Comendador da Ordem Militar de Santiago da Espada (1992), Pedro Jóia gravou Variações Sobre Carlos Paredes (2001), a Câmara Municipal de Vila Franca de Xira instituiu um prémio com o seu nome (2002) e em junho de 2003, a Universal lançou um disco de homenagem intitulado Movimentos Perpétuos: Música para Carlos Paredes, para além de Mísia ter lançado Canto (2003), composto por canções expressamente escritas para músicas de Carlos Paredes.",
+          "18": "Uma doença do sistema nervoso central diagnosticada em dezembro de 1993 impediu-o de tocar durante os últimos 11 anos da sua vida, tendo sido decretado um dia de Luto Nacional aquando do seu falecimento e sepultado no Talhão dos Artistas do Cemitério dos Prazeres.",
+          "19": "Postumamente, Edgar Pêra dedicou-lhe o filme Movimentos Perpétuos: Tributo a Carlos Paredes (2006).",
+          "2": "O que quer dizer mais prosaicamente que o mestre da guitarra portuguesa Carlos Paredes ficou perpetuado na freguesia do Lumiar, na Avenida 2 do Plano de Urbanização no Alto do Lumiar através da publicação do Edital municipal de 06/10/2005, junto à Alameda da Música e de outras ruas com topónimos de compositores, instrumentistas e cantores, sendo a primeira vez que um nome ligado à Música foi consagrado numa avenida de Lisboa.",
+          "3": "Carlos Paredes (Coimbra/16.02.1925 – 23.07.2004/Lisboa), símbolo ímpar da cultura portuguesa e um dos seus grandes guitarristas, nasceu filho, neto e bisneto de grandes vultos da guitarra portuguesa – Artur, Gonçalo e António Paredes -, o que o influenciou a estudar este instrumento logo a partir dos 4 anos.",
+          "4": "Veio residir para Lisboa aos 9 anos, estudou no Liceu Passos Manuel e num colégio particular e aos 18 anos fez o exame de admissão ao Curso industrial do Instituto Superior Técnico, onde frequentou o primeiro ano.",
+          "5": "Em 1949, aos 24 anos, apresentou-se em parceria com o seu pai no programa semanal deste na Emissora Nacional e nesse mesmo ano tornou-se funcionário do Hospital de São José, como arquivista de radiografias.",
+          "6": "Em 1958 aderiu ao Partido Comunista Português e por denúncia de colegas de trabalho, foi preso pela PIDE no dia 26 de setembro acusado de ser militante comunista, sendo libertado 18 meses depois e expulso da função pública, pelo que trabalhou alguns anos como delegado de propaganda médica.",
+          "7": "E contudo, Carlos Paredes tornar-se-á uma figura nacional e até reconhecida internacionalmente, como executante, compositor e um dos grandes responsáveis pela divulgação e popularidade da guitarra portuguesa, o que lhe granjeou os epítetos de O Mestre da guitarra portuguesa e O homem dos mil dedos.",
+          "8": "Usou uma guitarra de Coimbra e a afinação do Fado de Coimbra mas a sua vida em Lisboa inspirou-lhe e marcou inúmeras das suas composições.",
+          "9": "A sua discografia soma os singles Mudar de Vida, António Marinheiro e Balada de Coimbra (todos em 1972); os EP’s Carlos Paredes (1957), Porto Santo, Divertimento e Variações em Ré Menor (todos em 1968); bem como os álbuns Guitarra Portuguesa (1967), Movimento Perpétuo (1971), Carlos Paredes-Meister der portugiesischen Guitarre (1977, na RDA), O Oiro e o Trigo (1980, na RDA), Concerto em Frankfurt (1983), Espelho de Sons ( 1988), Na Corrente (1996), Canção para Titi (2000)."
+        },
+        "ref": "3504"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Carlos Paredes ComSE (Coimbra, 16 de fevereiro de 1925 — Lisboa, 23 de julho de 2004) foi um compositor e guitarrista português.",
+          "2": "Foi um dos principais responsáveis pela divulgação e popularidade da guitarra portuguesa, tendo sido igualmente um grande compositor.",
+          "3": "É considerado como um dos símbolos ímpares da cultura portuguesa.",
+          "4": "Para além das influências dos seus antepassados - pai, avô e tio, tendo sido o pai, Artur Paredes, o grande mestre da guitarra de Coimbra - Paredes manteve um estilo musical coimbrão, a sua guitarra era de Coimbra e a própria afinação era do Fado de Coimbra.",
+          "5": "A sua vida em Lisboa marcou-o e inspirou-lhe muitos dos seus temas e composições.",
+          "6": "Ficou conhecido como O mestre da guitarra portuguesa ou O homem dos mil dedos.",
+          "7": "Foi militante do Partido Comunista Português desde 1958."
+        },
+        "ref": "Carlos Paredes"
+      }
+    ],
+    "legenda": "Músico 1925-2004",
+    "nome": "Avenida Carlos Paredes",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3505",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Rua H 2 do Plano de Urbanização no Alto do Lumiar homenageia aquele que foi Primeiro-ministro de Portugal, do II ao V Governos provisórios, de 18 de Julho de 1974 a 10 de Setembro de 1975, nos tempos do Processo Revolucionário em Curso (PREC) e do Verão Quente, que ficou na memória do povo português como o «Companheiro Vasco».",
+          "2": "Vasco Gonçalves (Lisboa/03.05.1921 – 11.06.2005/Almansil) que foi estudante do Liceu Camões, da Faculdade de Ciências e da Academia Militar é já como Coronel de engenharia que em Dezembro de 1973 adere ao Movimento dos Capitães e integra a Comissão de Redacção do Programa do MFA.",
+          "3": "Como Primeiro-ministro destacou-se na sua acção a criação em Portugal do Salário Mínimo Nacional, do Subsídio de Férias e do 13º Mês que lhe valeram a palavra de ordem «Vasco amigo, o Povo está contigo!».",
+          "4": "Foi igualmente mentor da Reforma Agrária e das Nacionalizações (nos bancos, seguros, transportes públicos, entre outros).",
+          "5": "Refira-se ainda que dada a proximidade das datas de falecimento o mesmo edital que atribuiu a Rua General Vasco Gonçalves consagrou também na mesma freguesia do Lumiar os nomes de Eugénio de Andrade e Álvaro Cunhal."
+        },
+        "ref": "3505"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Vasco dos Santos Gonçalves OA • GOL (Lisboa, 3 de maio de 1921 – Almancil, 11 de junho de 2005) foi um militar (General) e um político português, durante o PREC.",
+          "2": "Foi primeiro-ministro de Portugal dos II, III, IV e V Governos Provisórios.",
+          "3": "Durante este período, denominado \"gonçalvismo\" ou Processo Revolucionário em Curso (PREC), bastante conturbado, foi acusado de proximidade ao Partido Comunista.",
+          "4": "Durante o seu governo foram implementadas medidas consideradas bastante controversas, como a nacionalização da banca, seguros e centenas de outras empresas bem como a radicalização da reforma agrária, com a ocupação de milhares de hectares, principalmente no Alentejo.",
+          "5": "Foi também durante os seus governos que foram feitas a descolonização de Angola, Moçambique, Guiné-Bissau, S. Tomé e Príncipe e Cabo Verde.",
+          "6": "Os seus governos, no entanto sofreram enorme contestação, quer à esquerda, quer à direita, o que veio resultar na sua demissão, em setembro de 1975."
+        },
+        "ref": "Vasco Gonçalves"
+      }
+    ],
+    "legenda": "Político 1921-2005",
+    "nome": "Rua General Vasco Gonçalves",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3506",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O Bairro da Boavista, rodeado pela IC19 e o Parque Florestal do Monsanto, é um bairro social fundado em 1941, que como outros - Pedralvas, Charquinho, Padre Cruz, Horta Nova, Cruz Vermelha, Musgueira, Pailepa, Charneca do Lumiar, Quinta do Morgado - seguiram o contorno da cidade, próximo da Estrada Militar, aproveitando o baixo valor desses solos.",
+          "2": "A sua toponímia é essencialmente composta por denominações de plantas e nomes ligados à Monarquia, designadamente às rainhas portuguesas, que foram assim sendo conhecidos pelos moradores e que mais tarde a Câmara oficializou, pelo que quando houve necessidade de nomear seis novos arruamentos no local a Comissão Municipal de Toponímia sugeriu os nomes de Acácias, Azáleas, Azevinho, Begónias, Buganvílias e Magnólias."
+        },
+        "ref": "3506"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua das Acácias",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:3507",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O Bairro da Boavista, rodeado pela IC19 e o Parque Florestal do Monsanto, é um bairro social fundado em 1941, que como outros - Pedralvas, Charquinho, Padre Cruz, Horta Nova, Cruz Vermelha, Musgueira, Pailepa, Charneca do Lumiar, Quinta do Morgado - seguiram o contorno da cidade, próximo da Estrada Militar, aproveitando o baixo valor desses solos.",
+          "2": "A sua toponímia é essencialmente composta por denominações de plantas e nomes ligados à Monarquia, designadamente às rainhas portuguesas, que foram assim sendo conhecidos pelos moradores e que mais tarde a Câmara oficializou, pelo que quando houve necessidade de nomear seis novos arruamentos no local a Comissão Municipal de Toponímia sugeriu os nomes de Acácias, Azáleas, Azevinho, Begónias, Buganvílias e Magnólias."
+        },
+        "ref": "3507"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua das Begónias",
+    "tipo": "via"
+  }
+]

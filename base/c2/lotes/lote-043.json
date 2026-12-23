@@ -1,0 +1,203 @@
+[
+  {
+    "entidade": "wd:Q10345511",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Parque Botânico do Monteiro-Mor é um parque situado na freguesia do Lumiar, em Lisboa.",
+          "2": "Com uma área de onze hectares, o parque rodeia o Palácio do Monteiro-Mor, onde funcionam o Museu Nacional do Traje e o Museu Nacional do Teatro, devendo o seu nome a este palácio.",
+          "3": "Seis destes onze hectares são jardim botânico e área florestada; os restantes cinco hectares foram reconvertidos também a área florestal após terem sido usados em agricultura."
+        },
+        "ref": "Parque Botânico do Monteiro-Mor"
+      }
+    ],
+    "legenda": null,
+    "nome": "Parque Botânico do Monteiro-Mor",
+    "tipo": "lugar"
+  },
+  {
+    "entidade": "wd:Q16934777",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Chafariz de Benfica fica na Estrada de Benfica, perto da Igreja de Nossa Senhora do Amparo."
+        },
+        "ref": "Chafariz de Benfica"
+      }
+    ],
+    "legenda": null,
+    "nome": "Chafariz de Benfica",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q18464506",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "O Cruzeiro das Laranjeiras,actualmente localizado no pátio do Palácio do Conde de Vimioso,ao Campo Grande,foi mandado erguer,possivelmente na 2ª metade do séc. XV,por Pedro Eanes,morador em Lisboa,no extremo da Quinta das Laranjeiras à Estrada de Benfica,facto que esteve na origem do seu nome.A transferência do local ocorreu após o cruzeiro ter sido desmontado para restauro,em 1914,e posteriormente recolocado nos terrenos do já referido palácio.Classificado como Monumento Nacional,trata-se de uma peça gótica,que foi objecto de várias transformações ao nível da base e do fuste.Assente num soco quadrangular escalonado emerge uma coluna lisa desprovida de base,coroada por capitel de cesto,decorado com elementos vegetalistas e encimado por ábaco circular com inscrição gótica,que atesta a acção mecenática de Pedro Eanes.Acima do capitel desenvolve-se uma cruz latina,cujos braços terminam em flor-de-liz,apresentando numa face a imagem de Cristo Crucificado e na face oposta a da Virgem com o Menino,ambas esculpidas em relevo."
+        },
+        "ref": "12:61"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Cruzeiro das Laranjeiras é um cruzeiro localizado no pátio do Palácio do Conde de Vimioso, na freguesia de Lumiar, em Lisboa.",
+          "2": "Está classificado como Monumento Nacional, desde 1910, pelo Decreto de 16-06-1910, DG n.º 136, de 23-06-1910.",
+          "3": "Está abrangido por Zona Especial de Protecção, por Despacho de homologação da Ministra da Cultura, datado de 28-01-2008.",
+          "4": "Trata-se de um cruzeiro da segunda metade do séc. XV, mandado erigir por Pedro Eanes, encontrando-se actualmente no pátio do Palácio do Conde de Vimioso.",
+          "5": "A base e o fuste não são os originais.",
+          "6": "Os degraus e a base são em lioz, o fuste em mármore e o capitel em calcário.",
+          "7": "Este último elemento possui elementos vegetais esculpidos e também um inscrição.",
+          "8": "A cruz, no topo, possui flores-de-lis, um cristo crucificado e uma Nossa Senhora com o menino."
+        },
+        "ref": "Cruzeiro das Laranjeiras"
+      }
+    ],
+    "legenda": null,
+    "nome": "Cruzeiro das Laranjeiras",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q18471089",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Villa Sousa (também conhecida pelo nome alternativo Palacete na Alameda das Linhas de Torres) é um edifício localizado na Alameda das Linhas de Torres, n.º 22, na freguesia do Lumiar, Lisboa.",
+          "2": "Foi projectada pelo arquitecto Manuel Joaquim Norte Júnior, por encomenda do banqueiro José Carreira de Sousa.",
+          "3": "O início da sua construção data de 1911.",
+          "4": "De alçada modernista, destaca-se pela sua harmonia de proporções, com elegantes cantarias lavradas e arcadas com referenciais historicistas (o recurso frequento ao arco pleno e aos colunelos são característicos da obra de Norte Júnior), chegou a ganhar o Prémio Valmor em 1912.",
+          "5": "Foi deixada ao abandono e encontra-se actualmente em estado de ruína, mantendo apenas a fachada e algumas paredes, tendo sido poupada à demolição por mais de uma vez."
+        },
+        "ref": "Villa Sousa"
+      }
+    ],
+    "legenda": null,
+    "nome": "Villa Sousa",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q18484834",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian (CRPCCG) é um equipamento da Santa Casa da Misericórdia de Lisboa e localiza-se na Avenida Rainha D. Amélia (Lumiar, Lisboa), num edifício inaugurado em 1970; disponibiliza serviços destinados às pessoas com paralisia cerebral, numa perspetiva integrada e comunitária de inserção social da pessoa com deficiência."
+        },
+        "ref": "Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian"
+      }
+    ],
+    "legenda": null,
+    "nome": "Federação das Associações Portuguesas de Paralisia Cerebral",
+    "tipo": "edificio"
+  },
+  {
+    "entidade": "wd:Q2301274",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Campo Grande é uma estação dupla do Metropolitano de Lisboa, em Portugal, onde se interligam as linhas Amarela a Verde.",
+          "2": "Situa-se no concelho de Lisboa, entre as estações Quinta das Conchas e Cidade Universitária, na Linha Amarela, e Telheiras e Alvalade, na Linha Verde.",
+          "3": "O tempo máximo de circulação pedonal entre as duas estações é dado pela empresa como 1 minuto e 40 segundos.",
+          "4": "Foi inaugurada a 3 de abril de 1993, com a particularidade de ter sido a primeira estação da rede construída em viaduto."
+        },
+        "ref": "Estação Campo Grande (Metropolitano de Lisboa)"
+      }
+    ],
+    "legenda": null,
+    "nome": "Campo Grande",
+    "tipo": "edificio"
+  },
+  {
+    "entidade": "wd:Q25446831",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "Classificado como Imóvel de Interesse Público, este pequeno templo do início do séc. XVI, dedicado a S. Sebastião, protector da peste, sofreu beneficiações no séc. XVII, séc. XVIII e nos finais do séc. XX.",
+          "2": "De planta longitudinal, tem a fachada ladeada por pilastras adossadas e rasgada por portal manuelino com decoração vegetalista, uma cruz de azulejos polícromos, com a data de 1628, na parede posterior da capela-mor, e torre sineira junto à cabeceira.",
+          "3": "A capela, de nave única e coro alto, separado da capela-mor por arco triunfal de volta perfeita, possui no interior: painéis de azulejos figurativos, seiscentistas, de tipo \"tapete\"; painéis de azulejos, representando S. Pedro, S. Francisco, S. Paulo e Sto. António; frontais de altar azulejados; pinturas setecentistas do tecto; e sepulturas dos sécs.",
+          "4": "XVII e XVIII.",
+          "5": "Integra, ainda o Paço do Lumiar, que está classificado como Conjunto de Interesse Público."
+        },
+        "ref": "11:207"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "A Capela de São Sebastião, ou Igreja de São Sebastião, localiza-se na freguesia de Lumiar, município de Lisboa, distrito de Lisboa, em Portugal.",
+          "2": "Está classificada como Imóvel de Interesse Público desde 1967."
+        },
+        "ref": "Capela de São Sebastião (Lumiar)"
+      }
+    ],
+    "legenda": null,
+    "nome": "Capela de São Sebastião",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q28680614",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Pavilhão João Rocha é um pavilhão gimnodesportivo localizado na freguesia do Lumiar, em Lisboa.",
+          "2": "Com capacidade para 3 000 pessoas, é a atual casa das modalidades de alto rendimento do Sporting Clube de Portugalː andebol, basquetebol, futsal, hóquei em patins e voleibol.",
+          "3": "Localizado junto ao Estádio José Alvalade, o pavilhão recebeu o nome do antigo presidente do clube mandante, João Rocha, uma das figuras da história do Sporting CP, que permaneceu no cargo entre setembro de 1973 e outubro de 1986.",
+          "4": "Foi inaugurado a 21 de Junho de 2017."
+        },
+        "ref": "Pavilhão João Rocha"
+      }
+    ],
+    "legenda": null,
+    "nome": "Pavilhão João Rocha",
+    "tipo": "edificio"
+  },
+  {
+    "entidade": "wd:Q3383447",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "A estação ferroviária de Benfica (nome anteriormente grafado como \"Bemfica\") é uma interface ferroviária da Linha de Sintra, que serve a zona de Benfica, na cidade de Lisboa, em Portugal."
+        },
+        "ref": "Estação Ferroviária de Benfica"
+      }
+    ],
+    "legenda": null,
+    "nome": "Estação Ferroviária de Benfica",
+    "tipo": "edificio"
+  },
+  {
+    "entidade": "wd:Q56295246",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "A Igreja de São João Baptista ou Igreja Paroquial do Lumiar situa-se em Lisboa, na freguesia de Lumiar e integra o núcleo do Paço do Lumiar, em conjunto com o Palácio do Monteiro-Mor, o Museu Nacional do Traje e o Museu Nacional do Teatro e da Dança.",
+          "2": "O amplo adro, integra um cruzeiro datado de 1619 conforme inscrição na sua base."
+        },
+        "ref": "Igreja de São João Baptista (Lumiar)"
+      }
+    ],
+    "legenda": null,
+    "nome": "Igreja São João Baptista",
+    "tipo": "edificio"
+  }
+]

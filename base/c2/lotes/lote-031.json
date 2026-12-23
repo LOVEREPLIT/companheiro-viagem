@@ -1,0 +1,196 @@
+[
+  {
+    "entidade": "cml:top:3542",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Travessa da Granja, em Benfica, ganha o seu nome de um sítio que perdurará também numa Quinta junto à qual nascerá este arruamento.",
+          "2": "Sabe-se que no início do séc. XIV o Mosteiro de S. Vicente de Fora, tinha bens nos seguintes lugares de Benfica: Benfica, Safardom e Granja e que este último seria lugar desde 1319.",
+          "3": "A primeira referência municipal que encontramos à Travessa da Granja data de 1900 num documento elaborado por Augusto César dos Santos a propósito da colocação de uns urinóis.",
+          "4": "Mais tarde, em 1908, na planta topográfica de Júlio Silva Pinto e Alberto Correia de Sá são mencionadas a Quinta da Granja de Cima e a Quinta da Granja de Baixo.",
+          "5": "A Quinta da Granja já existiria no séc. XVIII e no século seguinte, dedicava-se sobretudo à produção de vinha até ser atacada pela filoxera tendo passado os cereais a ser a cultura dominante.",
+          "6": "Na atualidade, na Quinta da Granja de Baixo, propriedade municipal, funciona desde 2009 um novo espaço de lazer denominado Parque da Quinta de Granja."
+        },
+        "ref": "3542"
+      }
+    ],
+    "legenda": null,
+    "nome": "Travessa da Granja",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:356",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Francisco José Nobre Guedes era natural de Beja, onde nasceu a 12 de Fevereiro de 1893 e faleceu em 27 de Outubro de 1969.",
+          "2": "Formado em Engenharia Mecânica no Instituto Superior Técnico, foi uma figura muito conhecida nos meios desportivos, tanto nacionais como internacionais, na medida em que, participou como organizador e membro activo em Congressos e Jogos Olímpicos.",
+          "3": "Praticou várias modalidades como o boxe, a esgrima e o futebol, evidenciando-se no atletismo, onde foi campeão universitário, recordman, campeão nacional e recordman de salto em altura sem balanço.",
+          "4": "O Engenheiro Nobre Guedes ocupou, ainda, no campo do Desporto, lugares cimeiros em alguns dos principais organismos desportivos como o Clube Internacional de Futebol, a Federação Portuguesa de Atletismo, de Boxe, entre outros.",
+          "5": "Além do desporto, Nobre Guedes desempenhou cargos de preponderância na sua actividade como engenheiro.",
+          "6": "Teve uma participação activa na política, a partir de 1926.",
+          "7": "Publicou vários trabalhos sobre o Ensino Técnico; foi conferencista sobre questões de desporto e política, colaborando em jornais de especialidade desportiva."
+        },
+        "ref": "356"
+      }
+    ],
+    "legenda": "1893 - 1969",
+    "nome": "Rua Engº Nobre Guedes",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:357",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Esta artéria antiga de Lisboa, de acordo com o olisipógrafo Luís Pastor de Macedo («Lisboa de Lés-a-Lés» vol. V), «tira o nome do lugar do Tojal, já existente ao tempo do terremoto» de 1755."
+        },
+        "ref": "357"
+      }
+    ],
+    "legenda": null,
+    "nome": "Calçada do Tojal",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:359",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Júlio Barroso Lopes-Lisboa/06,07,1907 - 10,11,1989/Lisboa) foi um actor que iniciou a sua carreira aos 14 anos no Teatro Nacional, sendo ainda aluno do Conservatório.",
+          "2": "Fez revista, tornando-se um dos elementos mais conhecidos do Parque Mayer, mas também comédia e opereta par além de teatro radiofónico, televisão e cinema, como «O Pai Tirano» ou o «O Pátio das Cantigas»."
+        },
+        "ref": "359"
+      }
+    ],
+    "legenda": "Actor - 1907 - 1989",
+    "nome": "Rua Barroso Lopes",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:361",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Economista, nasceu no Porto a 20 de Maio de 1931.",
+          "2": "Licenciou-se no Instituto Superior de Ciências Económicas e Financeiras e em 1967 doutorou-se na Faculdade de Direito e Ciências Económicas de Paris, onde ficou a ensinar até 1970.",
+          "3": "Professor da Universidade Técnica de Lisboa, desde 1970 e da Universidade Católica Portuguesa a partir de 1972, ascendeu em 1977 a reitor da Universidade Nova de Lisboa.",
+          "4": "Foi director da revista \"Economia\", deputado à Assembleia Constituinte e vice-presidente do Conselho Nacional do Plano."
+        },
+        "ref": "361"
+      }
+    ],
+    "legenda": "Economista 1931 - 1994",
+    "nome": "Rua Prof. Alfredo de Sousa",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:362",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Armindo José Rodrigues, nasceu em Lisboa em 1904 e faleceu em 1993.",
+          "2": "Formou-se na Faculdade de Medicina de Lisboa.",
+          "3": "Colaborou no jornal República, na revista Vértice e participou activamente nas campanhas eleitorais oposicionistas de 1945, 1949 e 1958.",
+          "4": "Estreou-se nas letras com o volume Voz Arremessada ao Caminho, 1943, a que se seguiram, entre outros, Romanceiro, 1943, Em cada Instante Cabe o Mundo, 1945, A Paz inteira, 1954 e Quadrante Solar, 1984."
+        },
+        "ref": "362"
+      }
+    ],
+    "legenda": "Médico e Poeta 1904 - 1993",
+    "nome": "Rua Armindo Rodrigues",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:387",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Este topónimo está provavelmente relacionado com uma quinta local já que se sabe que na 2ª metade do séc. XVIII, Pedro Caetano Brum Pimentel e D. Mariana Catarina de Pastori adquiriram uns chãos na Estrada de Benfica e que em 1873 esta propriedade estava na posse de José Maria Pastori e era conhecida por Quinta da Buraca ou Quinta do Bom Pastor.",
+          "2": "Nos nºs 8-10 da Estrada da Buraca ainda existe esta quinta conhecida como Casa de Retiros do Bom Pastor."
+        },
+        "ref": "387"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua do Bom Pastor",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:4163",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "José Travassos, um dos famosos Cinco Violinos, passou a topónimo do Lumiar pelo Edital de 10 de aAbril de 2007, na Rua A, situada entre a Rua Francisco Stromp e a Rua Alfredo Trindade (outros dois sportinguistas) e, através do mesmo Edital foram dados mais dois nomes de figuras leoninas: o do guarda-redes Vítor Damas e o do médico Prof. Armando Santos Ferreira, que era o sócio nº 337, membro do Grupo Stromp e do Grupo dos Cinquentenários do Sporting Clube de Portugal e ainda, membro do Conselho Médico e organizador do Departamento Médico do Clube.",
+          "2": "José António Barreto Travassos (Lisboa/22.02.",
+          "3": "1926 – 12.02.2002/Lisboa) nasceu em casa, na Quinta do Lumiar, curiosamente no mesmo local onde se situava a Bancada Nova do antigo Estádio de Alvalade e ficou conhecido como Zé da Europa por ter sido o 1º jogador português a ser convocado pela FIFA para a Seleção da Europa, no ano de 1955, derrotando a Grã-Bretanha, onde envergou a camisola com o nº 10.",
+          "4": "Foi 35 vezes internacional com a Seleção Nacional.",
+          "5": "Travassos penteava-se impecavelmente com brilhantina e até 7 de setembro de 1958 - dia em que se despediu do futebol e se passou a dedicar à caça -, vestiu a camisola do Grupo Desportivo da CUF e, sobretudo, do Sporting Clube de Portugal (nos Campeonatos de 1946/47 a 1953/54) e era o interior-direito dos Cinco Violinos, com Albano, Jesus Correia, Peyroteo e Vasques.",
+          "6": "Disputou com destreza e fair-play duas Taças de Portugal (1947/48 e 1953/54) e, 249 jogos no Campeonato e, um total de 457 pelo Sporting, com 172 golos marcados, entre os quais se conta o famoso golo que marcou no seu 1º jogo contra o Futebol Clube do Porto, um remate de moinho que ficou imortalizado no filme « O Leão da Estrela»."
+        },
+        "ref": "4163"
+      }
+    ],
+    "legenda": "Futebolista 1926 - 2002",
+    "nome": "Rua José Travassos",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:4164",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Comissão Municipal de Toponímia, na sua reunião de 30/11/2006, deliberou propor à Câmara Municipal de Lisboa a atribuição do topónimo Vítor Damas na “Rua B com inicio na Rua A, situada entre a Rua Francisco Stromp e a Rua Alfredo Trindade”.",
+          "2": "A homenagem toponímica foi oficializada por edital de 10/04/2007.",
+          "3": "Vítor Manuel Afonso Damas de Oliveira, (Lisboa / 08.10.1947 – 13.09.2003 / Lisboa), mais conhecido por Vítor Damas ou mesmo apenas Damas, foi num dos melhores guarda-redes portugueses de sempre.",
+          "4": "Vítor Damas, entre 1966/67 e 1974/75 representou o Sporting, transferindo-se depois para a equipa espanhola Racing de Santander, onde jogou entre 1975/76 e 1979/80.",
+          "5": "Regressou a Portugal para jogar pelo Vitória de Guimarães entre 1980/81 e 1982/83 e pelo Portimonense, em 1983/84, regressando ao Sporting entre 1984/85 e 1988/89, onde viria a terminar a sua carreira.",
+          "6": "Vítor Damas, um desportista, um homem ímpar, 29 vezes internacional por Portugal, 2 vezes campeão de Portugal, 3 vezes vencedor da Taça de Portugal e que por 721 vezes envergou a camisola do Sporting, o que constitui um recorde em termos de clube."
+        },
+        "ref": "4164"
+      }
+    ],
+    "legenda": "Futebolista 1947 - 2003",
+    "nome": "Rua Vítor Damas",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:4165",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Este arruamento paralelo ao Alvalade XXI, homenageia o catedrático de medicina Armando dos Santos Ferreira, na proximidade daquele que foi sempre o clube do seu coração e do qual até foi atleta, as piração que abandonou para ser médico.",
+          "2": "A proposta de perpetuar este conceituado Mestre da Anatomia portuguesa e mundial na toponímia de Lisboa partiu do antigo membro da Comissão Municipal de Toponímia Prof. Viegas de Mendonça.",
+          "3": "Armando Augusto dos Santos Ferreira (Lisboa/08.11.1920 - 28.10.2002/Lisboa)foi cirurgião e urologista dos Hospitais Civis de Lisboa a partir de 1951, investigador do Centro de Estudos de Etnologia do Ultramar desde 1958 e Médico Antropologista do Instituto de Medicina Legal de Lisboa em 1961.",
+          "4": "Na Faculdade de Medicina de Lisboa foi Professor Catedrático de Anatomia Humana Normal desde 1967, ano em que também se tornou o Director definitivo do Instituto de Anatomia Humana Normal até à sua jubiliação em 1985.",
+          "5": "O Prof. Armando dos Santos Ferreira fez também parte da Comissão Coordenadora do Conselho Científico da Faculdade e recordam-se como iniciativas suas a introdução de alunos-monitores na Faculdade, o lançamento das ideia das clínicas universitárias e a participação na criação da Faculdade de Ciências Médicas de Lisboa.",
+          "6": "Na vasta obra publicada caracterizou-se como especialista das Grandes Vias Linfáticas e da Microvascularização."
+        },
+        "ref": "4165"
+      }
+    ],
+    "legenda": "Médico 1920 - 2002",
+    "nome": "Rua Professor Armando Santos Ferreira",
+    "tipo": "via"
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "entidade": "cml:top:2028",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Na Acta nº 4/97 pode ler-se: “Aos vinte dias do mês de Junho de mil novecentos e noventa e sete, pelas quinze horas, na Casa Veva de Lima, reuniu a Comissão Municipal de Toponímia (...) Foi, deste modo analisada a proposta de arruamentos para serem atribuídos alguns nomes que constam da bolsa de nomes em carteira.",
+          "10": "IN",
+          "2": "A Comissão decidiu atribuir os seguintes topónimos: (...) Impasse 6.N Alto do Faia II: Rua Brito Camacho / Político / 1862 – 1934”.",
+          "3": "Manuel de Brito Camacho nasceu em Aljustrel em 12 de Fevereiro de 1862 e faleceu em Lisboa no dia 19 de Setembro de 1934.",
+          "4": "Foi uma personalidade de grande relevo da política republicana, médico – militar de profissão, jornalista, escritor e estadista.",
+          "5": "Concluiu o curso de Medicina na Escola Médico-Cirúrgica de Lisboa (1884) e ingressou no Exército Português como cirurgião-ajudante em 1891, ingressando na carreira de médico militar que o levaria a Coronel .Em 1902 abandonou a medicina e dedicou-se exclusivamente ao jornalismo e à política.",
+          "6": "Fundou o periódico A Lucta, que iniciou publicação no dia 1 de Janeiro de 1906 e que se tornou um dos principais baluartes da propaganda que conduziu à proclamação da república, empenhando-se particularmente em campanhas antimonárquicas e anticlericais.",
+          "7": "Nas eleições realizadas depois do regicídio foi eleito deputado pelos republicanos e teve um papel muito importante na preparação do 5 de Outubro de 1910 sendo o elo de ligação entre republicanos e militares, dada a sua ligação ao exército.",
+          "8": "Foi Ministro do Fomento, Chefe da União Republicana e exerceu ainda funções de Alto-Comissário da República em Moçambique, de 1921 a 1923.",
+          "9": "Para além de uma vasta obra jornalística são também de sua autoria as seguintes obras: Impressões de Viagem, (1902); Contos e sátiras, (1920); A Caminho d'Africa, (1923); Os amores de Latino Coelho, (1923); Quadros alentejanos, (1925); Moçambique, Problemas Coloniais, (1926); Jornadas, (1927); D. Carlos, intimo, (1927); Gente rústica, (1927); Gente Vária, (1928); Cenas da Vida, (1929); De bom humor, (1930); Gente bóer, (1930); Por cerros e vales, (1931); A Linda Emília, (1932); Matéria vaga, (1934); Política Colonial, (1936); Rescaldo da guerra, (1936) e Questões nacionais, (1937)."
+        },
+        "ref": "2028"
+      }
+    ],
+    "legenda": "Político - 1862 - 1934",
+    "nome": "Rua Brito Camacho",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2029",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O topónimo Travessa do Morais foi atribuído pela Câmara Municipal de Lisboa através de edital de 23/07/1889 e após deliberação camarária de 13/07/1889, ao antigo Caminho do Morais.",
+          "2": "Pela mesma deliberação e edital foram atribuídos na mesma freguesia a Rua do Alqueidão, a Travessa do Alqueidão e a Travessa do Prior.",
+          "3": "Antropónimo cuja origem se perde nos tempos, a Travessa do Morais, anteriormente conhecida por Caminho do Morais, faz parte daquele grupo de topónimos os quais decorriam da necessidade de residentes e passantes organizarem o seu espaço.",
+          "4": "Caminho que era, mais que um arruamento com vida própria, como uma rua ou uma travessa, terá sido de início um ponto de ligação entre dois locais.",
+          "5": "No edital, mandado publicar por Eduardo Ferreira Pinto Basto, então Vice-presidente da CML, pode ler-se o seguinte: “(…) as quatro vias publicas, que partindo de Lisboa e passando a azinhaga dos Monturos, se encontram à esquerda na rua do Lumiar, freguezia de S. João Baptista, e às quaes, vulgarmente, dão o nome de, Alqueidão, de Moraes, e do Prior, tenham as seguintes denominações: A primeira – Rua do Alqueidão.",
+          "6": "A segunda – Travessa do Alqueidão.",
+          "7": "A terceira – Travessa do Moraes.",
+          "8": "A quarta – Travessa do Prior.",
+          "9": "(…)” (AA) Bibliografia: Edital da CML de 23/07/1889"
+        },
+        "ref": "2029"
+      }
+    ],
+    "legenda": null,
+    "nome": "Travessa do Morais",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2066",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Manuel Ricardo Pinheiro Espírito Santo Silva, nasceu a 04/01/1933 e faleceu no ano de 1991.",
+          "2": "De grande envergadura humana e empresarial, deve-se ainda ao Dr. Manuel Ricardo Espírito Santo, a importância do seu contributo para Lisboa como Presidente da Fundação Ricardo Espírito Santo."
+        },
+        "ref": "2066"
+      }
+    ],
+    "legenda": "Gestor Financeiro 1933 - 1991",
+    "nome": "Alameda Manuel Ricardo Espírito Santo",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2069",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Inscreve na toponímia da cidade, o lisboeta que foi médico e professor universitário, afastado no ano de 1947 por motivos políticos.",
+          "2": "Francisco Pulido Valente (Lisboa/25.12.1884- 20.06.1963/Lisboa) formou-se na Escola Médico-Cirúrgica de Lisboa com a tese «Introdução ao Estudo da Histeria» e iniciou o ensino universitário em 1912 como assistente de Psiquiatria.",
+          "3": "Fez também investigações sobre etiologia e patogenia da paralisia geral que tiveram repercussões além-fronteiras.",
+          "4": "Tornou-se o expoente em Portugal da medicina interna quando em 1920 assumiu, como professor catedrático, a cadeira de Clínica Médica.",
+          "5": "Foi afastado do ensino em 1947 por motivos políticos já que era conotado com a Oposição ao regime vigente.",
+          "6": "O Prof. Pulido Valente muito contribuiu em Portugal para a valorização do método científico de análise no estudo da fisiopatologia tendo publicado vários estudos, nomeadamente, «Sobre a Etiologia e a Patologia da Paralisia Cerebral», «A Teoria da Circulação Normal e Patológica» e «Bases Teóricas de Electrocardiografia Clínica»."
+        },
+        "ref": "2069"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Francisco Pulido Valente GOSE (Santa Justa, Lisboa, 25 de dezembro de 1884 – São Sebastião da Pedreira, Lisboa, 20 de junho de 1963) foi um médico, professor de Ciências Médicas (primeiro na Escola Médico-Cirúrgica de Lisboa e, depois, na Faculdade de Medicina que a substituiu) e intelectual português que se destacou como modernizador do ensino médico em Portugal e como opositor ao regime ditatorial do Estado Novo.",
+          "2": "É patrono do Hospital Pulido Valente, em Lisboa.",
+          "3": "Encontra-se colaboração da sua autoria no jornal A republica portugueza (1910-1911)."
+        },
+        "ref": "Francisco Pulido Valente"
+      }
+    ],
+    "legenda": "Médico 1884 - 1963",
+    "nome": "Rua Prof. Pulido Valente",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2080",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Pelo edital de 10 de Abril de 1969, a CML construiu um novo pólo toponímico de actores no Bairro de Santa Cruz, com o nome de Vasco Santana, na Rua 12 e também os de Estêvão Amarante (na Rua 8), Nascimento Fernandes (na Rua 10) e Alves da Cunha (na Rua 14).",
+          "2": "Vasco António Rodrigues Santana (Lisboa/28/01/1898 - 13/06/1958) era filho do encenador Henrique Santana e iniciou a sua carreira em 21 de Outubro de 1917 por um mero acaso.",
+          "3": "Todavia, viveu daí em diante para o teatro, mostrando o seu grande poder de comunicabilidade e os seus dotes para provocar a hilariadade muito rapidamente.",
+          "4": "Para além de actor, foi ensaiador, empresário, autor e tradutor, sendo memória colectiva o seu incomparável prestígio como artista da rádio e do cinema nacional.",
+          "5": "Foi agraciado com a Ordem de Santiago."
+        },
+        "ref": "2080"
+      }
+    ],
+    "legenda": "1898 - 1958",
+    "nome": "Rua Actor Vasco Santana",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2105",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por sugestão da Universidade de Évora, foi determinado pela edilidade lisboeta no Edital de 25/10/1989 que o troço da Rua B da Quinta de Santo António, a Telheiras, desde a Rua Prof. Simões Raposo até ao seu entroncamento com a Rua Prof. Moisés Amzalak, se denominasse Rua Prof. Carlos Teixeira.",
+          "2": "Pelo mesmo edital, e noutros troços da Rua B da Quinta de Santo António foram também atribuídas a Rua Prof. Moisés Amzalak e a Rua Prof. Simões Raposo.",
+          "3": "O homenageado é Carlos Teixeira (Fafe-Aboim/23.09.1910-07.06.1982/Lisboa), eminente geólogo e professor catedrático que em 1944 se doutorou na Faculdade de Ciências do Porto com a dissertação “O Antracolítico Continental Português (Estratigrafia Tectónica) ” e partir de 1946 passou a ensinar na Faculdade de Ciências de Lisboa.",
+          "4": "Colaborador desde 1944 dos Serviços Geológicos de Portugal, fundou em 1956 o Centro de Estudos de Geologia da Faculdade de Ciências de Lisboa que também dirigiu até 1975.",
+          "5": "Os seus estudos versam a paleobotânica estratigráfica e a cartografia geológica mas também a antropologia, a arqueologia, a etnografia e a Pré-História, sendo de realçar os seus títulos «Medicina e Superstições Populares de Vieira» (1934), «Flora Mesozóica Portuguesa» (1948), «Notas sobre Geologia de Portugal.",
+          "6": "Formações Antemesozóicas» (1956), «As Grandes Fases da Evolução dos Vegetais» (1959), «A Paleontologia e a origem do homem» (1963), «Plio-Plistocénico de Portugal» (1979), «Geologia de Portugal» (1981).",
+          "7": "Refira-se ainda que grande parte da sua atividade profissional na década de 60 foi a cartografia geológica de Portugal e suas colónias, tendo sido o responsável pela elaboração de diversas cartas geológicas na escala de 1/50000 e, em 1972, pela carta geológica de Portugal de 1/1000000 e ainda pela carta de 1/500000.",
+          "8": "Atingiu projeção internacional sendo mesmo dado o seu nome a novas formas paleobotânicas (táxones): Teixeiriinae, Teixeiraipollenites, Teixeirium, Ischyosporites teixeirae, Protopodocarpoxylon teixeirae, Dadoxylon (Araucarioxylon) teixeirae, Annonoxylon teixeirae, Leguminoxylon teixeirae, Monograptus teixeirai, Nucleolites teixeirae, Metrarabdotos teixeirai, Cymatonautilus teixeirai, Angolaites teixeirae, Anisoceras teixeirae e Pelamys teixeirae."
+        },
+        "ref": "2105"
+      }
+    ],
+    "legenda": "Geólogo - 1910-1982",
+    "nome": "Rua Prof. Carlos Teixeira",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2121",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Robles Monteiro foi homenageado na toponímia de Lisboa quase doze anos após o seu falecimento, pelo Edital municipal de 09/02/1970, através da Rua Actor Robles Monteiro, na que era a Rua C à Rua da Venezuela ou Rua C à Rua 2 do Bairro de Santa Cruz, por sugestão do próprio Presidente da CML de então, França Borges, na proximidade de um novo pólo toponímico de atores na cidade , no Bairro de Santa Cruz, em Benfica, com os nomes de Vasco Santana, Estêvão Amarante, Nascimento Fernandes e Alves da Cunha, criado no ano anterior, pelo Edital de 10 de abril de 1969.",
+          "2": "Felisberto Manuel Teles Jordão Robles Monteiro (Castelo Branco/09.09.1890 – 28.11.1958/Lisboa), estreou-se no mesmo Teatro – hoje São Luiz – que Amélia Rey Colaço, pela mão de Augusto Rosa, mas quatro anos antes, em 1913, e aí desempenhou papéis de relevo em que foi muito aplaudido pelo público, tendo daí seguido para o Teatro Ginásio, na Rua Nova da Trindade.",
+          "3": "Em dezembro de 1920 casou com Amélia Rey Colaço com quem no ano seguinte criou a empresa Rey Colaço-Robles Monteiro, e onde se dedicou particularmente à encenação e à administração. [PM] FONTES E BIBLIOGRAFIA: .",
+          "4": "Editais municipais .",
+          "5": "Atas da Comissão Municipal de Toponímia .",
+          "6": "Processo de atribuição de topónimo .",
+          "7": "JACQUES, Mário e HEITOR, Silva (2001), «Os Actores na Toponímia de Lisboa», Lisboa: CML,2001"
+        },
+        "ref": "2121"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua Actor Robles Monteiro",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2122",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por notícia publicada no Semanário “Actualidades”, de 12/12/1964 sugerindo que o nome do actor Alves da Cunha seja designado a uma rua de Lisboa, a Comissão emitiu o parecer de que tal homenagem, como aliás, a de outros valores teatrais igualmente destacáveis e talentosos, será oportunamente considerada, em reunião do dia 25/01/1965.",
+          "10": "Trouxe para os nossos palcos alguns autores até então não representados em Portugal, como Pirandello e o nosso Raúl Brandão.",
+          "11": "Notabilissimo artista, representou uma época do teatro português e ocupa um 1º lugar no teatro de declamação, sendo incontestavelmente uma grande figura da cena portuguesa.",
+          "12": "Foi também ensaiador, empresário e professor do Conservatório Nacional.",
+          "13": "Foi condecorado com o grau de oficial da ordem Santiago de Espada e também com a Medalha da Cidade da Câmara Municipal de Lisboa.IN",
+          "2": "Novamente, em reunião de Comissão de 22/05/67, foram analisadas a notícia publicada no jornal “Actualidades”, 12/12/64, carta de Robbialac Portuguesa, e notícias publicadas no “Diário Popular”, de 30/08/66 e de 18/09/66, solicitando a consagração na toponímia citadina do nome do actor Alves da Cunha.",
+          "3": "A Comissão emitiu o parecer de que tal homenagem, como, aliás, a de outros valores teatrais igualmente destacáveis, será oportunamente considerada.",
+          "4": "E pelo Edital de 10/04/1969, ao arruamento anteriormente denominado Rua 14 (Bairro de Santa Cruz) com início na Rua Actor Vasco Santana e fim na Rua do Parque, foi atribuído o nome de José Alves da Cunha.",
+          "5": "Pelo mesmo Edital e na mesma zona foram atribuídos os nomes dos Actores Estêvão Amarante, Nascimento Fernandes e Vasco Santana.",
+          "6": "José Alves da Cunha nasceu em Lisboa em 19/8/1889, onde v eio a falecer em 24/9/1956.",
+          "7": "Estreou-se em A Volta de Nobre Martins, a 11 de Outubro de 1912, no Teatro do Ginásio.",
+          "8": "Mas foi, ao fazer parte do elenco da Companhia Rosas & Brazão, no S. Carlos, na temporada de 1914-1915, que teve ocasião de pôr à prova o seu talento.",
+          "9": "Em 1926 foi-lhe adjudicada a exploração da D. Maria e aí levou à cena obras de grande qualidade, sobretudo “inovadoras”."
+        },
+        "ref": "2122"
+      }
+    ],
+    "legenda": "1889 - 1956",
+    "nome": "Rua Actor Alves da Cunha",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2206",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Na sua reunião de 22 de Fevereiro de 1957 a Comissão Consultiva Municipal de Toponímia discutiu a atribuição de topónimos aos arruamentos principais do “bairro das casas económicas de Santa Cruz de Benfica”.",
+          "2": "As ruas “1” e “A” junto ao Parque Silva Porto foram respectivamente denominadas Rua das Garridas e Rua do Parque, e as ruas “7” e “A” junto à Estrada Militar passaram a Rua da Casquilha e Rua da Várzea (esta última, por edital de 10 de Abril de 1969, passou a denominar-se Rua Comandante Augusto Cardoso).",
+          "3": "O edital de 5 de Agosto de 1957 inclui no rol de arruamentos o Largo das Garridas e as restantes ruas do bairro, que passaram a ser identificadas por números.",
+          "4": "A Planta Topográfica de Lisboa de 1908 menciona a existência em Benfica de uma quinta e de uma azinhaga da Casquilha.",
+          "5": "José Pedro Machado explica o topónimo da seguinte forma: “Parece tratar-se do feminino de Casquilho, isto é, de uma alcunha ou apelido tornado topónimo”.",
+          "6": "AA"
+        },
+        "ref": "2206"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua da Casquilha",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2247",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por sugestão do próprio Presidente da CML, Eng.º Fernando Santos e Castro foi consagrado na toponímia de Lisboa o Eng.º Paulo de Barros.",
+          "2": "Paulo Teixeira Queirós de Barros (Porto/05,09,1909 - 13,04,1970/Lisboa), após a licenciatura no IST entrou para a União Eléctrica Portuguesa, da qual chegou a director em 1941, cargo que ocupou até à morte.",
+          "3": "Foi também presidente da Comissão Executiva da SONEFE (concessionária da energia eléctrica em vastas zonas de Angola e Moçambique) e do Grémio Nacional dos Industriais de Electricidade, para além de vice-presidente da União Internacional dos Produtores e Distribuidores de Energia Eléctrica.",
+          "4": "Exerceu ainda os cargos de procurador à Câmara Corporativa, de vice-presidente da Corporação da Indústria e do Conselho Superior de Electricidade.",
+          "5": "Publicou numerosos trabalhos da sua especialidade, para além de ter colaborado nas colunas do «Diário de Lisboa», sendo também presidente da assembleia geral da Renascença Gráfica, proprietária do referido jornal."
+        },
+        "ref": "2247"
+      }
+    ],
+    "legenda": "1909 - 1970",
+    "nome": "Rua Engº Paulo de Barros",
+    "tipo": "via"
+  }
+]

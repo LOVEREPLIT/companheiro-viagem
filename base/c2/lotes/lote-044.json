@@ -1,0 +1,81 @@
+[
+  {
+    "entidade": "wd:Q56347206",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Restaurante Panorâmico de Monsanto é um edifício localizado nos Montes Claros, em Monsanto, Lisboa, construído no Estado Novo.",
+          "2": "O edifício é da autoria do arquitecto Chaves Costa.",
+          "3": "Trata-se de um edifício circular, com um raio de 16 metros, cinco pisos e uma vista panorâmica de 270 graus.",
+          "4": "Após décadas de abandono, foi convertido num Miradouro municipal."
+        },
+        "ref": "Restaurante Panorâmico de Monsanto"
+      }
+    ],
+    "legenda": null,
+    "nome": "Restaurante Panorâmico de Monsanto",
+    "tipo": "edificio"
+  },
+  {
+    "entidade": "wd:Q623228",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Aqueduto das Águas Livres é um complexo sistema de captação, adução e distribuição de água à cidade de Lisboa, em Portugal, e que tem como obra mais emblemática a grandiosa arcaria em cantaria que se ergue sobre o vale de Alcântara, um dos bilhetes postais de Lisboa.",
+          "2": "O Aqueduto foi mandado construir por D. João V, no século XVIII, tendo origem na nascente das Águas Livres, em Belas, Sintra, e o progressivamente reforçado e ampliado ao longo do século XIX.",
+          "3": "Resistiu incólume ao Terramoto de 1755."
+        },
+        "ref": "Aqueduto das Águas Livres"
+      }
+    ],
+    "legenda": null,
+    "nome": "Aqueduto das Águas Livres",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q66814310",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-pat",
+        "frases": {
+          "1": "Traduzindo uma arquitectura civil maneirista,este palácio,possivelmente do séc. XVII,foi objecto de remodelações no séc. XVIII e XIX.Classificado como Imóvel de Interesse Público é um edifício,de planta quadrada,caracterizado pela horizontalidade dos seus volumes simples e pela sobriedade das suas linhas.Inserido numa vasta cerca,hoje espaço ajardinado,onde outrora se realizaram concorridas touradas,desenvolve-se em cave e 2 pisos,surgindo delimitado lateralmente por cunhais de cantaria e rematado por cornija,que suporta um beiral saliente.As suas entradas,localizadas a Este e a Oeste,desembocam num pátio e caracterizam-se,respectivamente,por uma porta inscrita em arco abatido com aduela e por outra porta coroada por entablamento.As fachadas rasgam-se em fileiras ritmadas de janelas,destacando-se as do andar nobre,de sacada,que apresentam cimalha e guardas de ferro.No interior são de realçar os silhares de azulejos polícromos seiscentistas e as pinturas parietais de gosto neoclássico.De referir ainda que o Cruzeiro das Laranjeiras,classificado como Monumento Nacional,está localizado no seu pátio."
+        },
+        "ref": "11:202"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "O Palácio do Conde de Vimioso é um edifício histórico na freguesia de Lumiar, no concelho de Lisboa, em Portugal."
+        },
+        "ref": "Palácio do Conde de Vimioso"
+      }
+    ],
+    "legenda": null,
+    "nome": "Palácio do Conde de Vimioso",
+    "tipo": "monumento"
+  },
+  {
+    "entidade": "wd:Q74473711",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "A Igreja Paroquial de Nossa Senhora da Porta do Céu é uma igreja localizada em Telheiras, na freguesia do Lumiar, em Lisboa.",
+          "2": "Pertenceu ao convento de religiosos franciscanos de Portugal, tendo sido edificada em 1633 a mando de D. João, Príncipe de Cândia, na Ásia (1578-1642).",
+          "3": "Ali se encontra o seu túmulo."
+        },
+        "ref": "Igreja Paroquial de Nossa Senhora da Porta do Céu"
+      }
+    ],
+    "legenda": null,
+    "nome": "Igreja de Nossa Senhora da Porta do Céu",
+    "tipo": "edificio"
+  }
+]

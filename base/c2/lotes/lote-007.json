@@ -1,0 +1,267 @@
+[
+  {
+    "entidade": "cml:top:1508",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Comissão Consultiva Municipal de Toponímia na sua reunião de 4 de Junho de 1957 avançou que as placas toponímicas da artéria passassem a registar a seguinte legenda : Avenida Gomes Pereira - 1856-1926.",
+          "2": "O homenageado nesta rua é o lisboeta Guilherme Augusto Gomes Pereira, um major de Infantaria que foi um dos protagonistas das campanhas de África que culminaram em 1895, com o combate de Chaimite e a prisão de Gungunhana.",
+          "3": "Toda a sua carreira se distingue por cargos exercidos em África, nos países que na época eram colónias portuguesas, como chefe dos concelhos de Porto Alexandre e de Humpata, comandante militar interino das Terras de Lourenço Marques, secretário geral interino do governo de Moçambique e governador do Distrito de Angola e da Ilha do Príncipe."
+        },
+        "ref": "1508"
+      }
+    ],
+    "legenda": "(a) 1856 - 1926",
+    "nome": "Avenida Gomes Pereira",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1509",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A artéria homenageia Vasco Fernandes, pintor que ficou conhecido com Grão-Vasco, nascido na zona de Viseu antes de 1480, tendo feito obra para as igrejas de Viseu, Coimbra e Tarouca, e na sua vasta pintura com motivos sacros destaca-se o seu quadro «S.Pedro» como o mais conhecido."
+        },
+        "ref": "1509"
+      }
+    ],
+    "legenda": "Pintor Século XVI",
+    "nome": "Avenida Grão Vasco",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1521",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O Prof. José Sebastião e Silva, por proposta do Vereador Alves Lopes aprovada na reunião camarária de 18 de outubro de 1973, foi inscrito na toponímia de Lisboa, na Rua A do estudo de remodelação do sistema viário da zona do Calhariz de Benfica, pelo Edital de 04/03/1974, ficando assim a ligar a Estrada de Benfica à Rua José Rodrigues Miguéis.",
+          "10": "Depois regressou, por convite, à Faculdade de Ciências de Lisboa, onde lecionou a cadeira de Análise Superior até 1970 e, à data da sua morte era regente das cadeiras de Mecânica e de Astronomia.",
+          "11": "Dirigiu ainda durante mais de 20 anos o Centro de Estudos Matemáticos de Lisboa e foi também sócio da Academia de Ciências de Lisboa, a qual distinguiu o seu estudo «Conceito de função diferenciável em espaços localmente convexos» em 1956, com o Prémio Artur Malheiros.",
+          "12": "Sebastião e Silva foi igualmente Membro da Comissão Portuguesa da União Matemática Internacional e do Comité Executivo do Groupment des Mathématiciens d’Expression Latine bem como consultor de Laboratório de Física e Engenharia Nucleares.",
+          "2": "José Sebastião e Silva (Mértola/12.12.1914 – 25.05.1972/Lisboa), considerado o mais original matemático português do século XX e um grande pedagogo, que considerava que «(…) são principalmente o sentido crítico e a autonomia mental, as qualidades que um professor de Matemática se deve esforçar por desenvolver nos seus alunos», licenciou-se em Ciências Matemáticas no ano de 1937 e durante os cinco anos seguintes ganhou a vida como professor particular em colégios da linha do Estoril e dando explicações.",
+          "3": "Entre 1940 e 1942 foi investigador bolseiro do Instituto de Alta Cultura em Portugal, no Centro de Estudos Matemáticos de Lisboa, e publicou os seus primeiros trabalhos de investigação na Portugaliæ Mathematica.",
+          "4": "Em fevereiro de 1942 foi contratado como 2º assistente da Faculdade de Ciências de Lisboa e, no ano seguinte, obteve uma bolsa do Instituto de Alta Cultura junto do Istituto N. di Alta Matematica em Roma, onde permaneceu 4 anos.",
+          "5": "Redigiu então notas e memórias que foram apresentadas às Academias Pontificia e dei Lincei e colaborou no Istituto N. per le Applicazioni del Calcolo.",
+          "6": "Regressou a Portugal em dezembro de 1946 e em abril seguinte voltou a Assistente da Faculdade de Ciências de Lisboa.",
+          "7": "Em 1949 doutorou-se em Ciências Matemáticas na Faculdade de Ciências da Universidade de Lisboa com a tese intitulada «As funções analíticas e a análise funcional» e, em 1951, tornou-se Professor Catedrático de Matemática Gerais e Cálculo Infinitesimal e das Probabilidades do Instituto Superior de Agronomia.",
+          "8": "Até Julho de 1960, aí ensinou Análise Superior, salvo durante dois anos, em que uma comissão de serviço junto do Ministério da Educação Nacional o consagrou ao planeamento e elaboração de textos didáticos para o 6º e o 7º ano dos Liceus, no âmbito de um projeto da OCDE para modernização à escala europeia do ensino secundário da disciplina de Matemática.",
+          "9": "Escreveu então o Compêndio de Álgebra (em co-autoria com Silva Paulo), para o 3º ciclo, bem como a Geometria Analítica, para o último ano do ensino secundário."
+        },
+        "ref": "1521"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "José Sebastião e Silva, (Mértola, 12 de dezembro de 1914 — Lisboa, 25 de maio de 1972) foi um matemático português."
+        },
+        "ref": "José Sebastião e Silva"
+      }
+    ],
+    "legenda": "Matemático 1914 - 1972",
+    "nome": "Rua Prof. José Sebastião e Silva",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1522",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O ator Augusto Costa, popularmente conhecido como Costinha, desde 1978 que dá nome a uma artéria de Benfica unindo Rua das Pedralvas à Rua Amélia Rey Colaço.",
+          "10": "Até 1965 trabalhou em teatro de revista e operetas, sendo de destacar a sua interpretação em Burro em Pé (1920), Milho-Rei e Anima-te Zé (1935), Chuva de Mulheres e O Homem da Rádio(1937), Velha Rabugenta (1938), Boa Vai Ela (1941), As Lavadeiras (1946), Aguenta-te Zé!",
+          "11": "(1951), Com Jeito Vai (1958), Aqui há Fantasmas (1962) e Os Elefantes Não Sentem as Pulgas (1969).",
+          "12": "Terminou a sua carreira em 1970, após mais de 800 peças e 57 anos de carreira, na Companhia Teatro Alegre dirigida por Henrique Santana.",
+          "13": "Costinha também trabalhou em cinema, integrando os elencos de 23 filmes estreados de 1930 a 1959, interpretando papéis cómicos.",
+          "14": "Na década de trinta entrou em Lisboa, Crónica Anedótica (1930) tal como Luísa Durão, A Severa (1931), As Pupilas do Senhor Reitor (1935), O Trevo de Quatro Folhas (1936), A Rosa do Adro (1938) e Varanda dos Rouxinóis (1939).",
+          "15": "Nos anos 40, participou em João Ratão (1940), Lobos da Serra (1942), Cais do Sodré, Camões e Um Homem do Ribatejo (1946), Vizinhos de Rés-do-Chão (1947), Uma Vida Para Dois (1948), Sol e Toiros e A Morgadinha dos Canaviais (1949).",
+          "16": "Finalmente, esteve também nos filmes Cantiga da Rua (1950), Madragoa (1952), Rosa de Alfama (1953), O Costa d’África (1954), O Noivo das Caldas (1956), Perdeu-se um Marido (1957), Dois Dias no Paraíso (1957), O Homem do Dia (1958) e Costureirinha da Sé (1959).",
+          "17": "Na sua vida pessoal casou com Maria Del Pilar Mercedes Joaquina Gari Soler em data desconhecida mas de quem se divorciou por sentença de 21 de junho de 1935, casando mais tarde, em 21 de fevereiro de 1949, com a atriz Luísa Durão (1899-1977) que conhecera em 1927 na revista Cozido à Portuguesa, no Éden Teatro.",
+          "18": "Augusto Costa foi condecorado com o grau de oficial da Ordem de Sant’Iago da Espada (1967) e também dá o seu nome a uma Praceta da sua terra natal como Augusto Costa, a Ruas da Marinha Grande e da Pontinha e ainda a uma Rua Ernestino Costa (Costinha) em Fernão Ferro.",
+          "2": "A Rua Augusto Costa (Costinha) foi atribuída pelo Edital municipal de 31 de janeiro de 1978, o mesmo que atribuiu na mesma urbanização a nascente do Bairro das Pedralvas o nome de mais três atrizes.",
+          "3": "Costinha ficou na Rua A à Rua das Pedralvas ou à Calçada do Tojal , Aura Abranches ficou no Impasse C, a Rua D foi para Maria Lalande e a E para Lucília Simões.",
+          "4": "Ernestino Augusto Costa (Santarém/24.02.1891 – 25.01.1976/Lisboa) nasceu de madrugada, às 4:30 horas do dia 24 de fevereiro de 1891, na Travessa dos Surradores em Santarém, filho de Nascimento Maria da Costa e de Emília de Jesus Duarte.",
+          "5": "Após um curso de comércio fez exames no Conservatório de Lisboa e o 1.º ano de violino.",
+          "6": "Começou no teatro amador em 1912, na Trupe Dramática Portuguesa e logo no ano seguinte tornou-se profissional, convidado por Jorge Grave para a companhia do Teatro Moderno onde, em 25 de março de 1913, se estreou na revista Quadros Vivos, no Rossio Palace, que se situava no 2º andar do Palácio da Regaleira, sito no Largo de São Domingos, com o nome artístico de Augusto Costa.",
+          "7": "Após uma longa temporada no Brasil – de 1916 a 1920 -, integrou a Companhia Satanela-Amarante, no elenco de Negócio da China já com o nome Costinha, que ganhara no Brasil.",
+          "8": "Fez êxito como Compère Pom-Pom, na revista Sete e Meio (1927), ao lado de Beatriz Costa.",
+          "9": "Construiu carreira como ator de teatro ligeiro mas não renegou outros géneros como quando interpretou o protagonista de A Madrinha de Charley de B. Thomas, em 1946, no Teatro Apolo."
+        },
+        "ref": "1522"
+      }
+    ],
+    "legenda": "Actor - 1891 - 1976",
+    "nome": "Rua Augusto Costa (Costinha)",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1523",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Lucília Simões (Brasil-Rio de Janeiro/02,04,1879 - 08,06,1962/Lisboa) foi uma actriz filha dos artistas teatrais Lucinda Simões e Luís Furtado Coelho.",
+          "2": "Como amadora começou no Teatro Avenida (Coimbra) e depois trabalhou no Teatro da rua dos Condes, no D. Maria, Politeama, S. Carlos, Ginásio, Trindade, Monumental.",
+          "3": "Foi também ensaiadora durante 2 anos da Companhia de Eva Todor, no Brasil.",
+          "4": "Casou com o actor Erico Braga.",
+          "5": "Foi agraciada com a Ordem de Santiago, as Palmas de Ouro da Academia Francesa e as Medalhas da Cruz Vermelha e da Cruz Verde."
+        },
+        "ref": "1523"
+      }
+    ],
+    "legenda": "Actriz 1879 - 1962",
+    "nome": "Rua Lucília Simões",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1524",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Aura Abranches Ruas Grijó (Lisboa/09,05,1892 - 22,03,1962/Lisboa), filha da actriz Adelina Abranches e do empresário teatral Luís Ruas, estreou-se como actriz aos 12 anos, no Teatro D. Maria II, seguindo-se os palcos do Politeama e regressando ao D. Maria II.",
+          "2": "No cinema participou em «Lisboa Crónica Anedótica» e «O Primo Basílio», interpretou teatro na Emissora Nacional e na RTP, onde em 1960 teve um programa infantil.",
+          "3": "Publicou também algumas peças.",
+          "4": "Casou com o actor Joaquim Pinto Grijó."
+        },
+        "ref": "1524"
+      }
+    ],
+    "legenda": "Actriz 1896 - 1963",
+    "nome": "Rua Aura Abranches",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1525",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Amélia Rey Colaço foi consagrada na toponímia alfacinha logo no mês seguinte ao seu falecimento, pelo Edital municipal de 21/08/1990, na que era a Rua B, entre a Estrada de Benfica e a Rua Augusto Costa (Costinha), numa zona onde já se encontravam na toponímia outras figuras do teatro: Augusto Costa (Costinha), Aura Abranches, Lucília Simões e Maria Lalande.",
+          "10": "Processo de atribuição de topónimo .",
+          "11": "BOTELHO, Luiz Silveira (1998), «A Mulher na Toponímia de Lisboa», Lisboa: CML, 1998 .",
+          "12": "MACHADO, Paula (2004), \"Lisboas\" no Feminino - Topónimos de Mulheres nas \"Lisboas\" do Séc. XX In «4ªs Jornadas de Toponímia de Lisboa», Lisboa : CML, 2004 .",
+          "13": "JACQUES, Mário e HEITOR, Silva (2001), «Os Actores na Toponímia de Lisboa», Lisboa: CML, 2001",
+          "2": "Já em 1983, uma proposta aprovada pela Junta de Freguesia dos Prazeres solicitava à edilidade a atribuição de nome de Amélia Rey Colaço à Travessa do Olival naquela freguesia, mas a Comissão Municipal de Toponímia deu pareceu negativo por ir contra os critérios definidos de não alterar topónimos antigos e de a consagração na toponímia de Lisboa ser póstuma.",
+          "3": "Amélia Smith LaFoucade Rey Colaço Robles Monteiro (Lisboa/02.03.1898 – 08.07.1990/Lisboa), filha do pianista e compositor Alexandre Rey Colaço, estreou-se no Teatro República (hoje, São Luiz) em 17 de novembro de 1917, na peça «Marinela».",
+          "4": "Casou em 1920 com o também ator Felisberto Robles Monteiro, com quem no ano seguinte fundou a empresa teatral que a partir de 1929 teve a seu cargo o Teatro Nacional D. Maria II, até ao incêndio do teatro em 2 de dezembro de 1964.",
+          "5": "Amélia Rey Colaço despediu-se dos palcos em 1974, embora de 1978 a 1980 tenha dirigido a Companhia de Teatro Popular no São Luiz, nomeada pelo Secretário de Estado da Cultura de então, António Reis e tenha participado em Portalegre num espetáculo de homenagem a José Régio.",
+          "6": "No cinema, surgiu uma única vez, no filme «Primo Basílio» (1923) de George Pallu, onde aliás contracenou como o seu marido Robles Monteiro, assim como na televisão apenas integrou o elenco da série «Gente Fina é Outra Coisa» (1982).",
+          "7": "Atriz, encenadora, empresária teatral e mãe da também atriz Mariana Rey Monteiro, tudo partilhado com Robles Monteiro, Amélia Rey Colaço foi agraciada com a Ordem de Instrução Pública (1933), Ordem Militar de Cristo (1967), Ordem de Santiago da Espada (1961 e 1978), o prémio da Crítica Lucinda Simões (1960), o primeiro Prémio Garrett de mérito e a Ordem das Artes e das Letras francesa (1971). [PM] FONTES E BIBLIOGRAFIA: .",
+          "8": "Editais municipais .",
+          "9": "Atas da Comissão Municipal de Toponímia ."
+        },
+        "ref": "1525"
+      }
+    ],
+    "legenda": "Actriz 1898 - 1990",
+    "nome": "Rua Amélia Rey Colaço",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1526",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Lisboa acolhe Maria Lalande nas suas ruas desde o Edital de 31/01/1978, na que era a Rua D da zona a Nascente do Bairro das Pedralvas e, faz a ligação da Estrada de Benfica à Rua Augusto Costa (Costinha).",
+          "2": "Maria Adelaide Lalande (Castelo Branco/07.11.1913 – 21.03.1968/Lisboa) foi uma actriz que concluído o Conservatório em Teatro e Dança logo se estreou no Teatro da Trindade, em «A Cova da Piedade», ao lado de Adelina Abranches, no ano de 1928.",
+          "3": "Trabalhou na Companhia Rey Colaço-Robles Monteiro (no Nacional), nos Comediantes de Lisboa (no Trindade), no Teatro d’Arte de Lisboa, na Companhia Portuguesa de Comediantes (no Villaret) e nos teatros Variedades, Maria Vitória, S. Carlos e S. Luís, sendo de destacar as suas interpretações de Maria de «Frei Luís de Sousa» (1936) e, em «Auto da Barca do Inferno» (1931), «Electra e os Fantasmas» (1936), «A Ascensão de Joaninha» (1944), «Miss Bá» (1944), «A Rosa Enjeitada» (1944), «Fanny» (1945), «Pigmaleão» (1945), «Bâton» (1946), «Casa de Bonecas» (1947), «A Dama das Camélias» (1949), «A Hipócrita» (1952), «Yerma» (1955), «Alma» (1965), «Fumo de Verão» e «António Marinheiro» (1967).",
+          "4": "Maria Lalande integrou também o elenco de 5 filmes portugueses: «Lisboa – crónica anedótica» (1930), «Campinos» (1932), «Rosa do Adro» (1938), «Fátima, Terra de Fé» (1943) e «Não Há Rapazes Maus» (1948).",
+          "5": "Foi ainda agraciada com os prémios Eduardo Brazão e Lucília Simões e, casada com o actor, encenador e cineasta Francisco Lopes Ribeiro (Ribeirinho)."
+        },
+        "ref": "1526"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Maria Adelaide Lalande (Salgueiro do Campo, Castelo Branco, 7 de Novembro de 1912 – São Domingos de Benfica, Lisboa, 21 de Março de 1968) foi uma atriz portuguesa."
+        },
+        "ref": "Maria Lalande"
+      }
+    ],
+    "legenda": "Actriz 1913 - 1968",
+    "nome": "Rua Maria Lalande",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1528",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Câmara Municipal de Lisboa, por deliberação de 15/02/1925, atribuiu o nome de Antóno Stromp a uma rua de Lisboa, a Rua do topo norte do Campo Grande.",
+          "2": "Entretanto esta rua foi englobada no Campo Grande, e por isso a Comissão Municipal de Toponímia, em reunião de 16/05/1958, resolveu que “tendo em vista que o nome do falecido desportista desapareceu da Toponímia em virtude da rua que o consagrava ter sido englobada no Campo Grande; e considerando que o referido desportista foi também um dos mais categorizados membros do Sporting Clube de Portugal, emitiu parecer de que o novo arruamento de acesso a este clube na Alameda das Linhas de Torres, se denomine: Rua António Stromp”.",
+          "3": "António Stromp nasceu em 13 de Junho de 1894 e faleceu em 1921.",
+          "4": "Tinha apenas quinze anos quando alinhou na primeira equipa do Sporting, em 1909 e foi escolhido para todas as selecções organizadas em Lisboa, entre 1909 e 1916.",
+          "5": "Praticou atletismo, ténis, cricket e esgrima.",
+          "6": "Foi campeão nacional de 100 metros nos anos de 1911/2/3 e de 200 metros em 1912.",
+          "7": "Foi seleccionado para o s Jogos Olímpicos de Estocolmo e ficou classificado em 3º lugar na 5ª série dos 100 metros e em 4º nos 200 metros.",
+          "8": "Para além de velocista e saltador à vara foi-o também na categoria de barreiras.IN"
+        },
+        "ref": "1528"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "António Stromp (Anjos, Lisboa, 13 de junho de 1894 – Santa Isabel, Lisboa, 5 de julho de 1921) foi um atleta português do Sporting Clube de Portugal."
+        },
+        "ref": "António Stromp"
+      }
+    ],
+    "legenda": "Desportista",
+    "nome": "Rua António Stromp",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1529",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "No ano seguinte ao seu falecimento foi o olisipógrafo e autarca Luís Pastor de Macedo integrado na toponímia de Lisboa, a pedido do próprio Presidente da CML de então, Engº Santos e Castro, através do Edital de 01/02/1972 que o colocou na Rua A do plano de Urbanização dos Terrenos da Tobis Portuguesa (excluindo o troço paralelo à Rua B) e também designada como Rua A à Alameda das Linhas de Torres, com a legenda «Olisipógrafo/1901 – 1971».",
+          "10": "Foi ainda de sua iniciativa o impulso dado às publicações da autarquia a qual viria a ser a editora de alguns dos seus títulos, bem como de outros olisipógrafos.",
+          "11": "A sua dedicação ao conhecimento da Cidade levou-o a ser um dos fundadores do Grupo Amigos de Lisboa, constituído em 1936, e onde desempenhou o cargo de secretário-geral do Grupo, participou activamente nos trabalhos das várias secções que o Grupo então tinha, propôs e promoveu diversas iniciativas para a defesa do património da Cidade e para o conhecimento da sua história e foi um colaborador assíduo da revista Olisipo.",
+          "12": "Mas a obra pela qual é mais conhecido do grande público é a que se ocupa do estudo da Toponímia de Lisboa – Lisboa de lés-a-lés.",
+          "13": "Subsídios para o estudo das vias públicas da cidade, publicada pela primeira vez entre 1940 e 1943, e reeditada nos anos sessenta e oitenta do século XX.",
+          "14": "Organizado em cinco volumes e ordenado alfabeticamente, Lisboa de lés-a-lés procura dar a conhecer a origem de topónimos lisboetas, no seguimento da publicação da obra de Gomes de Brito Ruas de Lisboa. “Foi da sua leitura, da verificação de que mais alguma coisa haveria a dizer de parte das artérias ali tratadas (…) que nasceu a ideia de a ampliar e aperfeiçoar tanto quanto possível”, nas palavras de Macedo.",
+          "15": "O tipo de informação recolhida para os arruamentos varia em quantidade, mas também em qualidade: explicação para o nome, antigo traçado do arruamento, transcrições de outras obras relacionadas com o assunto, referências a moradores e ao comércio local, a ofícios e profissões arruados nesse arruamento, etc. Enfim, todo um conjunto variado de informações úteis a quem se interessa por conhecer a vida da/na cidade, complementando e aprofundando a obra de Brito, ao mesmo tempo que introduz novos topónimos e novas explicações.",
+          "16": "Porém, mais ricos do que o livro Lisboa de lés-a-lés são os ficheiros c,heiro descreve como “ficheiro portentosamente especializado que, durante meio século, foi pacientemente recolhido, em leituras exaustivas e em investigações pertinazes”, e que se encontra disponível para consulta no Gabinete de Estudos Olisiponenses.",
+          "17": "Já perto do fim da vida, em data que desconhecemos, Pastor de Macedo entregou a Ferreira de Andrade os seus ficheiros para que este autor pudesse dar à estampa o projectado Dicionário de Lisboa.",
+          "18": "Em Agosto de 1970 saía a público o primeiro fascículo do intitulado Grande Dicionário de Lisboa da autoria de Ferreira de Andrade, com prefácio de Rodrigues Cavalheiro e ilustrações de José de Lemos (Lisboa: Olisipo – Ed.",
+          "19": "De Pub.",
+          "2": "Luís Pastor de Macedo (Lisboa/23.02.1901 – 13.11.1971/Lisboa), nascido na antiga Freguesia da Madalena, comerciante, autarca, deputado e olisipógrafo.",
+          "20": "Turísticas, 1970), que se encontra na Biblioteca Nacional, com 32 páginas a 2 colunas, o qual não passou do termo Académica.",
+          "21": "Mas Ferreira de Andrade viria a falecer em Outubro de 1970 e na sequência desta morte, Luís Pastor de Macedo legou à Câmara Municipal de Lisboa os referidos ficheiros.",
+          "22": "Em sessão de 17 e 28 de Dezembro de 1970, a Câmara deliberou aceitar em legado a ”grande colecção de verbetes elaborados e organizados por aquele olisipógrafo, que representa o produto de trinta anos de trabalho.”, legado que seria destinado ao Gabinete de Estudos Olisiponenses “por constituir um precioso elemento de consulta para os investigadores e estudiosos.”",
+          "3": "Começou a sua vida profissional no estabelecimento comercial da família, A Casa dos Panos, estabelecimento da Rua dos Fanqueiros que fechou portas já no início do século XXI.",
+          "4": "Publicou a sua primeira obra olisipográfica O Terramoto de 1755 na freguesia da Madalena em 1929 a que se seguiram algumas dezenas de títulos, alguns dos quais sobre as freguesias da Baixa e da sua envolvente.",
+          "5": "Colaborou com vários outros autores, nomeadamente com Augusto Vieira da Silva, Gustavo de Matos Sequeira, Norberto de Araújo, Rodrigues Cavalheiro.",
+          "6": "Colaborou ainda no Diário de Lisboa, n’O Século, na Revista Municipal, nos Anais das Bibliotecas, Arquivo e Museus Municipais, ambos da Câmara Municipal de Lisboa e no Boletim Cultural da Junta Distrital de Lisboa.",
+          "7": "A par da sua actividade de comerciante e de olisipógrafo, Luís Pastor de Macedo integrou como vogal a Comissão Administrativa da Câmara Municipal de Lisboa, entre 1933 e 1935, voltando à autarquia em 1947, como vice-presidente, cargo que manteve até 1959.",
+          "8": "Na sua actuação enquanto autarca, destaca-se em 1933 a aprovação da sua proposta de criação dos Serviços Culturais, apresentada em Sessão de 11 de Maio.",
+          "9": "Nos dois períodos em que esteve na Câmara dedicou particular atenção às questões culturais, à realização das festas da cidade e à organização de várias exposições de carácter olisiponense."
+        },
+        "ref": "1529"
+      }
+    ],
+    "legenda": "Olisipógrafo 1901 - 1971",
+    "nome": "Rua Luís Pastor de Macedo",
+    "tipo": "via"
+  }
+]

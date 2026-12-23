@@ -1,0 +1,256 @@
+[
+  {
+    "entidade": "cml:top:2705",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A freguesia de Benfica expandiu-se, sobretudo, a partir das décadas de 40 e 50 do Séc. XX tendo como principal eixo a velha Estrada de Benfica.",
+          "2": "Foi a partir do loteamento de quintas e de espaços agrícolas que esta freguesia se expandiu, assimilando na nova malha viária antigas estradas, calçadas, azinhagas e caminhos como por exemplo Arneiros, Poço do Chão, Charquinho, Tojal, etc. Do actual conjunto de arruamentos faz parte a Estrada dos Arneiros.",
+          "3": "Esta estrada forma em frente da entrada do Cemitério de Benfica um Largo que é natural que tenha sido vulgarmente designado por Largo Fronteiro ao Cemitério de Benfica ou Parada do Cemitério de Benfica.",
+          "4": "O significado da palavra “Arneiro” poderá ter dois significados: Peneira para separar a areia do calhau e para limpar o trigo das areias e outras impurezas ou refere-se a uma terra arenosa e estéril."
+        },
+        "ref": "2705"
+      }
+    ],
+    "legenda": null,
+    "nome": "Estrada dos Arneiros",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2706",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Em 1967, por Edital municipal de 14 de junho foram atribuídos topónimos a dois dos seus arruamentos, cabendo à Rua A da Quinta das Pedralvas a denominação Rua das Pedralvas e à Rua B a designação Rua Almirante Campos Rodrigues.",
+          "2": "Em 1978 a Rua das Pedralvas cresceu de tamanho por lhe ter sido acrescentada o arruamento que fazia a ligação desta Rua com a Rua E. A Rua das Pedralvas guarda a memória da Quinta das Pedralvas, que por seu lado retira o nome do Sítio das Pedralvas, topónimo que parece nascer da junção de pedras alvas numa única palavra e por isso, uma lembrança de património geológico de Lisboa, sendo certo que os topónimos derivados de «pedra» são bastante frequentes na Galiza e em Portugal.",
+          "3": "O lugar das Pedralvas está referenciado em Benfica desde o século XVIII.",
+          "4": "A construção do Aqueduto das Águas Livres provocou em Lisboa um constante aumento demográfico e Benfica viu nascer novos lugares como Adeão de Baixo, Adeão de Cima, Alfarrobeira, Bom Nome, Borel, Buraca, Calhau, Correia, Estrada da Luz, Feiteira, Mira, Penedo, Porcalhota, Presa, Salgado, Venda Nova e Pedralvas.",
+          "5": "Em dezembro de 1887, o sítio das Pedralvas tal como a Estrada de Benfica, a Estrada da Luz, a Estrada de Carnide e a Estrada de Alfarrobeira, foram repavimentados.",
+          "6": "No início do século XX, as Pedralvas tinha também um afamado retiro «fora de portas» onde se cantava fado.",
+          "7": "Por escritura de 18 de março de 1950, a edilidade comprou a Quinta das Pedralvas a Bernardino José Borges e durante dez anos, de 1963 a 1973, nesse espaço do Sítio das Pedralvas foi construído o Bairro da Quinta das Pedralvas, ao abrigo do Programa PER (Programa Especial de Realojamento), tendo sido contratados pela edilidade para esse efeito os empreiteiros José Matias, António da Silva, SOTEPREL – Sociedade Técnica de Projectos e Empreitadas Lda., Socite – Sociedade Técnica de Construções e Empreitadas Lda., José Ribeiro, João Cândido da Silva Júnior, Francisco Filipe Coelho e António Augusto Freire.",
+          "8": "Em Portugal, as Pedralvas surgem também como topónimo de uma Rua e de uma Travessa em Almargem do Bispo (Sintra), asssim como da Horta das Pedralvas no Corval (em Reguengos de Monsaraz).",
+          "9": "No singular, o topónimo surge no sítio da Pedralva em Vila do Bispo, numa Rua e numa Travessa de Vila Nova de Paiva (Viseu), numa Escadaria da Nazaré, num Caminho de Afife (Viana do Castelo) e numa freguesia de Braga."
+        },
+        "ref": "2706"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua das Pedralvas",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2714",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A I República institucionalizou a designação de Bairros Sociais que passaram a ser Bairros Económicos no Estado Novo tendo como características comuns a sua localização em áreas isoladas aquando da sua construção e a denominação dos seus arruamentos por números.",
+          "2": "Primeiro, estes bairros acompanharam as orientações de expansão da cidade, sendo construídos nas Terras do Forno, Caselas, Ajuda, Alvito, Calçadas dos Mestres, Alto da Serafina, Arco do Cego , Vale Escuro e Madre de Deus.",
+          "3": "Depois aproveitaram os solos mais desvalorizados dos terrenos expropriados nos anos 30 do século XX - Olivais, Chelas e periferia do Parque de Monsanto - ou seguiram o contorno da cidade, próximo da Estrada Militar, como sucedei na Boavista, Pedralvas, Charquinho, Padre Cruz, Horta Nova, Cruz Vermelha, Musgueiras, Pailepa, Charneca do Lumiar, Quinta do Morgado e da Laranjeira.",
+          "4": "O Bairro Social da Quinta das Pedralvas insere-se nos Bairros que são conjuntos de prédios de habitação social que surgiram em vários pontos da cidade nas décadas de 70 e 80.",
+          "5": "Sobre o topónimo Pedralvas sabe-se que já no século XVII era a denomianção de um dos novos lugares do território da freguesia de Benfica que então apresentava cerca de 30 quintas."
+        },
+        "ref": "2714"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua 3 do (Bairro da Quinta das Pedralvas)",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2715",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A I República institucionalizou a designação de Bairros Sociais que passaram a ser Bairros Económicos no Estado Novo tendo como características comuns a sua localização em áreas isoladas aquando da sua construção e a denominação dos seus arruamentos por números.",
+          "2": "Primeiro, estes bairros acompanharam as orientações de expansão da cidade, sendo construídos nas Terras do Forno, Caselas, Ajuda, Alvito, Calçadas dos Mestres, Alto da Serafina, Arco do Cego , Vale Escuro e Madre de Deus.",
+          "3": "Depois aproveitaram os solos mais desvalorizados dos terrenos expropriados nos anos 30 do século XX - Olivais, Chelas e periferia do Parque de Monsanto - ou seguiram o contorno da cidade, próximo da Estrada Militar, como sucedei na Boavista, Pedralvas, Charquinho, Padre Cruz, Horta Nova, Cruz Vermelha, Musgueiras, Pailepa, Charneca do Lumiar, Quinta do Morgado e da Laranjeira.",
+          "4": "O Bairro Social da Quinta das Pedralvas insere-se nos Bairros que são conjuntos de prédios de habitação social que surgiram em vários pontos da cidade nas décadas de 70 e 80.",
+          "5": "Sobre o topónimo Pedralvas sabe-se que já no século XVII era a denomianção de um dos novos lugares do território da freguesia de Benfica que então apresentava cerca de 30 quintas."
+        },
+        "ref": "2715"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua 4 do (Bairro da Quinta das Pedralvas)",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2716",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O topónimo resulta de homenagens recíprocas como se pode constatar nas Actas da Comissão Municipal de Toponímia, da sua reunião de 22/12/1974 em que se refere uma «Carta da Embaixada de Portugal em La Paz, solicitando que num clima de reciprocidade, se dê a um arruamento de Lisboa o nome da República da Bolívia.», bem como na 22/07/1975 em que menciona «Ofícios da Embaixada de Portugal na Bolívia e do Ministério dos Negócios Estrangeiros, dando conhecimento de já ter sido deliberado pela Municipalidade de La Paz dar o nome de “República de Portugal” a um arruamento dessa cidade, solicitando que a Câmara de Lisboa retribua essa homenagem.» ao que a «Comissão é de parecer que o troço da Estrada do Poço do Chão compreendido entre a Rua da Quinta do Charquinho e a Rua Dr. Pereira Bernardes passe a denominar-se Rua da República da Bolívia»."
+        },
+        "ref": "2716"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua da República da Bolívia",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2718",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "O topónimo Rua Abel Manta foi atribuído pela Câmara Municipal de Lisboa, através de Edital datado de 16/11/1982, ao arruamento com a denominação provisória de Rua “A” da Quinta das Palmeiras (antes parte da Rua “K”), à Estrada do Poço do Chão.",
+          "10": "Participou no primeiro Salão de Arte Moderna de Lisboa, em 1935, ombreando com outros renovadores do meio artístico português.",
+          "11": "Em 1942 foi distinguido com o prémio Silva Porto, do SNI, e em 1949 com a primeira medalha da SNBA em Pintura.",
+          "12": "Concorreu a várias exposições colectivas, entre elas a 25.ª Bienal de Veneza - 1959, a 3.ª Bienal de São Paulo - 1955, e a 1.ª Exposição de Artes Plásticas da Fundação Gulbenkian - 1957, na qual recebeu um prémio de pintura.",
+          "13": "Em 1979 foi condecorado com a comenda da Ordem de Santiago da Espada.",
+          "14": "Abel Manta está representado no Museu de Arte Contemporânea e na Fundação Gulbenkian, em Lisboa.",
+          "2": "Este topónimo surgiu de uma proposta do então vereador Doutor Martins Vieira, apresentada em reunião camarária, em Agosto de 1982, na qual sugeria os nomes do pintor Abel Manta e do artista plástico Carlos Botelho para dignificarem a toponímia de Lisboa.",
+          "3": "A Comissão Consultiva Municipal de Toponímia, na sua reunião de 11/11/1982, foi de parecer favorável a esta proposta.",
+          "4": "Abel Manta, pintor português do séc. XX, nasceu em Gouveia a 12/10/1888 e morreu em Lisboa a 09/08/1982.",
+          "5": "Foi sua esposa a singular pintora Clementina Carneiro de Moura.",
+          "6": "Abel Manta frequentou a Escola de Belas Artes entre 1904-1916.",
+          "7": "Discípulo de Carlos Reis, aí concluiu o curso de Pintura.",
+          "8": "Em 1919 partiu para Paris, cidade na qual permaneceu alguns anos, efectuando no entretanto algumas viagens de estudo pela Europa, principalmente por Itália onde se dedicou sobretudo à apreciação de frescos renascentistas.",
+          "9": "Regressou a Portugal em 1926 e ingressou como professor de desenho na Escola de Artes Decorativas António Arroio."
+        },
+        "ref": "2718"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Abel Abrantes Manta (São Pedro, Gouveia, 12 de outubro de 1888 – Santa Catarina, Lisboa, 9 de agosto de 1982) foi um pintor e professor português.",
+          "2": "É uma figura maior da primeira geração de pintores modernistas portugueses.",
+          "3": "Com formação em Lisboa (1908-15) e Paris (1919-25) e autor de uma obra centrada em categorias diversas (retrato, paisagem, natureza-morta), Abel Manta destaca-se em particular, no panorama português, como \"o maior retratista do seu tempo\"."
+        },
+        "ref": "Abel Manta"
+      }
+    ],
+    "legenda": "Pintor 1888 - 1982",
+    "nome": "Rua Abel Manta",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2719",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "César de Oliveira, cuja investigação histórica se centrou sobretudo na História do Movimento Operário, do Estado Novo e também da Administração Local, foi colocado na toponímia de Telheiras no ano seguinte ao seu falecimento, no Impasse no prolongamento da Rua Prof. Damião Peres, através do Edital municipal de 11 de março de 1999.",
+          "10": "António Ferro e a Propaganda do Fascismo (1980), O Movimento Operário Português.",
+          "11": "A primeira Cisão (1982), Antologia da Imprensa Operária Portuguesa (1984), Salazar e a Guerra Civil de Espanha (1987), A Ascensão de Salazar (1988), Salazar e o seu Tempo (1991), Cem Anos de Relações Portugal e Espanha.Política e Economia (1995) e Portugal: Dos quatro cantos do mundo à Europa.",
+          "12": "Um ensaio sobre a descolonização (1996).",
+          "13": "Entrou na Faculdade de Direito de Coimbra em 1959 e nesse ano da campanha de Humberto Delgado nasceu para a política.",
+          "14": "Participou nas lutas da crise académica de 1962 e expulso por 6 meses, seguiu para fazer Filosofia na Universidade do Porto, onde conheceu a sua mulher Beatriz Martins e se licenciou com uma interrupção para cumprir o serviço militar em Angola durante quase 40 meses, onde conheceu Melo Antunes.",
+          "15": "Em 1969, colaborou na campanha eleitoral da CDE e em 1986 foi Doutor pelo ISCSP- Instituto Superior de Ciências Políticas de Lisboa com a dissertação Portugal e a II República de Espanha.",
+          "16": "Foi militante do PCP nos anos 60 e do MES após o 25 de Abril de 1974 .",
+          "17": "Em 1977, fundou a Fraternidade Operária e ainda nesse ano, com Lopes Cardoso, fundou a UEDS- União de Esquerda para a Democracia Socialista que em 1980 se aliou eleitoralmente com o PS e a ASDI para a FRS-Frente Republicana e Socialista, sendo a partir de 1986, militante do PS.",
+          "18": "Foi adjunto d,mara Municipal de Oliveira do Hospital durante um mandato (1990-1994), para além de membro eleito da Assembleia Municipal de Lisboa e da Assembleia da Área Metropolitana de Lisboa (1994).",
+          "19": "César de Oliveira participou ainda na Cooperativa Cultural Confronto; foi um dos fundadores da Editorial Afrontamento com António Melo, João Barrote, Júlio Pereira, Leal Loureiro, Mário Brochado Coelho, Pedro Francisco, padre Soares Martins e Sousa Ribeiro, a editora que publicou a coleção «História do Movimento Operário»; dirigiu a Agência Noticiosa Italiana – Inter Press – em Lisboa (agosto de 1975 a dezembro de 1977); integrou o GIS- Gabinete de Investigações Sociais, a revista Análise Social e a equipa para as comemorações do centenário do Diário de Lisboa.",
+          "2": "A Rua Professor César de Oliveira homenageia o historiador António César Gouveia de Oliveira ( Oliveira do Hospital/26.03.1941 – 15.06.1998) que redigiu a sua própria biografia com a memória do país em Os Anos Decisivos.",
+          "20": "Foi agraciado postumamente com a Grã-Cruz da Ordem da Liberdade (1999) e da Ordem do Infante D. Henrique (2005), com o acrescento do seu nome à Casa da Cultura de Oliveira do Hospital bem como à toponímia de Ervedal e da cidade de Oliveira do Hospital, assim como para além de Lisboa surge em Ruas de Amora (Seixal), de Vale Flores (Almada) e numa Avenida da vila da Fuzeta (Olhão). [PM] FONTES E BIBLIOGRAFIA: .",
+          "21": "Editais municipais .",
+          "22": "Atas da Comissão Municipal de Toponímia .",
+          "23": "PEREIRA, Teresa Sancha (2000), «César Oliveira», Lisboa : CML, 2000",
+          "3": "Portugal: 1962-1985.",
+          "4": "Um Testemunho (1993) e centrou a sua investigação na História Contemporânea, com particular incidência no Movimento Operário e no Sindicalismo, pelo era frequentemente chamado o «Historiador da Classe Operária».",
+          "5": "São obra sua O Congresso Sindicalista de 1911 (1971), A Criação da União Operária Nacional e o Operariado e a República Democrática 1910/1914 (ambos em 1972), Socialismo em Portugal 1850/1900 (1973) – a sua tese – e O 1º Congresso do Partido Comunista Português (1974).",
+          "6": "Como professor, começou no ISEF – Instituto Superior de Económicas e Financeiras em 1972, a convite do historiador Joel Serrão, para a disciplina de História Económica e Social.",
+          "7": "Mas a sua carreira académica está muito ligada ao ISCTE, onde foi docente em 1976 e nos anos 80, para as Licenciaturas de Sociologia e de Organização e Gestão de Empresas, bem como a partir de maio de 1986 como responsável pela cadeira de História Contemporânea de Portugal da Licenciatura de Sociologia e coordenador da área de História do Instituto, tendo também lecionado as cadeiras de História da Política Externa Portuguesa no Mestrado de História Contemporânea e História Contemporânea de Portugal na Licenciatura em Economia.",
+          "8": "Na Universidade Nova foi também docente de História da Oposição ao Estado Novo no Mestrado de História, assim como na Faculdade de Economia de Coimbra deu História do Movimento Sindical e História Europeia Comparada e ainda, no ISG- Instituto Superior de Gestão, coordenou o curso de Pós-Graduação em Gestão Autárquica e foi professor de História e Instituições do Poder Local e Animação Cívica e Cultural.",
+          "9": "Dirigiu a obra História dos Municípios e do Poder Local : dos finais da Idade Média à União Europeia (1996), na qual escreveu os capítulos referentes aos anos de 1820 a 1993 e são ainda obra sua A Revolução Russa na Imprensa Operária da Época (1975), As Origens do 28 de Maio."
+        },
+        "ref": "2719"
+      }
+    ],
+    "legenda": "Historiador 1941 - 1998",
+    "nome": "Rua Professor César Oliveira",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2757",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Esta 2ª Comissão Municipal de Toponímia foi designada por despacho de 14 de junho de 1976 e realizou a sua primeira reunião no dia seguinte.",
+          "10": "Como professor, Frederico George começou nas escolas de ensino técnico de Lisboa e Setúbal e a partir de 1940 na Escolas de Artes Decorativas António Arroio – onde veio a introduzir o ensino do Design – para a partir de 1957, ser Professor do Curso de Arquitetura da Escola Superior de Belas-Artes de Lisboa, desempenhando assim um importante papel pedagógico na formação dos artistas da geração seguinte.",
+          "11": "Sofreu um interregno de 1948 a 1955, período em que foi exonerado da docência por ter subscrito a candidatura do General Norton de Matos à presidência da República.",
+          "12": "Também no seu atelier reuniu um conjunto de colaboradores que continuaram o seu legado, particularmente no desenvolvimento e ensino do Design em que foi pioneiro, como Daciano Costa, F,rtuguês (em 1971) e defendeu com empenho a profissionalização do Designer em Portugal.",
+          "13": "Em 1972 foi encarregue pelo Ministério da Educação do estudo para a reforma do ensino de arquitetura e, em 1992, foi ainda o responsável pela criação de novos cursos universitários.",
+          "14": "Colaborou no Inquérito à Arquitectura Popular Portuguesa, editado em 1961 e publicou Considerações sobre o Ensino da Arquitectura, a sua dissertação de 1963.",
+          "15": "Na sua vertente de pintor, iniciada na década de 40 do séc. XX com quadros figurativos e estrutura de raiz cubista, marcou presença na II Exposição Geral de Artes Plásticas (1947) e Salão da Primavera da Sociedade Nacional de Belas-Artes tendo alcançado, entre outros, o Prémio Luciano Freire da Academia Nacional de Belas Artes (1936), a 1ª Medalha da SNBA (1945), o Prémio Columbano (1946) e o Prémio Silva Porto (1947), ambos do SNI.",
+          "16": "A sua obra está representada no Museu do Chiado e na Fundação Calouste Gulbenkian.",
+          "17": "Frederico George foi também galardoado com o oficialato da Ordem de Cristo (1941), a Grã Cruz da Ordem de Mérito (1989), o Prémio de Arquitectura da AICA (1994) e o título de Doutor Honoris Causa da Universidade Técnica de Lisboa (2001).",
+          "2": "De acordo com as Atas, era presidida pelo Dr. Augusto de Azeredo Costa Santos e tinha como membros o Dr. Fernando Castelo Branco em representação da CML, e mais três personalidades convidadas: o Dr. Jacinto Baptista, o Prof. Dr. José Augusto França e o Prof. Arqtº Frederico George.",
+          "3": "No último mês de 1976, passou a ser presidida pelo Dr. Orlando Martins Capitão contando com o Dr. Fernando Castelo Branco e o Prof. Arqtº Frederico George como membros.",
+          "4": "Um princípio essencial definido por esta Comissão, na esteira do já defendido pela primeira pós 25 de Abril, foi o de não alterar toponímia tradicional, como se pode ler na Ata da reunião de 15 de junho de 1976: «O professor doutor José Augusto França, lembrou a existência de nomenclaturas tradicionais na toponímia de Lisboa, e propôs que, só em casos muito excepcionais, se encarasse a hipótese da sua alteração, não só pelas razões que lhes deram origem, como ainda porque essas alterações provocam sempre grandes inconvenientes, quer para os munícipes, quer para os próprios serviços.",
+          "5": "Submetida à votação, foi a referida proposta aprovada por unanimidade.» A Rua Frederico George, com a legenda «Arquitecto e Pintor/1915 – 1994», situada a partir da confluência da Rua Prof. Prado Coelho e a Rua Armindo Rodrigues até chegar à Rua Daniel Santa Rita, foi atribuída por Edital municipal de 24/09/1996 à Rua B do Alto da Faia e Rua A de Telheiras Norte III.",
+          "6": "Mais tarde, juntar-se-ão nas proximidades, também em Ruas, os arqºs Daniel Santa Rita (16/02/2005) e Conceição Silva (Edital de 01/08/2005).",
+          "7": "Frederico Henrique George (Lisboa/15.11.1915- 26.01.1994/Lisboa), nascido na freguesia de Santa Isabel, filho de pai inglês e mãe portuguesa, estudou à noite na Escola de Artes Decorativas António Arroio e formou-se em pintura (1936) e em arquitetura (1950) pela Escola Superior de Belas-Artes de Lisboa, seguindo uma carreira de cenógrafo, arquiteto, designer e professor universitário.",
+          "8": "É obra sua na cidade de Lisboa o Museu da Marinha (1962) e o Planetário Calouste Gulbenkian (1965) , em Belém, zona onde já havia participado nas pinturas murais da Exposição do Mundo Português (1940), bem como com Manuel Magalhães e Daciano Costa, o Hotel Penta (1975) ou o edifício de escritórios do Metropolitano de Lisboa (1983), a recuperação do Palácio Pancas Palha (1991) e o Pavilhão Gimnodesportivo do Casal Vistoso (1992).",
+          "9": "Frederico George também desenvolveu os planos de recuperação do Palácio Fronteira (1958 e 1988) e diversos projetos de análise do território e urbanismo para a Câmara Municipal de Lisboa e para o Ministério das Obras Públicas (1969 a 1976) como os blocos de habitação social em Olivais Sul de 1961-1963; executou as Exposições comemorativas do V Centenário do Infante D. Henrique (1958-1960), o Pavilhão de Portugal na Exposição Comemorativa do IV Centenário da cidade do Rio de Janeiro (1964) e com Daciano Costa, traçou o Pavilhão de Portugal da Expo Internacional de Osaka (1970)."
+        },
+        "ref": "2757"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Frederico Henrique George OC • GCM (Santa Isabel, Lisboa, 15 de Novembro de 1915 – Coração de Jesus, Lisboa, 26 de Janeiro de 1994) foi um pintor e arquiteto português."
+        },
+        "ref": "Frederico George"
+      }
+    ],
+    "legenda": "Arquitecto e Pintor 1915 - 1994",
+    "nome": "Rua Frederico George",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2760",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Luís da Cunha Gonçalves, nascido em 24 de Agosto de 1875 em Nova Goa, Índia, e falecido em 24 de Março de 1855, foi professor universitário, deputado à Assembleia Nacional, Jurisconsulto e homem de letras.",
+          "2": "Como deputado à Assembleia Nacional, pelo círculo de Nova Goa, Luís da Cunha Gonçalves colaborou na preparação e discussão de numerosas leis.",
+          "3": "Da sua obra jurídica que pode ser encontrada em quase todas as bibliotecas jurídicas do país, destaca-se o Tratado de Direito Civil em Comentário ao Código Civil Português.",
+          "4": "Trata-se de uma obra em 15 volumes onde são esclarecidas muitas dúvidas e conhecidas as doutrinas mais actuais sobre as diversas e complexas matérias de Direito Civil.",
+          "5": "Apesar de trabalhar exaustivamente nas temáticas do Direito, cultivou outras áreas como a história, a etnografia, a filologia, a arte, a religião e a poesia."
+        },
+        "ref": "2760"
+      }
+    ],
+    "legenda": "Jurisconsulto 1875 - 1956",
+    "nome": "Rua Prof. Luís da Cunha Gonçalves",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2762",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Arnaldo Benavente Ferreira, nascido em Lisboa no ano de 1923 foi uma figura popular da nossa cidade que calcorreava com passos frenéticos, gesticulando e “vociferando contra uma sociedade que dava menos valor à cultura do que a tudo o resto” e que, desde muito novo se dedicou a pintar Lisboa Antiga à noite.",
+          "2": "Pintar nocturnos foi a sua forma de expressão, sendo a sua técnica ou mesmo o seu sentir, pintar com cores difusas, apanhar os claros-escuros, procurar nas sombras uma beleza e uma realidade características dos Bairros Típicos de Alfama, Mouraria, Bairro Alto e zonas ribeirinhas.",
+          "3": "Arnaldo Ferreira pintou mais de mil quadros que estão espalhados por todo o país e estrangeiro, em colecções particulares e também públicas, entre elas a da Câmara Municipal de Lisboa e a do Museu da Cidade e este pintor que ficou conhecido pelo “homem da noite” e como “noivo eterno” devido à sua forma de trajar faleceu em 15 de Novembro de 2000."
+        },
+        "ref": "2762"
+      }
+    ],
+    "legenda": "Figura Popular 1923 - 2000",
+    "nome": "Rua Arnaldo Ferreira",
+    "tipo": "via"
+  }
+]

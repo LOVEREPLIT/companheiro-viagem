@@ -1,0 +1,283 @@
+[
+  {
+    "entidade": "cml:top:2776",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Carlos Salazar de Sousa, nasceu em Lisboa a 22/11/4904 e faleceu a 14/04/1980.",
+          "2": "Terminou a licenciatura em Medicina com 18 valores.",
+          "3": "Foi Pediatra, Professor, Director de Serviço.",
+          "4": "Investigador Clínico.",
+          "5": "Publicou mais de 200 trabalhos Cientifícos.",
+          "6": "Foi o pediatra que alcançou maior prestigio no estrangeiro."
+        },
+        "ref": "2776"
+      }
+    ],
+    "legenda": "Pediatra 1904 - 1980",
+    "nome": "Rua Professor Salazar de Sousa",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2777",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "No âmbito das comemorações do centenário da descoberta dos Raios X a Câmara Municipal de Lisboa associou-se à homenagem a Roentgen e, deu o nome deste cientista à Alameda Central à Quinta dos Inglesinhos, através do Edital Municipal de 6 de abril de 1995.",
+          "2": "O alemão Wilhelm Conrad Röntgen (Lennep/27.03.1845 – 10.02.1923/Munique) foi um físico que em 1895, no decorrer das suas experiências com raios catódicos, descobriu os Raios X, também designados como Raios Roentgen, o que lhe granjeou fama mundial e o Prémio Nobel da Física no ano de 1901, bem como um Museu com o seu nome na sua terra natal.",
+          "3": "A descoberta ocorreu em novembro de 1895 e Roentgen usou a designação matemática para algo desconhecido denominando-os raios-X.",
+          "4": "Cinquenta dias depois publicou o artigo original da descoberta «Ueber Eine Neue Art von Strahlen» (Sobre uma Nova Espécie de Raios), em 28 de dezembro.",
+          "5": "Seis dias antes conseguira a 1ª chapa radiográfica, a mão da sua mulher e, hoje é considerado o pai da Radiologia de Diagnóstico médico.",
+          "6": "Roentgen doou o dinheiro do Prémio Nobel à sua universidade, certo de que a ciência devia estar ao serviço da humanidade e não do lucro e, à semelhança da escola científica alemã da época, rejeitou registrar qualquer patente relacionada com a sua descoberta.",
+          "7": "Formado pela Escola Politécnica de Zurique, em 1866, também leccionou física e matemática em Hohenheim (1875), Estrasburgo (1876), Geissen (1879) e Würzburg (1880), universidade de que foi também reitor a partir de 1886 e, a partir de 1900 ainda foi o físico chefe da Universidade de Munique."
+        },
+        "ref": "2777"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Wilhelm Conrad Röntgen (Lennep, 27 de março de 1845 — Munique, 10 de fevereiro de 1923) foi um físico e engenheiro mecânico alemão.",
+          "2": "Em 8 de novembro de 1895, produziu e detectou radiação eletromagnética nos comprimentos de onda correspondentes aos atualmente chamados raios-X.",
+          "3": "Por essa descoberta foi laureado com o primeiro Nobel de Física, em 1901.",
+          "4": "Em 2004, em reconhecido a seus feitos científicos, a União Internacional de Química Pura e Aplicada (IUPAC) nomeou o elemento químico 111 de roentgênio."
+        },
+        "ref": "Wilhelm Röntgen"
+      }
+    ],
+    "legenda": "Físico - Descobridor dos Raios X - 1845 - 1923",
+    "nome": "Alameda Roentgen",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2778",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Para a Calçada da Carriche não existem registos nem indicação de edital de atribuição do topónimo, em virtude de este ser antiquíssimo.",
+          "10": "Na planta de Júlio Silva Pinto de 1906 estão referenciados a Calçada de Carriche, as Portas da Calçada de Carriche e o Posto de Carriche.",
+          "11": "Hoje a Calçada de Carriche começa na Rua do Lumiar e termina no limite do concelho de Lisboa, no Senhor Roubado de Olival Basto, já do concelho de Odivelas.",
+          "2": "O Desfiladeiro de Carriche, denominação já do tempo da ocupação romana, deu lugar à Calçada de Carriche, topónimo derivado de pedra qualquer que seja a sua origem e no século XX até mereceu honra de ser o título de um poema de António Gedeão, de 1958.",
+          "3": "Esta passagem natural no Norte de Lisboa já se denominava Desfiladeiro de Carriche no tempo da ocupação romana da Península Ibérica, pelo menos desde o séc. III.",
+          "4": "Na ocupação muçulmana que se seguiu – nos séculos VIII a XII – o topónimo permaneceu e não se apagou.",
+          "5": "Sobre a sua origem etimológica há quem defenda que derivará do céltico carr, que quer dizer pedra, enquanto outros apontam que radicará no árabe qarix, que significa pedra miúda e cascalho.",
+          "6": "Em qualquer das opções, a pedra maior ou mais pequena do desfiladeiro original ficou para sempre na toponímia lisboeta.",
+          "7": "Esta Calçada tem vestígios de ocupação humana pré-histórica, desde o Paleolítico.",
+          "8": "De 1852 a 1885, como as freguesias do Lumiar e da Ameixoeira, assim com as outras do Termo, integrava o concelho dos Olivais.",
+          "9": "Depois foi incorporada no território de Lisboa em 18 de julho de 1885, altura em que foi estabelecida uma nova estrada da circunvalação, que aproveitou parte da Estrada Militar desde Benfica ao Forte da Ameixoeira (edificado sobre um povoado Calcolítico), e demorou a ser construída de 1886 a 1900, com 3 postos fiscais (ou portas): o Vale do Forno, Alcoutins e Carriche."
+        },
+        "ref": "2778"
+      }
+    ],
+    "legenda": null,
+    "nome": "Calçada de Carriche",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2783",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Sabendo-se que existiu no local uma Quinta das Garridas pode-se colocar a hipótese de derivar desta a origem do topónimo."
+        },
+        "ref": "2783"
+      }
+    ],
+    "legenda": null,
+    "nome": "Largo das Garridas",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2788",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Rua Direita era a designação comum usada para a rua principal de um lugar e a Rua Direita do Lumiar já aparece mencionada em documentação do séc. XVI mas só por Edital de 08/06/1889 passa a designar-se Rua do Lumiar.",
+          "2": "Refira-se que a freguesia do Lumiar só integrou o concelho de Lisboa a partir de 1885, por via da reforma administrativa introduzida pelo Decreto de 18 de Julho, e que o Edital municipal de 8 de junho de 1889, que contemplou perto de 60 arruamentos, procurou organizar os novos territórios que passaram a integrar Lisboa e assim mudou topónimos com vista à sua simplificação e, também, à sua diferenciação de outros idênticos existentes noutras partes da cidade.",
+          "3": "Assim, pelo mesmo edital, também a Rua Direita de São Vicente passou a Calçada de S. Vicente, a Rua Direita de Alcântara passou a Rua de Alcântara, a Rua Direita de Belém passou a Rua de Belém e, da mesma forma, também perderam a partícula “Direita” a Rua do Açúcar, a Rua do Beato, a Rua do Bom Sucesso, a Rua de Chelas, a Rua do Cruzeiro, a Rua da Graça, a Rua do Grilo, a Rua de Marvila, a Rua dos Olivais, a Rua de Pedrouços, a Rua do Vale Formoso e a Rua de Xabregas."
+        },
+        "ref": "2788"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua do Lumiar",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2789",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Calçada do Picadeiro, na freguesia do Lumiar, aparece referida no \"Guia da Ruas de Lisboa\" de 1941, editado pela Tipografia Gonçalves da Rua da Misericórdia.",
+          "2": "Talvez este topónimo derive da proximidade ao picadeiro do Parque do Monteiro-Mor, que existe no local desde o séc. XVIII.",
+          "3": "A arquitetura paisagística deste Parque é atribuída a Domingos Vandelli (1735-1816) e tem entrada pelo Largo Júlio Castilho e dá acesso ao Palácio do 2º Duque de Palmela (1818-1864) que é hoje o Museu do Traje e no qual se identificam as cocheiras.",
+          "4": "O Parque foi alterado em 1840 sob a direção de Friderich Welwitsh, para criação de um jardim à inglesa, dentro do espírito romântico da época."
+        },
+        "ref": "2789"
+      }
+    ],
+    "legenda": null,
+    "nome": "Calçada do Picadeiro",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2790",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Prestar homenagem ao falecido director dos serviços centrais e culturais da Câmara, pela inexcedível dedicação e competência que sempre demonstrou no exercicio das suas funções."
+        },
+        "ref": "2790"
+      }
+    ],
+    "legenda": "1906 - 1972",
+    "nome": "Rua Dr. Henrique Martins Gomes",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2793",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A CML, através do seu edital de 12/04/1991, prestou homenagem ao Prof. João Cândido de Oliveira atribuindo o seu nome a um arruamento da cidade.",
+          "2": "João Cândido da Silva Oliveira nasceu em Lisboa em 20/11/1906 e morreu em 08/02/1991.",
+          "3": "Foi professor da Faculdade de Medicina de Lisboa.",
+          "4": "Licenciou-se no ano 1929 com brilhante classificação.",
+          "5": "Foi o primeiro que em Portugal iniciou estudos sobre brucelose.",
+          "6": "Colaborou como redactor no jornal «Lisboa Médica»."
+        },
+        "ref": "2793"
+      }
+    ],
+    "legenda": "Médico e Investigador - Amigo de Lisboa - 1906-1991",
+    "nome": "Rua Prof. João Cândido de Oliveira",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2794",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Rua Jaime Lopes Dias, topónimo atribuído por Edital de 3 de outubro de 1991 a um arruamento da freguesia do Lumiar Jaime dos Santos Lopes Dias (1890-1977), funcionário público e da Câmara Municipal de Lisboa, jurista, jornalista e etnógrafo.",
+          "10": "Editou, em 11 volumes, Etnografia da Beira (1926-1971), ainda hoje obra de referência sobre os usos e costumes desta região portuguesa.",
+          "11": "Publicou ainda Pelourinhos e forcas no Distrito de Castelo Branco (1935), A Beira Baixa, seu folclore, sua história e suas riquezas (1936), Cortiças da Beira Baixa (1947), ou A Beira Baixa e o seu teatro popular na obra de Gil Vicente (1959), entre tantos outros.",
+          "12": "Manteve sempre a ligação às origens, desempenhando cargos na Santa Casa da Misericórdia de Idanha a Nova, batendo-se pela construção da barragem do rio Ponsul ou pela criação de uma linha férrea que servisse a vila.",
+          "13": "Legou a sua biblioteca à Câmara Municipal de Castelo Branco, o que se veio a concretizar já depois da sua morte.",
+          "14": "Presentemente a Biblioteca desta cidade tem o nome de Jaime Lopes Dias.",
+          "15": "Fez parte da Associação dos Jardins-Escolas João de Deus, tendo sido presidente da Assembleia Geral e tendo colaborado com João de Deus Ramos na obra O Livro de Capa Verde: selecta para a gente moça (1948).",
+          "16": "Quando passou a residir em Lisboa, Lopes Dias começou igualmente a escrever sobre aspectos da vida lisboeta, dentro da sua linha de investigador etnográfico.",
+          "17": "Trouxe a lume Festas e divertimentos da cidade de Lisboa: da Independência à Restauração (1940), Grades de Lisboa (1947), Uma tradição lisboeta que revive: os tronos a Santo António (1949), Natal Português (1957).",
+          "18": "Publicou ainda um útil estudo O brasão de armas da cidade de Lisboa (1943) três anos após a fixação desta insígnia pela Comissão de Heráldica da Associação de Arqueólogos Portugueses.",
+          "19": "Nesse mesmo ano publicou O Museu da Cidade de Lisboa e em 1953 Vinte e Cinco anos da vida de uma capital.",
+          "2": "Fez parte de dezenas de associações, nacionais e estrangeiras, entre as quais a Academia das Ciências de Lisboa, a Associação dos Arqueólogos Portugueses, o Instituto de Coimbra, a Sociedade de Geografia de Lisboa, Société de Etnologie Française, e Asociación de los Amigos del Arte (Argentina).",
+          "20": "Colaborou na obra Lisboa Oito séculos de História, com o capítulo “Lisboa de hoje.",
+          "21": "A cidade de amanhã”.",
+          "22": "Foi membro da Comissão Municipal de Toponímia desde a sua criação em 1943, juntamente com Pastor de Macedo e Augusto Vieira da Silva, até 1960",
+          "3": "Natural do Vale da Senhora da Póvoa, concelho de Penamacor, estudou em Castelo Branco e Coimbra, licenciando-se em Direito na Universidade desta cidade em 1912.",
+          "4": "Desde a licenciatura até 1936 desempenhou vários cargos em Penamacor, Idanha a Nova e Castelo Branco: oficial do Registo Civil, Administrador de Concelho, Vereador (em Idanha a Nova), Juiz, Secretário Geral do Governo Civil do Distrito de Castelo Branco.",
+          "5": "Em 1936 veio para Lisboa como adjunto do Director Geral da Administração Política e Civil do Ministério do Interior, ministério onde se manteve até 1938, ano em que foi nomeado Director dos Serviços Centrais e Culturais da Câmara Municipal de Lisboa.",
+          "6": "Ao longo da vida, foi autor de centenas de títulos e colaborador em publicações periódicas como, por exemplo, o Diário de Notícias, O Século, Diário de Coimbra, Panorama, Terras Portuguesas.",
+          "7": "Fundou os jornais Povo de Idanha (1914) e A província (1921) e dirigiu o Boletim da Casa das Beiras, a Revista das beiras e a Revista Municipal da Câmara Municipal de Lisboa.",
+          "8": "Escreveu obras sobre matérias de Direito, nomeadamente a edição revista e anotada do Código de Direito Administrativo de 31 de Dezembro de 1936.",
+          "9": "Mas o seu grande interesse foi a etnografia, principalmente a da sua terra natal."
+        },
+        "ref": "2794"
+      },
+      {
+        "fid": "S2",
+        "fonte": "wikipedia",
+        "frases": {
+          "1": "Jaime dos Santos Lopes Dias (Vale do Lobo hoje Vale da Senhora da Póvoa, Penamacor 25 de outubro de 1890 — Santa Catarina, Lisboa, 1977) foi um importante etnógrafo, olisipógrafo, escritor e historiador português, com formação em Direito e vários cargos na Justiça, Política e Função Pública.",
+          "10": "Vida Profissional: Foi Oficial do Registo Civil do concelho de Penamacor, entre 1912 e 1914.",
+          "11": "Notário, por concurso público, em Idanha-a-Nova,1914.",
+          "12": "Administrador do concelho de Idanha-a-Nova, de 16 de Julho de 1915 a 30 de Outubro de 1916.",
+          "13": "Aluno da Escola de Oficias Milicianos, de Novembro de 1917 a Junho de 1918.",
+          "14": "Membro da Comissão Administrativa Municipal de Idanha-a-Nova (1919); Foi vereador da Câmara Municipal de Idanha-a-Nova entre 1915 e 1919.",
+          "15": "Posteriomente, muda-se para Castelo Branco, onde em 1919 é empossado Juiz presidente do tribunal dos desastres no trabalho tendo sido também secretário-geral do governo civil de Castelo de Branco.Ainda em Castelo Branco, foi professor provisório do 4º grupo do Liceu de Castelo Branco, de Dezembro de 1923 a Julho de 1924 e do 5º grupo do mesmo Liceu desde Dezembro de 1926 a Junho de 1927.",
+          "16": "Mais tarde, mudou-se para Lisboa, onde exerceu a função de Director dos Serviços Centrais e Culturais na Câmara Municipal de Lisboa, de 1938 até à sua reforma por idade.",
+          "17": "Foi à capital que dedicou muito do seu trabalho ao longo do resto da sua vida, embora mantendo sempre uma grande ligação à sua região natal, onde ia frequentemente.",
+          "18": "Não raramente, ajudava conterrâneos a encontrar trabalho em Lisboa e dedicou-se sempre ao desenvolvimento regional.",
+          "19": "São exemplos disso o seu esforço para que fosse construída a barragem de Idanha-a-Nova, hoje barragem Carmona, havendo quem tenha escrito6 que poderia chamar-se Jaime Lopes Dias, tal foi a sua implicação no projecto, mas há outros exemplos (ver artigo de 21 de Junho de 1991 no Jornal Reconquista).",
+          "2": "Origem e Vida familiar: Era o filho mais velho de uma fratria de 5 irmãos de José Lopes Dias, professor primário, e de Angélica Mendes Barreiros Dias.",
+          "20": "Manteve sempre uma relação forte com a imprensa que lia de forma apaixonada e onde escreveu durante vários anos.",
+          "21": "Fundou e dirigiu o jornal “Povo de Idanha”2. e escreveu no jornal Província, de Castelo Branco, mas também no Diário de Notícias e no jornal O Século.",
+          "22": "Uma das suas mais importantes obras é a Etnografia da Beira (1926)[1].",
+          "23": "Esta obra de fôlego, com 11 volumes, resultou de um intenso e prolongado esforço de recolha de tradições orais sobre a vida, as tradições, os costumes, o folclore e as diversidades culturais da Beira-Baixa.",
+          "24": "Em 1933 é autor, com o então professor de direito Marcelo Caetano, do código administrativo.",
+          "25": "Este facto veio a ser interpretado como um sinal de aproximação ao regime, então no seu início.",
+          "26": "Na verdade, Jaime Lopes Dias recusou sempre cargos de conotação política, nunca se identificando com o regime de Salazar e Caetano.",
+          "27": "Ajudou amigos, conhecidos e opositores a escaparem à polícia política, nomeadamente em fugas para Espanha.",
+          "28": "Na nota de pesar pelo falecimento de Jaime Lopes Dias, o Jornal do Fundão reconhece o seu empenho em ajudar aquele jornal a ultrapassar as dificuldades levantadas pelo regime salazarista em receber o escritor brasileiro João Cabral de Melo Neto (ver foto anexa).",
+          "29": "Nas palavras de testemunhos, era descrito assim: “O Doutor Jaime era, foi, um anti-salazarista convicto, sou testemunha disso!”3 A partir de 1938 tornou-se director dos serviços centrais e culturais da Câmara Municipal de Lisboa, tendo dirigido a Revista Municipal, dedicada aos estudos Olisiponenses.",
+          "3": "Com a morte precoce da sua mãe, o seu pai vem a casar novamente e a ter os restantes quatro filhos.",
+          "30": "Foi também membro dos Jardim Escola João de Deus (escreveu o livro da Capa Verde com João de Deus Ramos), que ajudou a organizar e difundir ao longo de muitos anos, até 1976, já depois do 25 de Abril.",
+          "31": "Foi sócio da Sociedade Nacional de Belas Artes e presidente da assembleia geral de 1952 a 1957.",
+          "32": "Durante a sua vida conviveu e foi amigo pessoal de diversas figuras relevantes do seu tempo, desde logo João de Deus Ramos, Aquilino Ribeiro (quem apoiou inúmeras vezes, incluindo quando se manifestou na conferência de imprensa na avenida da Liberdade contra a proibição de uma das obras daquele escritor), Aquilino Ribeiro Machado, João de Deus Ramos, José Leite de Vasconcelos, António Valdemar e tantos, tantos outros.",
+          "33": "Foi um leitor fervoroso e dono de uma biblioteca pessoal com mais de quatro mil volumes.",
+          "34": "Morreu depois do 25 de Abril de 1974, revolução que encarou com alegria e optimismo, lamentando apenas já não ter idade para poder festejar na rua com os cidadãos de Lisboa (fonte familiar).",
+          "35": "Publicações6: Acção cível — Alegações e resposta à arguição de incompetência em razão da matéria.",
+          "36": "1921.",
+          "37": "1vol O problema da viação no distrito de Castelo Branco.",
+          "38": "O que há e o que se precisa.",
+          "39": "Meios de realização.",
+          "4": "Em 1914 tornou-se notário, por concurso público, em Idanha-a-Nova, ano e local onde viria a casar com Maria do Carmo de Andrade Pissara (1889-1980)1.",
+          "40": "Coimbra, Tip.",
+          "5": "Teve quatro filhos, dois rapazes e duas raparigas, que por sua vez deram origem a 10 netas e um neto.",
+          "6": "Conheceu ainda alguns bisnetos.",
+          "7": "A família foi sempre uma dimensão importante da sua vida e à qual dedicava grande parte da sua atenção.",
+          "8": "Vida Escolar e Universidade: Frequentou o Liceu de Castelo Branco e, mais tarde, estudou no colégio de São Fiel, mas foi no Liceu de Coimbra que completou o curso complementar de Letras.",
+          "9": "O curso de direito foi realizado na Universidade de Coimbra entre 1908 e 1912."
+        },
+        "ref": "Jaime Lopes Dias"
+      }
+    ],
+    "legenda": "Jurista e Olisipógrafo - 1890 - 1977",
+    "nome": "Rua Jaime Lopes Dias",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:2809",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "A Rua Pedro de Queirós Pereira, dada a sua configuração, é vulgarmente denominada como Bairro Pedro de Queirós Pereira.",
+          "10": "Editais municipais .",
+          "11": "Atas da Comissão Municipal de Toponímia .",
+          "12": "Processo de atribuição de topónimo",
+          "2": "Nasceu de uma sugestão da Junta da Freguesia do Lumiar que originou o processo nº 22657/71 e de que resultou a atribuição do topónimo pelo Edital municipal de 1 de fevereiro de 1972 no que então era o «arruamento que partindo da Azinhaga da Musgueira, dá acesso ao Núcleo de Ocupação Imediata da Malha da Musgueira », com uma legenda referindo apenas os anos de nascimento e morte do homenageado.",
+          "3": "Desde 1970 que a artéria tinha prédios construídos para se proceder, a partir de 1971, ao realojamento de população oriunda de casas provisórias do Bairro Musgueira Norte.",
+          "4": "Contudo, sabe-se pelas atas das reuniões da Comissão Municipal de Toponímia, de 15 de junho e 6 de julho de 1976, que foi na edilidade lisboeta recebida uma carta da família do homenageado solicitando alteração deste topónimo mas no desconhecimento das causas que fundamentaram esse pedido foram pedidos esclarecimentos à Junta de Freguesia do Lumiar.",
+          "5": "Pedro Teixeira de Queirós Pereira (1903 - 1970) foi um antigo administrador da SOMAP - Sociedade Nacional de Petróleos e sucedeu a seu pai, como Administrador Delegado da Companhia das Águas de Lisboa, de 1941 a 1952, assim como de 1954 a 1963.",
+          "6": "Foi agraciado com o Grau de Grande-Oficial da Ordem Militar de Santiago da Espada, em 4 de junho de 1965.",
+          "7": "Era filho de Carlos Augusto Pereira (Lisboa/20.05.1879 - 26.09.1941/Estoril) - que foi Administrador Delegado da Companhia das Águas de Lisboa de 1919 a 1941 - e Cecília Teixeira de Queirós Pereira (Coimbra/10.07.1874 -27.10.1951/Lisboa).",
+          "8": "Era seus irmãos Maria Teresa (1902), Manuel Augusto (1906), Cecília Maria (1910) e Francisco.",
+          "9": "Era também primo direito da mulher de Marcelo Caetano, Teresa Queirós de Barros. [PM] FONTES E BIBLIOGRAFIA: ."
+        },
+        "ref": "2809"
+      }
+    ],
+    "legenda": "1903 - 1970",
+    "nome": "Rua Pedro de Queirós Pereira",
+    "tipo": "via"
+  }
+]

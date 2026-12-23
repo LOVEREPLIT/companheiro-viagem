@@ -1,0 +1,200 @@
+[
+  {
+    "entidade": "cml:top:1382",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Supõe-se que esta Estrada remonte à 2ª metade do séc. XVIII, já que nesta época está referenciada por aí terem adquirido uns chãos Pedro Caetano Brum Pimentel e D. Mariana Catarina de Pastori, propriedade esta que em 1873 estava na posse de José Maria Pastori e já era conhecida por Quinta da Buraca ou Quinta do Bom Pastor.",
+          "2": "Também em 1771 foi construído o designado chafariz da Buraca , na Estrada da Buraca, abastecido pelo aqueduto das águas livres da autoria de Reinaldo dos Santos.",
+          "3": "Aliás, a freguesia de Benfica, a partir do séc. XVIII, apresenta como novos lugares a Buraca, o Calhau, Alfarrobeira, Venda Nova, Porcalhota, Borel, Feiteira e Pedralvas."
+        },
+        "ref": "1382"
+      }
+    ],
+    "legenda": null,
+    "nome": "Estrada da Buraca",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1383",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Homenagem a um vereador falecido em condições trágicas durante o desempenho do seu mandato."
+        },
+        "ref": "1383"
+      }
+    ],
+    "legenda": "1920 - 1969",
+    "nome": "Rua Dr. Pereira Bernardes",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1384",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Joaquim Martins Manso nasceu a 16 de Novembro de 1878 em Cardigos, no Concelho de Mação e faleceu em 1956.",
+          "10": "Realizou várias Conferências sobre temas históricos e literários.",
+          "2": "Foi escritor, ensaísta e jornalista.",
+          "3": "Estudou Teologia em Portalegre e depois na Universidade de Coimbra.",
+          "4": "Já ordenado trocou a ciência teológica pela de Direito.",
+          "5": "Veio para Lisboa onde se dedicou à advocacia e ao ensino livre.",
+          "6": "Antes da proclamação da República dedicou-se ao jornalismo, no jornal da tarde A Capital.",
+          "7": "Chegou a ser secretário do Dr. Bernardino Machado, quando este foi Ministro dos Estrangeiros.",
+          "8": "Foi o fundador do Diário de Lisboa, do qual foi director.",
+          "9": "Da sua obra literária destacamos Alma Inquieta, O Efémero e o Eterno, Fulgor das Cidades, Livro de Moralidades, Fábulas, Pedras para a Formação do Mundo, Primavera de Lenda, Malícia sem Maldade, Consciência Nua e Abandonada, Cartas a João Venâncio, Manuel “in-memoriam” a seu filho Manuel, O Pórtico e a Nave."
+        },
+        "ref": "1384"
+      }
+    ],
+    "legenda": "Jornalista 1878 - 1956",
+    "nome": "Rua Dr. Joaquim Manso",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1386",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Arruamento do Bairro da Cruz Vermelha em homenagem a Maria Carlota Saldanha Pinto Basto.",
+          "2": "Como a Rua das Duas Marias, a Rua das Três Marias, a Rua das Quatro Marias, a Rua das Cinco Marias e o Largo das Seis Marias, bem como as Ruas Maria Margarida, Maria Emília, Maria Teresa, Maria Helena e Maria Ribeiro, todas se referem às senhoras da secção auxiliar feminina da Cruz Vermelha de cuja iniciativa nasceu em dezembro de 1966 o Bairro Municipal da Cruz Vermelha, com 230 fogos para albergar as famílias cujas barracas tinham ardido em 1962.",
+          "3": "A iniciativa consistiu no lançamento de um apelo através da RTP para que cada telespectador desse um escudo e a Câmara de Lisboa cedeu um terreno para a construção do bairro."
+        },
+        "ref": "1386"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua Maria Carlota",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1399",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Conforme legenda, José Escada, pintor nasceu em Lisboa em 1934 onde faleceu em 1980.Fez os seus estudos na Escola de António Arroio e na Escola Superior de Belas Artes e parte para Paris no final dos anos 50, início de 60, aquando da grande emigração.",
+          "2": "Foi um dos fundadores do grupo KWY em Paris e participou no MRAR (Movimento Renovador de Arte Religiosa).",
+          "3": "Realizou pinturas/relevos em alumínio e plástico.",
+          "4": "A Portugal regressa no final dos anos 70 onde faz um desvio na sua obra para passar a inspirar-se em cenas de interior ou de vida íntima, familiar, registos de objectos e seres do seu quotidiano próximo.",
+          "5": "IN"
+        },
+        "ref": "1399"
+      }
+    ],
+    "legenda": "Pintor - 1934 - 1980",
+    "nome": "Rua José Escada",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1400",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Maria Pimentel Montenegro (Poiares/1925 - 1970) foi uma escritora que colaborou em vários jornais e revistas que publicou entre outros «Poesias Escolhidas», «Asa Ferida» que recebeu o Prémio Leitor num concurso do Diário de Lisboa, «Pássaro de Fogo», «Concha Azul» e «Carta de Prego»."
+        },
+        "ref": "1400"
+      }
+    ],
+    "legenda": "Poetista 1925 - 1970",
+    "nome": "Rua Maria Pimentel Montenegro",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1401",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Lisboa homenageou o jornalista Artur Portela na antiga Praceta da Quinta do Brito, à Estrada do Poço do Chão, Praça com início na Rua da República da Bolívia e fim na Rua da República da Bolívia, na Freguesia de Benfica, pelo Edital de 10 de Abril de 1969 e Leopoldo Almeida esculpiu um busto do homenageado, que lá figura desde 1971.",
+          "2": "Artur Portela, nasceu em Leiria, em 24 de Abril de 1901 e ainda aluno de liceu começou a escrever em jornais estandantis.",
+          "3": "Daí passou para outras publicações como o Combate ou ainda o jornal sindicalista A Batalha.",
+          "4": "Figura cimeira do jornalismo português, sobressaiu tanto na reportagem como na entrevista, na crítica literária como na artística.",
+          "5": "Entre os seus entrevistados figuram personalidades como Churchill, Franco ou Miguel de Unamuno.",
+          "6": "Artur Portela passou por múltiplas redacções, esteve em A Pátria, em O Mundo, na Última Hora, no Diário de Notícias, colaborou nas revistas Domingo Ilustrado e Século Ilustrado, mas foi no Diário de Lisboa que mais se notabilizou e onde esteve até à morte, ocorrida em 12 de Março de 1959.",
+          "7": "Mais de metade da sua curta vida consagrou-a também ao associativismo da classe jornalística, com Jaime Brasil e Julião Quintinha, procedeu à renovação do Sindicato, de que foi presidente, e ao lançamento da Caixa de Previdência dos Profissionais da Imprensa de Lisboa.",
+          "8": "Também se encontra consagrado na toponímia da capital, o nome do seu irmão, Severo Portela, pintor, numa Rua da Freguesia de Marvila, Edital de 26/12/2001.",
+          "9": "IN"
+        },
+        "ref": "1401"
+      }
+    ],
+    "legenda": "Escritor e Jornalista 1901 - 1959",
+    "nome": "Praça Artur Portela",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1402",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Este topónimo foi atribuído em virtude de o arruamento em causa ser, à data da atribuição, o arruamento central do Bairro da Quinta do Charquinho, o qual foi denominado a partir de uma quinta que terá existido no local nos séculos XVII ou XVIII."
+        },
+        "ref": "1402"
+      }
+    ],
+    "legenda": null,
+    "nome": "Rua da Quinta do Charquinho",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1403",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Telheiras, conhecida como Bairro dos Professores pela sua toponímia, também acolhe a Rua Prof. Delfim Santos, desde que o Edital municipal de 27/02/1978 colocou o topónimo no Impasse 11 B da Zona de Telheiras, com a legenda «Filósofo e Pedagogista/1907 – 1966».",
+          "10": "Da sua vasta obra destaquem-se Situação Valorativa do Positivismo (1938), Da Filosofia (1939), Conhecimento e Realidade (1940), Psicologia e Caracterologia (1943), Fundamentação Existencial da Pedagogia (1946).",
+          "11": "Refira-se ainda que Delfim Santos já desde 1972 contava com a atribuição do seu nome à então Escola Preparatória de São Domingos de Benfica.",
+          "2": "O referido Edital atribui também em Telheiras mais os seguintes topónimos de professores universitários: Rua Prof. Bento de Jesus Caraça/Matemático 1901 – 1948; Rua Prof. Damião Peres/ Historiador 1889 – 1976; Rua Prof. Fernando da Fonseca/Médico – 1895 – 1974; Rua Prof. Henrique Vilhena/Médico e Escritor 1879 – 1958; Rua Prof. Hernâni Cidade/Historiador da Literatura Portuguesa 1887 – 1975; Rua Prof. João Barreira/Historiador de Arte 1886 – 1961; Rua Prof. Luís Reis Santos/Historiador e Crítico de Arte 1898 – 1967; Rua Prof. Mário Chicó/Historiador de Arte 1905 – 1966; Rua Prof. Mark Athias/Médico 1875 – 1946; Rua Prof. Pulido Valente/Médico 1884 – 1963; Rua Prof. Queiroz Veloso/ Historiador 1860 – 1952; Rua Prof. Vieira de Almeida/Filósofo e Escritor 1888 – 1962 e Rua Profª. Virgínia Rau/Historiadora 1907 – 1973.",
+          "3": "Delfim Pinto dos Santos (Porto/06.11.1907 – 26.09.1966/Cascais) foi um filósofo e pedagogo que se destacou enquanto professor catedrático da Faculdade de Letras de Lisboa e também, a partir de 1963, como director do Centro de Investigação Pedagógica da Fundação Calouste Gulbenkian e também, a partir de 1966, a direção do Instituto Pedagógico de Adolfo Coelho, agregado à Faculdade de Letras de Lisboa.",
+          "4": "Licenciou-se Ciências Histórico-Filosóficas em 1931 na Faculdade de Letras do Porto, ainda deu aulas em colégios particulares do Porto e iniciou o seu estágio de professor no Liceu Nacional José Falcão (Coimbra), complementando com as cadeiras pedagógicas na Universidade de Coimbra, concluindo em julho de 1934 no Liceu Normal de Pedro Nunes, já em Lisboa.",
+          "5": "Prosseguiu a carreira docente de História e Filosofia no Liceu Gil Vicente até 1935.",
+          "6": "Fez uma breve passagem pelo Liceu Camões onde foi professor de José Cardoso Pires e Luiz Pacheco passando desde 1943 a professor da Faculdade de Letras de Coimbra e a partir de 1947, na de Lisboa, onde se tornou o primeiro professor catedrático de Pedagogia em Portugal, em 1950.",
+          "7": "Regeu as cadeiras de História da Educação, Organização e Administração Escolares, História da Filosofia Antiga, Pedagogia e Didáctica, e Psicologia Escolar e Medidas Mentais.",
+          "8": "Foi também foi professor de Psicologia e Sociologia no Instituto de Altos Estudos Militares entre 1955 e 1962.",
+          "9": "Como filósofo ligou-se ao Círculo de Viena onde esteve como bolseiro em 1935 e, no ano seguinte em Berlim e no University College de Londres para onde se exilara parte do Círculo de Viena, sendo que regressado a Portugal logo partiu como leitor na Universidade de Berlim em 1937, onde conheceu o pensamento de Nicolai Hartmann, Eduard Spanger e Martin Heidegger, tendo o primeiro orientado a sua dissertação sobre Conhecimento e Realidade que lhe valeu o grau de doutor pela Universidade de Coimbra, após o que voltou a Berlim até 1942."
+        },
+        "ref": "1403"
+      }
+    ],
+    "legenda": "Filósofo e Pedagogista 1907 - 1966",
+    "nome": "Rua Prof. Delfim Santos",
+    "tipo": "via"
+  },
+  {
+    "entidade": "cml:top:1407",
+    "fontes": [
+      {
+        "fid": "S1",
+        "fonte": "cml-top",
+        "frases": {
+          "1": "Por sugestão do Vereador Teixeira Bastos que se concretizou pelo Edital de 11/07/1970, um troço da Travessa da Granja, compreendido entre a Estrada de Benfica e a Rua Dr. José Baptista de Sousa passou a denominar-se Rua Professor Santos Andrea.",
+          "2": "Eduardo Ismael dos Santos Andrea (Lisboa/10.11.1879 – 15.02.1937/Lisboa), formado em Matemática, começou por trabalhar no Observatório Astronómico de Lisboa e a partir de 1901 tornou-se professor liceal (Bragança, Vila Real e Lisboa, nos atuais Pedro Nunes e Camões), tendo também executado compêndios de Geometria, Matemática e Trigonometria.",
+          "3": "A partir de 1911 passou a ser também professor da Escola Politécnica de Lisboa/Faculdade de Ciências, de Astronomia, Mecânica Celeste, Álgebra Superior, Cálculo Infinitesimal e Análise Superior, sendo catedrático em 1913, para além de ter dirigido o Observatório Astronómico da Faculdade e a ele se dever a criação dos cursos de Aperfeiçoamento de Astronomia e de Engenheiros Geógrafos.",
+          "4": "Foi ainda professor (1912), secretário e diretor (1930) da Escola Normal Superior."
+        },
+        "ref": "1407"
+      }
+    ],
+    "legenda": null,
+    "nome": "Praça Professor Santos Andrea",
+    "tipo": "via"
+  }
+]
