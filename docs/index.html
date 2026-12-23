@@ -484,7 +484,7 @@ async function montaBriefing(f){
   try{
     const hist=await canalHistoria(f);
     const h=hist&&hist.find(it=>!S.ditos.has(it.chave));
-    if(h){ marcaDito(h.chave); partes.push(h.texto); }
+    if(h){ marcaDito(h.chave); (h.marca||[]).forEach(marcaDito); partes.push(h.texto); }
   }catch(e){ console.warn("briefing história:",e); }
   try{
     const sab=await canalSabores(f);
@@ -1321,6 +1321,199 @@ async function olharEmVolta(lat,lon,rumo,jaUsados){
   return fora;
 }
 
+/* ═══════════ base de conhecimento geo (tiles geohash-6 em base/, do mesmo site) ═══════════
+   Consultada antes da Internet. Só lê; a única escrita é a cópia local em IndexedDB (cv-base).
+   Qualquer falha ou ponto fora da zona devolve null e o fluxo normal segue. */
+const _GH="0123456789bcdefghjkmnpqrstuvwxyz";
+const _ORDEM_FACETAS=["nome","historia","gente","antes","arquitectura","curiosidade","literatura","economia"];
+let _baseIdx=null, _baseDb=null;
+const _baseTiles=new Map();
+function ghEnc(lat,lon,p=6){
+  let la=[-90,90], lo=[-180,180], par=true, bit=0, ch=0, out="";
+  while(out.length<p){
+    const r=par?lo:la, v=par?lon:lat, m=(r[0]+r[1])/2;
+    ch<<=1; if(v>=m){ ch|=1; r[0]=m; }else r[1]=m;
+    par=!par;
+    if(++bit===5){ out+=_GH[ch]; bit=0; ch=0; }
+  }
+  return out;
+}
+function ghVizinhos(gh){
+  const la=[-90,90], lo=[-180,180]; let par=true;
+  for(const c of gh){
+    const v=_GH.indexOf(c);
+    for(let b=4;b>=0;b--){
+      const r=par?lo:la, m=(r[0]+r[1])/2;
+      if(v>>b&1) r[0]=m; else r[1]=m;
+      par=!par;
+    }
+  }
+  const dla=la[1]-la[0], dlo=lo[1]-lo[0], cla=(la[0]+la[1])/2, clo=(lo[0]+lo[1])/2, out=[];
+  for(let i=-1;i<=1;i++) for(let j=-1;j<=1;j++)
+    if(i||j) out.push(ghEnc(cla+i*dla,clo+j*dlo,gh.length));
+  return out;
+}
+function _baseBd(){
+  if(!_baseDb) _baseDb=new Promise(res=>{
+    try{
+      const r=indexedDB.open("cv-base",1);
+      r.onupgradeneeded=()=>{ r.result.createObjectStore("tiles"); r.result.createObjectStore("meta"); };
+      r.onsuccess=()=>res(r.result);
+      r.onerror=r.onblocked=()=>res(null);
+    }catch(e){ res(null); }
+  });
+  return _baseDb;
+}
+async function _baseIdb(loja,chave,valor){
+  const db=await _baseBd(); if(!db) return null;
+  return new Promise(res=>{
+    try{
+      const s=db.transaction(loja,valor===undefined?"readonly":"readwrite").objectStore(loja);
+      const r=valor===undefined?s.get(chave):s.put(valor,chave);
+      r.onsuccess=()=>res(r.result||null);
+      r.onerror=()=>res(null);
+    }catch(e){ res(null); }
+  });
+}
+async function _baseJson(caminho){
+  const r=await fetch(caminho,{cache:"no-cache"});
+  if(!r.ok) throw new Error("base "+r.status);
+  return r.json();
+}
+async function baseIndice(){
+  if(_baseIdx) return _baseIdx;
+  const novo=await comPrazo(_baseJson("base/indice.json"),1500);
+  if(novo&&novo.esquema===2){ _baseIdb("meta","indice",novo); return _baseIdx=novo; }
+  const velho=await _baseIdb("meta","indice");
+  return velho&&velho.esquema===2?(_baseIdx=velho):null;
+}
+async function baseTile(gh){
+  try{
+    const idx=await baseIndice(); if(!idx||!idx.tiles[gh]) return null;
+    const hash=idx.tiles[gh].hash, mem=_baseTiles.get(gh);
+    if(mem&&mem.hash===hash) return mem.tile;
+    const disco=await _baseIdb("tiles",gh);
+    if(disco&&disco.hash===hash&&disco.tile.esquema===2){ _baseTiles.set(gh,disco); return disco.tile; }
+    try{
+      const tile=await _baseJson(`base/t/${gh}.json?h=${hash}`);
+      if(tile.esquema!==2) return null;
+      const reg={gh,hash,tile}; _baseTiles.set(gh,reg); _baseIdb("tiles",gh,reg);
+      return tile;
+    }catch(e){
+      const velho=disco||mem;                         // sem rede: a cópia antiga serve
+      return velho&&velho.tile.esquema===2?velho.tile:null;
+    }
+  }catch(e){ console.warn("base:",e); return null; }
+}
+// distância (m) ao ponto mais próximo de qualquer parte; as partes nunca se ligam entre si
+function _distPartes(lat,lon,partes){
+  const k=Math.PI/180*R_TERRA, kx=k*Math.cos(lat*Math.PI/180);
+  let min=Infinity;
+  for(const parte of partes){
+    let ax=(parte[0][1]-lon)*kx, ay=(parte[0][0]-lat)*k;
+    if(parte.length===1) min=Math.min(min,Math.hypot(ax,ay));
+    for(let i=1;i<parte.length;i++){
+      const bx=(parte[i][1]-lon)*kx, by=(parte[i][0]-lat)*k, dx=bx-ax, dy=by-ay;
+      const u=Math.max(0,Math.min(1,-(ax*dx+ay*dy)/(dx*dx+dy*dy||1)));
+      min=Math.min(min,Math.hypot(ax+u*dx,ay+u*dy));
+      ax=bx; ay=by;
+    }
+  }
+  return min;
+}
+// entidades a menos de `raio` metros, por distância, com os factos (do tile onde moram)
+async function baseAqui(lat,lon,raio){
+  try{
+    if(!await baseIndice()) return null;
+    const gh=ghEnc(lat,lon,6);
+    const tiles=(await Promise.all([gh,...ghVizinhos(gh)].map(baseTile))).filter(Boolean);
+    if(!tiles.length) return null;
+    const vistas=new Map();
+    const junta=(e,casa,tileCasa)=>{
+      const dist=e.partes?_distPartes(lat,lon,e.partes):distM(lat,lon,e.p[0],e.p[1]);
+      const v=vistas.get(e.id)||{id:e.id,dist:Infinity};
+      v.dist=Math.min(v.dist,dist);
+      if(casa){ v.casa=casa; v.ent=e; }
+      if(tileCasa) v.tileCasa=tileCasa;
+      vistas.set(e.id,v);
+    };
+    for(const t of tiles){
+      t.entidades.forEach(e=>junta(e,t,null));
+      (t.stubs||[]).forEach(s=>junta(s,null,s.tile_casa));
+    }
+    const entidades=[], factos=[];
+    for(const v of [...vistas.values()].filter(v=>v.dist<=raio).sort((a,b)=>a.dist-b.dist)){
+      const casa=v.casa||await baseTile(v.tileCasa); if(!casa) continue;
+      const e=v.ent||casa.entidades.find(x=>x.id===v.id); if(!e) continue;
+      entidades.push({...e,dist:v.dist});
+      factos.push(...casa.factos.filter(f=>f.entidade===v.id));
+    }
+    const info=_baseIdx&&_baseIdx.tiles[gh];
+    return {entidades, factos, completo:info?info.completo:{via:false,poi:false}};
+  }catch(e){ console.warn("base:",e); return null; }
+}
+// ruas do mesmo bairro podem ter o mesmo texto: marca-se também o texto, para não o ouvir duas vezes
+const _chaveTexto=f=>{
+  let h=0; for(const c of norm(f.texto)) h=(Math.imul(h,31)+c.charCodeAt(0))|0;
+  return "base-txt:"+(h>>>0).toString(36);
+};
+const _proxFacto=(factos,id)=>{
+  const meus=factos.filter(f=>f.entidade===id&&!S.ditos.has(f.chave_dito)&&!S.ditos.has(_chaveTexto(f)));
+  return _ORDEM_FACETAS.map(o=>meus.find(f=>f.faceta===o)).find(Boolean)||null;
+};
+// pontos de interesse da base em canalHistoria, sem repetir o que as fontes vivas contam
+async function _juntaBase(f,fora){
+  if(f.lat==null) return;
+  try{
+    const b=await comPrazo(baseAqui(f.lat,f.lon,Math.min((MODOS[f.modo]||MODOS.pe).raio,600)),1500);
+    if(!b) return;
+    const ditos=new Set([...S.ditos].map(norm));
+    let pos=Math.min(f.escolhidos.length,fora.length);
+    for(const e of b.entidades){
+      if(e.tipo==="via") continue;
+      const nomes=[e.nome,...(e.outros||[])], alvo=new Set(nomes.map(norm));
+      const jaBase=S.ditos.has(`base-ent:${e.id}`);
+      if(!jaBase&&[...alvo].some(n=>ditos.has(n))) continue;     // uma fonte viva já a contou
+      const facto=_proxFacto(b.factos,e.id);
+      if(!facto&&!jaBase) continue;
+      let onde=-1;
+      for(let i=fora.length-1;i>=0;i--)
+        if(alvo.has(norm(fora[i].chave))){ fora.splice(i,1); onde=i; if(i<pos) pos--; }
+      if(!facto) continue;
+      const item={chave:facto.chave_dito, texto:`${e.nome}. ${facto.texto}`, nome:e.nome,
+                  qid:e.id.startsWith("wd:")?e.id.slice(3):undefined, fonte:"base",
+                  marca:[`base-ent:${e.id}`,_chaveTexto(facto),...nomes]};
+      if(onde>=0){ fora.splice(onde,0,item); if(onde<=pos) pos++; }
+      else fora.splice(pos++,0,item);
+    }
+  }catch(e){ console.warn("base:",e); }
+}
+// pré-viagem: deixa os tiles do percurso em cache (não toca em M)
+async function basePreCarrega(pontos,v){
+  try{
+    const idx=await baseIndice(); if(!idx) return;
+    const passo=v>5?2000:300, margem=v>5?1000:200, dLat=margem/111320;
+    const querem=new Set();
+    for(let i=0;i<pontos.length-1;i++){
+      const [a,b]=[pontos[i],pontos[i+1]], n=Math.max(1,Math.ceil(distM(a[0],a[1],b[0],b[1])/passo));
+      for(let j=0;j<=n;j++){
+        const lat=a[0]+(b[0]-a[0])*j/n, lon=a[1]+(b[1]-a[1])*j/n, dLon=dLat/Math.cos(lat*Math.PI/180);
+        for(const x of [-1,0,1]) for(const y of [-1,0,1]) querem.add(ghEnc(lat+x*dLat,lon+y*dLon,6));
+      }
+    }
+    const fila=[...querem].filter(g=>idx.tiles[g]), lidos=new Set(fila);
+    const total=fila.length; let prontos=0;
+    const trabalha=async()=>{
+      while(fila.length){
+        const t=await baseTile(fila.shift()); if(!t) continue;
+        prontos++;
+        for(const s of t.stubs||[]) if(!lidos.has(s.tile_casa)){ lidos.add(s.tile_casa); fila.push(s.tile_casa); }
+      }
+    };
+    await Promise.all([trabalha(),trabalha(),trabalha(),trabalha()]);
+    // J4 (por aprovar): regista("cmd",`Base: ${prontos} de ${total} zonas prontas.`);
+  }catch(e){ console.warn("base:",e); }
+}
 async function canalHistoria(f){
   const n=[1,3,5][S.detalhe.HISTORIA-1];
   const fora=f.escolhidos.map(e=>({chave:e.titulo, texto:`${e.titulo}. ${frases(e.texto,n)}`, qid:e.qid}));
@@ -1330,7 +1523,7 @@ async function canalHistoria(f){
     try{
       const raio=(MODOS[f.modo]||MODOS.pe).raio;
       for(const it of await comPrazo(patrimonioCML(f.lat,f.lon,raio),5000,[]))
-        if(!fora.some(x=>x.chave===it.chave)) fora.push(it);
+        if(!fora.some(x=>norm(x.chave)===norm(it.chave))) fora.push(it);
     }catch(e){ console.warn("património CML:",e); }
   }
   if(ehPorto(f.local)&&f.lat!=null){
@@ -1391,6 +1584,7 @@ async function canalHistoria(f){
       }
     }catch(e){ console.warn("SIPA:",e); }
   }
+  await _juntaBase(f,fora);
   return fora;
 }
 const RE_SEC_SABOR=/^(gastronomia|culin[aá]ria|do[çc]aria|festas|festividades|festas e romarias|romarias|tradi[çc][õo]es|artesanato|folclore|cultura popular)/;
@@ -1775,6 +1969,19 @@ async function pessoaPorNome(nome){
 /* a pé: o pormenor da rua e do bairro onde estás AGORA */
 async function detalheRua(lat,lon,local){
   if(!S.extra.rua) return null;
+  const b=await comPrazo(baseAqui(lat,lon,60),300);
+  const via=b&&b.entidades.find(e=>e.tipo==="via");
+  if(via&&via.dist<=25&&b.factos.some(f=>f.entidade===via.id)){
+    const nomes=[via.nome,...(via.outros||[])];
+    if(nomes.includes(S.ultimaRua)) return null;
+    S.ultimaRua=via.nome;
+    const facto=_proxFacto(b.factos,via.id);
+    if(!facto) return null;
+    marcaDito(facto.chave_dito); marcaDito(_chaveTexto(facto));
+    nomes.forEach(n=>{ marcaDito(`rua:${n}`); marcaDito(`topo:${n}`); });
+    registaEntidade(via.nome,S.ultimoConcelho);
+    return {chave:facto.chave_dito, texto:`Estás na ${via.nome}. ${facto.texto}`, fonte:"base"};
+  }
   const d=await busca(`https://nominatim.openstreetmap.org/reverse?lat=${q4(lat)}&lon=${q4(lon)}&format=jsonv2&zoom=17&addressdetails=1&accept-language=pt`);
   const a=(d&&d.address)||{};
   const rua=a.road, bairro=a.suburb||a.neighbourhood||a.quarter;
@@ -1912,7 +2119,7 @@ async function avisosZona(f,lat,lon){
 function ligaEntreTerras(it,concelho){
   for(const nome of Object.keys(M.entidades)){
     const ent=M.entidades[nome];
-    if(nome===it.chave) continue;                    // não se liga a si próprio
+    if(nome===it.chave||nome===it.nome) continue;                    // não se liga a si próprio
     if(!ent.onde||ent.onde===concelho) continue;
     if(Date.now()-ent.quando<30*60e3) continue;      // tem de ser doutra ocasião
     if(!it.texto.includes(nome)) continue;
@@ -1944,9 +2151,10 @@ async function narrar(f,lat,lon,modo){
     try{ itens=await CONSTRUTOR[c](f); }catch(e){ console.warn(c,e); }
     for(const it of itens){
       if(S.ditos.has(it.chave)) continue;
-      marcaDito(it.chave);
+      marcaDito(it.chave); (it.marca||[]).forEach(marcaDito);
       const liga=ligaEntreTerras(it,concelho);
-      if(c==="HISTORIA") registaEntidade(it.chave.startsWith("gente:")?null:it.chave, concelho);
+      if(c==="HISTORIA") registaEntidade(it.chave.startsWith("base:")?it.nome:
+                                         it.chave.startsWith("gente:")?null:it.chave, concelho);
       const nome=nomeNoticias(f.local)||f.local.linha;
       let intro=c==="HISTORIA"?`Mais à frente, perto de ${nome}. `:
                 c==="ECONOMIA"?`Sobre a economia. `:
@@ -2577,6 +2785,7 @@ async function iniciaPreViagem(textoOrigem,textoDestino,turbo){
   S.fonte="sim"; S.ditos=new Set();
   regista("cmd",`Pré-viagem até ${textoDestino}: percurso aproximado em linha recta, `+
                 `${(distTotal/1000).toFixed(1)} km.`);
+  await comPrazo(basePreCarrega(rota.p,v),4000);   // deixa a base do percurso em cache
   _correRota(rota, turbo, ()=>{
     const t="Boa viagem a sério. Quando fores, eu vou contigo.";
     regista("cmd",t); dizJa(t);

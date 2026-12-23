@@ -9,6 +9,10 @@ Plano: `projecto/PLANO-MARCO1-GEO.md` (etapas E1-E8).
 - **E2 feita** (44 lotes) e enviada. **E3 a decorrer:** editores Haiku gravam em `base/c2/saida/` (um ficheiro por lote; o que faltar relança-se com o prompt `base/c2/prompt_editor.md`). Depois: `git add -f base/c2/saida`, `c2_junta.py`, `c3_amostra.py`, auditoria Opus, `c3_aplica.py`, `c4_tiles.py --modo final`, testes F1 (`base/testes/f1.mjs`, por escrever).
 - **T11 (baseAqui em `docs/index.html`) já escrito, por testar e por commitar** (vai na E7).
 - Janela: «Companheiro 2 · Marco 1 geo». Veredicto e cartões J1/J2/J4 só no fim.
+- **E3+E4 feitas** (commit 46c9977): 1244 factos, `excluir.json` vazio. `c2_junta` passou a aceitar «história» com acento na faceta.
+- **E5-E7 feitas (23/12):** 1.ª auditoria reprovou (9 distorcidos, quase todos no gancho) → gancho passou a ser a 1.ª frase do texto e textos sem contexto são rejeitados; 2.ª auditoria passou (98 ok, 2 distorcidos em quarentena). 77 tiles, 1218 factos. `baseAqui` na app; F1 9/9; R1–R14 sem falhas (R8, R9 inconclusivos). Falta E8 (verificação final Opus). Pendente antigo: «Estás na Largo…» (devia ser «no»).
+- (histórico) E5: Opus escreve `base/c3/auditoria.json`. A seguir: `c3_aplica.py --data 2026-12-23` → commit E5; `c4_tiles.py --modo final --versao 2026-12-23` → E6; servidor `python -m http.server 8124 --bind 127.0.0.1` em `docs/`, `node base/testes/f1.mjs "<PW>"` e `r_bateria.mjs` (PW no plano §1.5) → E7 (inclui `docs/index.html`, ainda por testar); Opus verificação final (§6) → E8.
+- Para o João no fim: `.gitattributes` (bloqueado pelo modo automático; plano §3).
 
 ## Ronda de 23/12/2026 (prevalece sobre o que está abaixo)
 - **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).
