@@ -150,7 +150,7 @@ const F1b = async () => {
     S.ultimaRua = null;
     S.ditos = new Set();
     const r = await detalheRua(pt[0], pt[1], {concelho: 'Lisboa', freguesia: v.freguesia});
-    const okv = !!(r && r.fonte === 'base' && typeof r.texto === 'string' && r.texto.startsWith('Estás na '));
+    const okv = !!(r && r.fonte === 'base' && typeof r.texto === 'string' && /^Estás (no|na|nas) /.test(r.texto));
     linhas.push(`${v.nome}: ${okv ? 'ok' : 'NÃO'} (${r ? 'fonte ' + r.fonte + ', «' + String(r.texto).slice(0, 40) + '…»' : 'null'})`);
     ok = ok && okv;
   }

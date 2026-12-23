@@ -3,16 +3,15 @@
 Actualizado: 23/12/2026.
 
 ## Marco 1 geo, 2.ª execução (ramo `marco1-geo`, ler primeiro)
-Plano: `projecto/PLANO-MARCO1-GEO.md` (etapas E1-E8).
-- **E1 feita (23/12):** C1 (540 entidades, 384 ruas com historial no mapa, 3 conflitos deixados por casar), `c2_checks`, bateria automática `base/testes/r_bateria.mjs` (sem FALHOU; R2, R8, R9 inconclusivos por fonte externa). Desvios: 384 em vez de 385; `fora_poligono` passou a olhar todos os vértices. `.gitattributes` por criar (bloqueado pelo modo automático; pedir ao João).
-
-- **E2 feita** (44 lotes) e enviada. **E3 a decorrer:** editores Haiku gravam em `base/c2/saida/` (um ficheiro por lote; o que faltar relança-se com o prompt `base/c2/prompt_editor.md`). Depois: `git add -f base/c2/saida`, `c2_junta.py`, `c3_amostra.py`, auditoria Opus, `c3_aplica.py`, `c4_tiles.py --modo final`, testes F1 (`base/testes/f1.mjs`, por escrever).
-- **T11 (baseAqui em `docs/index.html`) já escrito, por testar e por commitar** (vai na E7).
-- Janela: «Companheiro 2 · Marco 1 geo». Veredicto e cartões J1/J2/J4 só no fim.
-- **E3+E4 feitas** (commit 46c9977): 1244 factos, `excluir.json` vazio. `c2_junta` passou a aceitar «história» com acento na faceta.
-- **E5-E7 feitas (23/12):** 1.ª auditoria reprovou (9 distorcidos, quase todos no gancho) → gancho passou a ser a 1.ª frase do texto e textos sem contexto são rejeitados; 2.ª auditoria passou (98 ok, 2 distorcidos em quarentena). 77 tiles, 1218 factos. `baseAqui` na app; F1 9/9; R1–R14 sem falhas (R8, R9 inconclusivos). Falta E8 (verificação final Opus). Pendente antigo: «Estás na Largo…» (devia ser «no»).
-- (histórico) E5: Opus escreve `base/c3/auditoria.json`. A seguir: `c3_aplica.py --data 2026-12-23` → commit E5; `c4_tiles.py --modo final --versao 2026-12-23` → E6; servidor `python -m http.server 8124 --bind 127.0.0.1` em `docs/`, `node base/testes/f1.mjs "<PW>"` e `r_bateria.mjs` (PW no plano §1.5) → E7 (inclui `docs/index.html`, ainda por testar); Opus verificação final (§6) → E8.
-- Para o João no fim: `.gitattributes` (bloqueado pelo modo automático; plano §3).
+Plano: `projecto/PLANO-MARCO1-GEO.md`. **E1–E8 feitas (23/12). Nada em `main` nem publicado.**
+- Base: 77 tiles, 1218 factos (`docs/base/`); a app consulta-a primeiro (`baseAqui`). F1 9/9; R1–R14 sem falhas (só R8/Sintra inconclusivo, fonte externa).
+- Auditoria de 100 factos: 1.ª reprovou (gancho), 2.ª passou (98 ok, 2 distorcidos em quarentena). Verificação final Opus: **com ressalvas**, nada bloqueia.
+- Corrigido depois do veredicto: «no/na/nas» conforme o nome da via; ordem das facetas passou a nome, gente, história (desvio ao plano T11.4).
+- Ressalvas em aberto: (a) estimados 20–25 factos com contexto omitido entre os 1118 não auditados; (b) `M.ditos` ganha ≥4 chaves por facto de rua (limite 2000 enche mais depressa); (c) POI homónimos calam-se uns aos outros; (d) gralhas vindas da fonte.
+- Desvios aceites: 384 ruas com historial (plano: 385); `fora_poligono` olha todos os vértices; facetas sem acento; gancho = 1.ª frase do texto.
+- `.gitattributes` por criar (bloqueado pelo modo automático; plano §3).
+- **Espera pelo João:** J1 licença do património CML (6 pontos em quarentena), J2 ecrã «Fontes e licenças» (obrigatório para publicar), J4 linha na pré-viagem (comentada em `basePreCarrega`). J7 fica para a F2.
+- Depois: teste no telemóvel (GPS, voz, ecrã bloqueado) e passeio no Lumiar.
 
 ## Ronda de 23/12/2026 (prevalece sobre o que está abaixo)
 - **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).

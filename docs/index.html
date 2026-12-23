@@ -1325,7 +1325,7 @@ async function olharEmVolta(lat,lon,rumo,jaUsados){
    Consultada antes da Internet. Só lê; a única escrita é a cópia local em IndexedDB (cv-base).
    Qualquer falha ou ponto fora da zona devolve null e o fluxo normal segue. */
 const _GH="0123456789bcdefghjkmnpqrstuvwxyz";
-const _ORDEM_FACETAS=["nome","historia","gente","antes","arquitectura","curiosidade","literatura","economia"];
+const _ORDEM_FACETAS=["nome","gente","historia","antes","arquitectura","curiosidade","literatura","economia"];
 let _baseIdx=null, _baseDb=null;
 const _baseTiles=new Map();
 function ghEnc(lat,lon,p=6){
@@ -1967,6 +1967,9 @@ async function pessoaPorNome(nome){
 }
 
 /* a pé: o pormenor da rua e do bairro onde estás AGORA */
+// «no Largo», «na Rua», «nas Escadinhas»
+const _na=nome=>/^Escad(as|inhas)\b/i.test(nome)?"nas":
+  /^(Largo|Beco|Jardim|Campo|Caminho|Adro|Alto|Passeio|Bairro|Parque|Pátio|Impasse|Viaduto|Túnel|Terreiro|Eixo|Cais|Miradouro|Bosque|Mercado)(\s|$)/i.test(nome)?"no":"na";
 async function detalheRua(lat,lon,local){
   if(!S.extra.rua) return null;
   const b=await comPrazo(baseAqui(lat,lon,60),300);
@@ -1980,7 +1983,7 @@ async function detalheRua(lat,lon,local){
     marcaDito(facto.chave_dito); marcaDito(_chaveTexto(facto));
     nomes.forEach(n=>{ marcaDito(`rua:${n}`); marcaDito(`topo:${n}`); });
     registaEntidade(via.nome,S.ultimoConcelho);
-    return {chave:facto.chave_dito, texto:`Estás na ${via.nome}. ${facto.texto}`, fonte:"base"};
+    return {chave:facto.chave_dito, texto:`Estás ${_na(via.nome)} ${via.nome}. ${facto.texto}`, fonte:"base"};
   }
   const d=await busca(`https://nominatim.openstreetmap.org/reverse?lat=${q4(lat)}&lon=${q4(lon)}&format=jsonv2&zoom=17&addressdetails=1&accept-language=pt`);
   const a=(d&&d.address)||{};
@@ -1990,7 +1993,7 @@ async function detalheRua(lat,lon,local){
   const chave=`rua:${rua}`;
   if(S.ditos.has(chave)) return null;
   marcaDito(chave);
-  let texto=`Estás na ${rua}${bairro?`, no bairro de ${bairro}`:""}.`;
+  let texto=`Estás ${_na(rua)} ${rua}${bairro?`, no bairro de ${bairro}`:""}.`;
 
   // 0) Lisboa: a Câmara sabe mesmo porquê — sem adivinhar nada
   if(ehLisboa(local)){
