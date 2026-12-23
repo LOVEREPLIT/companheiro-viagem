@@ -2,7 +2,11 @@
 
 Actualizado: 23/12/2026.
 
-## Ronda de 23/12/2026 (ler primeiro; prevalece sobre o que está abaixo)
+## Marco 1 geo, 2.ª execução (ramo `marco1-geo`, ler primeiro)
+Plano: `projecto/PLANO-MARCO1-GEO.md` (etapas E1-E8).
+- **E1 feita (23/12):** C1 (540 entidades, 384 ruas com historial no mapa, 3 conflitos deixados por casar), `c2_checks`, bateria automática `base/testes/r_bateria.mjs` (sem FALHOU; R2, R8, R9 inconclusivos por fonte externa). Desvios: 384 em vez de 385; `fora_poligono` passou a olhar todos os vértices. `.gitattributes` por criar (bloqueado pelo modo automático; pedir ao João).
+
+## Ronda de 23/12/2026 (prevalece sobre o que está abaixo)
 - **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).
 - **Bateria R1–R14 no PC**: passa toda, excepto **R8 em Sintra**, inconclusivo (o feed do Sintra Notícias devolve verificação anti-robô, mesmo com `x-no-cache`; a app recorre ao Google News). Coimbra, Funchal e Ponta Delgada passam.
 - **Cache de erros corrigida**: `busca()` guardava respostas 200 com um erro lá dentro («too busy» da Wikipédia até 7 dias; 429 do INE via jina até fechar a app). Agora `_erroDentro` trata-as como falha, as já guardadas são limpas no arranque da cache, pedidos iguais em simultâneo juntam-se num só, e um erro guardado pelo r.jina.ai é repetido uma vez com `x-no-cache` (se falhar, pausa de 10 min nesse site). Limites conhecidos: `wikisourceExcerto` e `sipaExcerto` gastam a tentativa mesmo quando o pedido falha; `carregaRadios` não volta a tentar; no pior caso um pedido ao jina demora ~32 s (antes 20 s).

@@ -1,0 +1,35 @@
+{
+ "casas_rel": 1,
+ "casas_rel_na_freguesia": 1,
+ "com_historial": 414,
+ "com_historial_casados_osm": 384,
+ "com_historial_registos": 415,
+ "conflitos_por_tipo": {
+  "via:longe": 3
+ },
+ "desvios_decisoes": [],
+ "duplicados_top": [
+  701
+ ],
+ "entidades_com_texto": 435,
+ "entidades_por_tipo": {
+  "edificio": 27,
+  "lugar": 27,
+  "monumento": 50,
+  "museu": 2,
+  "via": 434
+ },
+ "entidades_total": 540,
+ "fora_poligono": [],
+ "osm_vias_sem_cml": 566,
+ "partes": 1056,
+ "patrimonio_casado": 3,
+ "patrimonio_na_freguesia": 6,
+ "pessoa_viva_possivel": [
+  "cml:top:1527"
+ ],
+ "poi_osm": 103,
+ "toponimos_registos": 435,
+ "toponimos_unicos": 434,
+ "vias_multi": 205
+}
