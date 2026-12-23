@@ -1,6 +1,12 @@
 # HANDOVER — Companheiro de Viagem
 
-Actualizado: 24/10/2026. Último commit de código: `30ad811`.
+Actualizado: 23/12/2026.
+
+## Ronda de 23/12/2026 (ler primeiro; prevalece sobre o que está abaixo)
+- **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).
+- **Bateria R1–R14 no PC**: passam R1–R5, R7 e R9–R14 (R9 à 2.ª tentativa). Inconclusivos por fonte externa: **R6** (o r.jina.ai serve um 429 do INE guardado; com a resposta fresca o código dá 186,34 para Lisboa) e **R8 só em Sintra** (o feed do Sintra Notícias devolve verificação anti-robô; Coimbra, Funchal e Ponta Delgada passam, esta à 2.ª).
+- **Defeito encontrado, por corrigir**: `busca()` guarda na cache persistente respostas 200 com um erro lá dentro («too busy» da Wikipédia, 429 do INE via jina). A zona fica muda até a cache expirar. Correcção provável: não guardar JSON com `error` nem texto com «Target URL returned error».
+- **Marco 1 geo (C1–C4) perdeu-se** (feito na nuvem, nunca enviado): refazer. O pormenor está em `HANDOVER-SESSAO-LOCAL.md` e `companheiro-planos-recuperados.md`, só no PC, fora do git.
 
 ## Estado
 - Plano das 6 fases **concluído**, testado e publicado (interesses, passaporte, colecções, estatísticas, rádio/podcast, pré-viagem, Wikisource, Porto/Cascais/Sesimbra).

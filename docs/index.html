@@ -1036,12 +1036,16 @@ async function artigoPorTitulo(titulo,lang="pt"){
   return (p&&!p.missing&&p.extract)||null;
 }
 /* o r.jina.ai devolve o feed já convertido em Markdown, não XML — cada
-   notícia aparece 2 vezes; a 2.ª ocorrência dá o título limpo (sem o
-   " - Fonte" colado) seguido, sem espaço, do nome da fonte */
+   notícia aparece várias vezes: a forma "[Título](url)Fonte" dá o título
+   limpo (sem o " - Fonte" colado) seguido, sem espaço, do nome da fonte;
+   a forma "[url](url)", cujo título é o próprio URL, é ignorada */
 function parseNoticiasMarkdown(txt){
   const re=/(?<!### )\[([^\]]+)\]\((https:\/\/news\.google\.com\/rss\/articles\/[^)]+)\)([^\n]+)/g;
   const fora=[]; let m;
-  while((m=re.exec(txt))!==null) fora.push({titulo:m[1].trim(), link:m[2], fonte:m[3].trim()});
+  while((m=re.exec(txt))!==null){
+    if(/^https?:/i.test(m[1].trim())) continue;
+    fora.push({titulo:m[1].trim(), link:m[2], fonte:m[3].trim()});
+  }
   return fora;
 }
 /* jornais regionais próprios (WordPress, feed padrão /feed/) — o mesmo
