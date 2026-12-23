@@ -1,0 +1,605 @@
+{
+ "amostra_sha256": "9112633627e2af253807cae5bfb2cf4ea35869e837f990e2e6f053489a4aac47",
+ "itens": [
+  {
+   "n": 1,
+   "id": "f:01648c306cff",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 2,
+   "id": "f:031e1d757511",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 3,
+   "id": "f:063655bbdb5f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 4,
+   "id": "f:0885bbee23a7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 5,
+   "id": "f:0d80395d5af4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 6,
+   "id": "f:0f00f8ea3a50",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 7,
+   "id": "f:0fad53ec9311",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 8,
+   "id": "f:102f995074dc",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 9,
+   "id": "f:11a0abb0f797",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 10,
+   "id": "f:13fa73fab181",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 11,
+   "id": "f:182e5b656131",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 12,
+   "id": "f:1e155ede1a97",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 13,
+   "id": "f:1f914bb50ba5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 14,
+   "id": "f:21ee5e1b7e70",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 15,
+   "id": "f:239bf2b52470",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 16,
+   "id": "f:25b98adc0169",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 17,
+   "id": "f:29025c50bdc0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 18,
+   "id": "f:2a7aa1ab96ee",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 19,
+   "id": "f:2b0a31036bdb",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 20,
+   "id": "f:37a4b0820396",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 21,
+   "id": "f:3855cb58a9ce",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 22,
+   "id": "f:3bced681ad12",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 23,
+   "id": "f:40c983d9ac11",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 24,
+   "id": "f:4873e2f6877c",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 25,
+   "id": "f:49aa3e8d2ff7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 26,
+   "id": "f:4b7ef427b7bc",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 27,
+   "id": "f:4bfa6afd38b2",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 28,
+   "id": "f:4e8ae1e35de0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 29,
+   "id": "f:50de7ec3b560",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 30,
+   "id": "f:50ed547a6c71",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 31,
+   "id": "f:5401c3fa2455",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 32,
+   "id": "f:599fedf1698b",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 33,
+   "id": "f:5a11e7f47076",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 34,
+   "id": "f:5b1af736837e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 35,
+   "id": "f:5cb9651baf9b",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 36,
+   "id": "f:5d099b460783",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 37,
+   "id": "f:5ed0c4db8e52",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 38,
+   "id": "f:60f060e8803c",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 39,
+   "id": "f:6222e77f3dd6",
+   "veredicto": "distorcido",
+   "problema": "Gancho: «com outras duas mulheres» faz de Bento Menni (um frade) uma mulher; a fonte diz que fundou a ordem com Maria Jorefa Récio e Maria Angústias Gimenez."
+  },
+  {
+   "n": 40,
+   "id": "f:6d76a40ac332",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 41,
+   "id": "f:720e557371e5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 42,
+   "id": "f:730b841d1dc9",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 43,
+   "id": "f:74048b7d841c",
+   "veredicto": "distorcido",
+   "problema": "Gancho com informação fora do texto: «um dos fundadores do grupo KWY em Paris» está na fonte, mas não no texto do facto."
+  },
+  {
+   "n": 44,
+   "id": "f:74e403a1a1a3",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 45,
+   "id": "f:752f8e73ee15",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 46,
+   "id": "f:7638d1c14044",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 47,
+   "id": "f:80112d7cc8b7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 48,
+   "id": "f:82d3082cb85d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 49,
+   "id": "f:8685b11b3721",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 50,
+   "id": "f:87bcd7929076",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 51,
+   "id": "f:9107f1db5d8a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 52,
+   "id": "f:94c6ead48e16",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 53,
+   "id": "f:9704febdd050",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 54,
+   "id": "f:98333c93ea5f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 55,
+   "id": "f:99ab2f83afb6",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 56,
+   "id": "f:99bc7e7531ec",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 57,
+   "id": "f:9c8cba3fac35",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 58,
+   "id": "f:9da7039122d0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 59,
+   "id": "f:9eca10067de1",
+   "veredicto": "distorcido",
+   "problema": "Gancho: «Fundada em 1935» não está na fonte, que só dá 6 de novembro de 1935 como data do alvará nº 201."
+  },
+  {
+   "n": 60,
+   "id": "f:9fceea64b64e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 61,
+   "id": "f:a213c6089fe0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 62,
+   "id": "f:aa473e25846a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 63,
+   "id": "f:b097f403666e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 64,
+   "id": "f:b0e6e439eb8a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 65,
+   "id": "f:b49865891fe5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 66,
+   "id": "f:b6e597e101b9",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 67,
+   "id": "f:ba547f0383d0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 68,
+   "id": "f:baeb35544a1d",
+   "veredicto": "distorcido",
+   "problema": "Gancho com informação fora do texto: «Atriz de palco, rádio, cinema e televisão» está na fonte, mas não no texto do facto."
+  },
+  {
+   "n": 69,
+   "id": "f:bb1065aecd73",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 70,
+   "id": "f:bb2e4f0518bd",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 71,
+   "id": "f:bd26d92c3045",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 72,
+   "id": "f:bf062f2e501c",
+   "veredicto": "distorcido",
+   "problema": "Texto é um fragmento sem oração principal («Até se estabelecer…»); o gancho atribui a Galarza a introdução do jantar dançante, que a fonte atribui ao local (Restaurante Mónaco)."
+  },
+  {
+   "n": 73,
+   "id": "f:c5749525fc55",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 74,
+   "id": "f:c59d6167ee78",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 75,
+   "id": "f:c7bc5c408696",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 76,
+   "id": "f:ca6d59e8e161",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 77,
+   "id": "f:cb5b788a3787",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 78,
+   "id": "f:d248a5c322a5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 79,
+   "id": "f:d3bdf43e2af7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 80,
+   "id": "f:d9bac5a3c7b2",
+   "veredicto": "distorcido",
+   "problema": "Contexto perdido: «centro da cidade» é o Rio de Janeiro na fonte; sem essa indicação, nem a do ramo (cigarros), ouve-se como Lisboa."
+  },
+  {
+   "n": 81,
+   "id": "f:d9ecb8e6b1f0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 82,
+   "id": "f:dc222b936289",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 83,
+   "id": "f:dd68b531aaf4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 84,
+   "id": "f:df0031427bd5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 85,
+   "id": "f:e3348488da0a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 86,
+   "id": "f:e8752f621b5a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 87,
+   "id": "f:e90c9d71fca0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 88,
+   "id": "f:ea2d97a287d0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 89,
+   "id": "f:eaa237fba925",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 90,
+   "id": "f:edad3102034b",
+   "veredicto": "distorcido",
+   "problema": "Sujeito perdido: a fonte fala da artilharia do Forte do Marquês de Sá da Bandeira; o texto, sob o nome da prisão, não refere o forte, e o gancho fala «do forte», que não está no texto."
+  },
+  {
+   "n": 91,
+   "id": "f:ede47270b5e1",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 92,
+   "id": "f:ee09bdc4f894",
+   "veredicto": "distorcido",
+   "problema": "Gancho: «Em 1971 a Travessa passou a Rua» dá como data da mudança a do parecer da Comissão (4 de Agosto de 1971); a fonte não data a mudança."
+  },
+  {
+   "n": 93,
+   "id": "f:f168c3144d99",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 94,
+   "id": "f:f34bc26789a0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 95,
+   "id": "f:f8006a93b94e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 96,
+   "id": "f:fb5f484144d4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 97,
+   "id": "f:fc7926a7f0da",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 98,
+   "id": "f:fcba5920ea35",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 99,
+   "id": "f:ffa89d8fa184",
+   "veredicto": "distorcido",
+   "problema": "Gancho: «em 1958 passou para o acesso ao Sporting» apresenta como mudança feita o que na fonte é um parecer da Comissão (16/05/1958)."
+  },
+  {
+   "n": 100,
+   "id": "f:ffcfaba86b06",
+   "veredicto": "ok",
+   "problema": null
+  }
+ ]
+}

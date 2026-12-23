@@ -23,7 +23,17 @@ from difflib import SequenceMatcher
 from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from c2_checks import verifica, avisos, limpa, n as sem_acentos  # noqa: E402
+from c2_checks import verifica, avisos, limpa, corta_frases, n as sem_acentos  # noqa: E402
+
+# textos que começam a meio de uma ideia: ouvidos sozinhos não se percebem ou enganam
+SEM_CONTEXTO = re.compile(r"^(Mais tarde|Também|Mas|Até se|Dirigiu também|No entanto|Contudo|Porém|Assim|"
+                          r"Por sua vez|Paralelamente|Nesse|Nessa|Ainda)\b")
+
+
+def gancho_de(texto):
+    """Gancho determinista: a 1.ª frase do texto (auditoria de 23/12: o gancho do modelo distorcia)."""
+    g = (corta_frases(texto) or [""])[0]
+    return g if len(g) <= 140 else g[:139].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 RAIZ_PADRAO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 METODO_PADRAO = "llm:haiku-5.5"
@@ -240,6 +250,10 @@ def main():
             frases = {str(k): v for k, v in (fl.get("frases") or {}).items()}
             fonte_v = {"legenda": ent.get("legenda") or "", "nome": ent.get("nome") or "", "frases": frases}
             it = dict(it, faceta=sem_acentos(str(it["faceta"])))   # «história» → «historia» (só o nome da categoria)
+            it = dict(it, gancho=gancho_de(str(it["texto"])))
+            if SEM_CONTEXTO.match(str(it["texto"])):
+                rejeita(lote, idx, ["comeca_sem_contexto"], it)
+                continue
             facto_v = {"faceta": it["faceta"], "gancho": it["gancho"], "texto": it["texto"], "ancoras": it["ancoras"]}
             motivos = verifica(facto_v, fonte_v)
 

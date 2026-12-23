@@ -1,0 +1,83 @@
+{
+ "N": 100,
+ "estratos": {
+  "antes|cml-top|llm:haiku-5.5": {
+   "amostra": 4,
+   "populacao": 32,
+   "representado": true
+  },
+  "arquitectura|cml-top|llm:haiku-5.5": {
+   "amostra": 3,
+   "populacao": 24,
+   "representado": true
+  },
+  "arquitectura|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 4,
+   "representado": true
+  },
+  "curiosidade|cml-top|llm:haiku-5.5": {
+   "amostra": 8,
+   "populacao": 105,
+   "representado": true
+  },
+  "curiosidade|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 3,
+   "representado": true
+  },
+  "economia|cml-top|llm:haiku-5.5": {
+   "amostra": 3,
+   "populacao": 14,
+   "representado": true
+  },
+  "economia|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 2,
+   "representado": true
+  },
+  "gente|cml-top|llm:haiku-5.5": {
+   "amostra": 21,
+   "populacao": 317,
+   "representado": true
+  },
+  "gente|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 2,
+   "representado": true
+  },
+  "historia|cml-top|llm:haiku-5.5": {
+   "amostra": 20,
+   "populacao": 308,
+   "representado": true
+  },
+  "historia|wikipedia|llm:haiku-5.5": {
+   "amostra": 3,
+   "populacao": 15,
+   "representado": true
+  },
+  "literatura|cml-top|llm:haiku-5.5": {
+   "amostra": 8,
+   "populacao": 103,
+   "representado": true
+  },
+  "literatura|wikipedia|llm:haiku-5.5": {
+   "amostra": 1,
+   "populacao": 1,
+   "representado": true
+  },
+  "nome|cml-top|llm:haiku-5.5": {
+   "amostra": 19,
+   "populacao": 287,
+   "representado": true
+  },
+  "nome|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 3,
+   "representado": true
+  }
+ },
+ "excluidos": 0,
+ "semente": 20261223,
+ "universo": 1220
+}
