@@ -4,8 +4,8 @@ Actualizado: 23/12/2026.
 
 ## Ronda de 23/12/2026 (ler primeiro; prevalece sobre o que está abaixo)
 - **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).
-- **Bateria R1–R14 no PC**: passam R1–R5, R7 e R9–R14 (R9 à 2.ª tentativa). Inconclusivos por fonte externa: **R6** (o r.jina.ai serve um 429 do INE guardado; com a resposta fresca o código dá 186,34 para Lisboa) e **R8 só em Sintra** (o feed do Sintra Notícias devolve verificação anti-robô; Coimbra, Funchal e Ponta Delgada passam, esta à 2.ª).
-- **Defeito encontrado, por corrigir**: `busca()` guarda na cache persistente respostas 200 com um erro lá dentro («too busy» da Wikipédia, 429 do INE via jina). A zona fica muda até a cache expirar. Correcção provável: não guardar JSON com `error` nem texto com «Target URL returned error».
+- **Bateria R1–R14 no PC**: passa toda, excepto **R8 em Sintra**, inconclusivo (o feed do Sintra Notícias devolve verificação anti-robô, mesmo com `x-no-cache`; a app recorre ao Google News). Coimbra, Funchal e Ponta Delgada passam.
+- **Cache de erros corrigida**: `busca()` guardava respostas 200 com um erro lá dentro («too busy» da Wikipédia até 7 dias; 429 do INE via jina até fechar a app). Agora `_erroDentro` trata-as como falha, as já guardadas são limpas no arranque da cache, pedidos iguais em simultâneo juntam-se num só, e um erro guardado pelo r.jina.ai é repetido uma vez com `x-no-cache` (se falhar, pausa de 10 min nesse site). Limites conhecidos: `wikisourceExcerto` e `sipaExcerto` gastam a tentativa mesmo quando o pedido falha; `carregaRadios` não volta a tentar; no pior caso um pedido ao jina demora ~32 s (antes 20 s).
 - **Marco 1 geo (C1–C4) perdeu-se** (feito na nuvem, nunca enviado): refazer. O pormenor está em `HANDOVER-SESSAO-LOCAL.md` e `companheiro-planos-recuperados.md`, só no PC, fora do git.
 
 ## Estado

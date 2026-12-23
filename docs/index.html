@@ -501,7 +501,20 @@ async function montaBriefing(f){
 }
 
 /* ═══════════════════ fontes (todas gratuitas, com CORS) ═══════════════════ */
-const cache=new Map(), _ult={};
+const cache=new Map(), _ult={}, _emCurso=new Map(), _jinaPausa={};
+/* Erros que chegam com HTTP 200: MediaWiki e ArcGIS ({error:{code}}), Overpass (remark) e
+   r.jina.ai (só o cabeçalho conta: uma notícia pode falar de "Too Many Requests").
+   O error em TEXTO do Nominatim ("Unable to geocode") é resposta legítima. */
+function _cabJina(t){ const i=t.indexOf("Markdown Content:"); return t.slice(0,i<0?1500:i); }
+function _erroDentro(host,v){
+  if(host==="r.jina.ai"&&typeof v==="string"){
+    const m=/^Warning: Target URL returned error \d{3}|^Title: (?:One moment, please|Just a moment)\b/im.exec(_cabJina(v));
+    return m&&m[0];
+  }
+  if(!v||typeof v!=="object") return null;
+  if(v.error&&typeof v.error==="object") return String(v.error.code||"error");
+  return /runtime error/i.test(v.remark||"")&&!(v.elements||[]).length?"overpass":null;
+}
 const RITMO={"nominatim.openstreetmap.org":1200,"overpass-api.de":2000};
 /* Cache persistente (localStorage, ~1,2 MB, LRU): o que NÃO muda de hora para hora
    (Wikipédia, Wikidata, OSM, câmaras) sobrevive entre viagens e responde em 0 ms.
@@ -513,6 +526,8 @@ let _pc=null, _pcTimer=null;
 function _pcCarrega(){
   if(_pc) return _pc;
   try{ _pc=JSON.parse(localStorage.getItem("cv-cache")||"{}"); }catch(e){ _pc={}; }
+  const sujas=Object.keys(_pc).filter(k=>!Array.isArray(_pc[k])||_erroDentro("",_pc[k][1]));
+  if(sujas.length){ sujas.forEach(k=>delete _pc[k]); _pcGuarda(); }   // erros de versões antigas
   return _pc;
 }
 function _pcGuarda(){
@@ -544,6 +559,11 @@ const q3=x=>(+x).toFixed(3), q4=x=>(+x).toFixed(4);   // ~110 m / ~11 m: posiç�
 const comPrazo=(p,ms,omissao=null)=>Promise.race([Promise.resolve(p).catch(()=>omissao),new Promise(r=>setTimeout(()=>r(omissao),ms))]);
 async function busca(url, tipo="json"){
   if(cache.has(url)) return cache.get(url);
+  let p=_emCurso.get(url);                       // pedidos iguais em simultâneo: um só
+  if(!p){ p=_buscaRede(url,tipo).finally(()=>_emCurso.delete(url)); _emCurso.set(url,p); }
+  return p;
+}
+async function _buscaRede(url,tipo){
   const host=new URL(url).host;
   const guardado=_pcLe(url,host);
   if(guardado!==undefined){ cache.set(url,guardado); return guardado; }
@@ -552,9 +572,20 @@ async function busca(url, tipo="json"){
   if(desde<gap) await espera(gap-desde);
   _ult[host]=Date.now();
   try{
-    const r=await fetch(url,{signal:AbortSignal.timeout(20000)});
-    if(!r.ok) throw new Error(r.status);
-    const v = tipo==="json" ? await r.json() : await r.text();
+    const pede=async(ms,extra)=>{
+      const r=await fetch(url,{signal:AbortSignal.timeout(ms),...extra});
+      if(!r.ok) throw new Error(r.status);
+      return tipo==="json" ? r.json() : r.text();
+    };
+    let v=await pede(20000), erro=_erroDentro(host,v);
+    // o r.jina.ai guarda o erro do alvo: uma repetição sem cache; se falhar, 10 min de pausa nesse site
+    const alvo=url.split("/")[5];
+    if(erro&&host==="r.jina.ai"&&/^Warning: This is a cached snapshot/m.test(_cabJina(v))&&Date.now()>=(_jinaPausa[alvo]||0)){
+      v=await pede(12000,{headers:{"x-no-cache":"true"}}).catch(()=>v);
+      erro=_erroDentro(host,v);
+      if(erro) _jinaPausa[alvo]=Date.now()+600e3;
+    }
+    if(erro) throw new Error("erro dentro do 200: "+erro);
     cache.set(url,v); _pcPoe(url,host,v); return v;
   }catch(e){ console.warn("fonte falhou:",host,e.message); return null; }
 }
@@ -685,7 +716,7 @@ async function _corsproxyTexto(url){
   let t=await textoViaProxy(url);
   const marca="Markdown Content:\n", i=(t||"").indexOf(marca);
   if(i>=0) t=t.slice(i+marca.length);
-  cache.set(chave,t);
+  if(t) cache.set(chave,t);
   return t;
 }
 async function patrimonioCascais(lat,lon,raioM){
@@ -1446,7 +1477,8 @@ const INE_INDICADORES={
 };
 const _ineCatalogo={};
 async function ineCatalogo(varcd){
-  if(_ineCatalogo[varcd]!==undefined) return _ineCatalogo[varcd];
+  const c=_ineCatalogo[varcd];                   // uma falha só vale 10 minutos
+  if(c&&(c.ano||Date.now()<c.ate)) return c.ano?c:false;
   try{
     const t=await busca(`https://r.jina.ai/https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=${varcd}&lang=PT`,"texto");
     const marca="Markdown Content:\n", i=(t||"").indexOf(marca);
@@ -1456,7 +1488,7 @@ async function ineCatalogo(varcd){
     const dim2=Object.keys(dims).filter(k=>k.startsWith("Dim_Num2_")).map(k=>dims[k][0]);
     const ultimoAno=[...dim1].sort((a,b)=>+a.categ_ord-+b.categ_ord).slice(-1)[0];
     _ineCatalogo[varcd]={ano:ultimoAno.cat_id, concelhos:dim2.filter(x=>x.categ_nivel==="5")};
-  }catch(e){ console.warn("INE catálogo",varcd,e); _ineCatalogo[varcd]=false; }
+  }catch(e){ console.warn("INE catálogo",varcd,e); _ineCatalogo[varcd]={ate:Date.now()+600e3}; return false; }
   return _ineCatalogo[varcd];
 }
 async function ineValor(chave,nomeConcelho){
