@@ -1,0 +1,605 @@
+{
+ "amostra_sha256": "f26b2341808c53fa1b5513270c3d8e96409dee825d8a10e8520b4b2a3e1193b1",
+ "itens": [
+  {
+   "n": 1,
+   "id": "f:01121c885990",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 2,
+   "id": "f:01648c306cff",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 3,
+   "id": "f:063655bbdb5f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 4,
+   "id": "f:081d46cf171d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 5,
+   "id": "f:0885bbee23a7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 6,
+   "id": "f:0a217792eeed",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 7,
+   "id": "f:0d80395d5af4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 8,
+   "id": "f:0f00f8ea3a50",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 9,
+   "id": "f:0fad53ec9311",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 10,
+   "id": "f:13fa73fab181",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 11,
+   "id": "f:14da4fe37ed1",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 12,
+   "id": "f:15e2cbdf72de",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 13,
+   "id": "f:1ccbe0a2333a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 14,
+   "id": "f:1e155ede1a97",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 15,
+   "id": "f:203a54eb262a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 16,
+   "id": "f:21ee5e1b7e70",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 17,
+   "id": "f:239bf2b52470",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 18,
+   "id": "f:29025c50bdc0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 19,
+   "id": "f:2a476decaf6e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 20,
+   "id": "f:2a8114bb627d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 21,
+   "id": "f:2b4d23bcabf6",
+   "veredicto": "distorcido",
+   "problema": "Contexto essencial perdido: a fonte situa a revolta no Porto, em 31/01/1891; o texto omite cidade e ano. Ouvido em Lisboa, a «Praça de D. Pedro» confunde-se com o Rossio e o 31 de Janeiro fica sem ano."
+  },
+  {
+   "n": 22,
+   "id": "f:37a4b0820396",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 23,
+   "id": "f:3938fdd31c96",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 24,
+   "id": "f:3bced681ad12",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 25,
+   "id": "f:3efd844d4d46",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 26,
+   "id": "f:40c983d9ac11",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 27,
+   "id": "f:45a6733ebd68",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 28,
+   "id": "f:4a0b63609e8a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 29,
+   "id": "f:4bbe044e6cc8",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 30,
+   "id": "f:4cc074d58320",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 31,
+   "id": "f:4de5475c8368",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 32,
+   "id": "f:4ff66fd6dbd4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 33,
+   "id": "f:50de7ec3b560",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 34,
+   "id": "f:50ed547a6c71",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 35,
+   "id": "f:52c158434e6a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 36,
+   "id": "f:5401c3fa2455",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 37,
+   "id": "f:59d4efbc91b4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 38,
+   "id": "f:5a11e7f47076",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 39,
+   "id": "f:5b1af736837e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 40,
+   "id": "f:5d3db253b245",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 41,
+   "id": "f:5ea2d1745dc5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 42,
+   "id": "f:5ed0c4db8e52",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 43,
+   "id": "f:621bf5e6a5c5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 44,
+   "id": "f:6c6f19eee980",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 45,
+   "id": "f:6f0a68409455",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 46,
+   "id": "f:74048b7d841c",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 47,
+   "id": "f:746d70b61389",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 48,
+   "id": "f:74a3af0e26e7",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 49,
+   "id": "f:7605408ceade",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 50,
+   "id": "f:83f1f84fc735",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 51,
+   "id": "f:8656a65d7772",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 52,
+   "id": "f:87bcd7929076",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 53,
+   "id": "f:87d0e9fc1d28",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 54,
+   "id": "f:88a6d78ec05c",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 55,
+   "id": "f:8d5425458510",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 56,
+   "id": "f:8ee00c96faa0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 57,
+   "id": "f:9107f1db5d8a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 58,
+   "id": "f:97c8654db5e0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 59,
+   "id": "f:98333c93ea5f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 60,
+   "id": "f:9b1dc1f9a5a0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 61,
+   "id": "f:9bdfb02e1cf1",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 62,
+   "id": "f:9c6ac3bda970",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 63,
+   "id": "f:9c8cba3fac35",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 64,
+   "id": "f:9fceea64b64e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 65,
+   "id": "f:a0c8c6408464",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 66,
+   "id": "f:a213c6089fe0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 67,
+   "id": "f:a2b259f4779f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 68,
+   "id": "f:aa473e25846a",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 69,
+   "id": "f:b0175bf49f0d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 70,
+   "id": "f:b28cc403d61e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 71,
+   "id": "f:ba53fe0d0256",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 72,
+   "id": "f:baeb35544a1d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 73,
+   "id": "f:bb1065aecd73",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 74,
+   "id": "f:c01f04d02e93",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 75,
+   "id": "f:c16844c55428",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 76,
+   "id": "f:c46a09436311",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 77,
+   "id": "f:c4c6e2765fb2",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 78,
+   "id": "f:c522fcbaf476",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 79,
+   "id": "f:c7bc5c408696",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 80,
+   "id": "f:c9d233723df2",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 81,
+   "id": "f:ca2fa8c80a05",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 82,
+   "id": "f:ca6d59e8e161",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 83,
+   "id": "f:caf7f97168b5",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 84,
+   "id": "f:cd25b77b76cc",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 85,
+   "id": "f:d13e4fbcc2c4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 86,
+   "id": "f:d8d813cecca3",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 87,
+   "id": "f:dee4427daccf",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 88,
+   "id": "f:e2d7317a65ac",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 89,
+   "id": "f:e4983b3e9ff4",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 90,
+   "id": "f:e903d8655f1e",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 91,
+   "id": "f:ea2d97a287d0",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 92,
+   "id": "f:ea7a8d14a756",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 93,
+   "id": "f:eaa237fba925",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 94,
+   "id": "f:ec1262d43291",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 95,
+   "id": "f:edad3102034b",
+   "veredicto": "distorcido",
+   "problema": "Sujeito trocado por omissão: na fonte a artilharia é do Forte do Marquês de Sá da Bandeira (Forte de Monsanto), que hoje funciona como prisão. O texto não menciona o forte e, ouvido sozinho, atribui a artilharia ao Estabelecimento Prisional."
+  },
+  {
+   "n": 96,
+   "id": "f:f11c4b20e15f",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 97,
+   "id": "f:f17894aadb02",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 98,
+   "id": "f:f1e76d87ac50",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 99,
+   "id": "f:f9ed21acbe8d",
+   "veredicto": "ok",
+   "problema": null
+  },
+  {
+   "n": 100,
+   "id": "f:fbb0895da949",
+   "veredicto": "ok",
+   "problema": null
+  }
+ ]
+}
