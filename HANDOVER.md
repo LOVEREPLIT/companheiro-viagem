@@ -6,6 +6,10 @@ Actualizado: 23/12/2026.
 Plano: `projecto/PLANO-MARCO1-GEO.md` (etapas E1-E8).
 - **E1 feita (23/12):** C1 (540 entidades, 384 ruas com historial no mapa, 3 conflitos deixados por casar), `c2_checks`, bateria automática `base/testes/r_bateria.mjs` (sem FALHOU; R2, R8, R9 inconclusivos por fonte externa). Desvios: 384 em vez de 385; `fora_poligono` passou a olhar todos os vértices. `.gitattributes` por criar (bloqueado pelo modo automático; pedir ao João).
 
+- **E2 feita** (44 lotes) e enviada. **E3 a decorrer:** editores Haiku gravam em `base/c2/saida/` (um ficheiro por lote; o que faltar relança-se com o prompt `base/c2/prompt_editor.md`). Depois: `git add -f base/c2/saida`, `c2_junta.py`, `c3_amostra.py`, auditoria Opus, `c3_aplica.py`, `c4_tiles.py --modo final`, testes F1 (`base/testes/f1.mjs`, por escrever).
+- **T11 (baseAqui em `docs/index.html`) já escrito, por testar e por commitar** (vai na E7).
+- Janela: «Companheiro 2 · Marco 1 geo». Veredicto e cartões J1/J2/J4 só no fim.
+
 ## Ronda de 23/12/2026 (prevalece sobre o que está abaixo)
 - **R7 corrigido**: `parseNoticiasMarkdown` ignora itens cujo título é um URL. Medido em 4 terras: de 200 itens (100 maus) para 100 (0 maus).
 - **Bateria R1–R14 no PC**: passa toda, excepto **R8 em Sintra**, inconclusivo (o feed do Sintra Notícias devolve verificação anti-robô, mesmo com `x-no-cache`; a app recorre ao Google News). Coimbra, Funchal e Ponta Delgada passam.
