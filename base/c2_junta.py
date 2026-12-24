@@ -38,7 +38,7 @@ def gancho_de(texto):
 RAIZ_PADRAO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 METODO_PADRAO = "llm:haiku-5.5"
 # fonte -> (licença, confiança)
-LICENCAS = {"cml-top": ("CC0", "A"), "cml-pat": ("CML-?", "A"), "wikipedia": ("CC-BY-SA-4.0", "B")}
+LICENCAS = {"cml-top": ("CC0", "A"), "cml-pat": ("CC0", "A"), "wikipedia": ("CC-BY-SA-4.0", "B")}
 LIMITE_LOTE = 0.20
 
 

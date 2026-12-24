@@ -1,10 +1,11 @@
 // Testes F1 da base geo (PLANO-MARCO1-GEO.md, T12): baseAqui, detalheRua, canalHistoria, narrar, iniciaPreViagem.
 // Uso (a partir da raiz do projecto, com o servidor em docs/ a correr na 8124):
 //   node base/testes/f1.mjs "C:/Users/joaop/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright"
-// Imprime 9 linhas "F1-x | PASSOU/FALHOU | números". Sai com código 1 se houver FALHOU.
+// Imprime 12 linhas "F1-x | PASSOU/FALHOU | números". Sai com código 1 se houver FALHOU.
 // Todo o tráfego que não seja 127.0.0.1:8124 é abortado e contado por host.
 
 import {createRequire} from 'node:module';
+import {readFileSync} from 'node:fs';
 
 const require = createRequire(import.meta.url);
 const PW = process.argv[2];
@@ -18,6 +19,7 @@ const BASE = 'http://127.0.0.1:8124/';
 const LIMITE_PADRAO = 30000;
 const LIMITE = {'F1-c': 90000, 'F1-e': 120000};
 
+const PAT = JSON.parse(readFileSync(new URL('../c3/auditoria-patrimonio.json', import.meta.url), 'utf8')).itens;
 const curto = s => String(s).replace(/\s+/g, ' ').slice(0, 700);
 
 function comLimite(p, ms, id) {
@@ -352,9 +354,10 @@ const F1h = async () => {
     const it = doPoi(c1)[0];
     if (it) { marcaDito(it.chave); (it.marca || []).forEach(marcaDito); }
     const c2 = await canalHistoria(lista([artigo()]));
-    const nc = doPoiOuVivo(c2).length;
+    // pode vir o facto seguinte do mesmo POI; não pode vir o já dito nem o artigo vivo
+    const nc = doPoiOuVivo(c2).filter(i => !it || i.chave === it.chave || !i.chave.startsWith('base:')).length;
     const okC = !!it && nc === 0;
-    partes.push(`(c) depois de dito o da base: ${nc} itens do POI`); ok = ok && okC;
+    partes.push(`(c) depois de dito o da base: ${nc} repetidos`); ok = ok && okC;
     // (d) noutro contexto: o artigo vivo foi dito primeiro; a base não o repete
     S.ditos = new Set();
     marcaDito(poi.nome);
@@ -424,8 +427,68 @@ const F1i = async () => {
         `M.entidades com o nome=${ent}; chaves «base» em M.entidades=${kbEnt.length}`};
 };
 
+// F1-j: ecrã «Fontes e licenças» (arranque e rodapé), com rede e sem índice nenhum; não toca em M
+const F1j = async () => {
+  const antes = JSON.stringify(M);
+  const q = s => document.querySelector(s);
+  const links = [...document.querySelectorAll('.lnkFontes')];
+  const visivel = () => getComputedStyle(q('#fontes')).display !== 'none';
+  const abre = async l => { l.click(); await new Promise(r => setTimeout(r, 1800)); };
+  const li = () => q('#listaFontes').children.length;
+  const noTopo = () => { const b = q('#bFechaFontes').getBoundingClientRect();
+    return document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === q('#bFechaFontes'); };
+  await abre(links.find(l => l.closest('#arranque')));
+  const n1 = li(), t = q('#fontes').textContent, hrefs = q('#listaFontes').querySelectorAll('a[href^="https://"]').length;
+  const ok1 = visivel() && noTopo() && n1 === 5 && /património/.test(t) && /OpenStreetMap/.test(t) &&
+    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 5;
+  q('#bFechaFontes').click(); const fechou = !visivel();
+  await abre(links.find(l => l.closest('nav'))); const ok2 = visivel(); q('#bFechaFontes').click();
+  const ogF = window.fetch; window.fetch = () => Promise.reject(new Error('sem rede'));
+  _baseIdx = null;
+  await new Promise(r => { const d = indexedDB.open('cv-base'); d.onsuccess = () => {
+    const x = d.result.transaction('meta', 'readwrite'); x.objectStore('meta').clear(); x.oncomplete = () => { d.result.close(); r(); }; }; });
+  await abre(links[0]); const n3 = li(); window.fetch = ogF;
+  const mIgual = antes === JSON.stringify(M);
+  const ok = links.length === 2 && ok1 && fechou && ok2 && n3 === 5 && mIgual;
+  return {estado: ok ? 'PASSOU' : 'FALHOU',
+    ev: `links=${links.length}; itens=${n1}, com ligação=${hrefs}; arranque ok=${ok1}; fecha=${fechou}; rodapé ok=${ok2}; sem rede itens=${n3}; M igual=${mIgual}`};
+};
+
+// F1-k: linha «Base: N de M zonas prontas» na pré-viagem (uma no Lumiar/Benfica, nenhuma no Porto)
+const F1k = async () => {
+  const antes = JSON.stringify(M), linhas = [], og = window.regista;
+  window.regista = (tag, texto) => { if (/zonas prontas/.test(texto)) linhas.push(texto); };
+  let lx = [], porto = 0;
+  try {
+    await basePreCarrega([[38.7481712, -9.1994775], [38.7751509, -9.1648109]], 1.4);
+    lx = linhas.splice(0);
+    await basePreCarrega([[41.1496, -8.6110], [41.1579, -8.6291]], 1.4);
+    porto = linhas.length;
+  } finally { window.regista = og; }
+  const m = /^Base: (\d+) de (\d+) zonas prontas\.$/.exec(lx[0] || '');
+  const ok = lx.length === 1 && !!m && m[1] === m[2] && +m[2] > 0 && porto === 0 && antes === JSON.stringify(M);
+  return {estado: ok ? 'PASSOU' : 'FALHOU', ev: `Lisboa: ${lx.length} linha(s) «${lx[0] || ''}»; Porto: ${porto}; M igual=${antes === JSON.stringify(M)}`};
+};
+
+// F1-l: nos tiles há só o património conferido (todo CC0); o distorcido fica de fora
+const F1l = async () => {
+  const idx = await baseIndice(), vistos = new Map();
+  for (const gh of Object.keys(idx.tiles)) {
+    const t = await baseTile(gh);
+    for (const f of (t && t.factos) || []) if (f.fonte.titulo.startsWith('Património (CML)')) vistos.set(f.id, f.licenca);
+  }
+  const bons = window.PAT.filter(i => i.veredicto === 'ok').map(i => i.id);
+  const maus = window.PAT.filter(i => i.veredicto !== 'ok').map(i => i.id);
+  const faltam = bons.filter(i => !vistos.has(i)).length, saiu = maus.filter(i => vistos.has(i)).length;
+  const lic = [...new Set(vistos.values())];
+  const ok = bons.length > 0 && vistos.size === bons.length && !faltam && !saiu && lic.join() === 'CC0';
+  return {estado: ok ? 'PASSOU' : 'FALHOU',
+    ev: `património nos tiles=${vistos.size} (conferidos ok=${bons.length}); em falta=${faltam}; distorcidos presentes=${saiu}; licenças=${lic.join()}`};
+};
+
 const TESTES = [['F1-a', F1a], ['F1-b', F1b], ['F1-c', F1c], ['F1-d', F1d], ['F1-e', F1e],
-  ['F1-f', F1f], ['F1-g', F1g], ['F1-h', F1h], ['F1-i', F1i]];
+  ['F1-f', F1f], ['F1-g', F1g], ['F1-h', F1h], ['F1-i', F1i],
+  ['F1-j', F1j], ['F1-k', F1k], ['F1-l', F1l]];
 
 // ---- Execução: contexto novo para cada teste; limite por teste ----
 async function correr(browser, id, fn) {
@@ -450,6 +513,7 @@ async function correr(browser, id, fn) {
     await page.goto(BASE + '?v=' + Date.now(), {waitUntil: 'load', timeout: 30000});
     await page.evaluate(() => { window.diz = () => {}; window.dizJa = () => {}; });
     await page.evaluate(ajudas);
+    await page.evaluate(d => { window.PAT = d; }, PAT);
     const r = await comLimite(page.evaluate(fn), limite, id);
     let estado = r.estado, ev = r.ev;
     if (id === 'F1-b' && bloq.__toponimia) {

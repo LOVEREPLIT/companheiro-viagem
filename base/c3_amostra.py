@@ -144,7 +144,7 @@ def main():
         raise SystemExit("ids de factos repetidos")
     excl = carrega_excluir(raiz)
 
-    universo = [f for f in facts if f["licenca"] != "CML-?" and f["id"] not in excl]
+    universo = [f for f in facts if fonte_tipo(f["fonte"]["url"]) != "cml-pat" and f["id"] not in excl]
     n = min(N_MAX, len(universo))
 
     estratos = defaultdict(list)
@@ -209,7 +209,7 @@ def main():
         "factos_sha256": sha256_bytes(texto_factos.encode("utf-8")),
     }))
 
-    print("amostra: %d de %d factos no universo (%d excluídos, licença CML-? fora)" % (len(amostra), len(universo), len(excl)))
+    print("amostra: %d de %d factos no universo (%d excluídos, património auditado à parte)" % (len(amostra), len(universo), len(excl)))
     print("estratos: %d, todos representados: %s" % (len(estratos_info), all(v["representado"] for v in estratos_info.values())))
     print("saídas no manifesto: %d" % len(saidas))
     print("amostra_sha256: " + sha256_bytes(open(os.path.join(c3, "amostra-100.json"), "rb").read()))

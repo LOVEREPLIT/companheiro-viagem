@@ -7,6 +7,7 @@ Uso:  python -X utf8 base/c3_aplica.py --data AAAA-MM-DD [--raiz PASTA]
 Antes de escrever, verifica (a) a (e). Se alguma falhar, imprime as diferenças e sai com código 1
 sem escrever nada. Se houver algum «inventado» ou mais de 3 «distorcido», também não publica (código 1).
 Lê base/c3/ (amostra-100.json, manifesto.json, auditoria.json, excluir.json opcional) e
+base/c3/auditoria-patrimonio.json (todos os factos de património, conferidos um a um),
 base/factos/factos.jsonl. Só biblioteca padrão. Idempotente: o estado sai só dos factos e da auditoria.
 """
 import argparse
@@ -138,6 +139,25 @@ def main():
     if sha256_bytes(texto_factos.encode("utf-8")) != manifesto.get("factos_sha256"):
         erros.append("(e) factos_sha256 não bate com o manifesto")
 
+    # (f) o património ficou fora da amostra: é conferido todo, à parte
+    pat = {f["id"]: f for f in facts if "OBJECTID" in f["fonte"]["url"]}
+    aud_pat, data_pat = [], None
+    caminho_pat = os.path.join(c3, "auditoria-patrimonio.json")
+    if os.path.exists(caminho_pat):
+        with open(caminho_pat, encoding="utf-8") as fh:
+            doc = json.load(fh)
+        aud_pat, data_pat = doc.get("itens", []), doc.get("data")
+    if sorted(str(i.get("id")) for i in aud_pat) != sorted(pat):
+        erros.append("(f) auditoria do património não cobre exactamente os %d factos" % len(pat))
+    for i in aud_pat:
+        f = pat.get(i.get("id"))
+        if i.get("veredicto") not in VEREDICTOS:
+            erros.append("(f) veredicto inválido em %s" % i.get("id"))
+        if f is not None and sha1_texto(f["gancho"], f["texto"]) != i.get("texto_sha1"):
+            erros.append("(f) texto alterado desde a conferência: " + i["id"])
+        if i.get("veredicto") == "inventado":
+            erros.append("(f) inventado no património: %s" % i.get("id"))
+
     if erros:
         for e in erros:
             print(e, file=sys.stderr)
@@ -157,13 +177,15 @@ def main():
     aud = {i["id"]: i for i in itens}
     contagem_estado = Counter()
     for f in facts:
-        item = aud.get(f["id"])
+        item, data = aud.get(f["id"]), a.data
+        if f["id"] in pat:
+            item, data = next(i for i in aud_pat if i["id"] == f["id"]), data_pat
         em_quarentena = (f["licenca"] == "CML-?" or f["id"] in excl
                          or (item is not None and item["veredicto"] == "distorcido"))
         f["estado"] = "quarentena" if em_quarentena else "publicada"
         f["verif"] = {
             "auto": (f.get("verif") or {}).get("auto", "ok"),
-            "auditado": a.data if item is not None else None,
+            "auditado": data if item is not None else None,
             "veredicto": item["veredicto"] if item is not None else None,
         }
         contagem_estado[f["estado"]] += 1

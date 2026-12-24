@@ -1,0 +1,95 @@
+{
+ "data": "2026-12-24",
+ "itens": [
+  {
+   "id": "f:0343e42a8c95",
+   "texto_sha1": "55c239c0bb9da01d817ad70a202b311d1f91f4fe",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:115a6f24197c",
+   "texto_sha1": "431e3a6fb874d38d94d8a5d448b8a08b7bc32e90",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4bbd92e620d9",
+   "texto_sha1": "efc0f803ce14aa202ae1965b43dd02e8ba969709",
+   "veredicto": "distorcido",
+   "problema": "a ficha é do conjunto: «este palácio»/«o edifício» destas frases não é o Palácio do Monteiro-Mor"
+  },
+  {
+   "id": "f:64c80c4c9840",
+   "texto_sha1": "4132d8c99fe2d6f94e4c3e52e1ad9e09c497398f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:72f8936c21e4",
+   "texto_sha1": "3b40c5ba31f5fb2e92cbbc2a8e61c93bb9f1bb4b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:796d6c9f4a11",
+   "texto_sha1": "bb95312f7adff8c185feb6d0748490ceef1ad766",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:7a5c86faaa13",
+   "texto_sha1": "03841b4bf5672c95377d99c72602bdf84e99fe71",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9e39e71f288b",
+   "texto_sha1": "5df8761103fd6ff18985fef25c50207cd9d4be87",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a488ae4c23a4",
+   "texto_sha1": "e777c1f7906706914fa37e2d8b378bcfaaae605d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a548995f0022",
+   "texto_sha1": "a620e34fa0029bdda71e7e4cf44ff0a1c810dfbb",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d357fac68213",
+   "texto_sha1": "6f8596509355f05280247d88bbefbfe9e247b4b7",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e8db32ffb2fa",
+   "texto_sha1": "de1e4b23178d437164ec6cf0afaa3b322a30f11e",
+   "veredicto": "ok",
+   "problema": "aceite: a ficha é do conjunto, que inclui o parque; nome, atributos e «possivelmente» são do próprio parque, «o edifício» não muda o sujeito da frase"
+  },
+  {
+   "id": "f:e9517e238721",
+   "texto_sha1": "7a126a11ba8f5be83626621d41709c08f4f7ce83",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:f382837028af",
+   "texto_sha1": "238bed9292be7334f1aa31bfde7575543168fcca",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:f7a59cceae56",
+   "texto_sha1": "aba3c413e0dbc2a86ccb2ffad92c9e58f0938361",
+   "veredicto": "distorcido",
+   "problema": "a ficha é do conjunto: «este palácio»/«o edifício» destas frases não é o Palácio do Monteiro-Mor"
+  }
+ ]
+}

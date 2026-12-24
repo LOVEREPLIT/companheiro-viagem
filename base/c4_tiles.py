@@ -34,11 +34,12 @@ MAX_PTS_VIA = 150
 PASSO_AMOSTRA = 100.0  # metros
 CASAS = 5
 
+CC0_URL = "https://creativecommons.org/publicdomain/zero/1.0/"
 ATRIBUICAO_FIXA = [
-    {"fonte": "Câmara Municipal de Lisboa, Toponímia", "licenca": "CC0"},
-    {"fonte": "OpenStreetMap contributors", "licenca": "ODbL"},
-    {"fonte": "Wikipédia", "licenca": "CC BY-SA 4.0"},
-    {"fonte": "Wikidata", "licenca": "CC0"},
+    {"fonte": "Câmara Municipal de Lisboa, Toponímia", "licenca": "CC0", "url": CC0_URL},
+    {"fonte": "Colaboradores do OpenStreetMap", "licenca": "ODbL", "url": "https://www.openstreetmap.org/copyright"},
+    {"fonte": "Wikipédia", "licenca": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+    {"fonte": "Wikidata", "licenca": "CC0", "url": CC0_URL},
 ]
 
 
@@ -240,6 +241,8 @@ def main(argv=None):
             erros.append("facto %s sem entidade %s" % (f["id"], f["entidade"]))
         if a.modo == "final" and f["licenca"] == "CML-?":
             erros.append("facto publicado com licença CML-?: %s" % f["id"])
+        if a.modo == "final" and "OBJECTID" in f["fonte"]["url"] and (f.get("verif") or {}).get("veredicto") != "ok":
+            erros.append("património publicado sem conferência: %s" % f["id"])
     if erros:
         for e in erros[:20]:
             print("ERRO:", e)
@@ -323,7 +326,7 @@ def main(argv=None):
 
     atrib = list(ATRIBUICAO_FIXA)
     if any(f["fonte"]["titulo"].startswith("Património (CML)") for f in facts):
-        atrib.append({"fonte": "Câmara Municipal de Lisboa, Património", "licenca": "a confirmar"})
+        atrib.insert(1, {"fonte": "Câmara Municipal de Lisboa, Património", "licenca": "CC0", "url": CC0_URL})
 
     estado = "dev" if a.modo == "dev" else "auditado"
 
