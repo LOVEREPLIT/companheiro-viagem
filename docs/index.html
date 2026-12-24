@@ -76,10 +76,22 @@
     color:#06111f; font-size:21px; font-weight:800; padding:18px; cursor:pointer;
   }
   #avisoRec{font-size:13px; color:var(--aviso)}
-  nav button.lnkFontes, button.lnkFontes{
+  nav button.lnkFontes, button.lnkFontes, #bUltimoResumo{
     background:none; border:0; padding:2px; font-size:12.5px; font-weight:400;
     color:var(--meia); text-decoration:underline; cursor:pointer; align-self:center;
   }
+  #resumo{position:fixed; inset:0; background:var(--fundo); z-index:45; display:none; flex-direction:column}
+  #resumo.aberto{display:flex}
+  #resumo header{display:block; padding:16px 16px 8px}
+  #resumo h2{font-size:18px}
+  #resumo h3{font-size:14px; margin:18px 0 6px; padding-top:10px; border-top:1px solid #2a3547; color:var(--meia)}
+  #resumo p{font-size:15px; line-height:1.45; margin-bottom:8px}
+  #resumo a{color:var(--acento); font-size:13px}
+  #resumo .nota, #resumoSub, #resumoEstado{color:var(--meia); font-size:13px}
+  #resumoCorpo{flex:1; overflow-y:auto; padding:0 16px}
+  .botoes{display:flex; gap:8px; padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .botoes button, #bVerResumo{flex:1; padding:12px; border:0; border-radius:10px; background:var(--painel); color:var(--tinta); font-weight:700; font-size:15px; cursor:pointer}
+  #bVerResumo{width:100%; margin-top:8px; border:1px solid var(--acento)}
   #fontes{
     position:fixed; inset:0; background:rgba(8,11,16,.72); display:none;
     align-items:flex-end; z-index:50;
@@ -217,6 +229,17 @@
   <button id="bFechaFontes" style="width:100%;margin-top:14px;padding:12px;border:0;border-radius:10px;background:var(--acento);color:#06111f;font-weight:700;font-size:15px">Fechar</button>
 </div></div>
 
+<div id="resumo">
+  <header><h2 id="resumoTitulo"></h2><div id="resumoSub"></div>
+    <div id="resumoEstado"></div></header>
+  <div id="resumoCorpo"></div>
+  <div class="botoes">
+    <button id="bParaResumo" hidden>Parar</button>
+    <button id="bOuveResumo">Ouvir esta viagem</button>
+    <button id="bFechaResumo">Fechar</button>
+  </div>
+</div>
+
 <div id="arranque">
   <h1>Companheiro de Viagem</h1>
   <p>Sem destino. Liga, e ele conta-te a história, a economia, os números e as
@@ -227,11 +250,12 @@
     <option value="sim">Pré-viagem 🛋 (ouve o caminho antes de o fazeres)</option>
   </select></div>
   <div id="blocoPreViagem" hidden>
-    <p style="color:var(--meia);font-size:13px">Escreve um destino para ouvires o que há pelo
-       caminho antes de partires — percurso aproximado em linha recta, sem dados de trânsito
-       nem estradas reais. Nada do que ouvires aqui fica guardado como visita a sério.</p>
+    <p style="color:var(--meia);font-size:13px">Escreve um destino para veres o resumo do caminho
+       ou o ouvires antes de partires. O traçado segue a estrada (sem dados de trânsito).
+       Nada do que vires aqui fica guardado como visita a sério.</p>
     <div class="linha"><span>Destino</span><input id="txtDestino" placeholder="ex: Évora" style="flex:1;background:#0d1219;color:var(--tinta);border:1px solid #2a3547;border-radius:8px;padding:7px 8px;font-size:13px"></div>
     <div class="linha"><span>Partida</span><input id="txtPartida" placeholder="vazio = a tua posição actual (GPS)" style="flex:1;background:#0d1219;color:var(--tinta);border:1px solid #2a3547;border-radius:8px;padding:7px 8px;font-size:13px"></div>
+    <button id="bVerResumo">Ver resumo da viagem</button>
     <p style="color:var(--meia);font-size:12px">Ou, sem destino escrito, escolhe uma rota de teste já pronta:</p>
     <div class="linha" id="linhaRota"><span>Rota de teste</span><select id="selRota">
       <option value="a1">A1 Lisboa→Porto (carro)</option>
@@ -244,6 +268,7 @@
     </select></div>
   </div>
   <p id="avisoRec"></p>
+  <button id="bUltimoResumo" hidden></button>
   <button id="ligar">Ligar companheiro</button>
   <button class="lnkFontes">Fontes e licenças</button>
 </div>
@@ -306,7 +331,15 @@ function paraVoz(t,limiteOverride){
   // limiteOverride: usado pelo briefing de chegada (4.5), deliberadamente mais
   // longo (~60s) do que o limite curto do modo actual
   const limite=limiteOverride||limitesFala().limite;
-  if(t.length>limite){ const c=t.slice(0,limite); t=c.slice(0,c.lastIndexOf(".")+1)||c; }
+  if(t.length>limite){
+    const c=t.slice(0,limite), ponto=c.lastIndexOf(".")+1;
+    if(ponto>=limite/2) t=c.slice(0,ponto);
+    else{   // cortar no último ponto deixava só a introdução: corta na vírgula ou na palavra
+      let k=c.lastIndexOf(",");
+      if(k<limite/2) k=c.lastIndexOf(" ");
+      t=(k>0?c.slice(0,k):c)+"…";
+    }
+  }
   return t;
 }
 
@@ -590,14 +623,16 @@ async function busca(url, tipo="json"){
   if(!p){ p=_buscaRede(url,tipo).finally(()=>_emCurso.delete(url)); _emCurso.set(url,p); }
   return p;
 }
+let _falhas=0;   // pedidos falhados (o resumo distingue «não há» de «não li»)
 async function _buscaRede(url,tipo){
   const host=new URL(url).host;
   const guardado=_pcLe(url,host);
   if(guardado!==undefined){ cache.set(url,guardado); return guardado; }
   const gap=RITMO[host]||120;
-  const desde=Date.now()-(_ult[host]||0);
-  if(desde<gap) await espera(gap-desde);
-  _ult[host]=Date.now();
+  // cada pedido reserva a sua vez: dois em simultâneo já não saem juntos
+  const vez=Math.max(Date.now(),(_ult[host]||0)+gap);
+  _ult[host]=vez;
+  if(vez>Date.now()) await espera(vez-Date.now());
   try{
     const pede=async(ms,extra)=>{
       const r=await fetch(url,{signal:AbortSignal.timeout(ms),...extra});
@@ -614,7 +649,7 @@ async function _buscaRede(url,tipo){
     }
     if(erro) throw new Error("erro dentro do 200: "+erro);
     cache.set(url,v); _pcPoe(url,host,v); return v;
-  }catch(e){ console.warn("fonte falhou:",host,e.message); return null; }
+  }catch(e){ _falhas++; console.warn("fonte falhou:",host,e.message); return null; }
 }
 const WIKI = l => `https://${l}.wikipedia.org/w/api.php?origin=*&format=json&formatversion=2&action=query&`;
 
@@ -1417,9 +1452,12 @@ async function baseIndice(){
 // ecrã «Fontes e licenças»; a reserva vale sem rede e sem cache
 const _FONTES_RESERVA=[
   ["Câmara Municipal de Lisboa, Toponímia","CC0"],["Câmara Municipal de Lisboa, Património","CC0"],
-  ["Colaboradores do OpenStreetMap","ODbL"],["Wikipédia","CC BY-SA 4.0"],["Wikidata","CC0"]
+  ["Colaboradores do OpenStreetMap","ODbL"],["Wikipédia","CC BY-SA 4.0"],["Wikidata","CC0"],
+  ["OSRM e FOSSGIS, trajectos pela estrada","ODbL"]
 ].map(([fonte,licenca])=>({fonte,licenca}));
 function _pintaFontes(lista){
+  if(!lista.some(f=>String(f.fonte).startsWith("OSRM")))   // os trajectos não vêm da base
+    lista=[...lista,{fonte:"OSRM e FOSSGIS, trajectos pela estrada",licenca:"ODbL",url:"https://www.openstreetmap.org/copyright"}];
   $("#listaFontes").replaceChildren(...lista.map(f=>{
     const li=document.createElement("li"), b=document.createElement("b"),
           [nome,...resto]=String(f.fonte).split(", ");
@@ -2191,20 +2229,34 @@ async function narrar(f,lat,lon,modo){
   ].filter(c=>S.ativos[c]);
   const concelho=f.local.concelho||"";
   const lim=limitesFala();
-  // parte um texto completo em gancho (o que se diz já) e resto (só a
-  // pedido, via "conta mais") — sempre a partir do texto NORMALIZADO,
-  // para o corte por comprimento bater certo com o que frases() devolve
-  const parte=texto=>{
-    const norm=(texto||"").replace(/\s+/g," ").trim();
-    const gancho=frases(norm,lim.gancho);
-    const resto=norm.slice(gancho.length).trim();
-    return {texto:norm, gancho, resto};
+  // parte um item em gancho (o que se diz já) e resto (só a pedido, via
+  // "conta mais"). A introdução e o nome do item não contam como frases:
+  // de carro (1 frase) ficava só «Mais à frente, perto de X.»
+  const limpo=t=>(t||"").replace(/\s+/g," ").trim();
+  const rotulo=(it,corpo)=>{
+    for(const n of [it.nome,it.chave])
+      if(n&&(corpo===n+"."||corpo.startsWith(n+". "))) return {tem:true, claro:n.length+2};
+    const m=/^(?:Um sabor desta região|Da mesa portuguesa): [^.]+\. /.exec(corpo);
+    if(m) return {tem:true, claro:m[0].length};
+    const primeira=frases(corpo,1);
+    if(String(it.chave||"").startsWith("sab:")&&/ de [^.]+\.$/.test(primeira)) return {tem:true, claro:primeira.length+1};
+    return {tem:primeira.length<=45&&primeira.length<corpo.length, claro:0};
+  };
+  const parte=(intro,it,cauda="")=>{
+    const corpo=limpo(it.texto);
+    const dito=frases(corpo,lim.gancho+(rotulo(it,corpo).tem?1:0));
+    return {texto:limpo(intro+corpo+cauda), gancho:limpo(intro+dito),
+            resto:limpo(corpo.slice(dito.length)+" "+cauda)};
   };
   for(const c of ordem){
     let itens=[];
     try{ itens=await CONSTRUTOR[c](f); }catch(e){ console.warn(c,e); }
     for(const it of itens){
       if(S.ditos.has(it.chave)) continue;
+      if(c==="HISTORIA"||c==="SABORES"){   // só o nome, sem nada para contar: passa à frente sem marcar
+        const corpo=limpo(it.texto), r=rotulo(it,corpo);
+        if(r.claro&&corpo.length-r.claro<25) continue;
+      }
       marcaDito(it.chave); (it.marca||[]).forEach(marcaDito);
       const liga=ligaEntreTerras(it,concelho);
       if(c==="HISTORIA") registaEntidade(it.chave.startsWith("base:")?it.nome:
@@ -2221,14 +2273,14 @@ async function narrar(f,lat,lon,modo){
       if(c==="HISTORIA"&&it.qid){
         try{ extraColecao=await verificaColecao(it.qid)||""; }catch(e){ console.warn("colecção:",e); }
       }
-      return {canal:c, ...parte(intro+it.texto+liga+extraColecao)};
+      return {canal:c, ...parte(intro,it,liga+extraColecao)};
     }
   }
   if(modo!=="carro"){          // a pé, a correr ou de bicicleta — nunca de carro
     for(const it of await canalPOI(f,lat,lon)){
       if(S.ditos.has(it.chave)) continue;
       marcaDito(it.chave);
-      return {canal:"HISTORIA", ...parte(it.texto)};
+      return {canal:"HISTORIA", ...parte("",it)};
     }
   }
   return null;
@@ -2800,6 +2852,7 @@ function _correRota(r,turbo,aoTerminar){
 }
 function iniciaSim(nomeRota,turbo){
   S.fonte="sim"; S.ditos=new Set();     // antevisão: nunca escreve em M (ver marcaDito)
+  modoDaSimulacao(ROTAS[nomeRota].v);
   _correRota(ROTAS[nomeRota], turbo, ()=>{
     regista("cmd","Fim do percurso simulado.");
     S.fonte="gps"; S.ditos=_ditosReal;
@@ -2814,16 +2867,35 @@ function geraRotaRecta(origem,destino,npontos){
   }
   return p;
 }
-// Fase 6: pré-viagem por destino escrito. Geocodifica origem (ou usa o GPS
-// actual) e destino, gera um percurso RECTO por interpolação — sem API de
-// rotas — e corre-o como qualquer simulação. Regra de ouro: S.fonte="sim"
-// durante todo o percurso, para nada persistir em M (ver marcaDito e afins).
-async function iniciaPreViagem(textoOrigem,textoDestino,turbo){
-  regista("cmd",`A localizar ${textoDestino}...`);
+// traçado pela estrada (OSRM de carro, FOSSGIS a pé): sem chave, 1 pedido por
+// viagem. Devolve null se falhar ou se um ponto ficar a mais de 2 km da rede
+// (ex.: ilhas, em que o serviço responde «Ok» com outro sítio)
+async function rotaEstrada(origem,destino,aPe,doGps){
+  const q=doGps?q3:q4;
+  const serv=aPe?"https://routing.openstreetmap.de/routed-foot":"https://router.project-osrm.org";
+  const d=await comPrazo(busca(`${serv}/route/v1/driving/${q(origem.lon)},${q(origem.lat)};`+
+    `${q4(destino.lon)},${q4(destino.lat)}?overview=full&geometries=geojson`),8000);
+  const r=d&&d.code==="Ok"&&d.routes&&d.routes[0];
+  if(!r||(d.waypoints||[]).some(w=>w.distance>2000)) return null;
+  const todos=((r.geometry||{}).coordinates||[]).map(([lon,lat])=>[lat,lon]);
+  if(todos.length<2) return null;
+  let p=todos;
+  if(!aPe){
+    p=[todos[0]];
+    for(const x of todos){ const u=p[p.length-1]; if(distM(u[0],u[1],x[0],x[1])>=150) p.push(x); }
+    p.push(todos[todos.length-1]);
+  }
+  return {p, distM:r.distance, durS:r.duration};
+}
+// origem (escrita ou GPS), destino e traçado: usado pela simulação e pelo resumo
+async function resolveViagem(textoOrigem,textoDestino){
   const destino=await geocodifica(textoDestino);
-  if(!destino){ regista("cmd",`Não encontrei "${textoDestino}" em Portugal.`); return; }
-  let origem=null;
-  if(textoOrigem&&textoOrigem.trim()) origem=await geocodifica(textoOrigem);
+  if(!destino) return {erro:`Não encontrei "${textoDestino}" em Portugal.`};
+  let origem=null, doGps=false;
+  if(textoOrigem&&textoOrigem.trim()){
+    origem=await geocodifica(textoOrigem);
+    if(!origem) return {erro:`Não encontrei a partida "${textoOrigem.trim()}".`};
+  }
   if(!origem){
     origem=await new Promise(res=>{
       if(!navigator.geolocation){ res(null); return; }
@@ -2831,15 +2903,213 @@ async function iniciaPreViagem(textoOrigem,textoDestino,turbo){
         p=>res({lat:p.coords.latitude, lon:p.coords.longitude}),
         ()=>res(null), {timeout:8000});
     });
+    doGps=!!origem;
   }
-  if(!origem){ regista("cmd","Preciso de um ponto de partida — escreve-o ou permite o GPS."); return; }
-  const distTotal=distM(origem.lat,origem.lon,destino.lat,destino.lon);
-  const v=distTotal>15000?25:1.4;               // percurso longo → ritmo de carro; curto → a pé
-  const rota={v, p:geraRotaRecta(origem,destino,8)};
+  if(!origem) return {erro:"Preciso de um ponto de partida — escreve-o ou permite o GPS."};
+  const recta=distM(origem.lat,origem.lon,destino.lat,destino.lon);
+  const v=recta>15000?25:1.4;                   // percurso longo → ritmo de carro; curto → a pé
+  const estrada=await rotaEstrada(origem,destino,v<8,doGps);
+  if(estrada) return {origem,destino,v,real:true,...estrada};
+  return {origem,destino,v,real:false,p:geraRotaRecta(origem,destino,8),distM:recta,durS:recta/v};
+}
+function duracaoTexto(s){
+  const m=Math.round(s/60);
+  return m<60?`${m} min`:`${Math.floor(m/60)} h ${String(m%60).padStart(2,"0")}`;
+}
+/* ═══════════ resumo escrito da viagem ═══════════
+   Para ler antes de partir: por concelho ao longo do traçado, história, o que
+   ver e o que comer, sempre com a fonte. Só lê: nunca chama marcaDito nem
+   escreve em M (por isso não usa canalHistoria nem canalSabores). */
+function pontosDaRota(p,aPe){
+  const acum=[0];
+  for(let i=1;i<p.length;i++) acum.push(acum[i-1]+distM(...p[i-1],...p[i]));
+  const total=acum[acum.length-1], passo=Math.max(aPe?500:10000,total/(aPe?9:29));
+  const fora=[];
+  for(let k=0,i=1;;k++){
+    const d=Math.min(k*passo,total);
+    while(i<p.length-1&&acum[i]<d) i++;
+    const f=(d-acum[i-1])/((acum[i]-acum[i-1])||1);
+    fora.push({lat:p[i-1][0]+(p[i][0]-p[i-1][0])*f, lon:p[i-1][1]+(p[i][1]-p[i-1][1])*f, km:d/1000});
+    if(d>=total) break;
+  }
+  return fora;
+}
+// (sem \b antes de «é»: em JavaScript não apanha letras acentuadas)
+const RE_NAO_VER=/(?:^|\s)(?:é|foi)\s+(?:uma?|a)\s+(?:antiga\s+|pequena\s+)?(?:freguesia|vila|cidade|povoação|aldeia|localidade|distrito|munic[íi]pio|concelho|união de freguesias|estação|apeadeiro|empresa|escola|clube|banco)(?![a-zà-ÿ])|freguesia portuguesa|será um futuro/i;
+const RE_SEC_COMER=/^(gastronomia|culin[aá]ria|do[çc]aria)/;
+async function resumoDoConcelho(g,viagem,vistos,cozinhas){
+  const itens=[], p0=g.pontos[0];
+  const util=(titulo,texto,url)=>String(url).startsWith("https://pt.wikipedia.org/")&&
+    String(texto||"").replace(titulo,"").trim().length>=60;
+  const semMarcas=t=>String(t).replace(/={2,}/g," ").replace(/\s+/g," ").trim();   // restos de subtítulos
+  const junta=(rot,titulo,texto,url)=>{ if(util(titulo,texto,url)) itens.push({rot,titulo,texto:semMarcas(texto),url}); };
+  const arts=await artigosLocalidade({concelho:g.nome},p0.lat,p0.lon,"pt");
+  const art=arts.find(a=>norm(a.titulo).startsWith(norm(g.nome)))||arts[0];
+  let comeu=false;
+  if(art&&!vistos.has(norm(art.titulo))){
+    vistos.add(norm(art.titulo));
+    const pag=(await wikiPaginas([art.pageid],"pt",false))[art.pageid]||{};
+    const secs=seccoes(pag.extract||""), chaves=Object.keys(secs);
+    const hist=chaves.find(k=>/^hist[óo]ria/.test(k)&&secs[k].trim().length>80);
+    junta("História",art.titulo,`${frases(secs[""],2)} ${hist?frases(secs[hist],2):""}`.trim(),art.fonte);
+    const comer=chaves.find(k=>RE_SEC_COMER.test(k)&&secs[k].trim().length>80);
+    if(comer){ junta("Comer",art.titulo,frases(secs[comer],2),art.fonte); comeu=true; }
+  }
+  let ver=0;
+  for(const pt of g.pontos){
+    if(ver>=3) break;
+    const {escolhidos,todos}=await pt.arredor;
+    for(const e of escolhidos){
+      if(ver>=3||vistos.has(norm(e.titulo))) continue;
+      if(/^(estação (ferroviária|de)|apeadeiro|batalha d)/i.test(e.titulo)) continue;
+      if(RE_NAO_VER.test(frases(e.texto,1))||!util(e.titulo,e.texto,e.fonte)) continue;
+      const co=todos.find(t=>t.titulo===e.titulo);
+      let onde="";
+      if(viagem.real&&co){
+        const d=_distPartes(co.lat,co.lon,[viagem.p]);
+        if(d>10000) continue;
+        onde=d<700?"junto à estrada":`a cerca de ${Math.round(d/1000)||1} km da estrada`;
+      }
+      vistos.add(norm(e.titulo)); ver++;
+      itens.push({rot:"Ver",titulo:e.titulo,onde,texto:frases(e.texto,2),url:e.fonte});
+    }
+  }
+  if(!comeu){   // um prato por região, uma vez em toda a viagem
+    const cat=CAT_COZINHA[norm(String(p0.distrito||""))]||CAT_COZINHA[norm(g.nome)];
+    if(cat&&!cozinhas.has(cat)){
+      cozinhas.add(cat);
+      for(const t of (await pratosRegiao(cat)).slice(0,5)){
+        if(vistos.has(norm(t))) continue;
+        const ext=await artigoPorTitulo(t);
+        const url="https://pt.wikipedia.org/wiki/"+encodeURIComponent(t.replace(/ /g,"_"));
+        if(!ext||!util(t,frases(ext,2),url)) continue;
+        vistos.add(norm(t));
+        itens.push({rot:"Comer",titulo:t,texto:frases(ext,2),url});
+        break;
+      }
+    }
+  }
+  const ordem={"História":0,"Ver":1,"Comer":2};
+  return itens.sort((a,b)=>ordem[a.rot]-ordem[b.rot]);
+}
+async function preparaResumo(viagem,aoAvancar,sinal){
+  const aPe=viagem.v<8, modo=aPe?"pe":"carro";
+  const pontos=pontosDaRota(viagem.p,aPe);
+  const grupos=new Map();
+  let falhados=0, seguidos=0, lidos=0;
+  for(const pt of pontos){
+    if(sinal.parar||seguidos>=3) break;
+    aoAvancar(`A ver por onde passas: ${lidos+1} de ${pontos.length}`);
+    const l=await nominatim(pt.lat,pt.lon); lidos++;
+    if(!l.concelho){ falhados++; seguidos++; continue; }
+    seguidos=0;
+    let g=grupos.get(l.concelho);
+    if(!g) grupos.set(l.concelho,g={nome:l.concelho,km0:pt.km,km1:pt.km,pontos:[],f0:_falhas});
+    g.km1=pt.km;
+    pt.distrito=l.distrito;
+    pt.arredor=escolher(pt.lat,pt.lon,modo).catch(()=>({escolhidos:[],todos:[]}));
+    g.pontos.push(pt);
+  }
+  const porVer=falhados+pontos.length-lidos;   // inclui os que nem se tentaram
+  const res={grupos:[],vazios:[],porLer:[],incompleto:porVer?`${porVer} de ${pontos.length} pontos por ler`:""};
+  const vistos=new Set(), cozinhas=new Set();
+  let n=0;
+  for(const g of grupos.values()){
+    if(sinal.parar) break;
+    aoAvancar(`A juntar o que há: ${++n} de ${grupos.size} concelhos`,res);
+    let itens=[];
+    try{ itens=await resumoDoConcelho(g,viagem,vistos,cozinhas); }catch(e){ console.warn("resumo:",e); _falhas++; }
+    if(itens.length) res.grupos.push({nome:g.nome,km0:Math.round(g.km0),km1:Math.round(g.km1),itens});
+    else (_falhas>g.f0?res.porLer:res.vazios).push(g.nome);
+  }
+  if(sinal.parar) res.incompleto="parado a meio";
+  return res;
+}
+const el=(tag,texto,classe)=>{
+  const e=document.createElement(tag);
+  if(texto) e.textContent=texto;
+  if(classe) e.className=classe;
+  return e;
+};
+function pintaResumo(r){
+  $("#resumoTitulo").textContent=r.titulo||"Resumo da viagem";
+  $("#resumoSub").textContent=r.sub||"";
+  const corpo=[];
+  for(const g of r.grupos||[]){
+    corpo.push(el("h3",`${g.km0===g.km1?`km ${g.km0}`:`km ${g.km0}–${g.km1}`} · ${g.nome}`));
+    for(const i of g.itens){
+      const p=el("p");
+      p.append(el("b",i.rot+": "), i.rot==="História"||(i.rot==="Comer"&&i.titulo===g.nome)?"":`${i.titulo}${i.onde?`, ${i.onde}`:""}. `, i.texto+" ");
+      if(String(i.url).startsWith("https://")){
+        const a=el("a","Wikipédia"); a.href=i.url; a.target="_blank"; a.rel="noopener"; p.append(a);
+      }
+      corpo.push(p);
+    }
+  }
+  if(r.vazios&&r.vazios.length) corpo.push(el("h3","Sem informação"),el("p",r.vazios.join(", ")));
+  if(r.porLer&&r.porLer.length) corpo.push(el("h3","Não consegui ler"),el("p",r.porLer.join(", ")));
+  if(r.incompleto) corpo.push(el("p",`Resumo incompleto (${r.incompleto}).`,"nota"));
+  if((r.grupos||[]).length) corpo.push(el("p","Textos: Wikipédia, CC BY-SA 4.0","nota"));
+  $("#resumoCorpo").replaceChildren(...corpo);
+}
+let _resumo=null, _sinalResumo={parar:false};
+function resumoGuardado(){
+  try{ return JSON.parse(localStorage.getItem("cv-resumo")); }catch(e){ return null; }
+}
+function pintaUltimoResumo(){
+  const r=resumoGuardado(), b=$("#bUltimoResumo");
+  b.hidden=!r;
+  if(r) b.textContent=`Último resumo: ${r.titulo} (${r.data})`;
+}
+function mostraResumo(r){
+  _resumo=r; pintaResumo(r);
+  $("#resumoEstado").textContent=""; $("#bParaResumo").hidden=true;
+  $("#resumo").classList.add("aberto");
+}
+async function abreResumo(){
+  const de=$("#txtPartida").value.trim(), para=$("#txtDestino").value.trim();
+  if(!para){ $("#avisoRec").textContent="Escreve um destino para ver o resumo."; $("#txtDestino").focus(); return; }
+  _sinalResumo.parar=true;
+  const sinal=_sinalResumo={parar:false};
+  const titulo=`${de||"A tua posição"} → ${para}`;
+  const base={titulo,de,para,sub:"",grupos:[],vazios:[],porLer:[]};
+  mostraResumo(base);
+  $("#resumoEstado").textContent="A procurar o caminho..."; $("#bParaResumo").hidden=false;
+  const viagem=await resolveViagem(de,para);
+  if(sinal!==_sinalResumo||sinal.parar) return;
+  if(viagem.erro){ $("#resumoEstado").textContent=viagem.erro; $("#bParaResumo").hidden=true; return; }
+  base.sub=viagem.real?`${Math.round(viagem.distM/1000)} km · cerca de ${duracaoTexto(viagem.durS)}`
+                      :`Traçado aproximado (não consegui as estradas) · ${Math.round(viagem.distM/1000)} km em linha recta`;
+  pintaResumo(base);
+  const res=await preparaResumo(viagem,(estado,parcial)=>{
+    if(sinal!==_sinalResumo) return;
+    $("#resumoEstado").textContent=estado;
+    if(parcial) pintaResumo({...base,...parcial});
+  },sinal);
+  if(sinal!==_sinalResumo) return;
+  const r={...base,...res,data:new Date().toLocaleDateString("pt-PT")};
+  mostraResumo(r);
+  if(r.grupos.length){
+    try{ const t=JSON.stringify(r); if(t.length<=150000) localStorage.setItem("cv-resumo",t); }catch(e){ console.warn("resumo:",e); }
+    pintaUltimoResumo();
+  }
+}
+// a simulação começa logo no modo certo (a histerese do GPS demorava 20 s reais)
+function modoDaSimulacao(v){ S.modo=modoPelaVelocidade(v); S.veloc=v; S._modoPendente=null; }
+// pré-viagem por destino escrito: segue a estrada; sem traçado, linha recta.
+// Regra de ouro: S.fonte="sim" durante todo o percurso, para nada persistir
+// em M (ver marcaDito e afins).
+async function iniciaPreViagem(textoOrigem,textoDestino,turbo){
+  regista("cmd",`A localizar ${textoDestino}...`);
+  const viagem=await resolveViagem(textoOrigem,textoDestino);
+  if(viagem.erro){ regista("cmd",viagem.erro); return; }
+  const v=viagem.v, rota={v, p:viagem.p};
   S.fonte="sim"; S.ditos=new Set();
-  regista("cmd",`Pré-viagem até ${textoDestino}: percurso aproximado em linha recta, `+
-                `${(distTotal/1000).toFixed(1)} km.`);
+  regista("cmd",viagem.real
+    ?`Pré-viagem até ${textoDestino}: ${Math.round(viagem.distM/1000)} km por estrada, cerca de ${duracaoTexto(viagem.durS)}.`
+    :`Não consegui o traçado das estradas; sigo em linha recta até ${textoDestino}, ${(viagem.distM/1000).toFixed(1)} km.`);
   await comPrazo(basePreCarrega(rota.p,v),4000);   // deixa a base do percurso em cache
+  modoDaSimulacao(v);
   _correRota(rota, turbo, ()=>{
     const t="Boa viagem a sério. Quando fores, eu vou contigo.";
     regista("cmd",t); dizJa(t);
@@ -2943,7 +3213,7 @@ $("#chkIA").onchange=e=>{
 $("#bEsquece").onclick=()=>{
   M={ditos:{}, visitas:{}, entidades:{}, pesos:{}, podcast:null,
      freguesias:{}, colecoes:{}, stats:{distanciaPorModo:{}, factosOuvidos:0}};
-  S.ditos.clear(); S.interesses={}; guardaPrefs(); localStorage.removeItem("cv-mem");
+  S.ditos.clear(); S.interesses={}; guardaPrefs(); localStorage.removeItem("cv-mem"); localStorage.removeItem("cv-resumo"); pintaUltimoResumo();
   pintaDefs(); regista("cmd","Memória de viagens e interesses esquecida.");
 };
 $("#defs").onclick=e=>{if(e.target.id==="defs") $("#defs").classList.remove("aberto");};
@@ -2996,7 +3266,19 @@ function iniciaVideoAntiSono(){
   }catch(e){ console.warn("vídeo anti-sono:",e); }
 }
 
+$("#bVerResumo").onclick=abreResumo;
+$("#bUltimoResumo").onclick=()=>{ const r=resumoGuardado(); if(r) mostraResumo(r); };
+$("#bParaResumo").onclick=()=>{ _sinalResumo.parar=true; $("#bParaResumo").hidden=true; };
+$("#bFechaResumo").onclick=()=>{ _sinalResumo.parar=true; $("#resumo").classList.remove("aberto"); };
+$("#bOuveResumo").onclick=()=>{
+  if(!_resumo) return;
+  $("#txtPartida").value=_resumo.de||""; $("#txtDestino").value=_resumo.para||"";
+  $("#selFonte").value="sim"; $("#selFonte").dispatchEvent(new Event("change"));
+  $("#bFechaResumo").click(); $("#ligar").click();
+};
+pintaUltimoResumo();
 $("#ligar").onclick=async()=>{
+  _sinalResumo.parar=true;
   lePrefs(); pintaCanais(); pintaSom(); pintaDefs();
   $("#arranque").style.display="none";
   ligado=true;

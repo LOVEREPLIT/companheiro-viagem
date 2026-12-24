@@ -439,8 +439,8 @@ const F1j = async () => {
     return document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === q('#bFechaFontes'); };
   await abre(links.find(l => l.closest('#arranque')));
   const n1 = li(), t = q('#fontes').textContent, hrefs = q('#listaFontes').querySelectorAll('a[href^="https://"]').length;
-  const ok1 = visivel() && noTopo() && n1 === 5 && /património/.test(t) && /OpenStreetMap/.test(t) &&
-    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 5;
+  const ok1 = visivel() && noTopo() && n1 === 6 && /património/.test(t) && /OpenStreetMap/.test(t) &&
+    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 6;
   q('#bFechaFontes').click(); const fechou = !visivel();
   await abre(links.find(l => l.closest('nav'))); const ok2 = visivel(); q('#bFechaFontes').click();
   const ogF = window.fetch; window.fetch = () => Promise.reject(new Error('sem rede'));
@@ -449,7 +449,7 @@ const F1j = async () => {
     const x = d.result.transaction('meta', 'readwrite'); x.objectStore('meta').clear(); x.oncomplete = () => { d.result.close(); r(); }; }; });
   await abre(links[0]); const n3 = li(); window.fetch = ogF;
   const mIgual = antes === JSON.stringify(M);
-  const ok = links.length === 2 && ok1 && fechou && ok2 && n3 === 5 && mIgual;
+  const ok = links.length === 2 && ok1 && fechou && ok2 && n3 === 6 && mIgual;
   return {estado: ok ? 'PASSOU' : 'FALHOU',
     ev: `links=${links.length}; itens=${n1}, com ligação=${hrefs}; arranque ok=${ok1}; fecha=${fechou}; rodapé ok=${ok2}; sem rede itens=${n3}; M igual=${mIgual}`};
 };
