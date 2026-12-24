@@ -2,10 +2,10 @@
 
 Actualizado: 23/12/2026.
 
-## Pré-viagem melhorada (24/12, ramo `marco1-geo`, **por publicar**)
+## Pré-viagem melhorada (24/12, **publicada**)
 - Segue a estrada (OSRM de carro, FOSSGIS a pé; se falhar, linha recta e avisa); frases de carro já não saem só com a introdução; botão «Ver resumo da viagem» (por concelho: história, ver, comer, com fontes; guarda o último).
 - Provas: `base/testes/f2.mjs` 7/7 (serviços simulados), F1 12/12, R sem falhas; Lisboa→Porto ao vivo: 313 km, 50 s, 0 erros.
-- Por melhorar: «Ver» ainda traz algumas estações e entradas fracas; o Nominatim dá por vezes a vila em vez do concelho. **Publicar precisa do OK do João.**
+- Por melhorar: «Ver» ainda traz algumas estações e entradas fracas; o Nominatim dá por vezes a vila em vez do concelho. Publicada com OK do João; falta o teste no telemóvel.
 
 ## Marco 1 geo, 2.ª execução (publicado; ler primeiro)
 Plano: `projecto/PLANO-MARCO1-GEO.md`. **E1–E8 feitas (23/12), J1/J2/J4 (24/12). Publicado.**
