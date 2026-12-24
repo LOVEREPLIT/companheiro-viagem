@@ -2,6 +2,10 @@
 
 Actualizado: 23/12/2026.
 
+## Próximo: base para Leiria, Coimbra, Gaia, Aveiro e Porto (pedido do João, 24/12; janela «Companheiro 3»)
+«Enriquecer a App com dados públicos… pesquisa bem, várias fontes locais, para a base de dados ficar já com dados actualizados: notícias, história, economia, factos relevantes. Pesquisa muito bem!»
+- Partir do pipeline existente (`base/`, `projecto/PLANO-MARCO1-GEO.md`); hoje só há Lumiar e Benfica. Publicar só com OK do João.
+
 ## Pré-viagem melhorada (24/12, **publicada**)
 - Segue a estrada (OSRM de carro, FOSSGIS a pé; se falhar, linha recta e avisa); frases de carro já não saem só com a introdução; botão «Ver resumo da viagem» (por concelho: história, ver, comer, com fontes; guarda o último).
 - Provas: `base/testes/f2.mjs` 7/7 (serviços simulados), F1 12/12, R sem falhas; Lisboa→Porto ao vivo: 313 km, 50 s, 0 erros.
