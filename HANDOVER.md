@@ -2,8 +2,8 @@
 
 Actualizado: 23/12/2026.
 
-## Marco 1 geo, 2.ª execução (ramo `marco1-geo`, ler primeiro)
-Plano: `projecto/PLANO-MARCO1-GEO.md`. **E1–E8 feitas (23/12), J1/J2/J4 (24/12). Nada em `main` nem publicado.**
+## Marco 1 geo, 2.ª execução (publicado; ler primeiro)
+Plano: `projecto/PLANO-MARCO1-GEO.md`. **E1–E8 feitas (23/12), J1/J2/J4 (24/12). Publicado.**
 - Base: 77 tiles, 1231 factos (`docs/base/`); a app consulta-a primeiro (`baseAqui`). F1 12/12; R1–R14 sem falhas (só R8/Sintra inconclusivo, fonte externa).
 - Auditoria de 100 factos: 1.ª reprovou (gancho), 2.ª passou (98 ok, 2 distorcidos em quarentena). Verificação final Opus: **com ressalvas**, nada bloqueia.
 - Corrigido depois do veredicto: «no/na/nas» conforme o nome da via; ordem das facetas passou a nome, gente, história (desvio ao plano T11.4).
@@ -12,7 +12,7 @@ Plano: `projecto/PLANO-MARCO1-GEO.md`. **E1–E8 feitas (23/12), J1/J2/J4 (24/12
 - `.gitattributes` por criar (bloqueado pelo modo automático; plano §3).
 - **J1, J2, J4 decididos e feitos (24/12):** património CML publicado (CC0; 13 de 15 factos, os 2 do Monteiro-Mor/Angeja-Palmela em quarentena, `base/c3/auditoria-patrimonio.json`); 1231 factos; ecrã «Fontes e licenças» (arranque e rodapé, com ligações às licenças); linha «Base: N de M zonas prontas» na pré-viagem. F1 12/12, R sem falhas. J7 fica para a F2.
 - Melhorias por fazer: a consulta ao vivo `patrimonioCML` pode repetir o engano do Monteiro-Mor; o ecrã credita a Wikipédia em geral, não cada artigo.
-- **Falta para publicar:** OK do João para `main`. O teste no telemóvel precisa do site publicado (o PC local não serve o telemóvel em https).
+- **Publicado em `main` a 24/12 (OK do João)** e confirmado no ar (77 tiles, 1231 factos, sem erros na consola). Falta o teste no telemóvel no Lumiar (GPS, voz, ecrã bloqueado).
 - Depois: teste no telemóvel (GPS, voz, ecrã bloqueado) e passeio no Lumiar.
 
 ## Ronda de 23/12/2026 (prevalece sobre o que está abaixo)
