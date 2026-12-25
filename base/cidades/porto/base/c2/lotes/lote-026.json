@@ -1,0 +1,397 @@
+[
+ {
+  "entidade": "wd:Q10327321",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Contextualizada no movimento europeu de defesa da saúde materno-infantil, em 1927 o Professor Alfredo de Magalhães estrutura o seu organigrama e o arquiteto suíço George Épitaux projeta o edifício.",
+     "2": "As obras foram dirigidas pelos arquitetos Baltazar de Castro e Rogério de Azevedo.",
+     "3": "O prédio inicial, envolvido em jardins, define-se em quatro alas interligadas formando um pátio interior descoberto.",
+     "4": "De arquitetura tradicional do Norte de Portugal, granito, madeiramentos, gradeamentos em ferro, azulejos e mosaicos cerâmicos completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:557"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "41.1506693° N 8.625339° O A Maternidade Júlio Dinis é uma instituição hospitalar na cidade do Porto (Portugal) criada para os cuidados à mulher e à criança.",
+     "2": "Em 2009 foi certificado \"Hospital Amigo dos Bebés\" pela OMS e UNICEF.",
+     "3": "O edifício foi construído entre 1928 e 1937/38, sendo a Maternidade inaugurada em 1939.",
+     "4": "As obras demoraram quase dez anos, devido à falta de verbas.",
+     "5": "Quando da sua inauguração, era a terceira maternidade do país, sendo as outras duas em Lisboa, a Maternidade de Santa Bárbara e a Maternidade Alfredo da Costa.",
+     "6": "A conceção do projecto foi do médico e professor Alfredo de Magalhães, então director da Faculdade de Medicina da Universidade de Lisboa, que pediu ao arquitecto suiço George Epitaux, já experiente em desenhar várias maternidades europeias.",
+     "7": "Foi edificada no então Largo do Campo Pequeno, agora Largo da Maternidade Júlio Dinis.",
+     "8": "O nome da maternidade é uma homenagem a Júlio Dinis, médico e escritor portuense."
+    },
+    "ref": "Q10327321"
+   }
+  ],
+  "legenda": null,
+  "nome": "Maternidade Júlio Dinis",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10328761",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Considerado como um dos exemplares portuenses pertencentes à “Arquitetura de Ferro”, o seu projeto obedece ao risco do arquiteto João Carlos Machado, tendo sido erigido pela Companhia Aliança, conhecida por Fundição de Massarelos.",
+     "10": "Em 1884, a Câmara do Porto apresenta a concurso a construção desse mercado, depois adjudicando-a à Companhia Aliança.",
+     "11": "Em 1886, a Companhia Aliança remete à Câmara do Porto desenhos de pormenor para a construção metálica e do embasamento necessário do futuro mercado, terminando a obra no ano de 1888.",
+     "12": "O espaço cedo se viu privado das funções para as quais tinha sido pensado sendo considerado, em 1900, como um espaço que não oferecia boas condições para o público.",
+     "13": "Entre algumas soluções consideradas, numa Ata de Vereação de 1909 são encontradas as bases de um contrato, entre a Câmara do Porto e a Associação Comercial do Porto, para adaptação do mercado a um museu comercial e industrial.",
+     "14": "Contudo, entre 1939 e 1978, funcionou como mercado abastecedor de frutas.",
+     "15": "Em 1977, é novamente reequacionada a sua função e a mesma alterada para o uso de espaço cultural.",
+     "16": "Foi restaurado em 1983.",
+     "17": "Em 2008, um concurso público é ganho pelo Hard Club, reinaugurando-se o edifício, ano de 2010, como espaço renovado.",
+     "18": "O mercado tomou o nome de José Ferreira Borges, economista, fundador da Associação Comercial do Porto e autor do Código Comercial Português.",
+     "19": "Construção enquadrada na “Arquitetura de Ferro” é um dos poucos exemplares que ilustra, a nível nacional, o tipo de construções realizadas fora do âmbito dos transportes e das circulações rodoviárias.",
+     "2": "Sobre um forte e expressivo embasamento de alvenaria e cantaria lavrada de pedra de granito que nivela a pendente da encosta, criando uma plataforma com alguns espaços no seu interior, ergue-se uma construção totalmente estruturada em ferro fundido.",
+     "3": "Esta é composta por três naves, sendo a do centro mais elevada e mais estreita.",
+     "4": "De cada lado desta, uma estrutura tripartida, de estreitos pilhares em ferro fundido, une-se em arcos abatidos, ornamentados por relevos vegetalistas contínuos, de feição Arte Nova.",
+     "5": "Grandes envidraçados são compostos por lâminas outrora de cristal, contidas por prumos metálicos verticais.",
+     "6": "Na nave central define-se um portal com quatro folhas articuladas de portão em ferro e, por cima, dois vãos de iluminação, um de verga reta e outro de verga arqueada, com uma estrutura reticulada de sustento dos vidros.",
+     "7": "Nos alçados laterais repetem-se as estéticas dos largos vãos em arco, contendo prumos metálicos para suporte de lâminas de ventilação, em vidro.",
+     "8": "Construção que se salienta pelo seu desenho estrutural em ferro fundido, prevalecendo a estrutura e a funcionalidade discretamente decoradas.",
+     "9": "Em 1882 acalenta-se a vontade de substituir o velho mercado da Ribeira por outro moderno que reúna as condições higiénicas necessárias ao funcionamento de um mercado coberto, de frescos."
+    },
+    "ref": "porto-pdm:civ:842"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mercado Ferreira Borges é um edifício histórico localizado na da cidade do Porto, em Portugal, com acessos pela Praça do Infante D. Henrique, Rua de Ferreira Borges, Rua de Sousa Viterbo e Rua Mouzinho da Silveira.",
+     "2": "Construído em 1885 para substituir o já velho Mercado da Ribeira, e nunca tendo cumprido as funções para as quais foi originalmente destinado, em virtude da reticência dos negociantes em deixar o mercado anterior, o Mercado Ferreira Borges é hoje utilizado para exposições e feiras de âmbito cultural.",
+     "3": "O Mercado Ferreira Borges está classificado como Imóvel de Interesse Público desde 1982.",
+     "4": "Situado acima da Praça da Ribeira, em frente ao Jardim do Infante, assim denominado devido à estátua que domina o jardim, encimada pela figura do navegador Infante D. Henrique apontando o caminho para os descobrimentos portugueses.",
+     "5": "Lateralmente ao jardim está situado o Palácio da Bolsa.",
+     "6": "O nome do mercado homenageia José Ferreira Borges, um jurisconsulto e político portuense que esteve na génese da implantação do regime liberal em Portugal.",
+     "7": "Atualmente já não serve como mercado do município, sendo explorado por privados.",
+     "8": "Este é mais conhecido por Hard Club, e serve como espaço cultural.",
+     "9": "Por ele passam concertos, exposições, feiras de livro e música, servindo também como estúdio."
+    },
+    "ref": "Q10328761"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mercado Ferreira Borges",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10328805",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Com data de projeto de 1839, inicialmente era cercado por gradeamentos em ferro, com uma escadaria no seu topo norte e dois eixos interiores que o dividiam em quatro quadrantes.",
+     "10": "Espaço referenciado funcionalmente ao abastecimento alimentar da população portuense desde tempos oitocentistas, tendo adquirido uma dimensão patrimonial imaterial.",
+     "2": "Também nesse topo e inaugurado em 1862 em honra do rei D. Pedro V, localizava-se o Memorial do Bolhão, composto por uma coluna de pedra em pedestal, rematada por uma estrela metálica e rodeada por gradeamentos.",
+     "3": "Sendo necessário assegurar as boas condições de funcionamento de um mercado centralizador da distribuição de alimentos à população, em 1914 a Câmara do Porto constrói o edifício do Mercado do Bolhão, com projeto da autoria do arquiteto municipal António Correia da Silva.",
+     "4": "Considerada uma obra vanguardista pela utilização do betão armado em articulação com estruturas metálicas, madeiramentos e cantarias lavradas, um vasto edifício composto por cinco alas, uma delas interior, define a totalidade de um quarteirão.",
+     "5": "De feição neoclássica, a sua monumentalidade acentua-se nas referências Beaux Arts nas suas fachadas e no jogo das volumetrias que se articulam com conjuntos regulares de vãos, baixos-relevos, grupos escultóricos, gradeamentos em ferro e decoração inscrita.",
+     "6": "No seu interior, ao longo dos dois pátios dispõem-se conjuntos longitudinais de lojas comerciais protegidas por coberturas de duas águas com trapeiras de ventilação.",
+     "7": "Construção que se salienta pela sua monumentalidade, organizando quatro frentes urbanas.",
+     "8": "Neoclássica e com referências estéticas às Beaux Arts, apresenta baixos-relevos, diversos gradeamentos em ferro, mosaicos, lojas comerciais de época, um grupo escultórico dedicado ao Comércio e à Agricultura da autoria do escultor Bento Cândido da Silva, entre outros pormenores decorativos inscritos.",
+     "9": "Espaço referenciado funcionalmente ao abastecimento alimentar da população portuense, desde tempos oitocentistas, concretizado em 1914 com a atual edificação."
+    },
+    "ref": "porto-pdm:civ:298"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mercado do Bolhão é um dos mercados mais emblemáticos da cidade do Porto, em Portugal.",
+     "10": "Integrada na Baixa do Porto, a zona de que o mercado é expoente é conhecida por ser uma área de lojas tradicionais dedicadas a produtos alimentares.",
+     "11": "Para além do Mercado do Bolhão, situam-se ao seu redor mercearias finas, tais como a \"Casa Chineza\", a \"Casa Transmontana\" e a \"Pérola do Bolhão\".",
+     "12": "As origens do Mercado do Bolhão, um dos edifícios mais emblemáticos da cidade, remontam a 1839, quando a Câmara do Porto decidiu construir uma praça em terrenos adquiridos ao cabido.",
+     "13": "Neste local existia um extenso lameiro, atravessado por um regato que ali formava uma bolha de água, de que resultou o nome do mercado 'Bolhão'.",
+     "14": "Alguns anos depois, esta praça foi melhorada com a construção de rampas de acesso e barracas de madeira no corredor central do mercado.",
+     "15": "Mais tarde, no início do século XX, os dirigentes da cidade decidiram construir fora do burgo um novo mercado, de forma a assegurar o abastecimento de alimentos que permita a expansão da cidade, foi então que em 1910 surgiu um ante-projecto do arquitecto Casimiro Barbosa, que previa um edifício com duas alas, tendo a Rua de Sá da Bandeira como eixo central.",
+     "16": "Contudo este projecto foi abandonado por razões económicas, acabando por ser construído, em 1914, o actual edifício, num projecto desenhado pelo arquitecto Correia da Silva.",
+     "17": "Tratou-se de uma obra de vanguarda para a época, devido à utilização do betão armado em conjugação com estruturas metálicas, coberturas em madeira e cantaria de pedra granítica.",
+     "18": "Ao longo da sua história, o mercado foi sofrendo algumas alterações, ocorrendo na década de 40 a construção do piso que divide o edifício, fazendo a ligação das entradas entre as ruas Alexandre Braga e Sá da Bandeira.",
+     "19": "Actualmente o edifício do Mercado do Bolhão está todo renovado.",
+     "2": "A sua construção caracteriza-se pela sua monumentalidade, própria da arquitectura neoclássica.",
+     "20": "Foi reconstruído durante mais de 4 anos, e a 15 de setembro de 2022 foi reaberto ao público.",
+     "21": "A necessidade de uma reabilitação profunda começou a ser equacionada em meados de 1984, quando os serviços municipais detectaram patologias construtivas graves nos pavimentos do mercado.",
+     "22": "Na sequência das obras que se seguiram, os técnicos concluíram que era necessária uma intervenção de consolidação e reabilitação do mercado, tendo a autarquia decidido abrir um concurso que veio a ser ganho por um projecto apresentado pelo arquitecto Joaquim Massena.",
+     "23": "A Câmara Municipal do Porto recorreu, na década de 1990, a um concurso público internacional, nomeando para júri de concurso, o IPPAR, a Faculdade de Arquitectura da Universidade do Porto e o arquitecto Álvaro Siza Vieira.",
+     "24": "As bases do concurso tinham o seguinte fundamento: Manter o carácter geral do edifício, no que respeitava à salvaguarda dos aspectos formais e funcionais, à manutenção do Mercado Tradicional, ao acrescentar novas funções a espaços perdidos.",
+     "25": "O projecto vencedor, do arquitecto Joaquim Massena, foi aprovado por \"unanimidade com distinção e Louvor\" (citado no Processo Concurso 1992 Mercado do Bolhão- C.M Porto, exposto no Orfeão do Porto) Contemplava a manutenção de todo o edifício numa perspectiva Patrimonial, nos seus aspectos funcionais e compositivos.",
+     "26": "O comércio tradicional é mantido, dotando de novas infra-estruturas para a comercialização de frescos.",
+     "27": "São ainda equacionadas áreas Museológicas e Auditórios, reforçando no Mercado diferentes horários de funcionamento.",
+     "28": "Em 1994, com a articulação do sistema da Metro Ligeiro do Porto com a estação de Metro do Mercado do Bolhão, a C.M.",
+     "29": "Porto, decide avançar com a Reabilitação do Mercado, fazendo nesse mesmo ano, a adjudicação à equipa liderada pelo arquitecto Joaquim Massena, o projecto de execução, para a Reabilitação do Mercado do Bolhão.",
+     "3": "Os vendedores no mercado distribuem-se por dois pisos.",
+     "30": "O arquitecto Joaquim Massena, instalou um gabinete de apoio, no interior do Mercado do Bolhão, com o objectivo de fazer um levantamento exaustivo sobre o uso do edifício e o seu estado físico, bem como levar a conhecer os trabalhos realizados pela equipa, aos Comerciantes e à Cidade.",
+     "4": "Existem quatro entradas principais a diferentes cotas: a entrada sul dá acesso ao piso térreo é feito pela Rua Formosa, as entradas laterais pela Rua de Sá da Bandeira e pela Rua Alexandre Braga dão acesso a um patamar intermédio com escadarias que ligam ambos os pisos, e finalmente, a entrada norte pela Rua de Fernandes Tomás, que dá acesso directo ao piso superior.",
+     "5": "O Mercado do Bolhão é vocacionado sobretudo para produtos frescos, sobretudo alimentares.",
+     "6": "Os vendedores estão divididos em diferentes secções especializadas, designadamente: zona de peixarias, talhos, hortícolas e florais.",
+     "7": "Na parte exterior do edifício existem lojas de outras variedades, como vestuário, cafetaria, perfumarias, tecidos, etc. O edifício do mercado foi homologado como imóvel de interesse público em 22 de Fevereiro de 2006.",
+     "8": "Em 2013 foi classificado como monumentos de interesse público.",
+     "9": "O Mercado do Bolhão situa-se na freguesia de Santo Ildefonso, delimitado a norte pela Rua de Fernandes Tomás, a sul pela Rua Formosa, a este e oeste pelas ruas Alexandre Braga e Sá da Bandeira, respectivamente."
+    },
+    "ref": "Q10328805"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mercado do Bolhão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10328807",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1948 é apresentado o estudo para o novo mercado municipal, da autoria do gabinete ARS Arquitetos.",
+     "2": "Sobre um volume de marcada horizontalidade ergue-se uma cobertura em arco de abóbada para possibilitar grandes envidraçados a poente.",
+     "3": "A cobertura resulta da disposição radial de pórticos concebendo um interior de extrema funcionalidade e um exterior de marcada arquitetura.",
+     "4": "No exterior, repetem-se módulos entre pilastras no alçado poente e reticulados de janelas geminadas no alçado nascente.",
+     "5": "Ambas as fachadas são a meio intersetadas por expressivas palas e sobre a base que enformam ergue-se recuada a cobertura em arco de abóbada.",
+     "6": "Um volume horizontalizado com diversas fenestrações, percorre a nascente a base da cobertura que a poente repete em maior escala o reticulado dos envidraçados.",
+     "7": "Obra modernista de grande plasticidade, nela sobressaem os jogos de volumetria conjugados com a cor, os materiais e as composições geométricas dos vãos."
+    },
+    "ref": "porto-pdm:civ:802"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mercado do Bom Sucesso é um edifício no Porto.",
+     "10": "Outra particularidade do edifício original era a separação zonal do mercado, situando-se a peixaria num nível inferior de forma a permitir um melhor arejamento.",
+     "11": "No primeiro piso localizava-se ainda uma galeria (que em grande parte sobrevive, depois da remodelação terminada em 2013) que circundava todo o mercado e dava acesso a lojas independentes, como talhos e padarias.",
+     "12": "Em Junho de 2009, o executivo da Câmara Municipal do Porto aprovou a entrega do Mercado do Bom Sucesso a uma empresa privada, a Eusébios, para a construção de um hotel \"low cost\".",
+     "13": "O projeto foi aprovado com os votos do PSD, PP e PS e contou com a oposição do Bloco de Esquerda e do PCP.",
+     "14": "Foi também formado um movimento, Mercado do Bom Sucesso Vivo!, de oposição ao projeto.",
+     "15": "Em 25 de Janeiro de 2011 foi assinada a escritura para a cedência do direito nos próximos 50 anos (prorrogáveis por mais 20) de superfície do Mercado do Bom Sucesso à empresa Mercado Urbano (subsidiária da bracarense Eusébios & Filhos, SA).",
+     "16": "Depois de ter assinado o contrato com a autarquia, a Mercado Urbano, Gestão Imobiliária SA passou a ser detida em 75% pela construtora Mota-Engil.",
+     "17": "Com a entrada da Mota-Engil no capital da Mercado Urbana, decidiu-se que \"mais de 50%\" da área destinada a escritórios seria ocupada pela Fundação Manuel António da Mota.",
+     "18": "A recuperação arquitetónica esteve a cargo do gabinete de Arquitetura FA.A (Ferreira de Almeida Arquitetos).",
+     "19": "Orçada em 10 milhões de euros, a obra começou em agosto de 2012 e, no dia 14 de Junho de 2013, o Bom Sucesso renovado abriu ao público, com 44 bancas no centro do espaço, 14 lojas nos corredores e 12 espaços dedicados à venda de produtos frescos, localizados por debaixo da zona de escritórios (este volume, construído no interior do emblemático edifício, acolhe a Fundação António da Mota).",
+     "2": "Foi inaugurado em 1952 como mercado de frescos, com projeto da autoria do gabinete ARS Arquitectos.",
+     "20": "Do outro lado do mercado foi construído um segundo volume onde se localiza o Hotel da Música, um investimento de 8 milhões de euros do grupo Hoti Hotéis, que conta com 85 quartos, o restaurante Bom Sucesso Gourmet – onde, para além da ementa habitual, o chefe confecciona o que os clientes comprarem no mercado..",
+     "21": "Em dezembro de 2019, a Mota-Engil, que detinha a concessão do Mercado do Bom Sucesso, anunciou que ia deixar de gerir a estrutura, passando para as mãos de uma parceria entre a Mercado Prime, estrutura empresarial pertencente ao Grupo Amorim, e a Sonae Sierra.",
+     "22": "O pedido de licenciamento para a requalificação do mercado, que prevê a instalação de um 'Continente Bom Dia' e de um total de 26 bancas e 40 lojas e restaurantes, foi deferido pela Câmara do Porto em Março de 2021.",
+     "23": "No total serão 26 bancas, 40 lojas e restaurantes (exteriores e interiores), servidos por uma 'seating área'.",
+     "3": "Em 2011 foi classificado como monumento de interesse público.",
+     "4": "No mesmo ano foi encerrado para obras, tendo sido reaberto em 2013 como galeria comercial, com lojas de restauração, escritórios e um hotel.",
+     "5": "O Mercado do Bom Sucesso situa-se no Porto, freguesia de Massarelos, sendo acessível pela Praça do Bom Sucesso ou pelo Largo de Ferreira Lapa.",
+     "6": "Na sequência da construção do Mercado Municipal de Matosinhos, a Câmara Municipal do Porto contratou a empresa ARS Arquitectos, dos Arquitetos Fortunato Cabral, Cunha Leão e Morais Soares, para desenhar um novo mercado municipal para a cidade.",
+     "7": "O edifício foi projetado em 1949, as obras iniciaram-se em 1951 e a inauguração aconteceu no ano seguinte.",
+     "8": "O novo edifício seria marcado por uma conceção arquitetónica moderna, com estrutura em betão armado e uma inovadora cobertura abobadada rasgada por grandes envidraçados, permitindo uma boa iluminação natural de todo o espaço.",
+     "9": "O edifício foi desenhado com três pisos, de forma a aproveitar o declive natural da área, sendo a sua periferia ocupada por lojas independentes."
+    },
+    "ref": "Q10328807"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mercado do Bom Sucesso",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10332160",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Monumento aos Heróis da Guerra Peninsular localiza-se na Rotunda da Boavista, Porto, Portugal.",
+     "10": "Completa o conjunto uma alta coluna encimada por um leão (símbolo da bandeira de Inglaterra, que enviou soldados para apoiar os portugueses na sua vitória) sobre uma águia que derruba (esta é o símbolo do império de Napoleão).",
+     "11": "Na base da figura tem figuras de soldados e cenas de factos ligados às guerras napoleónicas, em relevos esculpidos no granito.",
+     "12": "Duas datas, em bronze, como toda a escultura, podem ver-se em duas frentes da base da coluna: MDCCCVIII e MDCCCIX.",
+     "13": "Ainda no pedestal, estão apostas as armas da cidade.",
+     "2": "A Guerra Peninsular, assim designada, foi aquela que uniu os portugueses e os ingleses contra os exércitos de França, de Napoleão Bonaparte, na Península Ibérica, no período de 1808 a 1814.",
+     "3": "Bem no centro do jardim da Praça de Mouzinho de Albuquerque, ergue-se este monumento comemorativo aos bravos destas lutas.",
+     "4": "Da autoria do arquitecto Marques da Silva e do escultor Alves de Sousa, projecto escolhido dentre os três melhores, esta obra levou alguns anos a ser concluída.",
+     "5": "Coube à Cooperativa dos Pedreiros o encargo de o erigir, sendo começado em 1909 e apenas inaugurado em 1952.",
+     "6": "Dada a morosidade do tempo de construção e a morte do escultor Alves de Sousa, ainda jovem (38 anos), a obra foi concluída sob a direcção dos escultores Henrique Moreira e José Sousa Caldas.",
+     "7": "É composta por um pedestal, de 45 m de altura, rodeado de grupos escultóricos, chegando mesmo, dois deles, a morder a base.",
+     "8": "Estes, representam cenas de artilharia em movimento, podendo ver-se também soldados ingleses que vieram apoiar Portugal e a intervenção das gentes do povo na luta e o desastre da «Ponte das Barcas».",
+     "9": "De notar a presença do elemento feminino em todos os grupos: no da frente, uma mulher, a Vitória guiando o povo, empunha, na mão esquerda, a bandeira nacional e, na direita, uma espada."
+    },
+    "ref": "Q10332160"
+   }
+  ],
+  "legenda": null,
+  "nome": "Monumento aos Heróis da Guerra Peninsular",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10333266",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Muralhas Fernandinas é o nome pela qual ficou conhecida a cintura medieval de muralhas do Porto, em Portugal, da qual somente pequenas partes sobreviveram até aos nossos dias.",
+     "10": "A maioria da muralha foi demolida já em finais do século XIX.",
+     "11": "Os troços sobreviventes das Muralhas Fernandinas foram classificados como \"monumentos nacionais\" em 1926.",
+     "12": "Este muro, de traçado geométrico e uma altura de 30 pés (9 m), de alto porte e grande robustez, era recortado de ameias salientes, tendo vários cubelos e torres elevadas e ainda numerosas portas e postigos (dezassete, no total).",
+     "13": "Com um perímetro de cerca de 3.000 passos (2.600 m), limitava uma área de 44,5 hectares.",
+     "14": "O seu traçado seguia pela margem ribeirinha do Douro até ao limite com Miragaia, subia pelo Caminho Novo e São João Novo até ao cimo do Morro do Olival; depois tomava a direcção leste passando junto às hortas do bispo e do cabido e continuava para Cimo de Vila; a seguir contornava os morros da Cividade e da Sé por nascente e descia pela escarpa dos Guindais até à Ribeira, próximo da saída do tabuleiro inferior da actual Ponte Luís I. Começando pela Porta Nova ou Nobre que dava saída para Miragaia, junto ao rio Douro, as portas e postigos eram os seguintes (no sentido contrário ao dos ponteiros do relógio): Porta Nova ou Nobre (inicialmente de Miragaia) Postigo dos Banhos Postigo da Lingueta Postigo da Alfândega ou do Terreirinho Postigo do Carvão (o único que sobreviveu até hoje) Porta da Ribeira Postigo do Pelourinho Postigo da Forca Postigo da Madeira Postigo da Lada ou da Areia Porta do Sol (inicialmente Postigo do Carvalho do Monte ou do Penedo) Porta do Cimo de Vila Porta de Carros (inicialmente apenas postigo) Porta de Santo Elói (inicialmente Postigo do Vimial) Porta do Olival Porta das Virtudes (inicialmente apenas postigo) Postigo de São João Novo ou da Esperança",
+     "2": "Cerca nova e muralha gótica são outras designações que se aplicam às muralhas fernandinas mas que, apesar de cientificamente mais correctas, são menos correntes.",
+     "3": "Durante o século XIV, o Porto teve uma grande expansão urbana para fora do seu núcleo inicial do morro da Pena Ventosa, em torno da sé, protegido pela Cerca Velha, construída em cima do muro original romano.",
+     "4": "Este surto de povoamento foi particularmente notável na margem ribeirinha do Douro, reflectindo a crescente importância das atividades comerciais e marítimas.",
+     "5": "A cidade sente, assim, necessidade de um espaço amuralhado mais vasto que o da Cerca Velha.",
+     "6": "Os primeiros a apresentarem essa reivindicação foram burgueses com casas e negócios extramuros e portanto menos protegidos.",
+     "7": "Em meados desse século, ainda no tempo de D. Afonso IV, começou a ser construída uma nova cintura de muralhas que ficou praticamente concluída por volta de 1370.",
+     "8": "O facto de a obra só ter sido concluída no reinado de D. Fernando, explica o facto de ser correntemente designada por \"Muralha Fernandina\".",
+     "9": "Passada a sua importância militar, as muralhas começaram a ser progressivamente demolidas a partir da segunda metade do século XVIII para dar lugar a novos arruamentos, praças e edifícios."
+    },
+    "ref": "Q10333266"
+   }
+  ],
+  "legenda": null,
+  "nome": "Muralha Fernandina (Porto)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10345423",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Parque da Cidade do Porto, da autoria do arquitecto paisagista Sidónio Pardal, é o maior parque urbano do país, ocupando um total de 83 hectares e cerca de 10 km de caminhos.",
+     "10": "Foi instalado no Parque da Cidade no Porto após o encerramento da exposição.",
+     "11": "Este edifício da propriedade da Câmara Municipal do Porto é gerido pela Fundação Ciência e Desenvolvimento.",
+     "12": "Encontra-se aberto ao público no Parque da Cidade desde 28 de Dezembro de 2002.",
+     "13": "O Edifício, da autoria dos arquitectos Alexandre Burmester e José Carlos Gonçalves, foi projectado de forma a criar a ilusão de que está suspenso no ar e pensado para ser visitado de forma lúdica e cientifica.",
+     "14": "O Pavilhão da Água encontra-se junto à entrada norte, na Estrada Interior da Circunvalação.",
+     "15": "Em 18 de Junho de 2009 abriu no parque, junto à Rotunda do Castelo do Queijo, um aquário privado de acesso público, denominado Sea Life Center.",
+     "16": "A zona do parque conhecida como o Queimódromo, é um recinto adjacente ao parque da cidade, onde se realizam eventos esporádicos.",
+     "17": "O espaço albergou a Feira Popular do Porto até ao seu encerramento, e actualmente é utilizado para a realização da Queima das Fitas da Federação Académica do Porto, serve também de apoio ao Circuito Urbano da Boavista, ao Redbull Air Race 2017 e local de partida e chegada da Maratona do Porto.",
+     "18": "Está em estudo o alargamento para Matosinhos e a união com o Parque Real, passando por baixo da Circunvalação.",
+     "19": "A estrada continuará à cota actual.",
+     "2": "O parque é uma paisagem sofisticadamente arquitectada, com lagos, flora e fauna variada, integrada no tecido da cidade.",
+     "20": "O Parque Real, situado na fronteira das freguesias de Matosinhos e da Senhora da Hora, também será alargado com a despoluição e requalificação das margens da ribeira da Riguinha.",
+     "3": "A modelação do terreno, os elementos de pedra e o arvoredo criam interioridades particularmente aprazíveis onde o visitante não percebe que está numa área densamente povoada.",
+     "4": "A cerca de 1916-1918, Ezequiel de Campos propõe a aquisição de terrenos para a construção de um parque na cidade do Porto.",
+     "5": "Nos anos 60, encontram-se reservados terrenos no Plano de Urbanização do arquitecto Robert Auzelle.",
+     "6": "Porém só em 1982 se dá início aos primeiros estudos conceptuais.",
+     "7": "Dois anos mais tarde, realiza-se no Arquivo Histórico da Casa do Infante, uma exposição sobre os referidos estudos.",
+     "8": "Em 1991, inicia-se a construção continuada, com projeto do arquiteto paisagista Sidónio Pardal..",
+     "9": "O Pavilhão da Água foi um dos pavilhões temáticos existentes na Expo 98."
+    },
+    "ref": "Q10345423"
+   }
+  ],
+  "legenda": null,
+  "nome": "Parque da Cidade do Porto",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10345497",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Parque de São Roque ou Quinta da Lameira tem mais de 4 hectares de área e foi adquirido pela Câmara Municipal do Porto em 1979 à família Cálem.",
+     "10": "Na casa apalaçada funcionou em tempos o Gabinete de Planeamento Urbanístico da Câmara Municipal do Porto.",
+     "11": "No seu interior ainda se pode observar algum do espólio original.",
+     "12": "Destacam-se os tectos ricamente decorados, as portas, o espelho da entrada, etc. (ver ligações externas).",
+     "13": "Depois de estar degradada e num triste estado de abandono foi restaurada, abrindo ao público em outubro de 2019 como centro de exposições de arte contemporânea.",
+     "14": "Sobreiro (Quercus Suber) Família: Fagaceae Eucalipto (\"\") Família:[Myrtaceae] Cameleira ou Japoneira (Camellia japonica) Família: Theaceae",
+     "2": "A área que corresponde actualmente ao Parque foi em tempos Quinta da Lameira a qual teve origem na divisão da Quinta da Bela-Vista.",
+     "3": "A abertura como jardim ao público fez-se em 20 de julho de 1979 e tornou-se desde então um autêntico pulmão da zona oriental da cidade do Porto.",
+     "4": "Nessa altura foram instaladas no Parque várias peças escultóricas e foi também colocada uma capela até então existente no Largo Actor Dias.",
+     "5": "O seu arranjo é em patamares, com um ambiente característico dum jardim romântico, com recantos, um chafariz em ferro forjado, um lago, zonas mais sombrias, um miradouro circular, um lago em gruta.",
+     "6": "Conta também com pequenas construções graníticas, outrora casas de trabalho agora adaptadas a novas funções.",
+     "7": "Na zona superior tem uma mata de eucaliptos frondosa e fresca.",
+     "8": "O seu ex-libris é um excelente e lindo labirinto construído por sebes (Buxus sempervirens), que visto de um plano superior lhe conferem um excelente efeito paisagístico.",
+     "9": "Os seus patamares vão desde a Travessa das Antas, onde também tem uma entrada, até à Rua de São Roque da Lameira, local onde fica a antiga casa apalaçada datada de 1792."
+    },
+    "ref": "Q10345497"
+   }
+  ],
+  "legenda": null,
+  "nome": "Parque de São Roque",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10346950",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Super Bock Arena - Pavilhão Rosa Mota — anteriormente Pavilhão dos Desportos (1951-1991) e Pavilhão Rosa Mota (1991-2019), por vezes referido coloquialmente como Palácio de Cristal — é um espaço destinado à realização de eventos culturais, desportivos e empresariais, localizado nos Jardins do Palácio de Cristal, freguesia de Massarelos, na cidade do Porto, Portugal.",
+     "10": "Em 2008, nos vários eventos realizados, passaram quase 67 mil pessoas no pavilhão.",
+     "11": "A este número, acrescem os visitantes da Feira do Livro, cujos dados oficiais são desconhecidos.",
+     "12": "A exposição sobre Leonardo da Vinci levou 23 500 pessoas ao Rosa Mota.",
+     "13": "A Feira da Maratona do Porto, levou 13 mil pessoas a este espaço.",
+     "14": "Projeto de 1992 Em 1992 foram feitos, pela primeira vez para um prédio nacional, testes acústicos em maqueta física (pelo Eng.º A. P. Oliveira de Carvalho, Professor da FEUP e director do seu laboratório de acústica), um amplo projecto acústico foi elaborado (pelo INSTITUTO DA CONSTRUÇÃO - FEUP) e colocado a concurso pela C. M. do Porto.",
+     "15": "Contudo, a CMP decidiu não avançar senão com o revestimento da cúpula com o material de revestimento projectado.",
+     "16": "Isto fez reduzir de forma dramática os valores do tempo de reverberação do local e colocou-o já em níveis minimamente aceitáveis para muitos tipos de actividades nesse espaço.",
+     "17": "O abandono do projecto acústico então feito foi devido à CMP ter então decido comprar o Teatro Rivoli e nele investir em amplas obras de reabilitação.",
+     "18": "Em Junho de 2007, foi anunciado um plano para transformar o Pavilhão num moderno espaço multiusos da autoria do arquitecto, autor do Pavilhão em 1951, Carlos Loureiro.",
+     "19": "Seria uma estrutura com as mesmas valências do Pavilhão Atlântico, em Lisboa, embora com apenas 60% dos lugares sentados e 40% com plateias.",
+     "2": "Trata-se de um edifício em formato de calote semiesférica, projetado pelo arquiteto José Carlos Loureiro, erguido no local anteriormente ocupado pelo Palácio de Cristal.",
+     "20": "Tendo em conta esse objectivo, o estudo da requalificação foi promovido pela Parque Expo.",
+     "21": "O início das obras estava previsto para o final de 2010.",
+     "22": "A requalificação, orçada em 18,5 milhões de euros, deveria estar concluída no último trimestre de 2011.",
+     "23": "As alterações que seriam implementadas no edifício (sem modificar a sua traça original, uma vez que este está classificado) iriam permitir que, para além das actividades desportivas, exposições e grandes concertos, festas, circo e pista de gelo, se realizassem também congressos de plenário até 6 000 pessoas e seminários ou reuniões de menor dimensão, com salas de capacidade entre os 322 e os 1180 lugares.",
+     "24": "A 23 de Junho de 2009, foi aprovada na Câmara Municipal do Porto a requalificação do Pavilhão Rosa Mota, com os votos favoráveis do PSD, do PP e do PS, para posterior entrega a entidades privadas.",
+     "25": "O modelo do negócio foi contestado por alguns partidos da oposição.",
+     "26": "José Castro, deputado municipal do Bloco de Esquerda assinalou que \"o Consórcio (AEP, Pavilhão Atlântico, AAColiseu, e Parque Expo) só entra com três milhões de euros, mas tem garantidos 80% do capital social da sociedade gestora a formar.",
+     "27": "E o Município do Porto fica com 20% do capital, mas tem de entrar com 15 milhões de euros\".",
+     "28": "O projecto de criação de um novo edifício de congressos na zona onde se situava o lago foi igualmente alvo de contestação, com a Associação Campo Aberto e o Movimento em Defesa dos Jardins do Palácio a contestarem o abate de árvores.",
+     "29": "Em Dezembro de 2011, foi anunciado que os custos da requalificação do pavilhão passaram de 19 milhões de euros, em 2009, para 25,57 milhões.",
+     "3": "Atualmente tem capacidade para 5 500 mil lugares sentados, com bancadas retráteis, o pavilhão consegue, contudo, aumentar a sua capacidade para 8 000 pessoas.",
+     "30": "Nessa data, o início da requalificação do espaço estava prevista para o segundo trimestre de 2012, e a conclusão da obra para o final de 2013.",
+     "4": "No local do atual Super Bock Arena - Pavilhão Rosa Mota, existiu o Palácio de Cristal, inaugurado em 1865 e construído tendo o Crystal Palace londrino por inspiração.",
+     "5": "Foi demolido em 1951 para, no seu lugar, ser construído o novo recinto, projetado pelo arquiteto José Carlos Loureiro.",
+     "6": "Em 1952, ainda com a abóbada incompleta, foi realizado no então Pavilhão dos Desportos, o Mundial de Hóquei em Patins, no qual Portugal se sagraria vencedor.",
+     "7": "Ao longo dos anos, o Pavilhão dos Desportos foi acolhendo, não apenas jogos de hóquei em patins, mas também de badmínton, basquetebol, andebol, voleibol, boxe, judo, ginástica, patinagem, esgrima, futebol de salão, halterofilia, ténis, ténis de mesa, escalada, etc. Aqui se têm realizado também diversas actividades recreativas e culturais, nomeadamente, espetáculos musicais, teatro, circo, congressos e exposições, etc. Tal como tinha acontecido com o seu antecessor, o Palácio de Cristal, também o Pavilhão dos Desportos albergou numerosas feiras da Associação Industrial Portuense.",
+     "8": "A nave tem 30 metros de altura e as suas bancadas tinham capacidade para 4568 espectadores, mais 400 lugares para jornalistas.",
+     "9": "Em 1991, passou a chamar-se o \"Pavilhão Rosa Mota\" em homenagem a uma das mais ilustres atletas portuguesas, a qual é natural do Porto."
+    },
+    "ref": "Q10346950"
+   }
+  ],
+  "legenda": null,
+  "nome": "Pavilhão Rosa Mota",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10353461",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Praça de Nove de Abril — popularmente conhecida como Arca d'Água — é uma praça na freguesia de Paranhos da cidade do Porto, em Portugal.",
+     "10": "Só em 1884, deixou de ser a principal fonte de abastecimento da cidade, quando foram finalizadas as obras de abastecimento domiciliário de água do Porto, que iam captar a água no rio Sousa através da Central de Captação e Elevação do Sousa.",
+     "11": "Os subterrâneos, que podem ser visitados, partem do Jardim de Arca d'Água, perto da Via de Cintura Interna, atravessando a Rua da Constituição e a Rua da Boavista, terminando na Praça dos Leões.",
+     "12": "Jardim de Arca d'Água, no centro da praça.",
+     "13": "Balleteatro, centro de artes performativas criado em 1983, localizado no lado sul da praça.",
+     "14": "Universidade Fernando Pessoa, instituição de ensino superior fundada em 1996, localizada no lado norte da praça.",
+     "15": "Estação Pólo Universitário (650 m para NE) Linhas: 304, 600 e 704 dos STCP.",
+     "16": "Jardim de Arca d'Água",
+     "2": "No centro desta praça está o Jardim de Arca d'Água.",
+     "3": "O nome \"Nove de Abril\" deve-se à Batalha de La Lys que as tropas portuguesas enfrentaram nesse dia de 1918, durante a I Guerra Mundial, na Flandres.",
+     "4": "Quando ainda não havia abastecimento domiciliário, a população do Porto abastecia-se de água em fontes e chafarizes cuja água provinha de vários mananciais, dos quais o mais importante, devido à excelente qualidade e pureza da água e ao \"seu copioso caudal\", era o da Arca de Água (ou Arca das Três Fontes, por serem três as nascentes de onde a água brotava).",
+     "5": "Com o crescimento contínuo da população, os numerosos chafarizes e fontes foram-se tornando insuficientes para o abastecimento da cidade.",
+     "6": "Tal facto é referido numa petição de moradores da cidade intra-muros ao rei D. Sebastião, onde era solicitada autorização para trazer água do manancial de Paranhos, para o abastecimento da cidade, oferecendo mil ducados de ajuda para a sua encanação.",
+     "7": "No entanto, só em 20 de Novembro de 1597, já no tempo de Filipe II de Espanha, foi dada autorização para a obra que só ficou concluída por volta de 1607.",
+     "8": "A nascente estava, tal como actualmente, situada no subsolo do Largo da Arca d'Água, local que nessa altura correspondia aos arredores da cidade.",
+     "9": "A água seguia por um aqueduto de pedra e alimentava várias fontes ao longo do seu percurso."
+    },
+    "ref": "Q10353461"
+   }
+  ],
+  "legenda": null,
+  "nome": "Praça de Nove de Abril",
+  "tipo": "monumento"
+ }
+]

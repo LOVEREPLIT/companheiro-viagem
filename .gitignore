@@ -2,3 +2,5 @@
 saida/
 __pycache__/
 *.pyc
+base/cidades/cache/
+base/cidades/fontes-cache/

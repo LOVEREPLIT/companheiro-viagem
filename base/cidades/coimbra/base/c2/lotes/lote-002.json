@@ -1,0 +1,305 @@
+[
+ {
+  "entidade": "wd:Q10300765",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São João de Almedina integra o conjunto do Palácio Episcopal de Coimbra (onde está instalado o Museu Nacional de Machado de Castro), na antiga freguesia da Sé Nova, na cidade e no Município de Coimbra, no Distrito de Coimbra, em Portugal.",
+     "2": "Um templo no local remonta ao século XI, e já existia possivelmente em 1064, a par da vizinha Igreja de São Salvador mencionada em documento datado desse ano.",
+     "3": "A referência mais antiga à Igreja de São João de Almedina data de 1083.",
+     "4": "Acredita-se que aquele primitivo templo terá sido substituído pela \"ecclesia nova\" que o conde Sesnando Davides, reconquistador e governador de Coimbra, se propôs custear, conforme disposto em seu testamento, datado de 1087.",
+     "5": "Posteriormente, entre 1128 e 1131 teve lugar uma campanha de obras, por iniciativa do então bispo da Diocese de Coimbra, D. Bernardo (1128-1146).",
+     "6": "Desconhece-se a natureza e extensão dessas obras, podendo admitir-se que date de então o claustro parcialmente conservado e posto a descoberto no século XX, quando o paço episcopal foi adaptado à função de museu.",
+     "7": "Nessa mesma ocasião, vieram à luz alguns vestígios da igreja românica que se sabe ter sido sagrada entre 1192 e 1206.",
+     "8": "A sua construção deverá ter-se iniciado apenas quando a nova catedral da cidade já estava aberta ao culto, ou seja, na década de 1170, tendo então a Igreja de São João exercido as funções de Sé.",
+     "9": "O templo românico foi completamente arrasado quando da reconstrução de finais do século XVII, que lhe conferiu as atuais feições."
+    },
+    "ref": "Q10300765"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São João de Almedina",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10302699",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Instituto Superior de Engenharia de Coimbra (ISEC) é uma escola portuguesa de ensino superior politécnico, integrada no Instituto Politécnico de Coimbra.",
+     "10": "Mais tarde, em 1988, o ISEC foi integrado no Ensino Superior Politécnico através do Decreto-Lei nº389/88, de 25 de Outubro, tendo os planos curriculares dos bacharelatos sido reestruturados e reduzidos para seis semestres (3 anos).",
+     "11": "Nesta segunda fase de existência, além dos cursos referidos anteriormente, foram criados em 1989 o curso de bacharelato em Engenharia Informática e de Sistemas e, em 1991, o curso de bacharelato em Engenharia Electromecânica.",
+     "12": "Para além dos seis cursos de bacharelato referidos, funcionaram também os Cursos de Estudos Superiores Especializados (CESE) em Engenharia Civil Municipal, desde o ano lectivo de 1991/92 até ao ano lectivo de 1994/1995, e o CESE em Sistemas de Energia Eléctrica (SEE), do ano lectivo 1997/98 até 1998/99.",
+     "13": "Com a alteração da Lei de Bases do Sistema Educativo, Lei n.º 115/97, de 19 de Setembro, foram criadas, no ano lectivo de 1998/99, seis licenciaturas bietápicas, constituídas por um 1º ciclo, com a duração de três anos, que confere o grau de bacharel, e um 2º ciclo, com duração de dois anos, que confere o grau de licenciatura.",
+     "14": "O 1º ciclo entrou em funcionamento no ano lectivo de 1998/99 e o 2º ciclo no ano lectivo de 1999/2000.",
+     "15": "Decorrente da aprovação da Lei da Autonomia do Ensino Superior Politécnico (Lei n.º 54/90, de 5 de Setembro) e dos Estatutos do Instituto Politécnico de Coimbra (1995), os Estatutos do Instituto Superior de Engenharia de Coimbra foram publicados em 1997.",
+     "16": "Considerando que a formação de base (1º ciclo) se destina prioritariamente a jovens que provenham directamente do ensino secundário, os cursos de bacharelato são ministrados em regime diurno.",
+     "17": "Além disso, funciona uma turma num horário mais tardio (fim da tarde/noite), de forma a possibilitar o acesso a outros públicos.",
+     "18": "O segundo ciclo correspondente à licenciatura, destina-se àqueles que já entraram ou estão aptos a entrar no mercado de trabalho.",
+     "19": "Funciona em regime misto (fim da tarde e noite), de modo a poder ser frequentado por um maior universo de alunos, permitindo também rentabilizar melhor os recursos disponíveis.",
+     "2": "Considera-se um centro de transmissão e difusão de cultura, ciência e tecnologia, cabendo-lhe ministrar a preparação para o exercício de actividades profissionais no domínio da engenharia e promover o desenvolvimento da região em que se insere.",
+     "20": "No ano lectivo de 2006/2007 entrou em funcionamento o novo curso de Engenharia Biológica, já estruturado de acordo com o modelo de Bolonha e conferindo, por isso, o grau de Licenciado ao fim de 3 anos lectivos.",
+     "21": "Nesse ano não foram abertas vagas para o 1º ano da licenciatura bietápica em Engenharia Química.",
+     "22": "As restantes licenciaturas bietápicas foram adequadas ao modelo de Bolonha encontrando-se, neste momento, os dossiers já aprovados pela Direcção Geral do Ensino Superior.",
+     "23": "Deste trabalho de adequação resultaram também propostas de vários mestrados.",
+     "24": "No ano lectivo de 2007/2008 entram em funcionamento dois novos cursos, Engenharia Biomédica e Engenharia e Gestão Industrial.",
+     "25": "Assim, funcionarão nove licenciaturas de acordo com a Declaração de Bolonha e cinco licenciaturas Bietápicas.",
+     "26": "O ISEC participou na leccionação de diversos CET - Cursos de Especialização Tecnológica, e tem actualmente em funcionamento no DEIS a 2ª edição do CET em Instalação e Manutenção de Redes e Sistemas Informáticos, e do CET em Automação, Robótica e Controlo Industrial, a funcionar no DEE.",
+     "27": "Encontram-se a ser leccionados os CET’s em Tecnologia e Gestão Automóvel pelo DEM, Energia e Automação pelo DEE.",
+     "28": "O DEIS vai leccionar o CET em Construção e Administração de Websites.",
+     "29": "O ISEC ministra ainda cursos autónomos que conferem algum tipo de certificação (Academia Cisco, por exemplo) ou inclui nas disciplinas leccionadas conteúdos que conferem direito a certificação (OMRON, por exemplo) ou que permitem o acesso a exames com vista à obtenção de certificações (Microsoft MCSE, por exemplo).",
+     "3": "A par de uma forte aposta na componente prática dos cursos de engenharia que ministra, e que caracteriza o ensino politécnico, o ISEC continua a envidar esforços no sentido de responder às exigências do mercado de trabalho e à constante evolução científica e técnica da indústria.",
+     "30": "O ISEC possui seis departamentos que são responsáveis por vários cursos de licenciaturas, numa larga diversidade de áreas de engenharia.",
+     "4": "O ISEC tem uma postura dinâmica e aposta continuamente na melhoria da sua prestação, pretende as- segurar um ensino que não se limite a uma mera transferência de conhecimento, atenta à preocupação de estimular nos jovens o espírito crítico, o empreendedorismo e as capacidades de pesquisar e inovar.",
+     "5": "Aposta, por isso, num ensino com uma forte componente prática, sustentada por uma sólida formação teórica, e uma, não menos importante, preocupação de adaptar os cursos e as matérias leccionadas às necessidades do mercado de trabalho e às novas realidades do mundo de hoje.",
+     "6": "O ISEC tem como objectivos merecer do mercado de trabalho, e da comunidade em geral, a aceitação dos seus diplomados; melhorar a formação dos seus diplomados; apostar na exigência da qualidade, de forma a contribuir para a formação de técnicos superiores capazes de enfrentar os desafios que lhes possam ser colocados na sua actividade profissional; avançar na prestação de serviços e actividades de Investigação & Desenvolvimento, na medida dos recursos humanos disponíveis.",
+     "7": "O Instituto Superior de Engenharia de Coimbra (ISEC), unidade orgânica de ensino do Instituto Politécnico de Coimbra, resultou da conversão do antigo Instituto Industrial e Comercial de Coimbra, determinada pelo Decreto-Lei nº 830/74, de 31 de Dezembro.",
+     "8": "Pelo decreto de criação “os institutos superiores de engenharia são escolas de nível universitário”, neles se conferindo os graus os graus de bacharelato, licenciatura e doutoramento”.",
+     "9": "Desde logo o ISEC começou por formar bacharéis em engenharia civil, engenharia electrotécnica, engenharia mecânica e engenharia química, ministrando cursos com planos de estudo de oito semestres (4 anos)."
+    },
+    "ref": "Q10302699"
+   }
+  ],
+  "legenda": null,
+  "nome": "Instituto Superior de Engenharia de Coimbra",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10316356",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Largo da Portagem é a principal praça bem como o centro da cidade de Coimbra em Portugal, junto à Ponte de Santa Clara e à beira do rio Mondego na freguesia de São Bartolomeu.",
+     "2": "Situa-se num grande edifício junto ao largo, o Governo Civil do Distrito de Coimbra e a Comunidade Intermunicipal do Baixo Mondego.",
+     "3": "O nome deste largo deve-se ao facto de antigamente se cobrarem impostos sobre as mercadorias que chegavam à cidade vindas do sul.",
+     "4": "Neste largo está um dos símbolos arquitectónicos da cidade de Coimbra, o Hotel Astória construído em 1926 e o Edifício do Banco de Portugal em Coimbra, ambos de Adães Bermudes e a estátua de Joaquim António de Aguiar do escultor Costa Mota (tio).",
+     "5": "Conectada a ao Largo da Portagem fica a principal rua da Baixa de Coimbra, a rua Ferreira Borges, uma rua que actualmente está fechada ao trânsito automóvel e onde existem várias lojas de comércio tradicional."
+    },
+    "ref": "Q10316356"
+   }
+  ],
+  "legenda": null,
+  "nome": "Largo da Portagem",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10327236",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Mata Nacional de Vale de Canas localiza-se junto da povoação com o mesmo nome, na cidade de Coimbra em Portugal.",
+     "10": "Para além disso, a Mata possui a árvore mais alta da Europa, com 73m de altura.",
+     "2": "Conhecida por ter a árvore (Eucalyptus diversicolor F.Muell.) mais alta da Europa, a mata ocupa uma área de 16 hectares.",
+     "3": "No século XVI já havia referências a esta mata, que era nessa altura designada por Mata do Rei e constituída por vegetação espontânea.",
+     "4": "Em 1867 foi adquirida pelo Estado Português, para retirar a madeira do pinheiro necessário às obras hidráulicas da Mata Nacional do Choupal contra as cheias.",
+     "5": "Em 1866-1870 sofreu um repovoamento com plantas autóctones e exóticas, algumas vindas de França e da Alemanha, sob a orientação de Manoel Afonso D'Esgueira e com a colaboração do Jardim Botânico da Universidade de Coimbra.",
+     "6": "Da Austrália vieram os eucaliptos distribuídos por 32 espécies da família Myrtaceae.",
+     "7": "Em 1936 sofreu obras de melhoramento orientadas pelo Dr. Manuel Braga.",
+     "8": "A Mata Nacional de Vale de Canas foi afectada por um violento incêndio no Verão de 2005, encontrando-se actualmente em fase de reflorestação, que tem privilegiado as espécies autóctones como o castanheiro.",
+     "9": "A Mata Nacional de Vale de Canas possui um belo jardim, sendo frequentemente visitada por grupos de alunos que ali assistem a interessantes sessões de educação ambiental."
+    },
+    "ref": "Q10327236"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mata Nacional de Vale de Canas",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10332616",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Real Mosteiro de Santa Maria de Celas, Mosteiro das Celas de Guimarães ou apenas Mosteiro de Celas, foi fundado no século XIII e localiza-se no Largo de Celas, na freguesia de Santo António dos Olivais, Coimbra, Portugal.",
+     "10": "Extintas as ordens religiosas em 1834, foi permitida às monjas bernardas a sua permanência no mosteiro até à morte da última, ocorrida a 15 de Abril de 1883.",
+     "11": "Parcialmente restaurado nas décadas de 1930 e de 1940 do século XX (quando, entre outros trabalhos, foi demolido o que restava do segundo piso do claustro), o mosteiro de Celas permanece como um dos mais importantes monumentos históricos de Coimbra, sendo que este mosteiro, como muitos outros edifícios históricos da cidade, detinha um túnel de passagem secreta edificado que tinha a sua saída onde atualmente se encontra edificado o Hotel Meliá Confort, pelo que antes da edificação deste hotel a mesma entrada/saída secreta era bem visível da entrada da escola C+S Martim de Freitas pelo que aquando a construção deste hotel a mesma foi encerrada.",
+     "12": "A atual disposição do conjunto data do século XVI.",
+     "13": "A fachada do mosteiro é rasgada por um portal nobre quinhentista, de vão retangular enquadrado por pilastras com terminações pinaculares.",
+     "14": "As pilastras são rematadas por saliente cornija sobrepujada por frontão triangular.",
+     "15": "No lado direito abre-se um outro portal manuelino, de menores dimensões, encimado por janela polilobada.",
+     "16": "O piso superior é marcado por galeria seiscentista coberta e rasgada por nove vãos gradeados.",
+     "17": "À direita ficava a casa da abadessa (hoje escola primária), a cozinha e o refeitório; à esquerda, podemos ver as ruínas das antigas hospedarias, do cartório conventual do século XVII e, ao fundo, um portão.",
+     "18": "A igreja apresenta planta circular com cobertura abobadada em estilo manuelino.",
+     "19": "Junto à entrada para a igreja junto ao pórtico com inscrições fazendo referência a Leonor Vasconcelos - a sua abadessa mais influente no século XVI.",
+     "2": "O Mosteiro de Celas está classificado como Monumento Nacional desde 1910.",
+     "20": "Encontra-se sepultado em campa simples D. António Borges, nobre fidalgo de Coimbra com descendentes atualmente vivos em Santo António dos Olivais que por casamento ligados às ilustres famílias Bandeira Antunes, Borges Reis, Duarte Monteiro, aos Condes da Redinha (e marqueses de Pomares) nomeadamente D. Maria Inês da Luz de Carvalho Dawn e Lorena (4.ª Condessa da Redinha e bisneta directa de D. Sebastião José de Carvalho e Mello, Marquês de Pombal), e descendentes diretos dos fundadores da aldeia da Conrraria (em Coimbra) nomeadamente de D.Bastião Roíz, D. Baltazar e D. Brites Roíz, sendo atualmente titular de linhagem D. Pedro Antunes e sua esposa D. Patrícia Antunes e já estes com descendência varonil.",
+     "21": "No século XVI, o nobre fidalgo da casa real D. Baltazar de Pina e sua esposa D.Maria de Mascaranhas edificaram no lugar da Quinta do Passo e aliando-se à família de D.Bastião Roíz, D. Baltazar Roíz e D. Brites Roíz, povoaram o lugar a que foi denominado de Conrraria, em Coimbra.",
+     "22": "A capela-mor está à direita da entrada, em linha oposta ao coro.",
+     "23": "O templo é recoberto por uma belíssima abóbada manuelina estrelada, com nervuras calcárias ornamentadas por chaves de florões, ostentado a do fecho o escudo português segurado por duas águias.",
+     "24": "É de salientar o lambrim de azulejos, da segunda metade do século XVIII e de fabrico coimbrão, versando cenas da Anunciação e da Visitação.",
+     "25": "Ladeiam o arco cruzeiro dois altares, o da Piedade e o de Cristo.",
+     "26": "Nas paredes aparecem alguns quadros, com destaque para a magnífica Anunciação quinhentista (pintura em madeira, atribuída à escola Flamenga) e a Coroação de Maria, Santa Isabel e Ecce Homo, do século XVII.",
+     "27": "A ousia setecentista apresenta grande arco com as armas de Portugal e de Cister.",
+     "28": "O altar-mor, de madeira dourada e marmoreado, ostenta esculturas da mesma época, de S. Bento e de S. Bernardo, e uma pintura de N. Sra. com o menino.",
+     "29": "Na sacristia encontra-se a predela de um retábulo em pedra, com baixo-relevo de S. Martinho, com toda a probabilidade uma das obras que a abadessa encomendou no século XVI a João de Ruão.",
+     "3": "O Mosteiro de Celas era feminino e pertencia à Ordem de Cister.",
+     "30": "O arco do coro, setecentista, apresenta uma pequena abóbada manuelina com as armas dos Vasconcelos.",
+     "4": "Foi fundado cerca de 1221 pela beata infanta D. Sancha, filha de D. Sancho I, numa propriedade denominada Vimaranes (Guimarães), nos arredores de Coimbra.",
+     "5": "Daí também ser conhecido como Mosteiro das Celas de Guimarães.",
+     "6": "Conhece-se mal a marcha das obras medievais e as suas características básicas.",
+     "7": "No presente apenas duas parcelas podem considerar-se desse período e ambas com razoáveis motivos de dúvida.",
+     "8": "O atual corpo da igreja, de planta circular e abóbada polinervada (provavelmente concebido por Diogo de Castilho), tal como o portal principal, têm sido datados das primeiras décadas do século XVI, altura em que a abadessa D. Leonor de Vasconcelos promoveu diversas obras, embora estudos mais recentes tenham feito recuar o esquema planimétrico do mosteiro à sua origem medieval.",
+     "9": "A última grande reforma das edificações teve lugar no século XVIII e implicou mudanças de estética e de arquitetura em algumas partes do templo (nomeadamente a construção da nova capela-mor)."
+    },
+    "ref": "Q10332616"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mosteiro de Celas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10337463",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Bairro Norton de Matos ou Bairro do Calhabé é um bairro localizado na freguesia de Santo António dos Olivais, em Coimbra.",
+     "10": "Este programa já contou, igualmente, com actuações de grupos estrangeiros, como por exemplo da República Checa.",
+     "11": "O Centro Norton de Matos dispõe de um leque de actividades muito variado.",
+     "12": "Neste se inserem, entre outros, a Academia de Música, actividades de Dança Jazz e secções de Futsal e de xadrez.",
+     "13": "O CNM foi inaugurado em 1966, pelo Presidente da República a época, Almirante Américo Tomás, com intuito de estimular atividades desportivas, culturas, e promover lazer aos moradores do bairro que viviam isolados por conta da falta de infraestrutura.",
+     "2": "Este bairro foi mandado construir pelo Primeiro Ministro António de Oliveira Salazar para alojar as pessoas que moravam na Alta de Coimbra junto à Universidade, devido à expansão da mesma.",
+     "3": "No início o bairro se chamava Bairro do Calhabé, sua construção começou em 30 de janeiro de 1947.",
+     "4": "Em novembro de 1949, o nome mudou para Marechal Carmona, em comemoração ao 80 anos do governador.",
+     "5": "Mais tarde, em 25 de abril de 1974, o nome mudou e fico definitivamente Bairro Norton de Matos.",
+     "6": "Quem morava nessa zona, iria para o Bairro Norton de Matos, para uma casa com o mesmo número de quartos como a que morava na Alta de Coimbra, isto é, quem tinha uma casa com dois quartos iria para uma casa com dois quartos, quem tinha uma com três, iria para uma com três quartos, e assim sucessivamente.",
+     "7": "No bairro localiza-se o Centro Norton de Matos e o Edifício Militar.",
+     "8": "Vários patrocinadores promovem, durante os verões, o programa Noites de Verão.",
+     "9": "Este inclui, normalmente, participações musicais, mas também de mágicos ilusionistas e dançarinos."
+    },
+    "ref": "Q10337463"
+   }
+  ],
+  "legenda": null,
+  "nome": "Norton de Matos (bairro de Coimbra)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10345394",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Parque Verde do Mondego é um parque português situado na cidade de Coimbra.",
+     "10": "Existe aqui o Exploratório - Centro Ciência Viva de Coimbra.",
+     "11": "O Parque Verde da cidade de Coimbra vai ganhar novas cores.",
+     "12": "O Serviço de Apoio às Bibliotecas Escolares da Câmara Municipal de Coimbra (S.A.B.E) lançou um desafio a todas as Escolas do Agrupamento: decorar uma rosa de 1,70 metros, homenageando a cidade de Coimbra, para ser exposta, durante o Verão, no Parque Verde.",
+     "13": "A escultura, inicialmente construída com relva natural é considerada uma referência dentro do parque.",
+     "14": "Terá sido construída no âmbito de uma exposição promovida pelo Museu da Ciência e da Técnica de Coimbra e posteriormente oferecida à autarquia.",
+     "15": "O seu revestimento foi substituído por relva artificial de modo a reduzir os cuidados necessários.",
+     "16": "Em 2005 foi incendiado, num ato de vandalismo.",
+     "17": "Em 2006 regressou ao Parque, com a sua base substituída por um material não-inflamável.",
+     "18": "É também uma homenagem às invasões inglesas..",
+     "2": "Foi projectado por Camilo Cortesão, e o projecto tem o rio Mondego como grande protagonista de requalificação ambiental.",
+     "3": "A criação do Parque Verde do Mondego marca o ponto de viragem para uma nova forma de viver Coimbra, mais moderna e contemporânea.",
+     "4": "A margem direita é constituída por uma área com cerca 400.000 metros quadrados.",
+     "5": "A requalificação paisagística do rio Mondego, numa frente de quase 3 quilómetros, é complementada com estruturas de acesso destinadas aos peões, a Ponte Pedro e Inês, permitindo a ligação entre a zona baixa e a zona alta da cidade.",
+     "6": "A zona verde contempla cerca de 4 quilómetros de corredores para peões e também uma ciclovia de extensão equivalente.",
+     "7": "A valorização do património de Coimbra, um dos mais antigos pólos universitários da Europa, constitui também um dos eixos de intervenção do Programa Polis ligando as duas margens através da ponte pedonal Pedro e Inês e com tradução prática na adaptação do antigo Convento de São Francisco a Centro de Congressos.",
+     "8": "Na margem esquerda foi construída uma caixa de areia para a prática de Voleibol de praia, um skatepark de nível básico e diversos equipamentos de diversão infantil, um parque de merendas e 4 pavilhões, sendo que 3 deles albergam clubes de actividades náuticas (canoagem, remo e vela), garantindo assim, muitas actividades de desporto e lazer particularmente ao fim de semana.",
+     "9": "Encontra-se no parque o enorme Urso Grande Verde ou Urso de Relva."
+    },
+    "ref": "Q10345394"
+   }
+  ],
+  "legenda": null,
+  "nome": "Parque Verde do Mondego",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10345495",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Parque de Santa Cruz, popularmente conhecido por Jardim da Sereia, localiza-se na freguesia da Sé Nova, Santa Cruz, Almedina e São Bartolomeu, na cidade, município e distrito de Coimbra, em Portugal.",
+     "10": "Outras espécies exóticas podem ser observadas como o Loendro (\"Nerium oleander\"), a Azálea (\"Rhododendron spp.\") o Alfenheiro (\"Ligustrum japonicum\") e o Loureiro cerejo (\"Prunus laurocerasus\").",
+     "11": "No estrato arbustivo ocorrem espécies como o Sabugueiro (\"Sambucus nigra\") e o Loureiro (\"Laurus nobilis\"), enquanto que no estrato herbáceo prolifera o Acanto (\"Acanthus mollis\"), a Erva de São Roberto (\"Geranium robertianum\"), a Campânula azul (\"Ipomoea indica\"), o Dente de Leão (\"Taraxum\") e a Ervilhaca trepadora (\"Vicia sativa\").",
+     "12": "Podem ainda observar-se, entre as fendas dos muros e rochas, plantas como as hepáticas, e pteridófitas como a selaginela (\"Selaginella denticulata\"), a língua cervina (\"Phyllitis scolopendrium\") e o polipódio (\"Polypodium australe\").",
+     "13": "Por entre as árvores encontramos a hera \"Hedera helix\".",
+     "14": "De entre as espécies de aves que se encontram no parque, destacam-se a toutinegra de barrete preto (\"Sylvia atricapilla\"), o pisco de peito ruivo (\"Erithacus rubecula\") ou o chapim real (\"Parus major\"), sendo o mais emblemático o melro (\"Turdus merula\").",
+     "15": "As pequenas linhas de água que atravessam o parque, proporcionam condições para a existência da salamandra de pintas amarelas (\"Salamandra salamandra\"), o tritão verde (\"Triturus marmoratus\") e uma interessante colónia de sapos parteiros (\"Alytes obtetricans\").",
+     "2": "O Parque de Santa Cruz encontra-se classificado como Imóvel de Interesse Público desde 1970.",
+     "3": "Este espaço foi entregue em 1131 aos Cónegos Regrantes de Santo Agostinho, que iniciaram a exploração da Quinta de Santa Cruz.",
+     "4": "No século XVIII, D. Gaspar da Encarnação promoveu o seu arranjo, tornando-o num espaço de lazer, tendo aí sido construído o campo de jogos (da Péla) e, simultaneamente, um jardim de descanso e meditação em estilo barroco.",
+     "5": "A entrada do jardim, que é feita pela Praça da República, apresenta três estátuas que representam a Fé, a Caridade e a Esperança, culminando com uma cascata.",
+     "6": "Subindo as escadas, encontramos a Fonte da Nogueira com uma estátua que representa um tritão abrindo a boca a um peixe, de onde corre a água para a fonte, o que explica a designação popular de jardim da \"Sereia\".",
+     "7": "Na Alameda de Santo Agostinho, é possível admirar um painel de azulejos alusivos ao Santo.",
+     "8": "A sua vegetação é constituída por diversas árvores de porte como o Cedro branco (\"Chamaecyparis lawsoniana\"), o Cedro do Himalaia (\"Cedrus deodara\"), o Pinheiro de Norfolk (\"Araucaria heterophylla\"), o Pinheiro do Brasil (\"Araucaria angustifolia\") e a Tuia da China (\"Platycladus orientalis\").",
+     "9": "Neste parque também é possível admirar espécies de áceres como o Plátano bastardo (\"Acer pseudoplatanus\"), o Bordo dos rios (\"Acer platanoides\"), e o Bordo negundo (\"Acer negundo\")."
+    },
+    "ref": "Q10345495"
+   }
+  ],
+  "legenda": null,
+  "nome": "Parque de Santa Cruz",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10348098",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Pelourinho de Coimbra localiza-se fronteiro à Igreja de São Bartolomeu, na Praça do Comércio (antigo Largo de São Bartolomeu), na atual freguesia de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), na cidade e no Município de Coimbra, no Distrito de Coimbra, em Portugal.",
+     "10": "A atual grimpa é da autoria de Pompeu Aroso, feita no ano de 1984.",
+     "11": "É composto por elementos decorativos, claramente manuelinos: uma coluna lisa de pedra, erguida sobre três degraus do mesmo material, com quatro ganchos de ferro em cruz junto ao capitel e, no topo, uma esfera armilar coroada por uma Cruz de Cristo.",
+     "2": "Encontra-se classificado como Imóvel de Interesse Público desde 1933.",
+     "3": "O pelourinho era erguido em praça pública, como símbolo de jurisdição e autoridade, junto do qual eram expostos e punidos os condenados.",
+     "4": "Mais tarde foi utilizado para pendurar editais.",
+     "5": "O pelourinho de Coimbra veio do adro da Sé Velha, onde se encontrava junto à Casa do \"Vodo\" (casa da audiência da Câmara, em frente à Igreja da Sé Velha) para a praça do Comércio nos finais do século XV (1498).",
+     "6": "Foi retirado de seu lugar e transferido para o largo da Portagem (1611), onde foi adaptado para servir de fontanário.",
+     "7": "Aí permaneceu até 1836, ano em que foi armazenado, permanecendo guardado até 1984.",
+     "8": "Do original resta a grimpa, conservada no acervo do Museu Nacional Machado de Castro.",
+     "9": "O atual exemplar é uma reconstrução efetuada na década de 1980, baseada em uma gravura de época, e instalado em 1984 quando da reurbanização da atual Praça do Comércio."
+    },
+    "ref": "Q10348098"
+   }
+  ],
+  "legenda": null,
+  "nome": "Pelourinho de Coimbra",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10351444",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Ponte de Santa Clara, é uma ponte rodoviária sobre o rio Mondego, no centro da cidade de Coimbra em frente do Largo da Portagem, no centro da cidade.",
+     "10": "Apresentava quatro faixas de rodagem e iluminação.",
+     "11": "Aquando da inauguração, salientava-se a existência de candeeiros a gás, bem como um triângulo, em parte relvado, no acesso do Largo da Portagem.",
+     "12": "A nova Ponte de Santa Clara, muito maior que as anteriores, respondia assim ao crescente aumento do tráfego rodoviário Norte-Sul, tráfego que, à época, atravessava a cidade, escoando-se pelas avenidas Emídio Navarro e Fernão de Magalhães.",
+     "2": "Foi iniciada a construção em 1951 e foi inaugurada em 30 de Outubro de 1954, pelo então Presidente do Conselho António de Oliveira Salazar.",
+     "3": "Teve um custo total de 15 000 contos (75 000 euros).",
+     "4": "A sua construção permitiu a substituição da antiga ponte de ferro que começou a ser construída em 1873 sendo aberta ao público em 1875, e que, por sua vez substituíra a antiga ponte de pedra datada de 1513.",
+     "5": "Permitiu a continuação da ligação entre Santa Clara e o centro da cidade (Largo da Portagem) e a restante Baixa de Coimbra.",
+     "6": "É uma ponte que tem por base um projeto dos engenheiros Edgar Cardoso e António Franco e Abreu, os mesmo das pontes de São João e da Arrábida, no Porto, entre muitas outras.",
+     "7": "O custo não sofreu qualquer derrapagem devido as obras a mais.",
+     "8": "Foi em 30 de Outubro de 1954 que se inaugurava a nova ponte de Coimbra, a Ponte de Santa Clara.",
+     "9": "Substituiu a de ferro que existia a jusante da atual ponte e da que foi referida anteriormente."
+    },
+    "ref": "Q10351444"
+   }
+  ],
+  "legenda": null,
+  "nome": "Ponte de Santa Clara",
+  "tipo": "ponte"
+ }
+]

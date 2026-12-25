@@ -1,0 +1,357 @@
+[
+ {
+  "entidade": "porto-pdm:civ:165",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De planta retangular, a capela é composta por nave única com uma galeria porticada de dois pisos, para coro alto em forma de \"L\".",
+     "10": "Esta mártir, não sendo do agrado das Autoridades Eclesiásticas, é substituída por Nossa Senhora da Piedade não deixando o povo, contudo, de professar a sua fé e reconhecimento a Santa Anastácia.",
+     "11": "No século XVI, a quando de grandes movimentações no Forte de São João Batista, tornando-se impossível aos Beneditinos manter a prática dos seus ofícios na sua igreja de São João Batista, o Santíssimo é transportado para esta capela até ao ano de 1677, ano da conclusão da nova igreja paroquial.",
+     "12": "Capela integrada nas vivências da comunidade local, constituindo uma referência para a identidade da população da Foz do Douro.",
+     "2": "Maneirista, a sua fachada é de dois corpos.",
+     "3": "O da direita tem no primeiro nível a porta de entrada ladeada por duas janelas, tudo de verga reta.",
+     "4": "Sobre estas surge uma grande lápide com inscrição sobrepujada ao eixo por uma janela.",
+     "5": "A fachada tem frontão triangular coroado por uma cruz sobre acrotério e pináculos laterais a eixo do cunhal e da pilastra.",
+     "6": "O corpo da esquerda mais estreito e anexo à capela em 1809, tem porta com janela alinhada a eixo, entablamento e cornija sobre a qual está o campanário de arco pleno encimado por uma cruz.",
+     "7": "Interiormente salienta-se a galeria em \"L\", o teto de madeira em masseira pintado e o retábulo barroco com a imagem de Nossa Senhora da Piedade ladeada por Santa Anastácia e São Brás.",
+     "8": "Detritos nas ruas e casas amontoadas confirmavam o receio das populações em relação ao fácil contágio de doenças.",
+     "9": "Acontecendo os surtos de peste em 1575 e 1577, os habitantes da Foz do Douro mandam construir a Capela de Santa Anastácia em agradecimento da sua salvação."
+    },
+    "ref": "porto-pdm:civ:165"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Santa Anastácia",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1673",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, foi ampliada em 1882 por Manuel Araújo da Costa.",
+     "2": "De fachada em alvenaria de pedra e modinaturas em granito, apresenta no primeiro nível três vãos de porta de verga reta.",
+     "3": "Ao centro, a porta une-se em contra-arcos a um friso superior que, no segundo nível, une três varandas individuais, com gradeamentos de ferro forjado, para onde se abre em cada uma porta.",
+     "4": "Segue-se novo friso e uma varanda corrida com gradeamento em ferro forjado.",
+     "5": "Neste terceiro nível, três vãos de porta estão geminados ao centro e são de verga em arco abatido.",
+     "6": "Lateralmente, duas empenas em arco são ornamentadas por um friso e uma cornija remata esta fachada.",
+     "7": "A fachada posterior acompanha a estética.",
+     "8": "Alvenaria, modinaturas e ornatos em pedra de granito, gradeamentos em ferro forjado e caixilhos em madeira completam a identidade desta arquitetura.",
+     "9": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:944"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica oitocentista, apresenta quatro níveis.",
+     "2": "Entre altas pilastras abrem-se dois vãos de porta com outro de janela ao centro, todos de verga reta em alçado de alvenaria de pedra bem aparelhada.",
+     "3": "No segundo nível, três vãos de porta em modinaturas de granito, apresentam-se com um varandim em ferro fundido.",
+     "4": "Acima, no terceiro nível, surgem três vãos de janela de verga reta, em modinaturas de granito.",
+     "5": "Um friso e uma varanda em pedra pouco saliente e gradeada com ferro forjado, enquadram a fachada no quarto nível onde se abre um vão de porta ao centro em modinaturas de granito que acompanham todo o pano de alçado.",
+     "6": "Lateralmente, duas empenas em arco são rematadas por modinaturas e telha.",
+     "7": "Remata a fachada uma cornija em pedra e telhas de beiral.",
+     "8": "Alvenaria, modinaturas e cantarias em pedra de granito, gradeamentos em ferro forjado e fundido e madeiramentos, entre outros pormenores, completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:324"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Largo do Viriato, 7-9",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1674",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Com projeto iniciado no ano de 1756 e totalmente aprovado no ano de 1762, o risco da igreja pertence ao arquiteto, pintor e escultor, José de Figueiredo Seixas.",
+     "10": "A Ordem Terceira do Carmo foi constituída em 1736, com sede na Igreja dos Carmelitas.",
+     "11": "Em 1751 são-lhes cedidos pelos carmelitas, terrenos e umas casas para construção da sua capela e casa de secretaria.",
+     "12": "Com risco encomendado ao arquiteto, pintor e escultor, José de Figueiredo Seixas, é lançada a primeira pedra da igreja no ano de 1756.",
+     "13": "O projeto definitivo terá sido aprovado em 1762, tendo a igreja sido aberta ao culto no ano de 1768.",
+     "14": "Em 1791, a Mesa desta Ordem Terceira manda construir um edifício hospitalar, para a boa continuidade da assistência que já prestava aos seus irmãos.",
+     "15": "Em 1800 estava completo o primeiro núcleo hospitalar, com duas enfermarias e capela, abrindo-se em 1811 a botica do hospital, sua herdeira atual a Farmácia Lemos & Filhos.",
+     "16": "Em 1855 executa-se a ligação com a sacristia da igreja, iniciando-se a construção do corpo central e depois da ala esquerda do hospital.",
+     "17": "Templo católico e hospital, de referência identitária para a Cidade.",
+     "2": "É de gosto rococó, profusamente ornamentada com expressivas cantarias lavradas de pedra de granito.",
+     "3": "A fachada principal apresenta esculturas de Santo Elias e Santo Eliseu no primeiro registo, Santa Ana no segundo registo ao centro, e os quatro evangelistas a coroar o remate do alçado.",
+     "4": "Na fachada lateral, de 1911-1912, está um belo painel azulejar com o tema da imposição do escapulário no Monte Carmelo, com os escudos de dois papas e o do bispo do Porto, D. António Barroso.",
+     "5": "Cumprindo o desenho de Silvestre Silvestri, os azulejos foram executados nas fábricas do Senhor do Além e da Torrinha, pelo pintor Carlos Branco.",
+     "6": "O hospital é de gosto neoclássico, caracterizado pela repetição métrica dos vãos, hierarquização de elementos inscritos.",
+     "7": "Pedra, ferro, madeira e azulejo de padrão de época definem a sua identidade arquitetónica que se completa no interior, com a Capela do Santíssimo Sacramento.",
+     "8": "Esta é da autoria e execução de Luis Chiari.",
+     "9": "Neste expressivo conjunto de igreja, sacristia e hospital salientam-se os desenhos que documentam as época construtivas e decorativas, no exterior e interior, alvenarias e cantarias lavradas em pedra de granito, caixilharias em madeira, gradeamentos em ferro, clarabóias, azulejos de padrão, exterior e interior, painéis de azulejo pintado, capela interior do hospital com os seus estuques e paredes, estatuária, talha dourada, entre muitos outros pormenores e elementos decorativos de autoria dos melhores artífices da época."
+    },
+    "ref": "porto-pdm:civ:1674"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja da Venerável Ordem Terceira de N.ª Sr.ª do Carmo, Sacristia e Hospital",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1688",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, com acrescento de piso datável de 1876.",
+     "10": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos.",
+     "2": "A fachada principal da casa está emoldurada com pilastras almofadadas que acompanham os dois pisos iniciais.",
+     "3": "No primeiro piso estão janela e porta unidas pelo prolongamento das respetivas vergas, antecedendo um entablamento com quatro cachorros nervurados, sobre os quais assenta a varanda corrida.",
+     "4": "Para esta, no segundo piso, abrem duas portas encimadas por lintel e entablamento com seis cachorros nervurados e duas gárgulas nos extremos.",
+     "5": "Corresponde este arranjo à cornija de beiral da construção inicial.",
+     "6": "Em 1876, José Gonçalves Lugarinho apresenta pedido para construção do último piso.",
+     "7": "Este, entre pilastras simples, apresenta duas portas que abrem para uma varanda de sacada, reutilização do anterior apoio de beiral.",
+     "8": "Por cima corre lintel e cornija, sobre a qual assenta a platibanda de pedra.",
+     "9": "Modinaturas em granito, gradeamentos em ferro e caixilharias em madeira completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:1863"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos.",
+     "2": "A casa apresenta dois vãos por nível, com modinaturas em granito, emoldurados por pilastras nos cunhais.",
+     "3": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:1688"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Travessa do Campo do Rou, 8",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1693",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Arquitetura religiosa de construção medieval, composta por igreja, casa paroquial e dependências conventuais em torno de um claustro.",
+     "10": "O teto da igreja é em talha dourada e pintada, em abóbadas de aresta.",
+     "11": "O arco-triunfal decorado antecede a capela-mor, com retábulo de colunas torsas que flanqueiam as imagens de Santa Clara e de São Francisco.",
+     "12": "Esta igreja é considerada um dos melhores e mais belos exemplares das denominadas igrejas forradas a ouro do barroco joanino.",
+     "13": "O claustro maneirista e suas dependências são-lhe adossadas a noroeste.",
+     "14": "As fachadas são rebocadas e pintadas, nelas sobressaindo elementos estruturais e decorativos em pedra, e os vãos de verga reta em modinaturas de granito.",
+     "15": "Vários momentos construtivos são observáveis no conjunto construído, incluindo intervenções mais recentes no interior, que se afastam dos vestígios temporais.",
+     "16": "Neste volume, diversas dependências distribuem-se pelos diversos pisos, em torno de um claustro de acentuada leitura verticalizada, com cinco níveis marcados por entablamentos retos de friso e cornija, secionados por pilastras que definem seções que se prolongam do primeiro ao último nível, com vãos de janelas ou de porta gradeada em sacada.",
+     "17": "Nas paredes deste antigo claustro são visíveis muitas siglas correspondentes à época da sua construção.",
+     "18": "Conjunto construído constituído por igreja, casa paroquial, dependências e claustro conventual.",
+     "19": "A igreja é considerada um dos melhores e mais belos exemplares das denominadas igrejas forradas a ouro do barroco joanino.",
+     "2": "A igreja é de planta longitudinal de nave, coro e capela-mor, com uma sacristia a sul desta última.",
+     "20": "Nela, granito, ferro, azulejo, talha dourada e madeira conjugam-se em estruturas portantes e decorativas de extrema riqueza e expressividade salientando-se, entre tantos outros pormenores, as cantarias lavradas, paredes, tetos e altares em talha dourada e pintada, pinturas diversas, fingidos, tetos de caixotões, estatuária e mobiliário.",
+     "21": "No claustro e antigas dependências salientam-se as cantarias lavradas.",
+     "22": "Em 1405, as freiras do Convento de Santa Clara de Entre-os-Rios conseguem a sua transferência para o Porto, iniciando-se as obras da sua nova casa no ano de 1416.",
+     "23": "A primeira pedra é benzida e as freiras instalam-se no convento no ano de 1427, ficando a igreja completa no ano de 1457.",
+     "24": "Outras obras se vão seguindo, salientando-se, em 1697, a da porta regral e, em 1707-1715, a de novos dormitórios.",
+     "25": "Em 1729 é ampliada a capela-mor e, de 1730 a 1732, é ampliada a igreja e realizado o seu revestimento a talha dourada.",
+     "26": "A partir de 1834, com a lei da extinção das ordens religiosas, o convento entra em agonia até à morte da última freira.",
+     "27": "Nos finais do século XIX, o espaço conventual é alterado pelas obras necessárias à abertura da avenida da Ponte.",
+     "28": "Em 1900, o Estado toma posse dos bens conventuais e, em 1901, é removida a fonte do pátio interior, remodelada a ala norte para instalação do Dispensário da Rainha D. Amélia e nela colmatados os efeitos da abertura da rua de Saraiva de Carvalho.",
+     "29": "O Governo Civil passa então a ocupar as instalações do claustro adaptando-as a aljube.",
+     "3": "Ao portal da igreja, aberto na fachada voltada a norte, acede-se por um pátio onde, à sua direita se localiza o portal regral.",
+     "30": "Em 1903, as instalações do convento são cedidas para usufruto da Associação Protetora da Infância e, em 1960, a Polícia de Segurança Pública instala o seu quartel nas dependências ocupadas pelo Aljube.",
+     "4": "As fachadas são em alvenaria e cantaria de pedra de granito, abrindo-se, na fachada norte, o portal antigo e o novo da igreja, expressivamente ornamentado.",
+     "5": "À sua direita está a portaria com outro portal antecedido por colunas torsas, encimado por um entablamento de frisos, cachorros e cornija sobre a qual descansam, nos extremos, dois vasos.",
+     "6": "Ao centro está um nicho entre pilastras ornamentadas, com a imagem de Nossa Senhora da Conceição.",
+     "7": "Após o entablamento do nicho surge um frontão cimbrado interrompido por um brasão de armas reais, com a data de 1687.O interior da igreja é revestido a talha dourada de extrema opulência decorativa, com capelas laterais de riquíssima iconografia e ornamentação em talha dourada, pinturas e fingidos.",
+     "8": "No topo da entrada da igreja, uma parede separa a nave do coro para recato das freiras, ainda com a grade do comungatório.",
+     "9": "Acima está o coro-alto, de teto de caixotões pintados e com um cadeiral em “U”, de espaldar entalhado com pinturas inscritas."
+    },
+    "ref": "porto-pdm:civ:1693"
+   }
+  ],
+  "legenda": null,
+  "nome": "Convento e Igreja de Santa Clara",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1703",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável da transição de oitocentos para novecentos.",
+     "2": "Em alvenaria e cantaria de pedra de granito, os vãos são emoldurados por modinaturas em pedra.",
+     "3": "No primeiro nível, um conjunto de dois vãos de janelas flanqueiam a porta de entrada de verga arqueada.",
+     "4": "Acima, no segundo nível, apresentam-se seis vãos de janela regulares.",
+     "5": "Após um friso surge uma varanda em pedra, gradeada com ferro forjado, para a qual se abrem três vãos de porta no terceiro nível.",
+     "6": "Uma cornija em pedra ampara o saliente beiral de telha.",
+     "7": "Do telhado tradicional surge um volume de construção mais leve, revestido a soletos de ardósia, com dois vãos de janela em modinaturas de madeira.",
+     "8": "Alvenaria e cantaria lavrada de pedra de granito, gradeamentos em ferro forjado, diversos madeiramentos, revestimentos com soletos de ardósia e caixilharias em madeira, de dois batentes de abrir, com bandeira, ou de guilhotina, definem em conjunto a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:632"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de setecentos.",
+     "2": "Em alvenaria e cantaria de pedra de granito, os vãos são emoldurados por modinaturas em pedra.",
+     "3": "De dois níveis, o primeiro apresenta quatro módulos de porta-janela que se repetem, interrompendo-se num vão de porta mais largo com o número 72.",
+     "4": "Grades de janela, postigo, frestas e bandeira em ferro forjado acompanham alguns vãos.",
+     "5": "No segundo nível surgem nove vãos de janela, cujas vergas retas se unem num friso sobrepujado pela cornija em pedra.",
+     "6": "Nesta assentam as telhas salientes de beiral que rematam o telhado tradicional em todas as fachadas.",
+     "7": "No telhado surge uma clarabóia e um volume em janela trapeira, de construção aligeirada e revestido com soletos de ardósia.",
+     "8": "A fachada lateral acompanha a estática com três vãos de janela em postigo e outros dois que os encimam.",
+     "9": "Alvenaria e cantaria lavrada de pedra de granito, caixilharias em madeira de dois batentes de abrir, com bandeira, ou de guilhotina, clarabóia, revestimento com soletos de ardósia e gradeamentos em ferro forjado definem, em conjunto com outros pormenores, a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:1703"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de Arnaldo Gama, 70-80",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1713",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época.",
+     "2": "A fachada, entre cunhais em granito que se prolongam à cornija, apresenta dois pisos, cada com dois vãos de modinaturas em granito, entablamento e varanda corrida sobre cachorros.",
+     "3": "Gradeamentos em ferro, beiral saliente em telha e revestimento azulejar na fachada, completam o conjunto.",
+     "4": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:263"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição dos séculos XVI-XVII.",
+     "2": "Esta casa térrea apresenta um portal de modinaturas boleadas.",
+     "3": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "4": "Esta casa térrea apresenta um portal de modinaturas boleadas, com correspondência à primeira fase do Castelo da Foz."
+    },
+    "ref": "porto-pdm:civ:1713"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Montebelo, 59",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1734",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica referenciada aos modelos construtivos datáveis de setecentos, em alvenaria e cantaria lavrada de pedra de granito, com vãos emoldurados por modinaturas em pedra.",
+     "10": "Tipologia arquitetónica referenciada aos modelos construtivos datáveis de setecentos.",
+     "2": "O edifício à esquerda tem dois vãos de porta no primeiro nível, o da direita apresentando maior largura.",
+     "3": "O edifício à direita tem três vãos de porta regulares, unidos pelas modinaturas.",
+     "4": "Sobrepuja ambos os níveis frisos e uma varanda corrida em pedra lavrada, gradeada por ferros forjados.",
+     "5": "Neste segundo nível abrem-se, à esquerda, dois vãos de porta e, à direita outros dois, salientados por azulejo de padrão de época que reveste o paramento.",
+     "6": "As vergas são retas e unidas em friso ao centro, sobrepujadas por uma varanda em pedra em tudo igual à anterior.",
+     "7": "Neste terceiro nível, em cada edifício abrem-se dois vãos de porta nos extremos, com um vão de janela ao centro, de modinaturas recortadas e verga arqueada.",
+     "8": "Um friso em pedra une as vergas de todos os vãos, antecedendo as cornijas onde assentam as telhas de beiral do telhado.",
+     "9": "Alvenaria e cantaria lavrada em pedra de granito, gradeamentos em ferro forjado, estereotomia da pedra, caixilharias em madeira, de dois batentes de abrir com bandeira ou de guilhotina, azulejo de padrão de época, em conjunto com outros pormenores, definem a identidade desatas arquiteturas."
+    },
+    "ref": "porto-pdm:civ:1823"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica referenciada aos modelos construtivos datáveis de setecentos, em alvenaria e cantaria lavrada de pedra de granito, com vãos emoldurados por modinaturas em pedra.",
+     "2": "De arquitetura singela, dois vãos preenchem à largura cada fachada sendo no primeiro nível do conjunto de dois edifícios, janela-porta-porta-porta.",
+     "3": "No segundo e terceiro nível do conjunto surgem dois vãos de janela.",
+     "4": "No edifício da direita, as janelas dos pisos são acompanhadas por três mísulas em pedra.",
+     "5": "Remata ambas as fachadas uma eira de telhas de beiral.",
+     "6": "Alvenaria e canaria lavrada de pedra de granito, mísulas a ladear as janelas, caixilharias em madeira e telhado tradicional definem, em conjunto, a identidade destas arquiteturas.",
+     "7": "Tipologia arquitetónica referenciada aos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:1734"
+   }
+  ],
+  "legenda": null,
+  "nome": "Dois Edifícios de Habitação",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1737",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em gaveto surge uma construção de tipologia arquitetónica representativa dos modelos datáveis da transição dos séculos XVII para o XVIII.",
+     "2": "As fachadas apresentam dois níveis onde se abrem vãos de modinaturas simples em granito.",
+     "3": "Acima apresenta-se um entablamento simples que dá lugar, no gaveto, a uma cornija invertida, com ornatos pendentes nos arranques, para sustento do beiral do telhado.",
+     "4": "Tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de setecentos para oitocentos."
+    },
+    "ref": "porto-pdm:civ:99"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa grande de quatro frentes, outrora inserida em jardim formal, representativa dos modelos construtivos datáveis de oitocentos.",
+     "2": "A fachada principal apresenta entre cunhais cinco vãos de largura.",
+     "3": "No primeiro nível surgem duas janelas, porta com bandeira em arco de volta perfeita e outras duas janelas.",
+     "4": "Acima destas apresentam-se cinco portas coroadas por um grosso friso que abrem sobre duas varandas corridas e uma individual ao centro.",
+     "5": "As portas são sobrepujadas por um entablamento simples com cornija saliente, sobre a qual está a platibanda almofadada em pedra de granito com dois vasos nos cunhais.",
+     "6": "Esta é cortada, ao centro por um gradeamento de ferro.",
+     "7": "Neste terceiro nível, um corpo com três vãos avança sobre o telhado do corpo principal apresentando três vãos em arco de volta perfeita, encimados por um entablamento, cornija e empena onde se abre um óculo.",
+     "8": "Modinaturas em granito, gradeamentos em ferro, caixilhos em madeira e acabamentos em estuque no interior completam a identidade desta arquitetura.",
+     "9": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos."
+    },
+    "ref": "porto-pdm:civ:1737"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Ouro, 200-202",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1751",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De arquitetura neoclássica é composta por um volume central correspondente à nave com torre sineira sobreposta, capela-mor e dois volumes laterais, um para sacristia e outro para residência.",
+     "10": "As paredes têm lambril de cantaria encimado por outro alto de dois níveis, o último recortado, em azulejo com motivos decorativos e figurativos.",
+     "11": "A posição da torre destaca-se no interior definindo um guarda-vento seguido do coro alto.",
+     "12": "O altar-mor é em talha dourada e os laterais são brancos e decorados por talha dourada.",
+     "13": "Nesta capela destacam-se os azulejos que revestem o seu exterior e interior.",
+     "14": "De 1929 executados na Fábrica do Carvalhinho, salientam-se os painéis azulejares que revestem a fachada principal e a parte inferior do coro e, de 1931, com fabrico da Fábrica Lusitana, datam os restantes painéis azulejares interiores, da autoria de Jorge Colaço.",
+     "15": "Três sinos estão na torre sineira, salientando-se o sino proveniente do Convento da Carmelitas, datável de 1539.",
+     "16": "No interior, o altar-mor é em talha dourada com quatro colunas torsas.",
+     "17": "Referências do Lugar de Fradelos indicam a existência de terrenos de cultivo, de um ribeiro, de um hospício de frades beneditinos e de uma fonte à beira do caminho, com a imagem de Nossa Senhora da Boa Hora.",
+     "18": "Para dar casa condigna à imagem da Senhora, em 1804 é construída uma capela para seu acolhimento e instituída a irmandade de Nossa Senhora da Boa Hora.",
+     "19": "Em 1877, os trabalhos de abertura da rua de Sá da Bandeira propiciam a relocalização desta capela sendo a nova construída, em 1893, no local onde hoje se encontra.",
+     "2": "A fachada principal é de três registos flanqueados por pilastras.",
+     "3": "Ao centro está a porta de entrada de verga em arco coroada por um frontão curvo e depois encimada por uma rosácea em vidro colorido, contida numa janela circular.",
+     "4": "Ligeiramente recuados repete-se simetricamente de cada lado deste registo central, um registo verticalizado composto por um vão de janela por nível, em modinaturas de granito.",
+     "5": "Remata a fachada um entablamento composto por friso e cornija, onde repousam a platibanda coroada nos extremos por fogaréus, e um frontão cimbrado com o monograma AM ao centro.",
+     "6": "Sobre o volume da nave eleva-se dois níveis a torre sineira, também rematada por friso, cornija e platibanda em pedra, coroada por fogaréus nos extremos.",
+     "7": "Os três sinos são de 1823, 1830 e 1539, este último o maior, proveniente do Convento das Carmelitas.",
+     "8": "Ao centro da torre ergue-se o coruchéu em pedra, rematado por uma cruz sobre uma esfera em ferro.",
+     "9": "No interior, a abóbada é de berço sobre cornija em pedra e o arco triunfal decorado por singela talha dourada."
+    },
+    "ref": "porto-pdm:civ:1751"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora da Boa Hora de Fradelos",
+  "tipo": "culto"
+ }
+]

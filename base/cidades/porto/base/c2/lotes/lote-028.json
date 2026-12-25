@@ -1,0 +1,435 @@
+[
+ {
+  "entidade": "wd:Q106545866",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em terrenos cedidos pelo município é construído o projeto de Fernando Tudela e Fernando Barbosa, rematando o eixo da avenida dos Combatentes da Grande Guerra.",
+     "2": "Com influências do modelo italiano sobre bases clássicas, as escadas principais dão acesso ao pórtico que se abre por detrás de quatro altos pilares para um corpo de três naves e capela-mor ovalada.",
+     "3": "Em cimento-armado revestido por placas de granito, a arquitetura é sóbria impondo monumentalidade.",
+     "4": "A sobriedade da sua arquitetura contrasta com a riqueza interior conferida pelos mármores e pelas imagens e pinturas da autoria de Irene Vilar, Isolino Vaz, Cabral Antunes, Laurentino Ribatua ou Maria Amália Carvalho, entre outros."
+    },
+    "ref": "porto-pdm:civ:496"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja Paroquial de Santo António das Antas localiza-se freguesia Bonfim na Cidade do Porto, junto ao bairro das Antas.",
+     "2": "Foi construída de 1948 até 1967, ano em que foi sagrada a igreja e o altar-mor.",
+     "3": "Fernando Barbosa e Fernando Tudela (1944); Gui Osswald (2006/2008).",
+     "4": "Avelino Rocha (imagem de Santo António); Maria Irene Vilar (sacrário); Cabral Antunes (Santa Teresa do Menino Jesus); Manuel Cabral (S. José); Maria Amélia Carvalho (Sagrado Coração de Jesus); Laurentino Ribatua (S. Judas Tadeu); Isolino Vaz (Santa Rita de Cássia); Manuel Cabral (Nossa Senhora de Fátima)."
+    },
+    "ref": "Q106545866"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja Paroquial de Santo António das Antas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q106545874",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1927 é criada a paróquia da Senhora da Conceição e, em 1938, é benzida a primeira pedra da nova igreja, projeto do monge beneditino Paul Bellott.",
+     "2": "De arquitetura eclética, revivalista neogótica, tem planta longitudinal de três naves e duas torres assimétricas a flanquear a fachada principal, à qual se acede por uma larga escadaria.",
+     "3": "Construída em pedra de granito, canelados, frisos, vitrais, baixos-relevos, janelas, frestas, gradeamentos em ferro fundido contrafortes, pináculos e outros elementos, animam a sua arquitetura.",
+     "4": "À entrada, três vãos de porta estão flanqueados por quatro colunas coroadas pelas esculturas de Santo António, São João de Deus, beato Nuno Álvares pereira e São João de Brito.",
+     "5": "Acima destas, na empena triangular, surge Nossa Senhora da Conceição acompanhada por dois anjos.",
+     "6": "Arquitetura eclética, revivalista neogótica, nela se salienta o seu desenho erguido em cantaria lavrada de pedra de granito, com canelados, frisos, vitrais, baixos-relevos, janelas, frestas, contrafortes, pináculos e gradeamentos em ferro fundido entre outros pormenores.",
+     "7": "Tem esculturas de Henrique Moreira na fachada principal e nos púlpitos, frescos de Guilherme Camarinha e de Dordio Gomes, azulejos da Fábrica do Carvalhinho, vitrais de Casa Mamujean de Madrid, entre muitos outros elementos decorativos."
+    },
+    "ref": "porto-pdm:civ:311"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja Paroquial da Senhora da Conceição, mais conhecida por Igreja do Marquês, localiza-se na Praça do Marquês do Pombal na cidade do Porto.",
+     "2": "A primeira pedra da igreja foi lançada em 18 de dezembro de 1938, durante um ato presidido por D. António de Castro Meireles, Bispo do Porto.",
+     "3": "As obras de construção tiveram início no ano seguinte, e a dedicação da igreja ocorreu em 8 de dezembro de 1947, com a Liturgia presidida pelo Cardeal Patriarca de Lisboa, D. Manuel Gonçalves Cerejeira.",
+     "4": "ARQUITECTURA: Padre Paulo Bellot, Rogério de Azevedo; ENGENHARIA: Joaquim Ferreira da Silva, Reis Gonçalves, Joaquim Ribeiro Sarmento.",
+     "5": "ESCULTURA: Henrique Moreira (esculturas da fachada principal e púlpitos), João Silva (Crucifixos das Capelas Laterais); FRESCOS: Mestre Guilherme Camarinha (painéis representativos das passagens da Via Sacra), Mestre Dórdio Gomes (Frescos do Baptistério), Mestre Augusto Gomes (Coroação da Virgem, do Arco Triunfal); AZULEJOS: Duarte de Menezes, executados na fábrica do Carvalhino (extinta); RELÓGIO: Francisco Cousinha de Almada; VITRAIS: Casa Mamujean de Madrid (extinta); ÓRGÃO: Georges Heintz, organeiro alemão."
+    },
+    "ref": "Q106545874"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja Paroquial da Senhora da Conceição",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q1107442",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Paço Episcopal do Porto é a antiga residência dos bispos do Porto.",
+     "10": "Perto da Sé Catedral, sobre penhascos colossais, a fachada principal ficou a mais baixa.",
+     "11": "Forem feitas várias obras de reconstrução do paço, tendo sido uma das mais importantes aquela efectuada pelo bispo D. Luís Pires, ao qual se deve o mérito de aumentar e organizar a importante biblioteca.",
+     "12": "A mais profunda remodelação seria durante a idade barroca, da iniciativa do Cabido da Sé.",
+     "13": "Entre 1916 e 1956, sediou a Câmara Municipal do Porto, enquanto a remodelação da Praça da Liberdade e construção dos novos Paços do Concelho ocorreram.",
+     "14": "Actualmente este paço pertence ao Estado e foi recentemente recuperado.",
+     "15": "No eixo da composição ergue-se o conjunto portão-janela de honra.",
+     "16": "O brasão de armas, em pedra, sobrepõe-se ligeiramente ao friso do entablamente que decora a frontaria e acima do beirado eleva-se um frontão curvo e ornamentando, como coroamento do monumental eixo.",
+     "17": "O brasão é flanqueado de larga decoração.",
+     "18": "Sobre as lojas, para as quais se abrem cinco portas almofadadas e sete janelas baixas e gradeadas, avistam-se as 24 janelas do andar nobre, 12 de cada lado, unidas verticalmente duas a duas, alternando-se os ornamentos: uns festivos e outros menos ornamentados; cada uma destas janelas abre para varandins guarnecidos de ferro forjado e desenho delicado.",
+     "19": "O interior é composto por amplos salões, alguns exuberando excelentes peças de mobiliário, muitas salas, muitos quartos característicos da época anterior à sofrida expropriação.",
+     "2": "Situa-se adjacente à Sé do Porto e, pela sua posição elevada, domina a paisagem do centro histórico do Porto.",
+     "20": "No fundo do vestíbulo desenvolve-se a escadaria nobre, com decoração mural bem posterior à do início do projecto, embora surpreendentemente concordantes no seu conjunto, tectos, lanternim, patamares, corrimões, a entrada do andar nobre, um verdadeiro portal palaciano.",
+     "3": "O Paço Episcopal do Porto está classificado como Monumento Nacional desde 1910.",
+     "4": "Atribui-se com frequência a iniciativa da construção do Paço Episcopal do Porto ao bispo D. Fr.",
+     "5": "João Rafael de Mendonça, que implicou a demolição total do antigo Paço e a encomenda deste novo projecto.",
+     "6": "No entanto, a construção da obra ir-se-ia prolongar durante vários anos e o bispo não chegaria a vê-la completa.",
+     "7": "Ainda assim, muitos trechos do traçado original foram alterados e outros terminados à pressa em prejuízo do conjunto global, estrutura, clareza e unidade arquitectónica.",
+     "8": "Porém, é consensual a influência de Nicolau Nasoni no alçado da frontaria, projectando-se em duas fachadas facilmente reconhecidas, a de ocidente e a de sul.",
+     "9": "Deste bloco, de digna imponência, majestosa e elegante mas não pesada, rasgam-se dezenas de janelas barrocas."
+    },
+    "ref": "Q1107442"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paço Episcopal do Porto",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q1109226",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Com projeto de Marques da Silva, em 1908 é construído o Teatro de São João, atual Teatro Nacional de São João.",
+     "10": "Nos alçados laterais, os mais extensos, mantém-se a estética de regularidade clássica, exuberantemente ornamentada por pilastras, capitéis, frisos de festões e carrancas femininas e masculinas.",
+     "11": "No interior, mármores, ferros, estuques e madeiramentos diversos contribuem para a opulência decorativa dos átrios e da sala de espetáculos.",
+     "12": "Arquitetura eclética de gosto Beaux Arts que se salienta pelo desenho concretizado em cantarias lavradas em pedra de granito, mármores, gradeamentos em ferro, estuques, pinturas e madeiramentos entre outros pormenores.",
+     "13": "Em 1798 é inaugurado o Teatro do Príncipe, projeto do arquiteto Vicente Mazzoneschi, destruído em 1908 por um incêndio.",
+     "14": "Colocado a concurso a construção de nova casa, é escolhido o projeto do arquiteto José Marques da Silva.",
+     "15": "As obras do novo teatro terminam no ano de 1918, sendo o mesmo inaugurado em 1920 como Teatro de S. João.",
+     "16": "Em 1932, acompanhando as inovações tecnológicas é-lhe adicionada uma cabine de projeção cinematográfica, passando a ser designado como São João Cine.",
+     "17": "Distinguido como Imóvel de Interesse Público, em 1992 é adquirido pelo Estado à família Pinto da Costa.",
+     "18": "Posteriormente reclassificado como Monumento Nacional, é remodelado e restaurado reabrindo portas, em 1995, como Teatro Nacional de São João.",
+     "2": "Arquitetura Beaux Arts.",
+     "3": "De planta retangular, o volume ergue-se cinco níveis em alvenaria e cantaria lavrada de pedra de granito, com cobertura plana onde um sexto nível recua correspondendo à teia do teatro.",
+     "4": "Na fachada principal o embasamento e os fortes cunhais são em cantaria fendida enquadrando, ao centro, um registo flanqueado por três colunas de capitéis jónicos, que emolduram um alto vão em arco de volta perfeita.",
+     "5": "Em cada está um vão de porta em modinaturas lavradas, com cornija e frontão triangular, em mármore, abrindo para uma varanda corrida com gradeamentos Arte Nova em ferro forjado e fundido.",
+     "6": "Entre colunas, os tímpanos são preenchidos por baixos-relevos vegetalistas com instrumentos musicais.",
+     "7": "No entablamento surge um primeiro friso com as inscrições «Bondade, Dor, Amor, Ódio» sobrepujadas por quatro figuras femininas que as ilustram, intercaladas por registos em ressalto com respiros.",
+     "8": "Acima, frisos em ressaltos e denteados antecedem um conjunto denso de mísulas que sustentam a cornija.",
+     "9": "Sobre esta assenta uma platibanda em pedra com registos ornamentados entre esteios, com cunhais de festões, onde pousam duas urnas de pé torcido com cabeças de carneiro."
+    },
+    "ref": "porto-pdm:civ:387"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O TNSJ - Teatro Nacional São João, E.P.E.",
+     "10": "E foi adquirido pelo Estado português em 1992, sendo submetido a obras de restauro entre 1993 e 1995.",
+     "11": "Hoje, o edifício totalmente reconstruído é um dos principais edifícios da cidade, tendo como missão principal a apresentação de espetáculos de teatro, sendo local de realização dos principais espectáculos culturais da cidade, onde, nomeadamente, se realizou o festival PoNTI - Porto Natal Teatro Internacional.",
+     "12": "Em 2012, o teatro foi reclassificado como monumento nacional.",
+     "13": "A reclassificação, aprovada em Conselho de Ministros, a 24 de Maio, foi publicada em Diário da República no dia 10 de Julho de 2012.",
+     "14": "A 7 de Março de 2020 foi feito Membro-Honorário da Ordem do Mérito.",
+     "15": "O atual edifício, de aspecto robusto mas sem estilo definido, é composto por uma imponente frontaria guarnecida por quatro colunas jónicas, entre as quais se abrem três janelas de arco pleno e outras tantas portas.",
+     "16": "Internamente, a decoração da sala de espectáculos e principais salões ficou a cargo dos pintores Acácio Lino e José de Brito e dos escultores Henrique Moreira, Diogo de Macedo e Sousa Caldas, sendo estes dois últimos responsáveis pelas quatro figuras alegóricas colocadas no friso do entablamento e que representam a Bondade, a Dor, o Ódio e o Amor.",
+     "2": "MHM localiza-se na praça da Batalha, no centro histórico da cidade do Porto, em Portugal.",
+     "3": "Para além do edifício-base, integram esta estrutura o Teatro Carlos Alberto e o Mosteiro de São Bento da Vitória.",
+     "4": "Denominado originalmente como Real Teatro de São João, a sua primitiva edificação foi erguida em 1794 por determinação de Francisco de Almada e Mendonça, com projecto do arquitecto italiano Vicente Mazzoneschi, que havia sido cenógrafo do Teatro de São Carlos em Lisboa.",
+     "5": "Foi inaugurado com a comédia \"A Vivandeira\" a 13 de Maio de 1798, com o intuito de assinalar o aniversário do príncipe D. João (futuro D. João VI), motivo este por que, nos primeiros tempos, ainda lhe deram o nome de Teatro do Príncipe.",
+     "6": "A estrutura interior do original Real Teatro de São João era semelhante à do Teatro de São Carlos, e a sua composição próxima dos teatros de tipo italiano que, na época, se tinham estabelecido como regra de sucesso.",
+     "7": "Em 11 de Abril de 1908 um violento incêndio destruiu completamente o edifício.",
+     "8": "Sem se conformar com a perda, logo uma comissão se constituiu para a sua reconstrução, que teve início em 1911, com projecto de Marques da Silva.",
+     "9": "Foi inaugurado a 7 de Março de 1920."
+    },
+    "ref": "Q1109226"
+   }
+  ],
+  "legenda": null,
+  "nome": "Teatro Nacional São João",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q1140204",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Sinagoga Kadoorie, aliás Sinagoga Kadoorie - Mekor Haim (\"Fonte de Vida\"), é a sinagoga e sede da comunidade judaica do Porto, cujo nome oficial é Comunidade Israelita do Porto/ Comunidade Judaica do Porto.",
+     "10": "Em 1929, com o objectivo de tentar converter para o judaísmo oficial os marranos que existiam em Trás-os-Montes e nas Beiras, Barros Basto reuniu fundos que lhe permitiram comprar um terreno na Rua de Guerra Junqueiro, onde a grande sinagoga Kadoorie Mekor Haim viria a ser construída.",
+     "11": "Foi então entregue na Câmara Municipal do Porto um requerimento para a obtenção do licenciamento necessário para início da obra e, poucas semanas mais tarde, foi colocada a primeira pedra e a construção iniciada.",
+     "12": "A obra decorreu lentamente até 1933, devido aos elevados custos e aos fundos limitados do seu fundador e da comunidade, apesar de todo o apoio monetário então prestado pelo Comité dos Judeus Hispano-Portugueses em Londres.",
+     "13": "Uns anos antes, em 1919, havia falecido, em Shangai, Laura Kadoorie, a esposa do filantropo judeu de origem iraquiana, Sir Elly Kadoorie, e os seus filhos Lawrence e Horace decidiram homenagear a mãe, descendente de judeus portugueses que abandonaram o país devido à Inquisição.",
+     "14": "Essa homenagem foi materializada no apoio monetário da família à construção de grande parte da Sinagoga do Porto, que passou assim a chamar-se “Sinagoga Kadoorie – Mekor Haim\". “Kadoorie” em homenagem à referida família. “Mekor Haim\" — o nome que o capitão Barros Basto já lhe tinha dado previamente.",
+     "15": "A sinagoga teve sempre um pequeno número de membros e, durante grande parte do século XX, esteve entregue a famílias da Europa Central e de Leste (Roskin, Kniskinsky, Finkelstein, Cymerman, Pressman e outras), que casaram entre si.",
+     "16": "O edifício revela uma fisionomia resistente e uma modernidade arquitectónica visível através da sua volumetria simples e despojada que muito revela sobre os seus arquitectos.",
+     "17": "O interior é decorado com letras hebraicas, contendo passagens da Torá complementadas por decorações de estilo marroquino-sefardita.",
+     "18": "Segundo os documentos entregues na Câmara Municipal do Porto, aquando do pedido de licenciamento da obra, esta ficou entregue ao tenente Augusto dos Santos Malta, um arquitecto formado na Escola de Belas Artes do Porto.",
+     "19": "Alguns dos documentos estão assinados pelo arquitecto Arthur de Almeida Jr., o que sugere que o mesmo possa ter sido co-autor do projecto.",
+     "2": "A sua construção foi iniciada em 1929, tendo sido inaugurada em 1938.",
+     "20": "O Mestre Rogério de Azevedo poderá também ter tido intervenção directa na obra, mas apenas na parte final ou até mesmo nos acabamentos.",
+     "21": "Algumas partes do edifício, nomeadamente os traços de carpintaria da biblioteca, são muito similares a outras obras de Rogério de Azevedo.",
+     "22": "Segundo o blogue oficial da comunidade, esta inclui cerca de 500 judeus originários de mais de trinta países e reúne em torno da mesma mesa todos os padrões e graus de observância do judaísmo.",
+     "23": "Nos anos mais recentes, os membros da comunidade conectaram a organização ao resto do mundo judaico, escreveram as regras da Comunidade, restauraram o edifício da sinagoga, organizaram departamentos e criaram as condições necessárias para a vida judaica florescer novamente no Porto.",
+     "24": "A organização possui um tribunal rabínico, dois rabinos oficiais, estruturas para kashrut, oferece cursos a professores para combater o anti-semitismo, e tem um museu judaico, um cinema, filmes sobre sua história e protocolos de cooperação com o Estado Português, a Embaixada de Israel em Portugal, a B'nai B'rith International, a Liga Anti-Difamação, a Keren Hayesod, a Chabad Lubavitch, a Diocese do Porto e a comunidade muçulmana do Porto.",
+     "25": "A comunidade tem uma “abordagem inter-religiosa” para se relacionar com os seus vizinhos não judeus e concentra-se na educação e em projetos conjuntos com a Diocese católica, a comunidade muçulmana e outras comunidades.",
+     "26": "A criação do Museu Judaico do Porto insere-se numa estratégia da comunidade judaica local de combate ao antissemitismo — estratégia que também inclui visitas de escolas à Sinagoga Kadoorie Mekor Haim; filmes sobre a história dos judeus em Portugal; cursos para professores do ensino secundário e outros interessados em temas relacionados com o judaísmo e a história dos judeus; e visitas ao Museu do Holocausto da cidade.",
+     "27": "Em 2021 o filme \"1618\", produzido no âmbito do projeto social e cultural entre as comunidades judaica e católica do Porto, torna-se o filme português mais premiado de sempre.",
+     "28": "Em janeiro de 2019, o Presidente da República, Marcelo Rebelo de Sousa, visitou a Sinagoga do Porto, onde assistiu à celebração do Cabalat Shabat, após a qual usou da palavra.",
+     "29": "À chegada, o Chefe de Estado foi recebido pelo Presidente da Comunidade Judaica do Porto, Dias Ben Zion, e pelo Rabino-Chefe, Daniel Litvak.",
+     "3": "É a maior sinagoga da Península Ibérica e situa-se na Rua de Guerra Junqueiro, na cidade do Porto, em Portugal.",
+     "30": "Em Setembro de 2020, a Comunidade Judaica do Porto foi recebida pelo Presidente da Câmara do Porto, Rui Moreira, nos Paços do Concelho.",
+     "4": "A história da sinagoga Kadoorie está intrinsecamente ligada à história do seu fundador, capitão Artur Barros Basto, um oficial do exército português convertido ao Judaísmo e que se tornou um importante líder comunitário.",
+     "5": "Tendo montado a sua vida no Porto, em 1921, o capitão tratou logo de reunir cerca de vinte judeus asquenazim naturais da Lituânia, Polónia, Alemanha e Rússia, recém-chegados à cidade e que viviam do comércio.",
+     "6": "Estes não possuíam sinagoga, não estavam organizados e tinham que se deslocar a Lisboa sempre que, por motivos religiosos, era necessário.",
+     "7": "Em 1923, foi registada oficialmente no Governo Civil do Porto a Comunidade Israelita do Porto.",
+     "8": "Da mesma faziam parte o capitão Barros Basto e as famílias asquenazim.",
+     "9": "O actual edifício da sinagoga só começaria a ser construído alguns anos mais tarde, mas a comunidade organizou-se e arrendou provisoriamente uma casa, na Rua Elias Garcia, que passou a funcionar como sinagoga."
+    },
+    "ref": "Q1140204"
+   }
+  ],
+  "legenda": null,
+  "nome": "Sinagoga Kadoorie",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q124752095",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Centro Comercial STOP (também conhecido como Centro Cultural STOP) é um edifício localizado no Porto, Portugal, que funcionou como centro comercial desde a sua abertura em 1982.",
+     "10": "Sob a direção do maestro Tim Steiner a STOPESTRA, que era formada por mais de 100 bandas musicais, apresentou vários concertos na cidade e no país, com o apoio da Casa da Música.",
+     "11": "Um número de pessoas terão sido responsáveis por quase de 600 reclamações de ruído ao longo de 15 anos.",
+     "12": "Já em anos anteriores se falava na possibilidade do encerramento do STOP por falta de licenças e segurança.",
+     "13": "A Câmara Municipal alegou a falta de licenças e insegurança contra incêndios, para o fecho do local.",
+     "14": "Parte do argumento sobre a falta de segurança, centrava-se em torno de uma porta de incêndio bloqueada com tijolos e mais tarde com cimento, desde o exterior, pelo proprietário do terreno contíguo, a empresa Imóveis e Empreendimentos Hoteleiros Investimentos.",
+     "15": "Este caso está atualmente a ser discutido em tribunal, sendo que se considera que o bloqueio da saída de emergência será o maior entrave à 'regularização' do espaço.",
+     "16": "No dia 18 de Julho de 2023, o Centro foi alvo de uma operação policial, com origem numa ordem de encerramento do espaço dada pelo então presidente da Câmara Municipal do Porto, Rui Moreira.",
+     "17": "Esta intervenção resultou no encerramento de 105 das 126 lojas do Centro, pela Polícia Municipal.",
+     "18": "Foram colocados selos nas lojas com o texto \"AVISO: Estabelecimento selado pela Câmara Municipal do Porto\".",
+     "19": "Esta ação gerou uma onda de contestação na cidade.",
+     "2": "Atualmente, alberga dezenas de estúdios e salas de ensaio que servem como espaço criativo 'underground' para diversos géneros musicais e artistas da cena musical portuense.",
+     "20": "Em resposta à forte ação policial que resultou no encerramento do STOP ao público, bem como na selagem dos Estúdios Musicais pela polícia, no dia 18 de Julho de 2023, uma manifestação espontânea com centenas de pessoas, em frente ao STOP, bloqueou por mais de 5 horas a rua do Heroísmo, até ao fim da noite.",
+     "21": "No dia 24 de Julho de 2023 foi realizada uma manifestação frente à Câmara Municipal, em que milhares de pessoas exigiram a reabertura do Centro.",
+     "22": "A petição \"Em Defesa dos Músicos do CC Stop, do Porto, da Cultura e da Transparência no Processo Urbanístico\", lançada em 28 de agosto, reuniu mais de oito mil assinaturas.",
+     "23": "No dia 1 de Setembro de 2023 Setembro, a Câmara Municipal emitiu um despacho de cessação de utilização do edifício, contra o qual, no dia 22 de Setembro de 2023, decorreu uma manifestação contra o encerramento do espaço.",
+     "24": "No entanto, o encerramento foi impedido após uma previdência cautelar, à qual se somaram os protestos na rua, bem como milhares de assinaturas à petição.",
+     "25": "No dia 24 de Julho de 2024 decorreu uma manifestação em frente ao STOP, um ano após os primeiros protestos.",
+     "26": "A manifestação não foi autorizada pela administração, que encerrou o espaço ao público nesse dia.",
+     "27": "Após protestos e diversas negociações, o espaço foi reaberto a 4 de Agosto de 2023, com um corpo de Bombeiros Sapadores em permanência à porta, situação que se manteve por um ano.",
+     "28": "Em Setembro de 2023, com o despacho de cessação do uso do espaço, o STOP ficou novamente ameaçado de fecho, o qual foi evitado, após protestos e negociações.",
+     "29": "A nova administração aprovou um plano de funcionamento para o STOP, com novas regras e regulamentos, como a proibição do uso do espaço durante as horas noturnas e a implementação de um sistema de videovigilância, bem como a realização de algumas obras no edifício, sinalização de emergência e colocação de extintores.",
+     "3": "Vários meios de comunicação referem que o STOP é \"a maior sala de ensaios na Europa\" O Centro Comercial STOP foi inicialmente uma garagem de automóveis nos anos 1950.",
+     "30": "Desde 2023, vários artistas denunciaram o aumento de rendas, e término de contratos, bem como o aumento exponencial dos valores imobiliários das salas de ensaio, e a sua venda.",
+     "4": "Após conversão em 1982, tornou-se o segundo maior centro comercial do Porto, com lojas de retalho, cafés e cinemas modernos.",
+     "5": "Com o surgimento de centros comerciais maiores, entrou em declínio nos anos 1990.",
+     "6": "Ao longo dos anos, as lojas comerciais foram gradualmente convertidas pelos artistas residentes, em estúdios e salas de ensaio, transformando o STOP num centro musical único na cidade.",
+     "7": "Os espaços musicais foram criados e adaptados pelos músicos numa lógica de auto-gestão e auto-construção durante décadas, resultando numa comunidade vibrante e criativa.",
+     "8": "É apelidado como \"a verdadeira Casa da Música do Porto\".",
+     "9": "Foi, em 2023, alvo de um polémico processo de despejo pela Câmara Municipal do Porto , tendo sido encerrado por duas semanas, durante as quais cerca de 600 músicos residentes foram forçados a abandonar o espaço."
+    },
+    "ref": "Q124752095"
+   }
+  ],
+  "legenda": null,
+  "nome": "Centro Comercial STOP (CCSTOP)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q1269368",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Templo constituído por nave, capela-mor e torre adossada a eixo no tardoz desta.",
+     "10": "Lateralmente surgem duas sineiras em arco de volta perfeita, que se alinham com as pilastras duplas inferiores, ornamentadas nos flancos por volutas recortadas e relevadas, também rematadas por flor-de-lis.",
+     "11": "No tardoz desta igreja eleva-se a torre sineira.",
+     "12": "Para além dos trabalhos de cantaria salienta-se nesta igreja a figuração e os retábulos de talha dourada considerados dos melhores exemplares da arte respeitantes ao período joanino.",
+     "13": "Um anterior templo, eventualmente românico e localizado a pouca distância deste, estaria em ruínas sendo necessário prever a sua substituição.",
+     "14": "Impulsionada pelo Abade Pedro de Barros Ribeiro, com responsabilidade atribuída ao mestre Domingos da Costa, a atual igreja é construída entre 1729 e 1737, concluindo-se a sua capela-mor e sacristia no ano de 1750.",
+     "15": "Neste ano é adjudicado ao mestre-entalhador Manuel da Costa Andrade o seu retábulo.",
+     "16": "Por morte de Domingos da Costa, o mestre José Maria Bouças e outros continuam a sua construção.",
+     "17": "Em 1881 é concluída a torre e em 1934 sofre uma reforma decorativa interior.",
+     "18": "Sendo uma pequena igreja, o seu interior ostenta retábulos em talha dourada que são considerados dos melhores exemplares nacionais do período joanino.",
+     "19": "Templo católico de referência identitária para a comunidade de proximidade.",
+     "2": "De cada lado da planta surgem dois volumes, um respeitante à capela mortuária e à sacristia, e o outro aos serviços administrativos.",
+     "3": "A sua fachada barroca apresenta dois níveis e três registos.",
+     "4": "Nos cunhais, um conjunto duplo de pilastra enquadra, ao centro, a porta de entrada.",
+     "5": "Esta é de verga reta sobrepujada por um óculo a eixo.",
+     "6": "Envolve este conjunto uma moldura recortada em granito preenchida com volutas relevadas, pingentes, frisos, ornatos e uma flor-de-lis como chave.",
+     "7": "Por cima corre um largo friso e cornija que, acompanhada por outro friso, se eleva ao centro recortando-se em volutas salientes.",
+     "8": "O friso continua em dois arcos de volta perfeita que culminam, ao centro, em pequena cornija onde se apoia uma esfera sobre um pé.",
+     "9": "Segue-se uma empena recortada que se sobreleva terminando em arco de volta perfeita com frisos, cornija, duas volutas laterais, uma chave em Flor-de-lis e, por detrás, a cruz que se ergue acima de todo o conjunto."
+    },
+    "ref": "porto-pdm:civ:511"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São Miguel de Nevogilde localiza-se na freguesia de Nevogilde, na cidade do Porto, em Portugal.",
+     "2": "Trata-se de uma igreja erguida no século XVIII, quando Nevogilde contava com poucos habitantes, ligados essencialmente ao trabalho agrícola.",
+     "3": "De cariz barroco, destaca-se a decoração da fachada que, apesar de simples, expressa nitidamente a exuberância do barroco joanino.",
+     "4": "De pequenas dimensões, apresenta apenas uma nave e uma capela-mor.",
+     "5": "Foi classificado como Monumento de interesse público (MIP) pelo IGESPAR em 16 de Setembro de 2010"
+    },
+    "ref": "Q1269368"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Miguel de Nevogilde",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q127708",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela de Carlos Alberto é um cenotáfio que, alguns anos após a sua construção, foi envolvido pelos Jardins do Palácio de Cristal, na cidade do Porto.",
+     "10": "O seu corpo foi trasladado para Turim, em Itália.",
+     "11": "Alguns anos depois, a meia-irmã Augusta de Montléart mandou construir este cenotáfio em sua memória, junto à dita quinta.",
+     "12": "As obras duraram perto de seis anos.",
+     "13": "No interior foram colocadas três esculturas, adquiridas em Paris.",
+     "14": "A primeira missa nesta capela-cenotáfio foi celebrada em 25 de Dezembro de 1861.",
+     "15": "A capela foi depois propriedade da Casa de Bragança, e isto até 1950, quando foi doada à Câmara do Porto pela rainha no exílio Dona Amélia.",
+     "16": "Em época recente a capela passou a albergar os serviços religiosos da Paróquia da Santíssima Trindade da Igreja Luterana de Portugal, embora continue a ser propriedade do Município do Porto.",
+     "2": "É considerado o maior cenotáfio romântico em Portugal.",
+     "3": "A capela foi construída por iniciativa da princesa Augusta de Montléart, em memória do seu meio-irmão, o Rei do Piemonte-Sardenha, Carlos Alberto.",
+     "4": "Carlos Alberto é geralmente considerado como o pai da unificação da Itália, país que se formou somente depois da sua morte, a partir de várias entidades políticas, algumas das quais mais ou menos controladas pelo Império Austríaco.",
+     "5": "Carlos Alberto quis unificar sob o seu ceptro toda a Itália, mas teve de abdicar do trono da Sardenha-Piemonte, exilando-se no Porto em 1849, depois de ter sido derrotado pelos austríacos na Batalha de Novara.",
+     "6": "Ao chegar ao Porto, o monarca hospedou-se na Hospedaria do Peixe, a funcionar no Palacete dos Viscondes de Balsemão, na então Praça dos Ferradores — hoje Praça Carlos Alberto, em memória da sua passagem pela referida hospedaria.",
+     "7": "Ali ficou, enquanto não lhe era disponibilizado um local para residir.",
+     "8": "Acabou mais tarde por se mudar para a Quinta da Macieirinha, (posterior Museu Romântico).",
+     "9": "Ali morreu em 1849."
+    },
+    "ref": "Q127708"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Carlos Alberto",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q1371109",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Com projeto da autoria do arquiteto Joaquim da Costa Lima, ergue-se em alvenaria e cantaria lavrada de pedra de granito dignificando, pelo porte e desenho neoclássico, a cidade e a sua Associação Comercial do Porto.",
+     "10": "De cada lado deste registo central, a fachada completa-se simetricamente em quatro níveis, cada com um conjunto de seis vãos de janela de verga reta ou curva, no terceiro nível em porta com gradeamentos de sacada e coroados por frontões triangulares.",
+     "11": "Para a rua da Bolsa apresenta-se uma fachada com cunhais, pilastras e modinaturas de vãos em cantaria lavrada destacada por reboco pintado, mantendo-se a mesma estética neoclássica do desenho e da estruturação hierárquica dos vãos.",
+     "12": "Ao centro desta fachada sobressai um registo em cantaria lavrada aparente que acompanha três níveis e verticaliza entre pilastras três registos.",
+     "13": "No piso térreo está a entrada lateral de três vãos de porta em arco de volta perfeita, ostentando uma expressiva marquise envidraçada em ferro fundido decorado com relevos, treliças elaboradas e tirantes amarrados em cabeças zoomórficas.",
+     "14": "Um frontão triangular remate este registo central, tendo no seu tímpano um medalhão ornamentado por festões, com a inscrição «1859».",
+     "15": "Arquitetura neoclássica que se destaca pelo seu porte elegante e desenho de época, expressivamente decorado nas suas cantarias lavradas, gradeamentos e marquise em ferro fundido, clarabóia e caixilharias em madeira.",
+     "16": "No seu interior destacam-se as decorações dos ambientes, o seu Salão Árabe, o Gabinete da Presidência, a Sala dos Retratos ou da Audiências entre outros espaços, as pinturas da clarabóia, os brasões do pátio, entre muitos outros pormenores, ornatos e decorações em estuques, pinturas, madeiramentos e ferro.",
+     "17": "Em 1241 os franciscanos instalam-se no Porto, após um consenso entre a Santa Sé, o bispo e o cabido da cidade.",
+     "18": "Em 1244, a publicação da Bula do Papa Inocêncio IV permite a construção do convento franciscano, em terrenos doados fora de muralhas, no exterior da urbe, num local chamado de Redondela.",
+     "19": "O convento e uma igreja primitiva são erguidos sendo, esta última, sob o patrocínio do rei D. Fernando, substituída por outra nova, no ano de 1383.",
+     "2": "Ocupando as áreas outrora pertencentes ao desaparecido Convento de S. Francisco, tem uma implantação que se desenvolve em torno de um pátio, com telhados diferenciados e uma expressiva clarabóia.",
+     "20": "Seguem-se diversas obras de melhoramentos e, já no século XVIII, entre 1771 e 1778, o convento é reconstruído face ao seu mau estado de conservação.",
+     "21": "Mais tarde, entre 1810 e 1822, é o mesmo ocupado por tropas portuguesas com um hospital militar, para depois, em 1832, ser utilizado como quartel do Batalhão de Caçadores 5.",
+     "22": "No fim do Cerco do Porto, um incêndio destrói as áreas do convento que são depois, em 1834, utilizadas como praça pelos comerciantes, enquanto a igreja é ocupada como armazém da Alfândega.",
+     "23": "Estando o convento em ruínas, em 1839, é enviado a Lisboa um projeto para uma construção que o deveria substituir, e que incluía um projeto urbanístico que delapidaria a cabeceira da igreja.",
+     "24": "Levantaram-se, então, as vozes da Associação Comercial do Porto e dos Mesários da Ordem Terceira contra esta vontade manifestada pela Câmara originando, em 1840, a publicação de uma Portaria do Ministro Rodrigo da Fonseca Magalhães que autorizava a obra mas hipotecava o convento como garantia.",
+     "25": "Resolvido o pleito, no ano de 1841, D. Maira I dá à Associação Comercial do Porto a propriedade do convento iniciando-se, então, as obras do Palácio da Bolsa, em 1842, nova sede desta associação.",
+     "26": "Em 1848 é inaugurado o edifício cujas obras só terminam no ano de 1853, com a instalação da casa do tribunal.",
+     "27": "A exposição Industrial do Porto é nesta casa acolhida em 1861, iniciando-se as obras do Salão Árabe em 1862, inaugurado em 1880.",
+     "28": "Deste mesmo ano data a apresentação do projeto de Tomé Soller para a cobertura do pátio do claustro, e o desenho de Luigi Manini dos brasões para essa cobertura.",
+     "29": "A 21 de novembro de 1891 é inaugurada a Bolsa Oficial Geral, pelo rei D. Carlos I e pela rainha D. Amélia.",
+     "3": "Acompanhando a pendente da encosta voltada ao rio, a fachada principal deste palácio estabelece um alto embasamento vencido por uma escadaria em pedra ornamentada, pela qual se acede a uma arcada tripla de arcos em volta perfeita que corresponde à sua entrada principal.",
+     "30": "De 1908-1909 data a marquise metálica existente na entrada lateral e a pintura alegórica da abóbada da escadaria, da autoria de António Ramalho.",
+     "4": "Os vãos desta arcada são preenchidos por portas e bandeiras em ferro fundido decoradas com relevos e os símbolos brasonados da Cidade e da Associação.",
+     "5": "Na porta do centro está a inscrição «Praça do Commercio» e logo acima na cantaria «Associação Comercial do Porto».",
+     "6": "Neste registo central, a arcada tripla é sobrepujada por uma larga varanda com seções abalaustradas delimitadas entre quatro altas colunas dóricas.",
+     "7": "Nesta varanda interior que acompanha dois níveis, abrem-se cinco portas coroadas por frontões triangulares e três janelas.",
+     "8": "Na arquitrave está inscrito o ano de «1834», seguindo-se um frontão triangular com um óculo decorado por festões no seu tímpano.",
+     "9": "Uma torre em pedra ergue-se três níveis acima do conjunto."
+    },
+    "ref": "porto-pdm:civ:414"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio da Bolsa, ou Palácio da Associação Comercial do Porto, na cidade do Porto, em Portugal, começou a ser construído em Outubro de 1842, em virtude do encerramento da Casa da Bolsa do Comércio, o que obrigou temporariamente os comerciantes portuenses a discutirem os seus negócios na Rua dos Ingleses, em pleno ar livre.",
+     "10": "Foram sobretudo estrangeiros, provenientes de França, Espanha, Alemanha e Brasil, mas também Tailândia, Indonésia, Malásia ou Singapura totalizando mais de 40 países.",
+     "11": "O número de visitantes portugueses (perto de 29 mil) foi ultrapassado pelos franceses (que passaram os 46 mil) em 2013.",
+     "12": "2014 - Em 2014, o monumento reuniu mais de 250 mil turistas, o que representa um acréscimo de 15% face ao ano de 2013.",
+     "13": "O palácio foi sobretudo visitado por turistas estrangeiros, com destaque para os oriundos de França, Espanha, Alemanha, Brasil e Itália, representando os portugueses cerca de um quarto das presenças.",
+     "14": "O número de visitantes portugueses, que ultrapassou os 68 mil, registou um crescimento de 146% face aos 27 mil do ano anterior, ultrapassando os franceses (37 mil) e os espanhóis (30 mil) no ‘ranking’ dos países de origem dos turistas que visitaram o palácio.",
+     "2": "Com uma mistura de estilos arquitectónicos o edifício apresenta em todo o seu esplendor, traços do neoclássico oitocentista, arquitectura toscana, assim como o neopaladiano inglês.",
+     "3": "Nas ainda por dentro e revestido a ouro.",
+     "4": "Sede da Associação Comercial do Porto, serve agora para os mais diversos eventos culturais, sociais e políticos da cidade.",
+     "5": "O Salão Árabe detém o maior destaque de todas as salas do palácio devido, como o nome indica, a estuques do século XIX legendados a ouro com caracteres arábicos que preenchem as paredes e tecto da sala.",
+     "6": "É neste salão que tem lugar as homenagens a chefes-de-estado que visitam a cidade.",
+     "7": "Na Sala dos Retratos encontra-se uma famosa mesa do entalhador Zeferino José Pinto que levou três anos a ser construída, revelando-se um \"exemplar altamente qualificado em todas as exposições internacionais a que concorreu\".",
+     "8": "O Palácio da Bolsa está aberto para Visitas turísticas pagas, sendo um dos edifícios patrimoniais mais procurados da cidade do Porto.",
+     "9": "2013 - Em 2013, mais de 220 mil turistas escolheram o Palácio da Bolsa como local de paragem obrigatória."
+    },
+    "ref": "Q1371109"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio da Bolsa",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q1402131",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Feitoria Inglesa é um edifício localizado na zona histórica do Porto, em Portugal.",
+     "10": "A fachada principal apresenta um aspeto classicizante, distribuindo-se em quatro registos.",
+     "11": "O piso térreo é formado por sete arcos que dão acesso a uma galeria exterior e à entrada do edifício.",
+     "12": "O andar principal é formado por altas aberturas, com varandas e frontões.",
+     "13": "A frontaria remata com uma platibanda, decorada por balaústres e festões.",
+     "14": "No interior são de salientar a formosa escadaria, com a respetiva claraboia, a sala de baile e a monumental cozinha.",
+     "15": "Situada no último andar, esta cozinha ainda conserva todo o equipamento original e a baixela primitiva.",
+     "16": "A Feitoria Inglesa dispõe, ainda, de uma vasta biblioteca e um espólio notável, com mobiliário Chippendale, porcelanas e faianças de qualidade.",
+     "17": "Em 1811, a Feitoria Inglesa assumiu a atual estrutura, gerida por empresas de vinho do porto com raízes britânicas, adotando a designação oficial de \"The British Association\".",
+     "18": "Atualmente conta com oito empresas associadas e doze membros efetivos que são administradores das empresas associadas.",
+     "19": "A Feitoria Inglesa promove os grandes vinhos do Porto nomeadamente os vintages e mantém tradições seculares, marcantes para uma associação com mais de duzentos anos de existência.",
+     "2": "Este edifício é um excelente testemunho da Aliança Luso-Britânica e do peso da comunidade britânica na cidade, grandemente empenhada no comércio do Vinho do Porto.",
+     "20": "A Feitoria Inglesa é gerida num esquema de rotação anual, assumindo a gestão das instalações e a execução do plano de atividades.",
+     "21": "O presidente designa-se Treasurer (tesoureiro) e tem o apoio de um Management Committee (Conselho de Administração) composto por cinco elementos, dos quais se destacam o past Treasurer e o next year's Treasurer.",
+     "22": "A gestão diária da Feitoria fica a cargo do Manager (gestor) que assegura o seu funcionamento e a execução das várias atividades que ocorrem ao longo do ano.",
+     "23": "Das tradições seculares da Feitoria Inglesa salientam-se algumas que fazem parte do seu plano anual de atividades e que são marcantes na vida da Associação: Wednesday Lunches: nos quais os membros e os seus convidados juntam-se à mesa para um almoço informal.",
+     "24": "Os aperitivos começam a ser servidos às 13 horas na Drawing Room, onde normalmente está exposto o jornal The Times do mesmo dia do século anterior.",
+     "25": "Treasurer's Dinner: realiza-se na terceira ou quarta sexta-feira de novembro e para o qual são convidados os membros da Associação.",
+     "26": "O tesoureiro convida também uma figura que se tenha destacado na sua vida pessoal ou profissional para fazer um discurso na altura em que se apreciam os vintages.",
+     "27": "Christmas Party: realiza-se na noite do último sábado antes do Natal e conta com a presença dos membros da Feitoria e amigos.",
+     "28": "É comum juntarem-se cerca de duzentas pessoas.",
+     "29": "A festa só termina no início da manhã do dia seguinte, após ser servido um pequeno-almoço.",
+     "3": "Nos séculos XVI a XVIII, as feitorias serviram para defender os interesses dos comerciantes estrangeiros residentes em vários países do mundo.",
+     "30": "Os vintages servidos nos almoços e jantares oficiais da Feitoria são selecionados pelo tesoureiro entre as cerca de quinze mil garrafas guardadas na cave do edifício, com referências que incluem os anos clássicos dos séculos XX e XXI.",
+     "4": "Em Portugal, a mais antiga feitoria inglesa data do século XVI e localizava-se em Viana do Castelo.",
+     "5": "No Porto, o primeiro regulamento da Factory House of Oporto surgiu em 1727, sendo o atual edifício construído entre 1785 e 1790, de acordo com um projeto do cônsul inglês John Whitehead.",
+     "6": "A sua construção foi inteiramente financiada pelas contribuições anuais feitas pelos comerciantes britânicos sediados na cidade.",
+     "7": "A Feitoria Inglesa é a única Factory House que sobreviveu até à atualidade das diversas que existiam em todo o mundo.",
+     "8": "Outros símbolos da presença britânica na cidade do Porto são o Oporto Cricket and Lawn Tennis Club, fundado em 1855, e a Oporto British School que, fundada em 1894, é a mais antiga escola de estilo britânico no continente europeu.",
+     "9": "Arquitetonicamente, a Feitoria Inglesa é inspirada no estilo palladiano."
+    },
+    "ref": "Q1402131"
+   }
+  ],
+  "legenda": null,
+  "nome": "Feitoria Inglesa",
+  "tipo": "monumento"
+ }
+]

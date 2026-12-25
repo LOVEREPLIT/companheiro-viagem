@@ -1,0 +1,208 @@
+[
+ {
+  "entidade": "porto-pdm:areas:28",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.Quarteirões de moradias; blocos ou casas em banda projetadas no séc. XX.",
+     "2": "Unidade Residencial de moradias unifamiliares que mantém harmonia e equilíbrio estético.",
+     "3": "Edificado datado das décadas de 60, 70 e 80 do século XX."
+    },
+    "ref": "porto-pdm:areas:28"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial Rua Cónego Ferreira Pinto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:29",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro construído de acordo com o Plano de Melhoramentos de 1955-1956 (1ª fase).",
+     "2": "Conjunto arquitetónico residencial multifamiliar.de habitação económica de promoção pública municipal.",
+     "3": "Conjunto de grande dimensão composto por edifícios multifamiliares em banda de quatro pisos, com fogos T1, T2, T3 e T4, formando quarteirões abertos."
+    },
+    "ref": "porto-pdm:areas:29"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do Carvalhido Rua de Sousa Pinto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:3",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "No âmbito do projeto de alojamento SAAL.",
+     "2": "Quarteirões de moradias; blocos ou casas em banda projetadas no séc. XX.",
+     "3": "Conjunto arquitetónico residencial unifamiliar.",
+     "4": "Habitação económica de promoção pública estatal (FFH / Operação SAAL).",
+     "5": "Conjunto de pequena dimensão, composto por casas unifamiliares em banda de dois pisos, com logradouro junto à frente, e fachadas orientadas para a via pública.",
+     "6": "Em 1974 com o Iº Governo Provisório o arqtº Nuno Portas à data Secretário de Estado da Habitação e Urbanismo, apresenta o \"Programa de ações prioritárias a considerar pelos serviços do Fundo de Fomento da Habitação\" (FFH).",
+     "7": "Este programa procurava definir uma política de atuação para a Habitação, destinado à populações mais carenciadas, mas com capacidade de auto-organização, concedendo o Estado ajuda na implantação dos novos bairros de realojamento, infraestruturas, apoio técnico e financiamento.",
+     "8": "O Serviço de Apoio Ambulatório Local (SAAL) pressupunha a avaliação das potenciais localizações para operações de \"autoconstrução\" e a possibilidade de um sistema de crédito concedido pelo FFH a grupos de moradores ou cooperativas, e a preparação de pessoal técnico de enquadramento da mão-de-obra local, desempregada, ou em sistema de voluntariado, para se constituírem grupos de construção, saneamento e urbanização."
+    },
+    "ref": "porto-pdm:areas:3"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do SAAL / Antas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:30",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "Edificado de século XIX e XX.",
+     "3": "A artéria de S. Roque da Lameira ocupa o território que em tempos idos pertencia à Quinta de S. Roque.",
+     "4": "Foi em tempos uma das vias principais de acesso à cidade e corresponde a um troço da antiga Estrada Real nº 33.",
+     "5": "Em 1941 a Câmara do Porto aprovou o projecto de alargamento desta artéria.",
+     "6": "Principia na Estrada da Circunvalação e termina na Praça das Flores.A figura de S. Roque (1293-1327) era um santo de origem francesa protetor das pestes."
+    },
+    "ref": "porto-pdm:areas:30"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de S. Roque/ Belavista",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:31",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "Edificado dos séculos XVIII, XIX e XX que ainda mantêm alguma ruralidade a par de construções mais recentes."
+    },
+    "ref": "porto-pdm:areas:31"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto de Edifícios na Rua Marques Marinho",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:32",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixo viário da Rua do Amial confrontando com a VCI (Via de Cintura Interna); conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "Conjunto de habitação económica de promoção estatal decorrente do programa desenvolvido pelo Estado Novo.",
+     "3": "Agrupamento de moradias unifamiliares, de renda económica, geminadas duas a duas e em banda, com quintal e jardim.",
+     "4": "Predominam as fachadas simples de unidade tipológica, organizadas segundo classes diferenciadas de A a D. Paredes em alvenaria mista, rebocadas e pintadas de cores variadas, vãos destacados por molduras salientes, cobertura em telha cerâmica.",
+     "5": "Contemporâneo dos bairros Marechal Gomes da Costa, da Vilarinha e António Aroso, estabelecido pelo decreto-lei 33278 de 24 de Novembro de 1943, que define a construção de mais duas classes, a C e D."
+    },
+    "ref": "porto-pdm:areas:32"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto Habitacional do Amial",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:33",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Bairro do Carriçal foi construído em 1961 e requalificado em 2009.",
+     "2": "Bairro da Azenha; área com unidade morfológica contemporânea de traçado regular; com perímetro triangular.",
+     "3": "Habitação económica de promoção pública estatal.",
+     "4": "Bairro de casas económicas de média dimensão composto por casas geminadas unifamiliares térreas das classes A (tipo 1; 2 e 3) e B (tipo 2 e 3) com logradouro no tardoz.",
+     "5": "O Bairro do Carriçal é um conjunto arquitetónico residencial multifamiliar de habitação económica de promoção pública municipal, enquadrada no Plano de Melhoramentos do Porto (1.ª fase).",
+     "6": "Conjunto de média dimensão composto por edifícios multifamiliares em banda de quatro pisos, formando quarteirões abertos.",
+     "7": "É composto por 13 blocos, de 5 pisos."
+    },
+    "ref": "porto-pdm:areas:33"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do Carriçal e Azenha",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:34",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixos viários resultantes da política de expansão urbana de finais do século XIX; início de século XX decorrentes do dinamismo inerente à construção da 5ª Secção da Linha de Caminho de Ferro (Estação de Campanhã) Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "A rua de Justino Teixeira, próxima da Estação de Campanha homenageia a memória do diretor dos Caminhos de Ferro do Minho e Douro, Augusto César Justino Teixeira que dirigiu a construção da Ponte de Luíz I. Tem início na Rua de Pinto Bessa e termina na Praça das Flores.",
+     "3": "O antigo topónimo era Rua Nova da Estação."
+    },
+    "ref": "porto-pdm:areas:34"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial da Rua Justino Teixeira",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:35",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixos viários resultantes da política de expansão urbana do século XX e Plano Diretor Municipal de Robert Auzelle.",
+     "2": "Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "3": "A Avenida dos Combatente da Grande Guerra foi rasgada no início do século XX, nos terrenos pertencentes a antigas quintas das quais hoje em dia restam vestígios (Quinta dos Cepedas).Com a criação desta larga artéria pretendia-se criar na zona oriental da cidade uma réplica à Avenida do Marechal Gomes da Costa, no eixo Foz - Boavista, com casas de habitação unifamiliar para uma elite portuense.",
+     "4": "A zona das Antas na altura da elaboração do Plano Diretor da Cidade de 1962, apresentava-se estruturada a partir da rua de Costa Cabral, que desde a cidade amuralhada, estabelecia no prolongamento da rua do Bonjardim e na rua de santa Catarina, a comunicação entre o centro e a zona nordeste da cidade, prolongando-se na estrada para Guimarães.",
+     "5": "O Bairro Operário das Antas foi construído por iniciativa do jornal \" O Comércio do Porto\" devido ao aumento da população, vinda das zonas rurais para ocupar lugares na indústria em desenvolvimento conduzindo ao aparecimento das ilhas e dos bairros operários, situados em locais de maior densidade industrial.",
+     "6": "Os bairros operários estenderam-se um pouco por toda a cidade.",
+     "7": "O Bairro Operário das Antas é constituído por habitações reunidas em grupos de quatro,formando um único edifício no meio de uma parcela de terreno dividida em quatro partes iguais.",
+     "8": "A cada habitação correspondia um ângulo do edifício, com duas fachadas livres e um jardim independente.",
+     "9": "Cada uma destas habitações, de dois pisos, era composta por uma sala de estar, uma sala de jantar, cozinha, dois quartos, e um pequeno jardim."
+    },
+    "ref": "porto-pdm:areas:35"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edificado da Rua da Constituição/Combatentes da Grande Guerra /Antas/Rua de La Couture/Bairro Operário das Antas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:36",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixos viários resultantes da política de expansão urbana Almadina.",
+     "10": "O topónimo atual foi-lhe atribuído em 1913.",
+     "2": "Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "3": "A rua do Bonjardim era o troço da Antiga Estrada de Guimarães desde a Porta de Carros ao Largo da Aguardente (atual praça do Marquês).O Bonjardim é um dos velhos topónimos portuenses que recordam a paisagem rústica às portas da cidade.",
+     "4": "Aqui ainda presente edificado dos séculos XVIII e XIX.",
+     "5": "No Porto oriental no início do século XX arrancava aquela que viria a ser a espinha dorsal no desenvolvimento futuro da zona do Bonfim, a Avenida de Fernão de Magalhães.",
+     "6": "O pequeno troço da Avenida de Fernão de Magalhães surge ainda com o nome de Rua Nova de Montebelo, entre o tramo noroeste da Rua de Barros Lima e a recém aberta Rua Nova de S. Crispim, que fazia a ligação ao moderno Largo da Rainha D. Amélia (antes Largo da Póvoa).",
+     "7": "O arruamento de Santos Pousada, em 1839 e de acordo com a planta de Joaquim da Costa Lima aparece como um longo, estreito e tortuoso caminho rural ainda sem designação, que conduzia ao lugar da Póvoa de Cima (local onde hoje se implanta a atual Praça da Rainha D. Amélia).",
+     "8": "Em 1878 recebeu o nome de S. Jerónimo .",
+     "9": "A conclusão da Rua de S. Jerónimo consta do Plano de Melhoramentos da Cidade do Porto de 1881."
+    },
+    "ref": "porto-pdm:areas:36"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edificado da Rua de Fernão de Magalhães /Santos Pousada /Alegria/Santa Catarina/Bonjardim",
+  "tipo": "jardim"
+ }
+]

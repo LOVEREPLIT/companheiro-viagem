@@ -1,0 +1,402 @@
+[
+ {
+  "entidade": "wd:Q917274",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Foi construída nos antigos terrenos da Remise da Boavista impulsionando a renovação urbana e social de toda a área envolvente.",
+     "10": "Construção polémica, cedo cativou os portuenses pelo carácter que imprimiu à Cidade e às novas dinâmicas culturais que se estabeleceram.",
+     "2": "A Casa da Música é o primeiro equipamento português exclusivamente dedicado à Música.",
+     "3": "Com início no ano de 1999 são convidados para o seu Concurso de Arquitetura vários arquitetos de renome, tendo sido escolhido o projeto do holandês Rem Koolhaas pela sua singularidade formal.",
+     "4": "De arquitetura contemporânea, ostenta uma grande volumetria em forma de poliedro irregular, com as faces pontualmente interrompidas por grandes envidraçados lisos ou ondulados.",
+     "5": "A envolvente revestida com mármore amarelo com veio castanho, completa e acentua a plasticidade do artefacto arquitetónico que se ergue estruturado em betão brando.",
+     "6": "A fachada principal salienta-se pela presença de uma escadaria e de um largo vão de entrada que não deixa revelar a natureza do seu interior de linguagem límpida e cuidadosamente materializada.",
+     "7": "Nele se destacam os auditórios Sala Suggia para mil duzentos e trinta e oito lugares com decoração em dourado e prateado, e um outro mais pequeno para trezentos lugares com um ambiente em tons vermelhos.",
+     "8": "No sexto piso, a sala “Vip” encontra-se decorada com azulejos pintados à mão com réplicas de painéis da azulejaria portuguesa existentes em museus nacionais e holandeses.",
+     "9": "Arquitetura de excelência, a Casa da Música é uma referencia internacional da arquitetura contemporânea."
+    },
+    "ref": "porto-pdm:civ:1712"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa da Música é uma sala de concertos e a segunda maior da cidade, localizada na Avenida da Boavista, no Porto, em Portugal.",
+     "10": "Acabou por ser inaugurada em Abril de 2005, mas os trabalhos só foram totalmente encerrados em Maio do ano seguinte.",
+     "11": "A construção do edifício trouxe novos desafios à engenharia, de maneira a conseguir a forma geométrica ímpar que o edifício tem.",
+     "12": "Os trabalhos de engenharia estiveram a cargo das empresas Ove Arup, em Londres, em conjunto com Afassociados, no Porto.",
+     "13": "A arquitetura do edifício foi aclamada internacionalmente.",
+     "14": "Nicolai Ouroussoff, crítico de arquitetura do New York Times, classificou-o como “o projecto mais atraente que o arquitecto Rem Koolhaas já alguma vez construiu” e como “um edifício cujo ardor intelectual está combinado com a sua beleza sensual”.",
+     "15": "Compara-o também “ao exuberante projeto” do Museu Guggenheim Bilbao do arquiteto Frank Gehry em Bilbao, Espanha. “Olhando apenas o aspeto original do edifício, verifica-se que esta é uma das mais importantes salas de espetáculos construída nos últimos 100 anos”, comparando-o à sala de espetáculos Walt Disney Concert Hall, em Los Angeles e ao auditório da \"Berlim Philharmonic\".",
+     "16": "A Casa da Música possui dois auditórios principais, embora outras áreas do edifício possam ser adaptadas para concertos ou espectáculos (oficinas, atividades educacionais, etc.).",
+     "17": "A Sala Suggia tem uma capacidade inicial de 1 238 lugares, mas pode variar de acordo com a ocasião.",
+     "18": "A Sala 2 é flexível, não sendo publicitado um número fixo de lugares, embora possa ser definida uma média de 300 lugares sentados e 650 lugares de pé, dependendo do tamanho e da localização do palco, da disposição das cadeiras, da presença e do tamanho do equipamento de som e de gravação, etc..",
+     "19": "Restaurante Casa da Música - No Restaurante pode apreciar uma cozinha com assinatura de autor, inspirada no mundo, confecionada com ingredientes de qualidade.",
+     "2": "Foi projetada pelo arquiteto holandês Rem Koolhaas, como parte do evento Porto Capital Europeia da Cultura em 2001 (Porto 2001).",
+     "20": "A Fundação Casa da Música mantém agrupamentos permanentes que asseguram uma programação regular e abrangem diversos períodos da história da música.",
+     "21": "Orquestra Sinfónica do Porto Casa da Música: O principal agrupamento sinfónico da instituição, dedicado à interpretação do grande repertório orquestral, desde o classicismo até às composições do século XXI.",
+     "22": "Remix Ensemble Casa da Música: Agrupamento de música contemporânea focado na criação atual.",
+     "23": "É reconhecido internacionalmente pela regularidade que realiza estreias de obras de compositores contemporâneos.",
+     "24": "Orquestra Barroca Casa da Música: Especializada na interpretação de música antiga (Barroco e Classicismo).",
+     "25": "O seu diferencial reside na utilização de instrumentos de época e na prática de execução historicamente informada.",
+     "26": "Coro Casa da Música: Agrupamento vocal profissional que apresenta um repertório eclético, abrangendo desde a polifonia renascentista até às linguagens vocais da atualidade.",
+     "27": "Coro Infantil Casa da Música: Agrupamento de cariz artístico e pedagógico voltado para a formação de jovens vozes, integrando a vertente de ensino e performance da instituição.",
+     "28": "Criada em 2007, a Digitópia é a plataforma e o núcleo de investigação, exploração e produção tecnológica digital da Casa da Música.",
+     "29": "Atua na intersecção entre a tecnologia, a criação artística e a educação.",
+     "3": "A construção só ficou concluída em 2005, transformando-se imediatamente num ícone da cidade.",
+     "30": "Além de desenvolver software de código aberto e instrumentos digitais (como a plataforma educativa digital Orelhudo! e a DigiBall), a Digitópia colabora regularmente com os agrupamentos residentes na execução de obras que exigem eletrónica em tempo real e componentes audiovisuais.",
+     "4": "Embora o concerto do dia de abertura ocorresse no dia 14 com os Clã e Lou Reed, o espaço só foi inaugurado no dia 15 de abril de 2005, pelo presidente da República Jorge Sampaio.",
+     "5": "O primeiro-ministro, políticos e a sociedade do Porto estiveram presentes para o concerto, dado pela Orquestra Nacional do Porto.",
+     "6": "A Casa da Música foi construída junto da Praça de Mouzinho de Albuquerque.",
+     "7": "O lugar onde foi construído o atual edifício era antes usado para recolha e reparação de carros elétricos que circulavam pela cidade do Porto.",
+     "8": "O custo inicial previsto para a construção, excluindo o valor dos terrenos, era de 33 milhões de euros, acabando por custar 111,2 milhões de euros e ficando concluída quatro anos depois do prazo inicial previsto.",
+     "9": "Em Julho de 1999, quando arrancaram os trabalhos preparatórios, o objetivo oficial ainda era o de que a Casa da Música abrisse as portas em Dezembro de 2001, a tempo de coincidir com o final da Capital Europeia da Cultura."
+    },
+    "ref": "Q917274"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa da Música",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q954483",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1930 é apresentado projeto da cabine-quiosque a erguer na praça da Liberdade, necessário para apoio das carreiras do Serviço de Transportes Coletivos do Porto.",
+     "2": "Com dois níveis, um mais amplo em subsolo, uma pequena área ergue-se num volume de topos em meio-hexágono ostentando desenho Arte Déco.",
+     "3": "Pilastras geometrizadas, decoradas por frisos e baixos-relevos, flanqueiam vãos de janelas com aventais decorados.",
+     "4": "Frisos de caneluras antecedem uma cornija saliente onde assenta uma platibanda recortada com elementos e decorações Déco.",
+     "5": "Quiosque de apoio funcional das carreiras do Serviço de Transportes Coletivos do Porto que apresenta cuidadas volumetrias e decorações de gosto Déco."
+    },
+    "ref": "porto-pdm:civ:864"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Quiosque do Serviço de Transportes Colectivos do Porto é um antigo quiosque na freguesia de Santo Ildefonso, cidade do Porto, em Portugal.",
+     "2": "Construído em betão, de planta rectangular com os cantos cortados, apresenta um estilo Art déco.",
+     "3": "O quiosque está classificado como Imóvel de Interesse Municipal, na sequência do decreto 67/97, publicado no Diário da República de 31 de dezembro.",
+     "4": "Este quiosque foi uma fonte de inspiração para um trabalho de design inovador em 2017 pelo famoso designer DRP, em que foi galardoado como património nacional, apresentando características portuguesas de art déco."
+    },
+    "ref": "Q954483"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quiosque do Serviço de Transportes Colectivos do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q9603263",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Alfândega Nova localiza-se na margem direita do rio Douro, na freguesia de Miragaia, na cidade e Distrito do Porto, em Portugal.",
+     "2": "O edifício foi mandado edificar a 25 de Setembro de 1859, na praia de Miragaia, segundo projecto do arquiteto francês Jean-François Colson, tendo o seu primeiro núcleo sido inaugurado em 1869 e terminada a construção dez anos mais tarde.",
+     "3": "A sua edificação implicou a construção da enorme plataforma do cais onde assenta a Alfândega e que substituiu a antiga praia de Miragaia.",
+     "4": "Complementarmente, de forma a facilitar o transporte de mercadorias, a Alfândega e a Estação de Campanhã foram ligadas por um ramal de caminho de ferro (Ramal da Alfândega) em 1888, tendo ainda sido aberta a rua Nova da Alfândega.",
+     "5": "Este conjunto de modificações é por muitos considerada como uma das mais profundas alterações urbanísticas e paisagísticas da cidade do Porto no século XIX.",
+     "6": "O conceito do edifício compreendia não apenas as infra-estruturas para a entrada e saída de mercadorias, mas também diversas estruturas de apoio tais como armazéns, vias-férreas, plataformas giratórias que facilitassem o movimento dos vagões e guindastes.",
+     "7": "A partir da década de 1990, conheceu intervenção de restauro e requalificação com projeto do arquiteto Eduardo Souto de Moura, passando a abrigar um Centro de Congressos, o Museu de Transportes e Comunicações e a sede da Associação Museu de Transportes e Comunicações (AMTC), instituição privada sem fins lucrativos criada em Fevereiro de 1992, com a missão de preservar o edifício da antiga Alfândega do Porto, assim como todo o património na área dos transportes e comunicações.",
+     "8": "A utilização de técnicas construtivas, consideradas inovadoras à época, tornaram este edifício num dos mais robustos e simbólicos da cidade.",
+     "9": "Apresenta uma área de 36.000 metros quadrados, sendo composto por três corpos principais, com uma disposição de fachadas claramente demonstrativa das suas funções."
+    },
+    "ref": "Q9603263"
+   }
+  ],
+  "legenda": null,
+  "nome": "Alfândega Nova (Porto)",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q9627569",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Poço ou Arca de Água de Mijavelhas é um reservatório de água construído no século XVI, situado no então Campo de Mijavelhas, actual Campo 24 de Agosto, na cidade do Porto, em Portugal.",
+     "10": "As ruínas foram incorporadas na estação, e encontram-se lá expostas.",
+     "2": "A arca de água de Mijavelhas servia para proporcionar o abastecimento de água à cidade, captando mananciais de água para levar às fontes e chafarizes da cidade, onde os águadeiros se abasteciam.",
+     "3": "Até Março de 1882, quando foi assinado o contrato para abastecimento ao domicilio entre a Câmara e a Compagnie Général des Eaux pour l'Etranger, os portuenses que não possuíssem poços tinham que se abastecer nas fontes.",
+     "4": "Estas fontes eram abastecidas por cursos de água como o manancial do Campo Grande.",
+     "5": "Uma das fontes que beneficiava da água deste manancial era o chafariz da Rua Chã, abastecido pela arca de água de Mijavelhas, dos seus reservatórios.",
+     "6": "Esta água era ainda utilizada para regar campos de cultivo e fazer mover as mós de moinhos que funcionavam perto da Quinta do Prado, propriedade do bispo e destinada ao seu recreio e onde, após a vitória dos liberais no Cerco do Porto, foi criado o chamado Cemitério do Repouso.",
+     "7": "Esta arca, desaparecida a fonte, perdeu utilidade e a sua memória perdeu-se.",
+     "8": "O topónimo Mijavelhas é uma designação pitoresca que teve origem, segundo uma antiga tradição, por ser ali que as mulheres se \"aliviavam\" quando vinham de Valongo e São Cosme à cidade, para vender produtos agrícolas e pão nas feiras de São Lázaro.",
+     "9": "Aquando das escavações para o Metro do Porto, durante a construção da Estação Campo 24 de Agosto, encontrou-se a arca onde se armazenava a água, constituída por um poço com mais de seis metros de profundidade."
+    },
+    "ref": "Q9627569"
+   }
+  ],
+  "legenda": null,
+  "nome": "Arca de Água de Mijavelhas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q9672205",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Cadeia da Relação é um edifício histórico localizado na cidade do Porto, em Portugal.",
+     "10": "Os trabalhos duraram três anos e foram pagos, em grande parte, com dinheiros provenientes das remissões dos degredos para África.",
+     "11": "Isto é, quem era condenado a degredo para a 'costa d'África' podia pagar uma determinada quantia, resgatando a pena que cumpria cá.",
+     "12": "O edifício, considerado enorme, custou tanto dinheiro que durante o tempo da sua construção não foram feitas mais obras na cidade.",
+     "13": "No entanto, deve ter sido mal construído porque no dia 1 de Abril de 1752, em Sábado de Aleluia, ruiu completamente e a Relação regressou às instalações da Câmara Municipal.",
+     "14": "Uma nova casa para a sede da Relação e da Cadeia começou a ser construída sobre os escombros da anterior, em 1765, por iniciativa do regedor das Justiças e governador das Armas do Porto, João de Almada e Melo, segundo uma planta elaborada para o efeito pelo engenheiro e arquitecto Eugénio dos Santos que foi um dos intervenientes na reconstrução da Lisboa pombalina.",
+     "15": "Foi, no entanto, seguida pelo oficial de engenharia Francisco Pinheiro da Cunha, por morte de Eugénio dos Santos.",
+     "16": "A obra custou 200 contos de réis, durou trinta anos, pois só ficou concluída em 1796.",
+     "17": "Albergou a sede do Tribunal da Relação e serviu de cadeia até aos nossos dias.",
+     "18": "É um dos edifícios de referência na história do Porto.",
+     "19": "As enxovias tinham nomes de santos: Santo António, Sant'Ana, para homens; Santa Teresa para mulheres; e Santa Rita para menores.",
+     "2": "Criada em 27 de Julho de 1582, o Tribunal da Relação do Porto, por falta de instalações próprias, começou por funcionar na Antiga Casa da Câmara, instalada na Rua de São Sebastião, no edifício que, por esse motivo, passou também a ser conhecido por Paço da Rolaçon.",
+     "20": "A prisão oficina estava sob a protecção do Senhor de Matosinhos e as prisões de castigo tinham por patrono São Vítor.",
+     "21": "Havia ainda os salões (do Carmo e de São José) para homens e mulheres.",
+     "22": "Diferenciavam-se das celas por terem o chão de madeira mas pagava-se para ficar neles - 1$500 réis.",
+     "23": "Na sala do tribunal havia uma capela porque as Ordenações do Reino determinavam que \"o governador acolherá um sacerdote, que em todos os dias pela manhã, diga missa na casa da Relação, no oratório ou lugar que para isso se ordenar…\" Os presos ouviam a missa das grades das prisões e corredores que davam para o saguão.",
+     "24": "Mas como não havia, mesmo assim, capacidade para tanta gente, a missa era num Domingo para os detidos de determinadas celas e no outro Domingo para os das outras prisões.",
+     "25": "A algumas das celas andam ligados nomes famosos.",
+     "26": "No número 8 dos chamados quartos de Malta (eram catorze) passaram, por exemplo, os Mártires da Pátria, o duque da Terceira (António José de Sousa Manuel de Menezes Severim de Noronha) lugar-tenente da rainha D. Maria II nas províncias do Norte, detido em Outubro de 1846; juntamente com vários generais e oficiais.",
+     "27": "Camilo Castelo Branco ocupou (1860) o quarto de São João, enquanto Ana Plácido recolhia ao pavilhão das mulheres, acusados, ambos, do crime de adultério.",
+     "28": "Na cela que Camilo ocupara daria entrada mais tarde o célebre banqueiro Roriz.",
+     "29": "E, no quarto a seguir a este, Urbino de Freitas, professor da Faculdade de Medicina, acusado de ter assassinado por envenenamento os sobrinhos para ficar senhor da herança que a eles caberia.",
+     "3": "Poucos anos depois, o Tribunal transferiu-se para o palácio dos Condes de Miranda (onde permaneceu até 1608) no desaparecido Largo do Corpo da Guarda, que ficava ao cimo da rua que ainda existe com esta denominação.",
+     "30": "O salteador Zé do Telhado, o caudilho miguelista Pita Bezerra e o jornalista político João Chagas também conheceram as celas da velha cadeia.",
+     "4": "Os desembargadores eram obrigados a usar barba comprida e a não fazer visitas.",
+     "5": "A Relação manteve-se em actividade, sem sede própria, durante mais de vinte anos.",
+     "6": "Com efeito, foi só em 1603 que Filipe II ordenou que se construísse uma casa para receber a Relação e a Cadeia.",
+     "7": "Também esta, sofria do mal do Tribunal - a falta de instalações.",
+     "8": "Andou, primeiro, pela Albergaria dos Palmeiros (1461), que ficava perto da actual Rua de São João; aparece referenciada, em 1490, num casebre entre as ruas Chã das Eiras e de Santo António do Penedo, numa artéria que ainda há pouco se chamava Travessa da Cadeia; depois instalou-se (1504) numa casa junto à sé e mais tarde nos baixos da Casa da Câmara.",
+     "9": "A ordem de Filipe II, no entanto, só começou a ser cumprida em Julho de 1606, quando sob a direcção do corregedor Manuel Sequeira Novais, se deu início às obras no Campo do Olival."
+    },
+    "ref": "Q9672205"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cadeia da Relação",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q9695484",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela de Nossa Senhora da Conceição é uma capela localizada na freguesia da Foz do Douro no gaveto da Rua do Padre Luís Cabral com a Rua de Diogo Botelho, na cidade do Porto, em Portugal.",
+     "10": "Em tempos, quem celebrava os festejos à \"Padroeira do Reino\" era a Confraria de Nossa Senhora da Conceição, uma de muitas confrarias que existiram na cidade, e que poderá eventualmente ser a responsável pela construção da capela.",
+     "11": "Hoje, as festividades à santa são feitas pela paróquia de São João Baptista da Foz do Douro, sempre no dia oito de Dezembro.",
+     "12": "Foi o carpinteiro Sr, Manuel Joaquim Ferreira que encontrou os possíveis manuscritos que identificariam a data da construção e o seu projetista, e os entregou ao senhor António Carvalho.",
+     "13": "Aquando do restauro da capela em 1941, Manuel Ferreira reparou que a parte de trás da imagem de Nossa Senhora da Conceição se deslocava deixando à mostra um orifício do qual retirou, juntamente com António Carvalho, um dos elementos da confraria, vários manuscritos acerca da construção do templo.",
+     "14": "Esses manuscritos foram guardados por António Carvalho no seu cofre particular, sendo que depois do seu falecimento não foram encontrados, estando desaparecidos até à data.",
+     "15": "Fonte do livro, Onde o rio acaba e a Foz do Douro começa, Sebastião Oliveira Maia.",
+     "2": "Trata-se de um imóvel em vias de classificação, em estilo barroco, atribuível a Nicolau Nasoni.",
+     "3": "Esta capela, cujo ano de construção não se conseguiu comprovar com exactidão, mas se acredita remontar ao século XIX, tinha como padroeiro o mártir São Sebastião.",
+     "4": "Mas também não se sabe quando mudou de orago e qual a razão para a mudança.",
+     "5": "Trata-se de uma capela de pequenas dimensões, cujo aspecto denota o sabor do barroco portuense.",
+     "6": "Um autor possível da capela é Nicolau Nasoni, um arquitecto italiano autor de várias obras na cidade como a Torre dos Clérigos, ou então de um dos seus discípulos.",
+     "7": "É constituída por três altares e nave única.",
+     "8": "No altar-mor estão Nossa Senhora da Conceição, Santa Ana e São Sebastião.",
+     "9": "Nos altares colaterais estão São Francisco de Assis e a Rainha Santa Isabel."
+    },
+    "ref": "Q9695484"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora da Conceição (Foz do Douro)",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9695712",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela das Almas ou Capela de Santa Catarina é uma capela situada na freguesia de Santo Ildefonso, na cidade do Porto, em Portugal.",
+     "10": "O revestimento da capela é hoje em dia constituído por 15.947 azulejos que cobrem cerca de 360 metros quadrados de parede.",
+     "11": "Os azulejos que revestem a capela são da autoria de Eduardo Leite e foram executados pela Fábrica de Cerâmica Viúva Lamego, em Lisboa.",
+     "12": "Datam de 1929 e representam os passos da vida de São Francisco de Assis e de Santa Catarina, que são venerados na capela.",
+     "13": "A iconografia da Capela das Almas\"[…] comprometeu-se com todos os intervenientes presentes ao longo do seu processo histórico: Santa Catarina, aludindo a primitiva capela; São Francisco de Assis e Almas, evocando a Irmandade das Almas e chagas de São Francisco, que transitou do Mosteiro de Santa Clara para a Capela de Santa Catarina; a Eucaristia, recordando a concessão do Lausperene que o papa Pio VII fez, em 1804, a esta capela para todas as quintas-feiras do ano.\" O Padre Alexandrino Brochado foi seu reitor entre 1953 e 2016.",
+     "2": "A capela tem a sua origem numa antiga capela feita em madeira erguida em louvor de Santa Catarina.",
+     "3": "A construção do edifício que hoje existe remonta aos finais do século XVIII, altura em que a Irmandade das Almas e das Chagas de São Francisco passou do Mosteiro de Santa Clara para a Capela de Santa Catarina.“Com a anexação da irmandade cresceu também a fama e o culto de Santa Catarina, atraindo grande número de fiéis, o que obrigou os responsáveis da irmandade, que superintendiam o culto, a pensar numa nova construção.” A capela tem dois corpos, sendo o segundo mais baixo, e sofreu obras de ampliação e restauro que modificaram o estilo original, em 1801.",
+     "4": "A fachada principal tem uma porta emoldurada e rematada por um frontão circular.",
+     "5": "No tímpano fixa-se um brasão, bipartido, com as armas de São Francisco de Assis e de Santa Catarina.",
+     "6": "À esquerda ergue-se a torre sineira que tem dois andares: o primeiro tem uma porta com uma pequena janela, e o segundo quatro janelas rematadas por um varandim.",
+     "7": "A cúpula é rematada por uma cruz de ferro.",
+     "8": "Dá-se ainda destaque para o vitral que representa as almas, executado em 1964, pelo pintor Amândio Silva.",
+     "9": "Até ao ano de 1929, as superfícies exteriores da capela estavam rebocadas e caídas de branco sem azulejos."
+    },
+    "ref": "Q9695712"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Santa Catarina (Santo Ildefonso)",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9696141",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Construção referenciada à transição de quinhentos para seiscentos, que apresenta traços dos séculos XVII e XVIII.",
+     "10": "Foi construída em data incerta e sobre ela existem duas referências.",
+     "11": "No século XII, uma imagem de Nossa Senhora da Ajuda terá aparecido num silvado originando a construção de um templo para o seu abrigo.",
+     "12": "Outra tradição refere a imagem do Senhor da Ajuda trazida por ingleses durante o século XVI.",
+     "13": "Os documentos demonstram que a sua ornamentação foi feita a expensas das esmolas do povo.",
+     "14": "Capela integrada nas vivências da comunidade local constituindo uma referência para a identidade da população, especialmente no dia comemorativo da Ascensão de Cristo e no da Natividade de Nossa Senhora.",
+     "15": "Foi sede da Irmandade dos Homens de Negócios, Armadores.",
+     "2": "É de planta longitudinal composta por nave e capela-mor com sacristia adossada.",
+     "3": "A fachada principal é precedida por um alpendre murado sobre pilastras graníticas, coberto por telhado de quatro águas.",
+     "4": "O portal de entrada é de padieira arqueada com friso tendo por cima um frontão contracurvado.",
+     "5": "É ladeado por dois janelos polilobados e, a eixo, surge acima um outro igual.",
+     "6": "O alçado termina em simples entablamento e cornija rematada nas extremidades por dois fogaréus e ao centro por uma cruz.",
+     "7": "Do lado direito ergue-se a torre sineira.",
+     "8": "De arquitetura singela tem no interior teto de caixotões em abóbada de berço com pinturas referenciadas à vida de Cristo e de Nossa Senhora.",
+     "9": "O arco cruzeiro é guardado por dois anjos esculpidos em madeira e a capela-mor é toda de talha dourada do século XVIII."
+    },
+    "ref": "porto-pdm:civ:430"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela do Senhor e Senhora da Ajuda é uma capela localizada na freguesia de Lordelo do Ouro na Rua da Sr.ª da Ajuda, na cidade do Porto, em Portugal.",
+     "2": "Capela seiscentista de planta longitudinal, formada por nave, capela-mor, torre e sacristia.",
+     "3": "A fachada é antecedida por um alpendre sustentado por quatro colunas nascendo em muro de cantaria, corrido interiormente por banco.",
+     "4": "Junto do alçado posterior encontra-se o Cruzeiro do Senhor da Ajuda, em granito, com cruz latina simples e representação escultórica de Cristo.",
+     "5": "Trata-se de um imóvel classificado.",
+     "6": "Em 1706, Frei Agostinho de Santa Maria no \"Santuário Mariano\", Tomo V, refere a ermidinha da Ajuda, assim como o Tomo I da \"Coreografia Portuguesa\" do Padre Carvalho da Costa.",
+     "7": "Em 1900, criação da Confraria do Senhor e Senhora da Ajuda.",
+     "8": "Em 1919/20, alteração da traça original, tendo sido demolida a sacristia e construída a torre, consistório e nova sacristia."
+    },
+    "ref": "Q9696141"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Senhor e Senhora da Ajuda",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9699519",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em alvenaria e cantaria lavrada de pedra de granito ergue-se, em gaveto, uma habitação de três níveis datável de seiscentos.",
+     "10": "Neste momento (2019-2020), os painéis encontram-se recolhidos para restauro.",
+     "11": "Painéis de azulejo polícromo pintados datáveis do século XVIII, com origem atribuída à Sala do Capítulo do Mosteiro de São Bento da Vitória que entre os anos de 1776 e 1780 reedificava a sua sala capitular.",
+     "12": "De fabrico atribuído à Fábrica do Rato, em Lisboa, os painéis que revestem a fachada voltada à rua de S. Miguel são compostos no primeiro e segundo nível da casa, por quatro cenas da vida quotidiana e, no terceiro nível da casa, por uma cena da coroação da Virgem Maria.",
+     "13": "Acompanham o conjunto apresentam-se frisos decorativos.",
+     "14": "No século XVIII tornou-se usual o recurso ao revestimento das paredes com azulejo em algumas das dependências dos mosteiros beneditinos, como por exemplo nos claustros ou nas salas capitulares.",
+     "15": "No mosteiro de S. Bento da Vitória, a Sala do Capítulo foi reedificada entre 1776 e 1780, altura em que se “azulejou em altura treze palmos com painéis de azulejo fino de cores e recortado, no qual se afiguram os passos da vida de Nossa Senhora” (ADB-Estados, 105, fol.",
+     "16": "14v).",
+     "17": "O conjunto inicial seria composto por sobreposição de dois registos.",
+     "18": "No registo inferior surgiam cenas da vida contemplativa intercaladas com painéis de maiores dimensões com cenas da Vida da Virgem Maria no registo superior, todos com uma moldura decorativa que diferenciava os temas.",
+     "19": "O fabrico destes painéis foi atribuído à Fábrica do Rato.",
+     "2": "Voltado à rua de S. Miguel apresenta dois vãos de porta de verga reta no primeiro nível seguido, no segundo nível, por um conjunto de três vãos de janela geminados em modinaturas de pedra.",
+     "20": "Removidos do seu local inicial foram revestir a fachada principal de uma habitação da rua de S. Miguel.",
+     "21": "Atualmente recolhidos para restauro, os painéis desta casa testemunham a decoração opulenta da Sala do Capítulo do Mosteiro de São Bento da Vitória.",
+     "3": "Acima surge uma varanda corrida sobre a qual se abre dois vãos de porta.",
+     "4": "Um cunhal em pedra faz a transição para a fachada voltada à rua de S. Bento da Vitória.",
+     "5": "Nesta abrem-se três vãos de porta no primeiro nível, os dos extremos transformados em janelas.",
+     "6": "Acima, no segundo e último nível, correspondendo ao terceiro nível da fachada descrita anteriormente, abrem-se dois vãos de janela com um de porta e varanda individual ao centro.",
+     "7": "A fachada posterior apresenta igual simplicidade de desenho e um friso em pedra ampara o beiral do telhado.",
+     "8": "As caixilharias são em madeira, de guilhotina nas janelas, e os gradeamentos são em ferro forjado.",
+     "9": "A revestir a fachada voltada à rua de S. Miguel estão azulejos datados da segunda metade do século XVIII, provenientes da Sala do Capítulo do Mosteiro de São Bento da Vitória."
+    },
+    "ref": "porto-pdm:civ:806"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa da Rua de São Miguel, n.° 4 é um edifício histórico localizado na cidade do Porto, em Portugal.",
+     "2": "Fazendo esquina com a Rua de São Bento da Vitória, o n.º 4 da Rua de São Miguel data do século XVII.",
+     "3": "Os azulejos que a tornam especial e diferente, dos meados do século XVIII, representam a coroação de Nossa Senhora e episódios do quotidiano em geral.",
+     "4": "Acredita-se que estes azulejos faziam parte da decoração da Sala do Capítulo do Mosteiro de São Bento da Vitória e que de lá foram retirados para evitar os vandalismos e saques de que o mosteiro foi alvo depois do Cerco do Porto."
+    },
+    "ref": "Q9699519"
+   }
+  ],
+  "legenda": null,
+  "nome": "Prédio situado na Rua de São Miguel, 2 e 4, na parte em que existem painéis de azulejo do século XVII",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q98358741",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1947, a firma Ferreira e Filhos, Limitada apresenta pedido para construção de um edifício destinado a comércio, serviços e habitação, com projeto da autoria da arquiteta Maria José Marques da Silva Martins e arquiteto David Moreira da Silva.",
+     "10": "Artefacto arquitetónico de traço irrepreensível, pelo seu forte carácter modernista associado à urbanidade do local adquiriu, temporalmente, a permanência imaterial na arquitetura portuense.",
+     "11": "Com exteriores e interiores esteticamente bem cuidados, para além da composição modernista do edifício, nele se salientam os conjuntos de varandas Déco com os seus gradeamentos personalizados, os resguardos em ferro e cobre das janelas, o grupo escultórico «O Triunfo da Indústria», da autoria do escultor Henrique Moreira, e o lettering de época «Palácio do Comércio» que o acompanha, entre outros pormenores.",
+     "2": "De forte carácter modernista, o edifício “Palácio do Comércio” desenvolve sequências de volumetrias modulares ao nível do quarteirão, que movimentam um conjunto de quatro fachadas encerrando um pátio central.",
+     "3": "Sobressaindo da corpo principal, uma torre circular assinala o gaveto das ruas de Sá da Bandeira e de Fernandes Tomás.",
+     "4": "De silhueta imponente, nove pisos ocupam-se com comércio, garagem, escritórios e moradias individuais, numa linguagem eclética referenciada à Escola de Chicago e às artes decorativas.",
+     "5": "Nele os materiais são de criteriosa e cuidada escolha, espelhando requinte e pureza na obtenção do efeito final.",
+     "6": "Pedra, cobre e betão dão forma a colunas, colunelos, varandas, gradeamentos personalizados, caixilhos metálicos, palas, pilastras e frisos entre muitos outros elementos e pormenores decorativos.",
+     "7": "Nas fachadas, a métrica que se anima nos jogos volumétricos assume a sua identidade funcional, distinguindo a habitação dos serviços.",
+     "8": "Pérgolas nos terraços do último piso com volumes recuados, um interior de áreas generosas e formalmente bem cuidado, completam a construção.",
+     "9": "Voltado a Sá da Bandeira, está o imponente grupo escultórico «O Triunfo da Indústria», da autoria do escultor Henrique Moreira, que interrompe os pórticos superiores entre o lettering de época «Palácio do Comércio»."
+    },
+    "ref": "porto-pdm:civ:26"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio do Comércio é um edifício-quarteirão de habitação, comércio e serviços situado na Baixa do Porto, em Portugal, delimitado pelas ruas de Sá da Bandeira, Fernandes Tomás, Bolhão e Firmeza.",
+     "10": "A iniciativa enquadrava-se nos planos municipais de requalificação da zona central do Porto.",
+     "11": "A Câmara Municipal do Porto procurava desde a década de 1920 redesenhar e dignificar aquela parcela da cidade por meio da demolição das pré-existências, da criação de novas infraestruturas e equipamentos e da proibição de construção para actividade industrial naquele sector urbano.",
+     "12": "A encomenda do edifício viria a ser concretizada por Delfim Ferreira, proprietário da firma Ferreira & Filhos, Lda., e dono dos terrenos desde 1943.",
+     "13": "A memória descritiva do projecto, entregue em 1946, foi assinada por Maria José Marques da Silva e David Moreira da Silva.",
+     "14": "Nela se sublinhava que o edifício deveria contribuir para a valorização estética e funcional do núcleo central da cidade, graças à sua localização, escala e composição arquitectónica.",
+     "15": "A obra insere-se na produção conjunta do casal de arquitectos Maria José Marques da Silva e David Moreira da Silva, cujo arquivo profissional é conservado pela Fundação Instituto Arquitecto José Marques da Silva.",
+     "16": "Num roteiro da arquitectura moderna do Porto organizado pela FIMS, o Palácio do Comércio surge identificado como obra de 1940 de Maria José Marques da Silva e David Moreira da Silva, num percurso que reúne edifícios modernos e de transição construídos na cidade entre o início e meados do século XX.",
+     "17": "O edifício foi inaugurado em 1954.",
+     "18": "Desde a inauguração e até ao final da década de 1970, Maria José Marques da Silva e David Moreira da Silva mantiveram no Palácio do Comércio o seu espaço de atelier.",
+     "19": "O Palácio do Comércio foi concebido como um edifício-quarteirão de grande escala, combinando habitação, comércio e serviços.",
+     "2": "Foi projectado pelos arquitectos Maria José Marques da Silva e David Moreira da Silva, por encomenda do industrial Delfim Ferreira, e inaugurado em 1954.",
+     "20": "A sua solução arquitectónica responde à condição urbana excepcional do lote, com frentes para quatro ruas e presença dominante na Rua de Sá da Bandeira.",
+     "21": "Apresenta uma silhueta imponente, elegante e inconfundível, marcada pelo uso de materiais nobres e ricos.",
+     "22": "Entre os seus elementos de destaque encontram-se a pérgula que remata o torreão sul e o conjunto escultórico \"o Triunfo da Indústria\", de Henrique Moreira, que encima a fachada da Rua de Sá da Bandeira.",
+     "23": "O edifício distingue-se pelo revestimento exterior em granito e pela composição monumental das fachadas.",
+     "24": "A sua implantação em quarteirão, as grandes dimensões e o programa misto aproximam-no dos edifícios modernos de rendimento e serviços construídos no Porto durante as décadas de 1930 a 1950, período de intensa transformação da Baixa portuense.",
+     "25": "A fachada nascente, voltada para a Rua de Sá da Bandeira, é coroada pela escultura O Triunfo da Indústria, da autoria do escultor Henrique Moreira.",
+     "26": "A obra encontra-se na parte superior da fachada principal, associada ao letreiro do edifício e ao remate arquitectónico da platibanda.Segundo a historiadora Maria do Carmo Marques Pires, a presença de uma alegoria da indústria num edifício destinado a comércio, serviços e habitação é significativa, uma vez que o projecto se implantou numa zona onde a actividade industrial era então excluída pela regulamentação urbanística municipal.",
+     "27": "A escultura funcionaria, assim, como afirmação simbólica da origem industrial da fortuna e do estatuto social do encomendador, Delfim Ferreira, industrial ligado à firma Ferreira & Filhos.",
+     "28": "A mesma autora refere documentação do espólio dos arquitectos David Moreira da Silva e Maria José Marques da Silva, conservado na Fundação Marques da Silva, que data a obra de 1947 e documenta contactos posteriores entre os arquitectos, o encomendador, o escultor e o fundidor sobre a conclusão, pagamento, acabamento e patine da escultura.",
+     "29": "O interior do Palácio do Comércio caracteriza-se pelo uso de materiais nobres e por uma hierarquia clara entre zonas comuns, espaços de habitação e áreas de serviço.",
+     "3": "Construído nos terrenos da antiga Fundição do Bolhão, o edifício integra o conjunto de transformações urbanísticas realizadas na envolvente da Rua de Sá da Bandeira durante o século XX, numa zona de forte concentração comercial e de serviços.",
+     "30": "Em reabilitações contemporâneas de apartamentos situados nos 5.º, 6.º e 7.º pisos, foi assinalada a preservação geral da distribuição funcional, dos revestimentos e de elementos construtivos originais.",
+     "4": "É considerado um dos edifícios marcantes da arquitectura moderna portuense de meados do século XX, estando inventariado no SIPA e inscrito como valor patrimonial no Plano Director Municipal do Porto.",
+     "5": "O Palácio do Comércio ocupa um quarteirão urbano na Baixa portuense, com frentes para a Rua de Sá da Bandeira, Rua de Fernandes Tomás, Rua do Bolhão e Rua da Firmeza, com moradas nas ruas Fernandes Tomás, n.º 760–764, Sá da Bandeira, n.º 505, Bolhão, n.º 26–78, e Firmeza, n.º 561–583.",
+     "6": "A implantação do edifício corresponde a uma área situada nas proximidades do Mercado do Bolhão, da Rua de Santa Catarina e de outros eixos comerciais da cidade.",
+     "7": "No Plano Director Municipal de 2005, o edifício surgia referenciado como Si118, na Rua de Sá da Bandeira, n.º 505; no regulamento posterior do PDM aparece como VC444, Palácio do Comércio, na Rua de Sá da Bandeira, n.º 467–531, em vias de classificação.",
+     "8": "O quarteirão onde se ergue o Palácio do Comércio era ocupado por construções anteriores, entre as quais as instalações da antiga Fundição do Bolhão.",
+     "9": "Em 1940, David Moreira da Silva começou a desenvolver estudos para implantar nesse terreno um edifício-quarteirão destinado a habitação, comércio e serviços."
+    },
+    "ref": "Q98358741"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio do Comércio",
+  "tipo": "monumento"
+ }
+]

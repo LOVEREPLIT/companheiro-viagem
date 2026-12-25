@@ -1,0 +1,302 @@
+[
+ {
+  "entidade": "porto-pdm:civ:517",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos.",
+     "2": "A fachada, entre pilastras, apresenta três níveis para a rua do Aleixo e dois para a rua do Senhor da Boa Morte.",
+     "3": "As modinaturas em granito são de desenho simples existindo, no último nível, uma varanda corrida sobre quatro cachorros.",
+     "4": "Acima, um simples entablamento e cornija suportam o beiral do telhado.",
+     "5": "Modinaturas de época e gradeamentos em ferro contribuem para a identidade desta arquitetura.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:556"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos.",
+     "2": "A fachada, entre pilastras, apresenta três níveis de dois vãos cada.",
+     "3": "As modinaturas das janelas têm padieira arqueada terminando em pequeno friso.",
+     "4": "Uma cornija sustenta o saliente beiral do telhado.",
+     "5": "Modinaturas de época em granito e caixilhos em madeira completam a identidade desta arquitetura.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:517"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Aleixo, 7",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:565",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa grande e baixa que se dispõe em “U” para o interior do terreno, é composta por loja, sobreloja e piso, erguida em alvenaria e cantaria lavrada de pedra de granito.",
+     "10": "Telhas de beiral muito salientes completam o conjunto.",
+     "11": "No interior desta casa salientam-se outras marcas e siglas encontradas na pedra, bem como um lar tripartido em cantaria de granito sendo as suas laterais uma dependência com forno e outra com uma passagem.",
+     "12": "Um nicho com mascarão “rocaille” donde sai uma bica ornamenta o topo de um corredor lateral à escadaria principal.",
+     "13": "Esta é de três lanços, a ela acedendo-se através de dois portais em arco de volta perfeita, dois dos elementos estruturais secundários da arcaria portante do piso térreo.",
+     "14": "A escadaria é barroca em cantaria lavrada, estruturando o espaço através de um conjunto de várias colunas em pedra com capitel de volutas ornamentadas que se apoiam nas suas laterais.",
+     "15": "Sobre estas colunas repousavam as vigas mestras do nível superior que foram revestidas por estuque.",
+     "16": "Neste espaço, uma janela de recorte barroco ao centro e duas chanfradas permitem a entrada da luz.",
+     "17": "No logradouro desta casa foi na mesma época adicionada uma capela de planta oitavada, ornamentada por cunhais em pedra e um exuberante portal de entrada.",
+     "18": "Acima do seu telhado surge um pequeno lanternim decorado pelo interior.",
+     "19": "Neste as cantarias lavradas e os estuques acompanham a estética da época.",
+     "2": "Datável da primeira metade do século XVI, mantém as marcas de propriedade da Mitra ostentando a roda navalhada, símbolo do martírio de Santa Catarina, e o “P” símbolo de posse do Concelho.",
+     "20": "A capela esteve também decorada por talha dourada.",
+     "21": "Adossado à capela surge um alto patamar que continua o logradouro à cota superior.",
+     "22": "Casa quinhentista, foi melhorada e enobrecida no século XVIII, com risco de Nicolau Nasoni.",
+     "23": "Nas fachadas principal e posterior salientam-se decorações barrocas e “rocaille”, caixilharias em madeira, gradeamentos em ferro e cantarias lavradas.",
+     "24": "No interior destacam-se nichos, fontes, lar, fornos, colunas, siglas, estuques e outros diversos elementos ornamentais.",
+     "25": "A casa de habitação foi erguida na primeira metade do século XVI sendo referida no Tombo do Censual da Mitra do Porto, em 1542, como casas pertencentes aos fidalgos Manuel Bravo e outro de nome Ferraz.",
+     "26": "Manuel Bravo, Vereador do Concelho do Porto, foi o primeiro senhor desta casa.",
+     "27": "Foi pai de Catarina Bravo que casou com Martim Ferraz, Governador de Baçaim.",
+     "28": "O filho de ambos, Miguel Ferraz Bravo, herda a casa que, por casamento deste com Isabel de Almeida, passa para a posse do filho Martim Ferraz de Almeida, a quem sucede Miguel Ferraz Bravo, filho do casamento deste com Guiomar da Cunha.",
+     "29": "Destes últimos sucede Martim Ferraz Bravo como proprietário da casa, que morre solteiro em Lisboa.",
+     "3": "Sobre uma anterior estrutura, no século XVIII são encomendadas obras de enriquecimento da sua arquitetura, com risco atribuído ao arquiteto Nicolau Nasoni.",
+     "30": "João Pereira da Cunha Ferraz, seu irmão que lhe sucede, morre também sem descendência deixando legado ao Convento de São Francisco do Porto.",
+     "4": "No primeiro nível da fachada principal abrem-se oito vãos de porta, em conjunto de dois nos extremos, alterados pelo comércio instalado.",
+     "5": "De verga reta e simples surgem, logo acima, as oito janelas da sobreloja, com verga recortada e ornamentada em estilo “rocaille”, com caixilharias em madeira e gradeamentos em ferro forjado.",
+     "6": "Em duas das portas de entrada para a casa de habitação estão dois brasões-de-armas partidos de Ferraz e Bravo, enquadrados por modinaturas exuberantes.",
+     "7": "Acima, um friso unifica oito varandas individuais gradeadas por prumos em ferro, para as quais se abrem oito portas de verga reta coroada por frontão triangular.",
+     "8": "No entablamento surge um friso saliente e outro almofadado onde nascem dezoito cachorros nervurados, os dos extremos duplos, para suporte da saliente cornija também ela almofadada.",
+     "9": "Desta última projetam-se cinco gárgulas de canhão decoradas com nervuras."
+    },
+    "ref": "porto-pdm:civ:565"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa dos Ferrazes Bravos",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:572",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1906, Inácio dos Santos apresenta pedido para construção de um edifício, com responsabilidade do condutor de obras Estêvão Augusto Silva Leitão.",
+     "10": "Este edifício é considerado um dos melhores exemplares de arquitetura Arte Nova existente na cidade do Porto.",
+     "11": "Neste edifício salienta-se a articulação das formas e materiais dos seus diversos elementos, que se completam mutuamente na definição da identidade Arte Nova desta arquitetura.",
+     "12": "Expressivas cantarias lavradas em pedra de granito, gradeamentos em ferro forjado e fundido com desenho Arte Nova, caixilharias em madeira cujo desenho atua como elemento inscrito na própria arquitetura e tijolo, entre outros pormenores.",
+     "2": "Construção Arte Nova, apresenta quatro níveis, o último em recuado.",
+     "3": "A fachada está ornamentada por expressivas cantarias lavradas em pedra de granito, com motivos vegetalistas de feição Arte Nova.",
+     "4": "Definindo-se nela, dois registos, apresenta no primeiro nível, da esquerda para a direita, um estreito postigo com gradeamento Arte Nova, porta de entrada seguida de loja, com três portas geminadas, a do centro mais alta que as restantes.",
+     "5": "No segundo nível, uma janela com avental e verga em cantaria lavrada, e uma janela tripartida de verga curva, ornamentada por tijolo e cantarias lavradas.",
+     "6": "Nesta, a caixilharia em madeira acompanha e completa o desenho do vão.",
+     "7": "Acima, uma janela isolada e outras três juntas, ornamentadas por cantarias com motivos geometrizados.",
+     "8": "Remata a fachada tijolo e cornija em pedra, seguidos de uma platibanda em cantaria de pedra, recortada com motivos geometrizados.",
+     "9": "Após um pequeno telhado de uma água, surge o quarto nível, com quatro vãos de janela, Um telhado de quatro águas, com clarabóia, completa o conjunto."
+    },
+    "ref": "porto-pdm:civ:572"
+   }
+  ],
+  "legenda": null,
+  "nome": "Prédio na Rua da Galeria de Paris, 28",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:599",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Datável de inícios do século XVIII, é de arquitetura neoclássica, com nave, capela-mor e torre-sineira adossada à esquerda, ocupando o gaveto de duas ruas.",
+     "10": "No interior desta capela destacam-se o altar-mor com uma pintura de Joaquim Rafael e os lambris de azulejos figurativos pintados, da autoria de Eduardo Leite.",
+     "11": "De arquitetura neoclássica, destacam-se nesta capela os diversos painéis azulejares, exteriores e interiores, da autoria de Eduardo Leite.",
+     "12": "Capela neoclássica de construção datável de inícios de setecentos.",
+     "2": "Flanqueada por pilastras, a porta de entrada abre-se ao centro da fachada principal, sendo de verga reta coroada por um frontão curvo interrompido.",
+     "3": "Sobrepuja-a um janelão preenchido por um vitral representando as Almas, da autoria de Amândio Silva, coroado por um frontão cimbrado.",
+     "4": "Acima surge um entablamento composto por frisos e cornija que antecede um frontão triangular com uma pedra de armas no tímpano, rematado por dois fogaréus e uma cruz ao centro.",
+     "5": "À esquerda está a torre sineira com porta de entrada coroada por cornija e encimada por um postigo a eixo.",
+     "6": "Após o entablamento ergue-se o volume da torre de quatro janelas sineiras, rematado por cornija sobrepujada por um varandim abalaustrado com quatro urnas.",
+     "7": "Ao centro eleva-se um coruchéu rematado por uma cruz em ferro.",
+     "8": "Todas as fachadas exteriores estão revestidas por painéis de azulejos figurativos pintados com azul e branco, da autoria do ceramista Eduardo Leite e com fabrico de 1929 da fábrica Viúva de Lamego.",
+     "9": "A figuração apresenta cenas das vidas de Santa Catarina de Siena de Alexandria e de S. Francisco de Assis."
+    },
+    "ref": "porto-pdm:civ:599"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela das Almas, também denominada «Capela de Santa Catarina»",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:602",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Fortificação moderna ao estilo Vauban, de planta trapezoidal, construída sobre maciço rochoso.",
+     "10": "Em 1640, findo esse domínio, a estratégia é redirecionada ao reforço de toda as fronteiras continentais.",
+     "11": "É instituído o Conselho de Guerra e são revitalizadas as Aulas militares, nomeadamente as dedicadas às fortificações.",
+     "12": "O plano delineado passava pela edificação das fortificações urbanas, direcionado aos pontos sensíveis da fronteira terrestre, e pela construção de pequenos fortes marítimos, em locais estratégicos, face à aplicação do conceito de defesa escalonada.",
+     "13": "Para as províncias de Entre Douro-e-Minho e de Trás-os-Montes destaca-se, à época, a ação do engenheiro francês Michel Lescolles.",
+     "14": "Em 1661/1662, aproveitando os alicerces de uma anterior fortificação no Lugar da Pedra do Queijo, é construído o forte de São Francisco Xavier, a expensas da cidade do Porto.",
+     "15": "Em 1804 esta fortificação é considerada ultrapassada e não tem papel militar ativo na defesa da cidade durante as Invasões Francesas.",
+     "16": "Contudo, durante o Cerco do Porto é ocupado por tropas Miguelistas e fortemente bombardeado.",
+     "17": "Em 1860 é descrito com ponte levadiça, casa do governador, capela e casa para os oficiais em ruínas e partes secas inundadas pelo mar.",
+     "18": "Entre 1890 e 1910, este forte fica entregue à Guarda Fiscal, sendo classificado como de Interesse Público, no ano de 1934.",
+     "19": "Após sofrer obras de restauro fica novamente devoluto e, durante a II Guerra Mundial, baterias antiaéreas são colocadas nas suas imediações.",
+     "2": "Rodeada por um fosso seco, é de alvenaria de granito de aparelho em fiadas regulares, de flanco oblíquo, com friso redondo no topo.",
+     "20": "Posteriormente, as suas portas são abertas ao público como forma de custear a sua guarda permanente.",
+     "21": "Em 1944, a Junta de Freguesia de Nevogilde aqui instala a sua sede, até ao ano de 1949, em que foi cedido ao Núcleo da Brigada Naval da Legião Portuguesa do Porto.",
+     "22": "Em 1978, fica entregue à Delegação do Norte da Associação de Comandos.",
+     "3": "O parapeito é irregular e rasgado por canhoeiras tendo guaritas nos ângulos.",
+     "4": "O portal de entrada é de volta-perfeita e a ele se acede por uma ponte levadiça.",
+     "5": "Sobre este está uma pedra de armas de Portugal.",
+     "6": "Por um túnel em abóbada de berço se chega ao pátio que distribui os acessos interiores.",
+     "7": "Daqui parte a rampa para a esplanada superior.",
+     "8": "Detetando-se a fragilidade defensiva das antigas fortificações nacionais face às novas armas de fogo, no século XVI é delineado um plano para reforço defensivo da costa portuguesa sendo, então, construídos alguns fortes.",
+     "9": "Durante o período filipino, anulando-se a fronteira terrestre, novos investimentos são feitos, principalmente na área da barra do rio Tejo e arredores."
+    },
+    "ref": "porto-pdm:civ:602"
+   }
+  ],
+  "legenda": null,
+  "nome": "Castelo do Queijo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:604",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Inicialmente composta por três blocos articulados entre si, a Escola Elementar Clara de Resende, atual Escola Secundária Clara de Resende, constitui o projeto vencedor, do arquiteto João Vasconcelos Esteves com os arquitetos estagiários Eduardo Valente Hilário e Luís Alçada Batista, levado ao concurso aberto pela Junta das Construções para o Ensino Técnico e Secundário no ano de 1955.",
+     "2": "O escultor Fernando Fernandes produziu o mural cerâmico que decora a sua entrada principal ao nível do segundo piso.",
+     "3": "A construção da escola decorreu entre os anos de 1957 e 1959.",
+     "4": "Modernista, o conjunto edificado apresenta nas fachadas largas pilastras em aparelho de pedra de granito aparelhada, que definem os vários registos verticais onde, entre frisos salientes, se abrem os conjuntos de vãos.",
+     "5": "Os interiores são racionalmente funcionais e iluminados distinguindo esta escola no percurso da arquitetura contemporânea.",
+     "6": "Mural cerâmico da autoria do escultor Fernando Fernandes."
+    },
+    "ref": "porto-pdm:civ:604"
+   }
+  ],
+  "legenda": null,
+  "nome": "Escola Secundária Clara de Resende",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:61",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Paisagem construída delimitada a norte por uma frente urbana composta por “chalets” e edifícios oitocentistas, e a sul e poente pelos cais que acompanham a foz do rio Douro.",
+     "10": "Ainda sem as obras do aterro completas, a popular alameda do Passeio Alegre é novamente ajardinada com projeto de Émile David.",
+     "11": "Em 1892 são terminadas as obras da Barra do Douro surgindo o jardim romântico do Passeio Alegre que posteriormente se melhora com sanitários, chafarizes, fontes, esculturas e os obeliscos provenientes da Quinta da Prelada, entre outros elementos.",
+     "12": "Espaço amplo ajardinado, delimita-se a norte por uma frente urbana composta por habitações, e a sul e poente faz-se acompanhar pelos cais da foz do rio, com o farol de S. Miguel-o-Anjo e a fortaleza de S. João Batista que, no seu interior, acolhe os Palácios de D. Miguel da Silva e a primeira matriz de S. João da Foz do Douro erguida sobre anteriores construções.",
+     "13": "Paisagem construída na bordadura da foz do rio Douro donde se avista o seu cabedelo, que estrutura de forma notável o espaço construído das antigas vias com o limite do espaço natural.",
+     "14": "Paisagem construída que completa a identidade portuense na sua ida a banhos e em momentos de passeio e lazer.",
+     "2": "Na Cantareira, a oriente do conjunto, surge o antiquíssimo farol de S. Miguel-o-Anjo e a ocidente a fortaleza de S. João Batista.",
+     "3": "O jardim com desenho de Émile David recebeu construções dignas de nota como os sanitários de gosto Arte Nova e o “Chalet Suiço” onde se reuniam os notáveis.",
+     "4": "De destacar um chafariz barroco, eventualmente proveniente do claustro do convento de S. Francisco, e os dois obelisco com traço de Nicolau Nasoni trazidos da Quinta da Prelada.",
+     "5": "No interior do jardim apresentam-se dois lagos.",
+     "6": "A nascente está o da “Menina e da Foca”, escultura da autoria de Dário Boaventura, e a poente o da fonte luminosa.",
+     "7": "Jardim romântico com desenho de Émile David, onde se destacam imóveis de época, chafarizes, lagos, esculturas e outros elementos dignos de nota.",
+     "8": "Foi espaço conquistado à Foz do rio Douro no Lugar da “Poça” da cidade, um areal com uma pequena enseada que abrigava as embarcações.",
+     "9": "No aterro realizado estruturou-se um jardim desenhado por Jerónimo Monteiro da Costa, que se inaugura no ano de 1888."
+    },
+    "ref": "porto-pdm:civ:61"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona do Passeio Alegre",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:62",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1725, Pedro da Costa Lima, fidalgo da Casa Real e, entre outros cargos, administrador da Fábrica dos Galeões do Ouro, assina contrato com os mestres pedreiros António da Silva, Domingos Pinto e Pedro Ferreira, para “inovação” das suas casas na rua de S. João Novo, segundo os desenhos do mestre das obras da Sé, António Pereira.",
+     "10": "No terceiro nível, um vão de arco de volta perfeita abriga uma porta de sacada.",
+     "11": "Cantarias lavradas e ornatos de feição barroca, gradeamentos em ferro forjado, caixilharias em madeira, tetos de masseira, escadaria interior monumental, pavimentos em lajeado de granito e soalho, entre outros pormenores construtivos e artísticos, definem em conjunto a identidade desta arquitetura.",
+     "12": "Construção barroca que ostenta elementos construtivos e decorativos, exteriores e interiores, de época.",
+     "13": "Construção de referência, representativa dos modelos construtivos setecentistas, associados à importância e afirmação social do seu então proprietário Pedro da Costa Lima.",
+     "14": "De 1693, a escritura do seu casamento em segundas núpcias, com D. Maria Teresa de Melo e Alvim, revela que Pedro da Costa Lima era já morador na rua de S. João Novo.",
+     "15": "De 1710, data um pedido deste à Câmara Municipal do Porto, para fechar um acesso existente no muro da cidade, no quintal das suas casas.",
+     "16": "Em 1725, este proprietário faz um contrato de construção, vigente por dois anos, para “inovar” as casas em que residia, que terá resultado na Casa de S. João Novo.",
+     "17": "Em 1723, este casal faz escritura de vínculo e morgado dos seus bens, à sua descendência.",
+     "18": "Em 1792, era proprietário Diogo Leite Pereira de Melo e Alvim que compra duas casas contíguas ao palácio.",
+     "19": "Entre os anos de 1837 e 1842, a Typografia Commercial Portuense residiu no número 12 deste imóvel.",
+     "2": "De gosto barroco, a Casa de S. João Novo desenvolve-se em três pisos, implantando-se face ao largo.",
+     "20": "Em 1942, era proprietário desta casa Álvaro Leite Pereira de Melo Ferreira Pinto, que a arrenda à Junta de Província do Douro-Litoral.",
+     "21": "Esta, em conjunto com a Comissão de Etnografia e História do Douro-Litoral, instala na Casa de S. João Novo, no ano de 1945, o Museu de Etnografia e História do Douro-Litoral, que encerra no ano de 1992.",
+     "22": "Arquitetura civil de referência para a estética barroca da Cidade.",
+     "23": "O quintal desta casa confina com um dos muros e cubelos da Muralha Fernandina, construção de especial significado e de referência para o entendimento da evolução urbana e social da cidade do Porto.",
+     "3": "O seu vasto terreno desenvolve-se em socalcos, sendo limitado a poente pela muralha Fernandina.",
+     "4": "A opulenta fachada principal, que a norte do largo de opõe à da Igreja de S. João Novo, apresenta três níveis e três registos enquadrados por altas pilastras.",
+     "5": "Sete vãos, em largura, definem-se em modinaturas lavradas e ornamentadas em pedra de granito, alterando portas, postigos e janelas de peito.",
+     "6": "Ao centro da fachada, a entrada principal, cujo eixo vertical coincide com o da simetria da composição do desenho deste alçado.",
+     "7": "A alta porta almofadada, surge emoldurada em pilastras tendo, acima, a pedra de armas em granito, com as insígnias Costa Lima/Melo e Alvim.",
+     "8": "À esquerda deste corpo principal, um outro volume mais baixo, também de três níveis emoldurados por duas pilastras.",
+     "9": "Neste, uma larga porta em arco de volta perfeita é sobrepujada por uma janela de peito envolvida por modinaturas barrocas."
+    },
+    "ref": "porto-pdm:civ:62"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio de S. João Novo (Museu de Etnografia e História)",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "porto-pdm:civ:626",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Nasceu do traço de José Porto, de Viana de Lima que detalhou o interior e de Cassiano branco que desenhou o exterior.",
+     "2": "No conjunto jardins e casa, a construção estrutura-se em plataformas, com um corpo central articulador das restantes volumetrias.",
+     "3": "A linguagem equilibra-se na gramática modernista de horizontalidade acentuada contraposta pela verticalidade dos pilares.",
+     "4": "No interior repetem-se linhas retas e curvas respeitando os preceitos modernistas e a encomenda do cineasta na íntima ligação da morada com o jardim que a envolve."
+    },
+    "ref": "porto-pdm:civ:626"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa e jardim da Rua da Vilarinha, 431 a 475, também denominada Casa Manoel de Oliveira",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "porto-pdm:civ:629",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Área urbana que reúne características construtivas e de organização do território que ilustram séculos de ocupação funcional enquanto espaço mercantil e centro económico.",
+     "2": "As suas construções documentam diversas épocas arquitetónicas, umas de traço mais singelo, outras mais exuberantes nas decorações que ostentam.",
+     "3": "Área territorial de ocupação antiga reúne, em si mesma, vestígios e construções de diversas épocas, que documentam a arquitetura civil e militar ao longo dos séculos.",
+     "4": "Presente está a praça da Ribeira, antiquíssimo espaço urbano que ilustra o passar dos séculos nas suas edificações e nas correções urbanas do seu traçado, articuláveis com o Bairro do Barredo a leste e com a rua de S. João que a estende para norte.",
+     "5": "Esta última é intersetada pela rua Formosa de D. João I, esmeradamente planificada como larga, nobre e desimpedida.",
+     "6": "Na ilharga destes eixos estão presentes as edificações mais humildes do povo e outras mais enobrecidas, pertencentes a famílias de maior riqueza e importância social, como as casas torres ou enobrecidas, mas também o edifício institucional, as igrejas e os velhos espaços conventuais cuja modernidade dos tempos sobrepôs.",
+     "7": "Área construída onde o espaço publico e privado se articulam na sua identidade histórica, proporcionando pontos de abertura à paisagem, enfiamentos urbanos que documentam hierarquias construtivas e políticas urbanísticas, sem esquecer a praça, o jardim ou o logradouro que complementam o usufruto da componente construída.",
+     "8": "Área construída e continuamente vivenciada desde tempos antigos, é testemunho da memória urbana identitária portuense."
+    },
+    "ref": "porto-pdm:civ:629"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto urbano constituído pela Praça da Ribeira e as suas naturais extensões, ou sejam a Rua de S. João e respetiva transversal, a Rua do Infante D. Henrique, Rua do S. João (R. de) e respectiva transversal e Infante D. Henrique",
+  "tipo": "monumento"
+ }
+]

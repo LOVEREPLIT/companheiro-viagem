@@ -1,0 +1,48 @@
+{
+ "N": 60,
+ "estratos": {
+  "antes|wikipedia|llm:haiku-5.5": {
+   "amostra": 4,
+   "populacao": 7,
+   "representado": true
+  },
+  "arquitectura|wikipedia|llm:haiku-5.5": {
+   "amostra": 13,
+   "populacao": 44,
+   "representado": true
+  },
+  "curiosidade|wikipedia|llm:haiku-5.5": {
+   "amostra": 12,
+   "populacao": 41,
+   "representado": true
+  },
+  "economia|wikipedia|llm:haiku-5.5": {
+   "amostra": 1,
+   "populacao": 1,
+   "representado": true
+  },
+  "gente|wikipedia|llm:haiku-5.5": {
+   "amostra": 8,
+   "populacao": 23,
+   "representado": true
+  },
+  "historia|wikipedia|llm:haiku-5.5": {
+   "amostra": 17,
+   "populacao": 63,
+   "representado": true
+  },
+  "literatura|wikipedia|llm:haiku-5.5": {
+   "amostra": 2,
+   "populacao": 2,
+   "representado": true
+  },
+  "nome|wikipedia|llm:haiku-5.5": {
+   "amostra": 3,
+   "populacao": 6,
+   "representado": true
+  }
+ },
+ "excluidos": 0,
+ "semente": 20261223,
+ "universo": 187
+}

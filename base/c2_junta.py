@@ -30,6 +30,12 @@ SEM_CONTEXTO = re.compile(r"^(Mais tarde|Também|Mas|Até se|Dirigiu também|No 
                           r"Por sua vez|Paralelamente|Nesse|Nessa|Ainda)\b")
 
 
+# só nas cidades (fontes do registo): tempo que envelhece e ortografia do Brasil
+ENVELHECE = re.compile(r"\b(actualmente|atualmente|hoje|recentemente|em breve|está previsto|neste momento)\b", re.I)
+BRASIL = re.compile(r"\b(trem|ônibus|gênero|arquitetônic\w*|econômic\w*|fato|prêmio|patrimônio|século XX1|"
+                    r"convênio|acadêmic\w*|gótico\u0302)\b", re.I)
+
+
 def gancho_de(texto):
     """Gancho determinista: a 1.ª frase do texto (auditoria de 23/12: o gancho do modelo distorcia)."""
     g = (corta_frases(texto) or [""])[0]
@@ -98,6 +104,13 @@ class Bruto:
     """Textos e URLs de origem, lidos dos brutos da raiz indicada."""
 
     def __init__(self, raiz):
+        # raízes das cidades: um só registo de textos, com título, URL e licença próprios
+        self.registo = None
+        reg = os.path.join(raiz, "base", "bruto", "textos.jsonl.gz")
+        if os.path.exists(reg):
+            with gzip.open(reg, "rt", encoding="utf-8") as fh:
+                self.registo = {(r["fonte"], r["ref"]): r for r in map(json.loads, fh)}
+            return
         cml = os.path.join(raiz, "base", "bruto", "cml")
         self.top = {}
         for lugar in ("toponimia-lumiar", "toponimia-benfica"):
@@ -123,6 +136,11 @@ class Bruto:
 def resolve_fonte(bruto, tipo, ref, nome):
     """Devolve (dict com texto limpo, url, titulo, recolhido) ou (None, motivo)."""
     ref = str(ref)
+    if bruto.registo is not None:
+        r = bruto.registo.get((tipo, ref))
+        if r is None:
+            return None, "fonte_bruto_inexistente"
+        return dict(r, texto=limpa(r["texto"])), None
     if tipo == "cml-top":
         m = re.search(r"\d+", ref)
         if not m:
@@ -256,6 +274,14 @@ def main():
                 continue
             facto_v = {"faceta": it["faceta"], "gancho": it["gancho"], "texto": it["texto"], "ancoras": it["ancoras"]}
             motivos = verifica(facto_v, fonte_v)
+            if bruto.registo is not None:
+                if ENVELHECE.search(str(it["texto"])):
+                    motivos.append("envelhece")
+                if it["faceta"] == "economia" and re.search(r"\d", str(it["texto"])) \
+                        and not re.search(r"\b(1[5-9]|20)\d\d\b|século", str(it["texto"])):
+                    motivos.append("numero_sem_ano")
+                if BRASIL.search(str(it["texto"])):
+                    motivos.append("ortografia_br")
 
             r, erro = resolve_fonte(bruto, fl.get("fonte"), fl.get("ref"), ent.get("nome") or "")
             if erro:
@@ -286,7 +312,7 @@ def main():
                 rejeita(lote, idx, ["duplicado_de:" + dup], it, fid_id)
                 continue
 
-            licenca, confianca = LICENCAS[fl["fonte"]]
+            licenca, confianca = (r["licenca"], r["confianca"]) if "licenca" in r else LICENCAS[fl["fonte"]]
             facto = {
                 "id": fid_id, "entidade": ent["entidade"], "faceta": it["faceta"], "gancho": it["gancho"],
                 "texto": it["texto"],
@@ -296,6 +322,8 @@ def main():
                 "verif": {"auto": "ok", "auditado": None, "veredicto": None}, "esquema": 2,
                 "_fonte_tipo": fl["fonte"], "_entidade_nome": ent.get("nome") or "",
             }
+            if ent.get("tipo") == "concelho":   # a ficha lê-se por ordem da fonte
+                facto["ordem"] = min(int(x) for x in it["ancoras"])
             ids_vistos.add(fid_id)
             aceites.append(facto)
             aceites_por_ent.setdefault(ent["entidade"], []).append(facto)

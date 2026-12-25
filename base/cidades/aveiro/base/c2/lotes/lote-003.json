@@ -1,0 +1,289 @@
+[
+ {
+  "entidade": "wd:Q56346993",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Carmelo de Cristo Redentor ou, simplesmente, Carmelo de Aveiro, é um convento de clausura monástica de Monjas Descalças da Ordem da Bem-Aventurada Virgem Maria do Monte Carmelo localizado na freguesia de São Bernardo, na cidade e distrito de Aveiro, em Portugal.",
+     "2": "Este convento carmelita foi consagrado à redenção da Humanidade por meio do sacrifício de Jesus Cristo."
+    },
+    "ref": "Q56346993"
+   }
+  ],
+  "legenda": null,
+  "nome": "Carmelo de Cristo Redentor",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q7228106",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Ponte Pedonal Circular de Aveiro, também conhecida como Ponte do Laço, é uma ponte que existe em Aveiro, sobre os canais de São Roque e dos Botirões.",
+     "10": "O pavimento de madeira e os tabuleiros encontram-se suspensos por cabos a um mastro composto por dois elementos que configuram, no ar, o anel de amarração.",
+     "11": "Dos materiais utilizados destacam-se o mastro de estrutura metálica de secção variável, o passadiço em estrutura metálica em perfis compostos de forma a fazer a geometria circular e as guardas exteriores em vidro curvo.",
+     "12": "Com iluminação nocturna, a guarda do tabuleiro é composta por um vidro laminado curvo e transparente de forma a não constituir um obstáculo visual à leitura espacial da envolvente e a expressar uma condição de conforto ao nível da fruição do utente.",
+     "13": "Devido à singularidade da ponte foi efectuada a monitorização da mesma levada a cabo pelo Departamento de Engenharia Civil da Universidade de Aveiro.",
+     "14": "A monitorização foi efectuada com ensaios dinâmicos e estáticos, salientando-se a utilização de sensores em fibra óptica.",
+     "2": "Esta estrutura une as quatro margens destes canais, abrangendo as margens do Cais dos Mercantéis e do Cais dos Botirões.",
+     "3": "A ponte é única em Aveiro pela possibilidade de permitir atravessar dois canais e pela forma e desenho.",
+     "4": "O projecto é da autoria do arquitecto Luís Viegas, da Faculdade de Arquitectura do Porto e do engenheiro Domingos Moreira, que desenharam a obra.",
+     "5": "A ponte abriu ao público em 2006 e teve um custo total de 400 mil euros.",
+     "6": "A geometria em planta da Obra de Arte é composta por um círculo com 26m de perímetro, a eixo, com 2,0m de largura, localizando-se na tangencia às três margens, materializadas pela confluência do Canal de Botirões no canal de S. Roque.",
+     "7": "A obra de arte pode ser caracterizada por um tabuleiro circular suspenso por tirantes metálicos desde o seu limite interior até ao mastro inclinado, que por sua vez é sustentado por barras metálicas amarradas a um maciço de betão.",
+     "8": "A solução adoptada para as fundações indirectas do mastro e do maciço de amarração permitiu a quase completa eliminação de forças horizontais transmitidas ao maciço geotécnico, que não apresenta características competentes de fundação nas suas camadas superficiais.",
+     "9": "A ponte permite a circulação a pé, de bicicleta e a utilização por utentes de mobilidade reduzida, pela existência de rampas além do acesso por escadaria."
+    },
+    "ref": "Q7228106"
+   }
+  ],
+  "legenda": null,
+  "nome": "Ponte Pedonal Circular",
+  "tipo": "ponte"
+ },
+ {
+  "entidade": "wd:Q9695881",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela de São Gonçalo, também referida como Capela de São Gonçalinho ou de São Gonçalo de Amarante, localiza-se junto a alguns dos canais da Ria de Aveiro, no bairro da Beira Mar, na atual freguesia de Glória e Vera Cruz, Município de Aveiro, Distrito de Aveiro, em Portugal.",
+     "10": "O campanário central ergue-se no topo.",
+     "11": "Nas laterais, observam-se dois janelões retangulares com cimalha, enquanto nas faces posteriores, duas pequenas portas retangulares - uma delas cega - conectam o corpo da capela ao da sacristia, este último situado a uma altitude inferior e inserido no pano vertical da capela.",
+     "12": "O entablamento superior delimita a cúpula, localizada em um espaço recuado em relação ao corpo da capela.",
+     "13": "Internamente, o espaço é composto por arcarias pouco profundas de ordem toscana, que abrigam o altar-mor e dois retábulos laterais em talha dourada.",
+     "14": "Nas faces anteriores, encontram-se dois janelões chanfrados e dois pequenos vãos retangulares que conduzem à escadaria em caracol, proporcionando acesso interno à cobertura e ao púlpito, localizado ao Evangelho, em uma das arestas do hexágono.",
+     "15": "Sobre a estrutura adintelada dos panos verticais da igreja, destaca-se a cúpula com setores contendo lunetas, inscrevendo ao centro uma chave ou florão.",
+     "16": "Acesso à sacristia é obtido abaixo do elevado embasamento do altar-mor, apresentando uma planta quadrangular e cobertura oitavada, incluindo rodapé de azulejaria, lavatório e um pequeno nicho com cimalha reta.",
+     "17": "Foi construída em 1714), sob a invocação de São Gonçalo, a quem é atribuído o poder de curar doenças ósseas e a resolução de problemas conjugais.",
+     "18": "No Domingo mais próximo do dia 10 de Janeiro, os habitantes deste bairro da cidade de Aveiro levam a cabo os festejos em honra de São Gonçalinho.",
+     "19": "Uma das singularidades destes festejos relaciona-se com o “pagamento” ou cumprimento das promessas, por parte dos fiéis e romeiros do Santo, e que consiste no atirar de cavacas (bolos secos feitos de claras de ovos, farinha e cobertos de açúcar), a partir do corredor lateral que circunda a cúpula da capela, em direção à multidão que, em baixo e à volta desta, utiliza os mais variados utensílios para apanhar os referidos doces, que depois comem ou levam para as suas casas.",
+     "2": "A Capela de São Gonçalo está classificada como Imóvel de Interesse Público desde 2011.",
+     "20": "São inúmeros os quilos de cavacas que são lançados durante os dias dos festejos.",
+     "21": "Outro ritual desta festa, realizado no interior da capela, relaciona-se com a “entrega do ramo” aos mordomos encarregues da romaria do ano seguinte.",
+     "22": "Trata-se de um ramo de flores artificiais, conservado há muitos anos, tendo, por isso, um alto valor simbólico.",
+     "23": "A festa de S. Gonçalinho inclui, ainda, a “Dança dos Mancos”, ritual realizado também dentro da pequena capela.",
+     "24": "Esta dança é executada por um grupo de homens que, fingindo-se de mancos e deficientes físicos, se movem, circularmente, mancando e dançando ao som de cantares populares entoados pelos próprios.",
+     "25": "A capela foi classificada em 2011 como Imóvel de Interesse Público.",
+     "26": "Foi erguida em pedra de Ançã.",
+     "27": "O portal da sua fachada, igualmente desse tipo de pedra calcária, é encimado por um nicho onde se insere a estátua seiscentista de São Gonçalo de Amarante.",
+     "28": "O mesmo nicho é enquadrado pelas aletas, que o ladeiam.",
+     "29": "Os retábulos, no interior, em madeira, são setecentistas.",
+     "3": "A estrutura centralizada do edifício apresenta uma planta hexagonal que integra um novo hexágono alinhado com o eixo axial principal, correspondendo à sacristia.",
+     "4": "Os volumes articulados exibem coberturas distintas em forma de cúpula, revestidas com azulejos azuis e brancos.",
+     "5": "Destaca-se a presença de um lanternim cego na capela e um meio hexágono na sacristia.",
+     "6": "A totalidade do alçado é caracterizada pela incorporação nos cantos de um sistema de pilastras colossais apoiadas em bases sobre plinto, excluindo capitéis.",
+     "7": "Na fachada principal, construída em cantaria, destaca-se um portal que se estende ao longo do pano vertical, apresentando molduras arquitetónicas que abrangem toda a estrutura.",
+     "8": "Este portal desenvolve um sistema de duplas pilastras e duplo entablamento arquitravado de ordem toscana, culminando num nicho central com uma pequena edícula de remate adintelado.",
+     "9": "Flanqueando o nicho, encontram-se duas pilastras coríntias - sendo as exteriores caneladas - ladeadas por dois janelões triangulares e duas volutas estilizadas."
+    },
+    "ref": "Q9695881"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de São Gonçalo, também conhecida como Capela de São Gonçalinho",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9696120",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela do Senhor das Barrocas localiza-se na atual freguesia da Glória e Vera Cruz, no Município de Aveiro, Distrito de Aveiro, em Portugal.",
+     "2": "A Capela do Senhor das Barrocas está classificada como Imóvel de Interesse Público desde 1945.",
+     "3": "Trata-se de uma pequena capela cuja primeira pedra foi lançada em 1722.",
+     "4": "Compõe-se de duas partes: a nave, de planta octogonal e a capela-mor, rectangular.",
+     "5": "Na parte exterior observam-se três portais de grande aparato ornamental dos quais, o principal, ostenta um sumptuoso remate decorativo nos seus frontões decorados com folhagem e grinaldas de pedra.",
+     "6": "No interior, cada face da nave forma um arco pleno e são também arcos de pedra que sustentam a abóbada, que fecha com um belo florão de madeira entalhada.",
+     "7": "Completam a decoração dois bons retábulos de talha, que enquadram pinturas de Pedro Alexandrino e dois belos púlpitos sob dosséis.",
+     "8": "O projecto deve-se ao mesmo arquitecto que fez a Biblioteca Joanina da Universidade de Coimbra.",
+     "9": "O pórtico é uma composição barroca."
+    },
+    "ref": "Q9696120"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Senhor das Barrocas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9698172",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa da Cooperativa Agrícola de Aveiro, também referida como Edifício Arte Nova, é um edifício histórico localizado na Rua João Mendonça, nsº 5, 6, e 7, na freguesia de Glória e Vera Cruz, município de Aveiro, distrito de Aveiro, em Portugal.",
+     "2": "Encontra-se classificada como Imóvel de Interesse Público desde 1996.",
+     "3": "Foi erguida no início do século XX, possivelmente com projeto de Francisco Augusto da Silva Rocha, arquitecto responsável por vários edifícios do mesmo estilo na cidade.",
+     "4": "Foi, em tempos, sede da Cooperativa Agrícola de Aveiro.",
+     "5": "Em estilo \"Arte Nova\", nela destaca-se o painel de azulejos em tons de rosa, roxo e vermelho, provenientes da Fábrica Fonte Nova, datados de 1913."
+    },
+    "ref": "Q9698172"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício «Arte Nova»",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q9698854",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa do Major Pessoa, também conhecida por Museu Arte Nova, é um edifício histórico e atual museu localizado junto ao Jardim do Rossio, na freguesia da Glória e Vera Cruz, município de Aveiro, distrito de Aveiro, em Portugal.",
+     "2": "Encontra-se classificada como Imóvel de Interesse Público desde 1997.",
+     "3": "Foi erguida por iniciativa do comerciante Mário Belmonte Pessoa em 1907, com projeto dos arquitetos Francisco Augusto da Silva Rocha e Ernesto Korrodi.",
+     "4": "Em 2004, encontrava-se em avançado estado de degradação, tendo sido adquirida pela Câmara Municipal de Aveiro.",
+     "5": "Em 2008, foi convertida no atual Museu Arte Nova.",
+     "6": "Trata-se de exemplar de arquitetura civil em estilo Arte Nova."
+    },
+    "ref": "Q9698854"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício Arte Nova, também denominado «Casa do Major Pessoa»",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q97160058",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Beira Mar é um bairro no centro da cidade de Aveiro, Portugal, na freguesia de Glória e Vera Cruz.",
+     "2": "Chamado originalmente \"Vila Nova\", por se localizar fora das muralhas medievais que cercavam Aveiro, a sul do Canal Central, este bairro é delimitado a sul por este canal, a oeste pelo Canal das Pirâmides, a norte pelo Canal de São Roque e a este pelas ruas de José Estevão e de Manuel Luiz Nogueira.",
+     "3": "Os residentes deste bairro são tradicionalmente apelidados de cagaréus, enquanto que os residentes a sul do Canal Central são apelidados de ceboleiros.",
+     "4": "Esta divisão, formalizada tradicionalmente pela muralha, originou igualmente algumas rivalidades entre os habitantes destas zonas.",
+     "5": "Trata-se de uma das principais zonas turísticas da cidade, englobando importantes pontos turísticos, como o Jardim do Rossio ou a Praça do Peixe.",
+     "6": "A Capela de São Gonçalinho, localizada no centro do bairro, é palco das principais e tradicionais festividades da cidade, as Festas em Honra de São Gonçalinho.",
+     "7": "Encontram-se também aqui localizados alguns dos melhores exemplos de Arte Nova da região, como a Casa do Major Pessoa (atual Museu de Arte Nova)."
+    },
+    "ref": "Q97160058"
+   }
+  ],
+  "legenda": null,
+  "nome": "Beira Mar",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q97165272",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Avenida do Doutor Lourenço Peixinho é a principal avenida de Aveiro, Portugal, estendendo-se desde a estação ferroviária até à Praça General Humberto Delgado, no centro da cidade.",
+     "10": "Apesar do caminho-de-ferro promover trocas comerciais com outros pontos do país, no caso concreto de Aveiro, eram necessários dois transbordos adicionais das mercadorias: um por via marítima (da Ria de Aveiro até ao Cais do Cojo) e outro desde o centro da cidade até à estação.",
+     "11": "Esta situação, portanto, não servia os interesses comerciais, não explorava as potencialidades económicas para a exportação de sal e peixe, bem como de olarias, madeiras e de produtos agrícolas.",
+     "12": "Esta questão foi abordada pela Câmara Municipal de Aveiro, tendo sido inicialmente proposta a construção de uma rua de ligação entre a estação e o centro da cidade, pelas vantagens daí provenientes para o comércio, a indústria e a agricultura.",
+     "13": "Aquando a inauguração da via ferroviária, a Câmara Municipal projetou e construiu uma estrada provisória, inaugurada meses depois como rua da Estação (atual rua Almirante Cândido dos Reis), que ligava a estação ao antigo Convento do Carmo (atual quartel da Guarda Nacional Republicana).",
+     "14": "O restante percurso até ao centro da cidade era sinuoso e apoiado em diversas ruas de perfil estreito (as ruas do Carmo, Gravito, Manuel Firmino e José Estevão).",
+     "15": "Em 1873, foi proposta a criação de uma ligação de Caminho Americano (tramway) entre a estação e o Cais do Cojo, pelo engenheiro Silvério Augusto Pereira da Silva.",
+     "16": "Esta ligação traduzia-se numa carruagem de tração animal, que circulava sobre carris, para transporte de passageiros ou mercadorias.",
+     "17": "O projeto aprovado pela Câmara, num traçado alternativo ao anterior e localizado a sul deste, acabou por não se materializar.",
+     "18": "No entanto, a ideia da ligação direta da estação ao Cais do Cojo foi considerada importante, levando à construção da Rua do Americano (atual rua Comandante Rocha e Cunha).",
+     "19": "Após a abertura desta via, os produtos provenientes da Ria de Aveiro passaram a ser transportados por via marítima até ao Cais do Cojo, sendo depois transbordados para carros de bois e transportados pela Rua do Americano até à estação, onde eram novamente transbordados em carruagens ferroviárias, num processo mais eficaz que o anterior mas, ainda assim, moroso, dispendioso e incómodo.",
+     "2": "Com cerca de 1100 metros de comprimento, esta artéria assenta num eixo retilíneo de cerca de 30 metros de largura, com quatro faixas rodoviárias (duas para cada sentido), separadas por uma pequena laje central.",
+     "20": "Existiu ainda uma proposta para a criação de uma estação ferroviária no Ilhote do Cojo e respetiva ligação à Linha do Norte, mas que não chegou a ser concretizada.",
+     "21": "Todas as ligações ferroviárias alternativas da cidade, tais como os ramais de Aveiro-Mar ou de S. Roque foram criadas já durante os séculos XX e XXI.",
+     "22": "Destas, a única ainda em funcionamento é o Ramal do Porto de Aveiro.",
+     "23": "A primeira proposta concreta para a abertura de uma via direta entre a estação ferroviária e o centro da cidade surgiu em 1895, por Jaime Magalhães Lima, presidente da Câmara Municipal de Aveiro (1893-1895).",
+     "24": "Duas hipóteses de traçado foram lançadas, referentes a dois locais centrais na cidade onde a avenida deveria terminar: a Praça Marquês de Pombal, onde se localizam os edifícios do Tribunal e antigo Governo Civil de Aveiro; e as praças do Município e do Comércio.",
+     "25": "Estes traçados tinham em comum o facto de estarem relacionados com elementos urbanos importantes, no contexto da cidade.",
+     "26": "A primeira hipótese foi logo posta de parte, uma vez que, para tal, seria necessário destruir parte do Mosteiro de S. Domingos (do qual faz parte a Sé de Aveiro).",
+     "27": "Uma vez que o segundo traçado não provocaria um impacto tão grande neste aspeto, por não pôr em causa nenhum edifício significativo (atravessava sobretudo terrenos agrícolas não urbanizados).",
+     "28": "Às pressões que o Governo vinha sofrendo no sentido de dar um maior apoio técnico e financeiro às operações de requalificação urbana, este respondeu com a criação do Ministério das Obras Públicas e, em 1865, com o lançamento da figura dos Planos Gerais de Melhoramentos.",
+     "29": "Em Aveiro, o plano de melhoramentos foi elaborado a partir de 12 de Julho de 1906 (data da Ordem de Serviço n.º 399), segundo a qual é dada a autorização necessária à Direção de Obras Públicas.",
+     "3": "Em ambos os sentidos, a faixa do lado direito destina-se exclusivamente ao uso como ciclovia e de transportes públicos, sendo a faixa do lado esquerdo destinada ao trânsito rodoviário.",
+     "30": "Dentro deste plano, foi dado especial relevo à questão da ligação à estação do caminho-de-ferro à avenida que a Câmara pretendia construir para o efeito.",
+     "4": "Projetada inicialmente como Avenida do Cojo, em 1907 e construída a partir de 1918, com o nome Avenida Central, esta artéria permitiu ligar de forma fácil, rápida e funcional o caminho-de-ferro ao centro da cidade e às indústrias de sal e peixe, baseadas na Ria de Aveiro, facilitando um percurso que apenas era possível através de dois caminhos indiretos e de difícil transposição (ruas da Estação e do Americano).",
+     "5": "A abertura deste eixo fez parte das grandes transformações que a cidade sofreu durante o século XX e permitiu o seu desenvolvimento e expansão para nordeste.",
+     "6": "Apesar de ter sofrido um processo de construção e desenvolvimento longo (1918–1935), a Avenida do Doutor Lourenço Peixinho estabeleceu-se rapidamente como o principal centro urbano de serviços e comércio de Aveiro, tendo sido alvo de várias alterações e requalificações ao longo dos anos.",
+     "7": "A avenida recebeu a atual denominação em 1943, em homenagem ao aveirense Lourenço Simões Peixinho, presidente da Câmara Municipal de Aveiro durante 24 anos consecutivos (1918–1942) e principal impulsionador para a sua construção.",
+     "8": "A última requalificação da avenida alterou profundamente a sua circulação rodoviária e pedonal, eliminando a placa arborizada central e aumentando a largura dos passeios, tendo sido inaugurada em maio de 2023.",
+     "9": "A estação ferroviária de Aveiro, inaugurada em 1864 e localizada longe do centro da cidade, motivou desde cedo vários problemas de ligação."
+    },
+    "ref": "Q97165272"
+   }
+  ],
+  "legenda": null,
+  "nome": "Avenida do Doutor Lourenço Peixinho",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q97165885",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Canal do Cojo é um canal que existe no centro da cidade de Aveiro, Portugal, entre o Canal Central e a EN 109, na zona da Forca.",
+     "2": "Este canal divide-se em duas partes: O canal compreendido entre o Canal Central e o Cais da Fonte Nova, onde está situado o Centro de Congressos de Aveiro; O canal que se prolonga de forma subterrânea através da linha ferroviária, terminando no acesso à EN 109, na zona da Forca.",
+     "3": "Desde o séc. XVIII até ao início do séc. XX, este canal foi muito utilizado pelas industrias de cerâmica, sal e pesca instaladas na zona do Cojo.",
+     "4": "Os produtos eram transportados por moliceiro, da Ria de Aveiro até ao Cais do Cojo, sendo depois transportados por carros de bois até à estação ferroviária, para exportação para todo o país.",
+     "5": "Atualmente, serve exclusivamente o turismo da cidade, fazendo parte dos roteiros habituais dos passeios de moliceiro."
+    },
+    "ref": "Q97165885"
+   }
+  ],
+  "legenda": null,
+  "nome": "Canal do Cojo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q98706412",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Edifício do Governo Civil de Aveiro é um edifício que existe em Aveiro, Portugal, conhecido por ter albergado o Governo Civil de Aveiro, entre 1901 e 2011, servindo atualmente de sede ao Comando Distrital da Polícia de Segurança Pública (PSP).",
+     "10": "O edifício, em 1687, era descrito da seguinte forma: Mas ainda melhores casas pelo sitio sobre a porta da Ribeira são as dos nobres Tavares, senhores da Villa de Mira, e n'esta moradores, pois egualando com abobadas, muros, e ladeiras sobre a rua, á qual deram o seu apellido de Tavares, se entra em côche até á primeira sala.. sobre outra abobada junta da porta da Ribeira, e por cima d'esta a olhar para o esteiro e praça tem um jardim com flores e plantas, onde está tambem uma grandiosa estatua de pedra de figura humana com uma serpente enroscada em uma das pernas, a qual é antiquissima e ha quem diga que é do tempo dos romanos, mas isso é tradição que me parece sem fundamento. —QUEIMADO, CRISTÓVÃO DE PINHO (1937).",
+     "11": "Arquivo do Distrito de Aveiro - Vol 3.",
+     "12": "Aveiro p.",
+     "13": "96.",
+     "14": "Em 20 de julho de 1864, deflagrou um grande incêndio no edifício do Governo Civil.",
+     "15": "O sentinela que fazia guarda ao cofre apercebeu-se das chamas, por volta das 03h30, lançando de imediato o alerta aos vizinhos.",
+     "16": "Apesar da intervenção dos populares, na manhã seguinte, do edifício apenas restaram as paredes, tendo o primeiro piso (onde funcionava o Governo Civil) sido completamente destruído, bem como a quase totalidade do seu recheio e documentação.",
+     "17": "Após o incêndio, o Governo Civil de Aveiro foi transferido para o rés-do-chão do Liceu Nacional de Aveiro (atual Escola Secundária José Estêvão).",
+     "18": "Brites de Lara e Meneses (filha de Manuel de Meneses de Noronha, duque de Vila Real) mandou construir um paço para sua residência, entre 1610 e 1616, no local onde existem atualmente a Praça Marquês de Pombal e o edifício do Governo Civil.",
+     "19": "Segundo a sua vontade, após a sua morte, este complexo deveria ser convertido num convento feminino da Ordem dos Carmelitas Descalços.",
+     "2": "Construído em 25 de setembro de 1901, sobre as ruínas do Palacete do Visconde de Almeidinha, o edifício albergou o Governo Civil e a Junta Distrital do Distrito de Aveiro, a Auditoria Administrativa, Fazenda Pública e Obras Públicas de Aveiro e a 1ª Secção da Direção Geral do Mondego.",
+     "20": "Em 1657, o Duque de Aveiro Raimundo de Lencastre (sobrinho herdeiro de Brites de Lara e Meneses, que morreu sem descendentes, em 4 de junho 1648) doou o Paço à Ordem dos Carmelitas, procedendo-se depois à adaptação deste à vida conventual, chegando as primeiras freiras no ano seguinte, vindas de Lisboa.",
+     "21": "A Igreja de São João Evangelista é uma das estruturas que ainda restam do complexo.",
+     "22": "Em 1759, o aveirense Manuel de Sousa Ribeiro iniciou a construção de um palacete, junto à muralha, num local que fizera parte do mencionado convento.",
+     "23": "Esta construção, demorada, apenas ficaria concluída pela sua sobrinha, Maria Benedita de Sousa Quevedo Pizarro, Viscondesa de Almeidinha (1794 — 1861, título Visconde de Almeidinha atribuído ao seu marido José Osório do Amaral Sarmento).",
+     "24": "Em 1852, quando a rainha D. Maria II visitou Aveiro, o palácio serviu-lhe de residência.",
+     "25": "Na noite de 24 de junho de 1871 (noite de São João), durante os preparativos para o batizado da filha do Visconde, um incêndio deflagrou no interior do palacete e rapidamente se alastrou à totalidade do edifício, destruindo-o por completo.",
+     "26": "Em 1888, o Dr. José Maria Barbosa de Magalhães, presidente da comissão executiva delegada da Junta Distrital, propôs que nas ruínas do palácio se erguesse um amplo edifício, para a instalação das principais repartições de feição distrital.",
+     "27": "A Junta Geral do Distrito comprou então por 500.000 reis as ruínas deste paço, bem como uma capela que lhe pertencia e se ligava a ele por um arco sobre a rua da Sé.",
+     "28": "Em 3 de Setembro de 1888 começou a demolição das ruínas do paço, para no local ser construído um grande edifício destinado a todas as repartições públicas distritais, numa obra orçada em vinte e oito contos de reis.",
+     "29": "A elaboração do projeto foi confiada ao engenheiro José Maria de Melo de Matos e o novo edifício, de 42 metros de comprimento por 16 de largura, foi inaugurado em 25 de setembro de 1901.",
+     "3": "O Governo Civil de Aveiro, criado em 1835, funcionou em vários edifícios diferentes, tendo ocorrido grandes incêndios em dois deles, em 1864 (Paço dos Tavares, destruído) e 1942 (edifício atual).",
+     "30": "Na noite de sábado, 17 de outubro de 1942, um incêndio deflagrou no sótão do edifício.",
+     "4": "O Palacete do Visconde de Almeidinha, que existia no local onde o edifício atual foi construído, foi também destruído por um incêndio em 1871.",
+     "5": "Em 2 de março de 2006, foi criada uma esquadra da Polícia de Segurança Pública de Aveiro no piso térreo do edifício.",
+     "6": "Após a extinção dos Governos Civis, em 30 de julho de 2011, a PSP converteu o restante edifício para servir de sede ao seu Comando Distrital, onde funciona atualmente.",
+     "7": "Antes da mudança para a sua localização atual, na Praça Marquês de Pombal, o Governo Civil de Aveiro encontrava-se no antigo Paço dos Tavares, junto ao Canal Central.",
+     "8": "Esta vila pertencia à família dos Tavares e situava-se junto à muralha da cidade, sobre a Porta da Ribeira.",
+     "9": "Mandada construir por Gonçalo de Tavares, primeiro Senhor de Mira, esta residência desenvolveu-se a partir da oferta de uma torre da muralha, por D. Manuel, em 24 de Março de 1503."
+    },
+    "ref": "Q98706412"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício das Obras Públicas de Aveiro",
+  "tipo": "monumento"
+ }
+]

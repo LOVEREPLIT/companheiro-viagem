@@ -1,0 +1,246 @@
+[
+ {
+  "entidade": "porto-pdm:areas:1",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Malha urbana com desenvolvimento orgânico e desenho irregular; com raízes rurais; que subsiste até hoje na zona da Foz Velha tratando-se de dois conjuntos classificado; “Foz Velha e Passeio Alegre”.",
+     "2": "Acresce também; com evidências distintas; a malha ortogonal; com edificado dos séculos XIX e XX; cujas características ilustram um tratamento diferenciado do espaço público; da dimensão dos arruamentos e dos lotes; que inclui de igual modo o conjunto classificado “Passeio Marítimo e Avenida Montevideu”.",
+     "3": "A Foz do Douro, também conhecida popularmente como Foz Velha, foi vila e sede de concelho, com uma única freguesia, entre 1833 e 1836, quando foi integrada no município do Porto.",
+     "4": "Numa primeira fase este território foi uma terra de pescadores, periférica habitada desde o período paleolítico.",
+     "5": "Como porto de entrada para a segunda cidade portuguesa, foi aqui construída uma das principais fortalezas do país, e já no século XIX tornou-se estância balnear das famílias mais abastadas, que no período do Verão atraía cada vez mais pessoas, tendo para tal contribuído a melhoria das ligações terrestres e os transportes públicos do centro do Porto à Foz.",
+     "6": "A Avenida de Montevideu é um elo de ligação entre os dois sistemas defensivos avançados, na orla marítima da cidade , o Forte de São João Baptista e o Castelo do Queijo, junto a Matosinhos .",
+     "7": "Este topónimo Montevideu, foi dado em homenagem à República do Uruguai, sendo proposta e aprovada em sessão camarária de 25 de Julho de 1926.",
+     "8": "Os seus jardins, junto ao molhe, foram inaugurados em 28 de Junho de 1929."
+    },
+    "ref": "porto-pdm:areas:1"
+   }
+  ],
+  "legenda": null,
+  "nome": "Frente marítima – zona residencial da Foz",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:10",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro de habitação Unifamiliar com edificado datado entre a década de 30 e 70 do século XX; alguns da autoria de reputados arquitetos da cidade.",
+     "2": "Zonas verdes ajardinadas completam este aglomerado urbano.",
+     "3": "Edificado relacionado entre o jardim e a necessidade de privacidade habitacional que a burguesia de finais do século XIX e inícios do século XX desenvolveu completado com muros e vedações.",
+     "4": "Desenvolvimento territorial sobretudo nos anos 30 do século XX, com moradias para as classes mais privilegiadas.",
+     "5": "Nesta zona estão presentes o Colégio Alemão, a Sinagoga Kadoorie Mekor Haim e a Igreja e Confraria do Santíssimo Sacramento."
+    },
+    "ref": "porto-pdm:areas:10"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do Campo Alegre / Bairro Hollywood",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:11",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Foi construído em 1958 fazendo parte do Plano de Melhoramentos (1955-1956).",
+     "2": "É constituído por 128 fogos; distribuídos por 6 blocos.",
+     "3": "Bairro do Bom Sucesso, datado de 1956, com 128 fogos T3, foi erguido em terrenos camarários.",
+     "4": "Este Bairro foi dos poucos que melhor se integrou no tecido urbano e social da cidade.",
+     "5": "É inaugurado a 1 de Março de 1958 pelo ministro das Obras Públicas, sendo a primeira realização do plano para erradicar as ilhas."
+    },
+    "ref": "porto-pdm:areas:11"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do Bom Sucesso",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:12",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Malha urbana de desenho regular constituída na sua maioria por edificado do século XX englobando o conjunto do Bairro de Casas Económicas do Estado Novo.",
+     "2": "A avenida homenageia Manuel de Oliveira Gomes da Costa, militar e político português, décimo presidente da República.",
+     "3": "Com 1.570 metros de comprimento, esta avenida desenvolve-se num eixo linear reto, com uma inflexão entre a interseção com a Rua de Serralves e a Avenida da Boavista.",
+     "4": "A malha urbana desenvolvida na envolvente da avenida assenta neste eixo, a partir de uma composição ortogonal de pequenos quarteirões, ocupados por moradias unifamiliares.",
+     "5": "Apesar do investimento público de construção de habitação social (Bairro de Casas Económicas Marechal Gomes da Costa, 1950) esta zona residencial foi sendo ocupada por uma burguesia abastada, tornando-se numa das áreas mais nobres da cidade a par da Avenida dos Combatentes da Grande Guerra."
+    },
+    "ref": "porto-pdm:areas:12"
+   }
+  ],
+  "legenda": null,
+  "nome": "Av. Marechal Gomes da Costa e Bairro de Casas Económicas do Estado Novo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:13",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro construído de acordo com o Plano de Melhoramentos de 1955-1956.",
+     "2": "O objetivo principal da construção destas casas foi a extinção das ilhas, criando bairros com melhores condições de salubridade.",
+     "3": "Este plano foi delineado de acordo com o Decreto-Lei 40616, de 28 de Maio de 1956, que pretendia resolver o problema da habitação no centro da cidade.O Bairro da Pasteleira construído a sul do bairro de Casas Económicas de Gomes da Costa, e junto a uma zona de habitação para a classe média, então planeada para o PDM de Robert Auzelle é o primeiro grande bairro do Plano de Melhoramentos.",
+     "4": "Possui 608 fogos (36 T1, 130 T2, 410 T3, 32 T4) concluído em 1957."
+    },
+    "ref": "porto-pdm:areas:13"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro da Pasteleira (Velha)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:14",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edificado datado da década de 60 e 70 do século XX sendo que alguns dos imóveis têm autoria do arqtº Pedro Ramalho.",
+     "2": "Pedro Ramalho da \"Escola do Porto\", é autor de trabalhos nas áreas da habitação, equipamentos e urbanismo, que se inserem numa arquitetura influenciada pelos modelos dos grandes mestres do movimento moderno, mostrando forte preocupação com os pormenores construtivos e a perfeita adequação da construção ao local.",
+     "3": "Os topónimos dos arruamentos deste conjunto foram atribuídos em homenagem aos navegadores portugueses que contribuíram para a glorificação dos Descobrimentos Portugueses durante o reinado de D. Manuel I."
+    },
+    "ref": "porto-pdm:areas:14"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto Habitacional da Rua Paulo da Gama, Rua João Baptista Lavanha e Rua de Pedro Escobar",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:15",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro do “Comércio do Porto” conjunto de habitações económicas em banda datado de 1901 e Bairro das Condominhas; habitação económica de promoção pública estatal do Estado Novo.",
+     "2": "Bairro Operário de Lordelo do Ouro de iniciativa do jornal “O Comércio do Porto” com projeto de 1901.",
+     "3": "A unidade habitacional é composta por um nível voltado à rua da Granja, com porta e janela, e logradouro voltado à rua da Figueira da Foz.",
+     "4": "Encontra se inventariado na Carta do Sistema Patrimonial.",
+     "5": "Bairro das Condominhas, habitação económica de promoção pública estatal, Bairro de casas económicas de média dimensão composto por casas geminadas unifamiliares térreas da classe A (tipo 1, 2 e 3), com logradouro à frente e no tardoz.",
+     "6": "As habitações são distribuídas horizontalmente duas a duas ou em banda, ao longo de ruas de traçado rectilíneo, que integram praças, jardins e equipamentos colectivos como a escola primária.",
+     "7": "Todas as ruas de acesso às habitações convergem para a praceta (Largo da Póvoa do Varzim) onde está edificada a Escola”."
+    },
+    "ref": "porto-pdm:areas:15"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do “Comércio do Porto “ e Bairro de Casas Económicas do Estado Novo (Condominhas)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:16",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Área com unidade morfológica contemporânea de traçado regular.",
+     "2": "Habitação económica de promoção pública estatal.Rua da Vilarinha, eixo viário de saída da cidade para o antigo Julgado de Bouças (Matosinhos).",
+     "3": "Bairro de casas económicas de alguma dimensão composto por casas unifamiliares geminadas e em banda de dois pisos das classes A (tipo 2, 3 e 4), B (tipo 2, 3 e 4), C (tipo 2, 3 e 4) e D (tipo 2, 3 e 4), com logradouro no tardoz e fachada principal.",
+     "4": "O agrupamento de casas económicas de António Aroso foi projetado segundo os moldes do Decreto-Lei n.º 33 278, de 24 de novembro de 1943, que define a construção de mais duas classes a C e D, destinadas a estratos sociais mais altos tal como os Bairros Marechal Gomes da Costa da Vilarinha e do Amial, Ampliação).",
+     "5": "A conceção destes bairros teve como modelo de inspiração as \"cidades-jardim\" britânicas.",
+     "6": "Rua da Vilarinha, eixo viário para a Estrada da Circunvalação."
+    },
+    "ref": "porto-pdm:areas:16"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro de Casas Económicas António Aroso /Rua da Vilarinha",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:17",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixo viário rasgado na primeira metade do século XX.",
+     "2": "Moradias unifamiliares com lotes de alguma dimensão, intercalam com edificado das décadas de 70 , 80 e 90 dos século XX.O topónimo \"Pinheiro Manso\" retirou a sua designação de um grande pinheiro que existiu numa quinta, no início da rua, à face da Av. da Boavista.",
+     "3": "O pinheiro foi poupado aquando das obras de urbanização da quinta, e continuou crescendo e engrossando, até que um ciclone em 15 de Fevereiro de 1941 o derrubou."
+    },
+    "ref": "porto-pdm:areas:17"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial do Pinheiro Manso",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:18",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Enquadrado nas políticas territoriais do Plano Diretor Municipal do Porto que se desenvolvia em 1962, foi dedicado ao Parque Residencial da Boavista um terreno de 70000m2, pertencente à fábrica de tecelagem William Graham.",
+     "10": "Já na segunda fase construtiva, em 1970, ergue-se o Bloco C3, uma torre de dezanove pisos onde sobressai a diferença cromática, o jogo volumétrico, os materiais e a verticalidade acentuada.",
+     "11": "A este, seguem-se os Blocos C1 e C2 unidos na base por um corpo longitudinal de habitações que suaviza as diferenças de nível do terreno e o escalar das volumetrias até à torre.",
+     "12": "Novamente, as diferenças cromáticas, o uso diferenciador do betão à vista, das palas e do mosaico.",
+     "13": "Por último, constrói-se os Blocos B1 e B2, coincidentes com a dissolução da firma proprietária e da parceria entre os três arquitetos.",
+     "14": "Da responsabilidade de Serôdio e Carneiro (1972), sobre uma base longitudinal recortada, para estacionamento coletivo (cave), galeria comercial e dois pisos de escritórios, ergue-se o Bloco B3 e a torre B2.",
+     "15": "Diferentes mantêm contudo o jogo cromático e de materiais.",
+     "16": "Na galeria comercial, envidraçados e aberturas estabelecem o prolongamento da construção no jardim central do empreendimento, ele próprio cuidadosamente estruturado em suaves plataformas que humanizam a escala do espaço edificado.",
+     "17": "A Este do jardim e com este relacionado, pelo uso do betão aparente e volumetrias reduzidas, está o inovador Centro Recreativo, composto por um clube, hotel, cinema, sala de concertos e restauração.",
+     "18": "A arquitetura desenvolve-se em patamares horizontais reforçados pela linguagem purista, fechando o conceito do espaço construído.",
+     "19": "A piscina, de três tanques, incluía um muro-escultura de José Rodrigues e o cinema tinha excelente acústica.",
+     "2": "Para a sua edificação, a Sociedade de Construções William Graham, S.A.R.L., cria um Gabinete Técnico e atribui a responsabilidade da engenharia ao engenheiro Hélder Ribeiro da Silva e da arquitetura ao arquiteto Agostinho Ricca, assistido pelos arquitetos João Serôdio e José Carneiro.",
+     "20": "Projeto de Agostinho Ricca, de 1974, para a Paróquia Experimental de Nossa Senhora da Boavista, o Centro Paroquial de Nossa Senhora da Boavista foi o último conjunto a ser edificado neste Parque Residencial.",
+     "21": "O Centro é composto por igreja, capelas mortuárias, dois centros de convívio e uma residência paroquial.",
+     "22": "De cércea contida sobressai pela utilização do betão aparente e pelas linhas horizontais que se articulam com o volume da igreja.",
+     "23": "Nesta, ângulos salientes dispõem vitrais coloridos que conduzem a luz ao seu interior.",
+     "24": "A entrada é marcada por uma grande pala atrás da qual, à esquerda, se ergue a torre sineira.",
+     "25": "De reconhecida qualidade no âmbito da arquitetura moderna religiosa portuguesa, vários nomes contribuíram para o conjunto final salientando-se os de Júlio Resende, Zulmiro de Carvalho, Manuel Aguiar e Francisco Laranjo.",
+     "26": "No conjunto edificado sobressaia a estruturação urbanística das diversas funcionalidades que se articulam em várias volumetrias que se intersetam associadas à linguagem purista das formas e materiais que as enformam.",
+     "27": "Pormenores de grande plasticidade pontuam o exterior e interior das construções como, por exemplo, os candeeiros das galerias, na piscina um muro-escultura de José Rodrigues e na igreja criações de Júlio Resende, Zulmiro de Carvalho, Manuel Aguiar e Francisco Laranjo.",
+     "28": "No conjunto edificado sobressaia a estruturação das diversas funcionalidades que se articulam em várias volumetrias que se intersetam associadas à linguagem purista das formas e materiais que as enformam.",
+     "29": "No interior do conjunto está o Jardim Machado de Assis que acompanha as volumetrias construídas propondo dois grandes eixos de circulação, servidos por equipamento para repouso, que estruturam grande áreas ajardinadas com arvoredo.",
+     "3": "O Parque Residencial articula dez construções para fins habitacionais, comerciais e recreativos, servidas por uma hábil rede viária e um jardim central.",
+     "30": "As galerias comerciais a oeste mantêm associadas ao jardim através de um diálogo visual obtido pelas transparências de grandes vãos ou envidraçados.",
+     "4": "As escalas humanizadas que se densificam em altura em pontos estratégicos, a ligação visual entre os diversos espaços, a cuidada pormenorização do desenho arquitetónico nas relações volumétricas que concebe, bem como os pormenores construtivos e decorativos, determinam uma identidade arquitetónica dentro dos cânones do estilo internacional.",
+     "5": "A construção iniciou-se pelos quatro Blocos A de oito pisos, com fachadas laterais em tijolo e a característica pala no último piso.",
+     "6": "O Bloco B1, a poente, foi o terceiro a ser construído, articulando o “gaveto” da Boavista com a VCI, através de reentrâncias nas suas fachadas.",
+     "7": "Como nos anteriores, a envolvência é reservada a jardim e estacionamento.",
+     "8": "O Bloco D segue-se-lhe com maior recuo face à rua.",
+     "9": "De oito pisos, tem na base uma galeria comercial e um volume de um piso que sobressai no passeio fechando o espaço em frente ao bloco, onde se instalou o Banco Português do Atlântico promotor do empreendimento."
+    },
+    "ref": "porto-pdm:civ:135"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Enquadrado nas políticas territoriais do Plano Diretor Municipal do Porto que, em 1962, se desenvolvia, foi dedicado ao Parque Residencial da Boavista (1962-73) um terreno de 70.000 m2, pertencente à fábrica de tecelagem William Graham.",
+     "10": "Para tal adquiriram um grande terreno a poente do campo do Boavista F. C. que chegou a ter cerca de 10 hectares.",
+     "11": "Este terreno começava onde hoje é a Rua Azevedo Coutinho e estendia-se até à Rua de S. João de Brito.",
+     "2": "Autoria do arqtº Agostinho Ricca, João Serôdio e José Carlos Magalhães Carneiro, englobando habitação, comércio e serviços.",
+     "3": "Torres de habitação, comércio, hotel e cinema e o complexo da Igreja de Nossa Senhora da Boavista.",
+     "4": "Os prédios localizam-se na periferia do terreno, mantendo entre si um espaçamento arborizado.",
+     "5": "O escocês William Graham Jr. chegou a Portugal após as invasões francesas.",
+     "6": "Logo em 1814 decidiu dedicar-se, ao comércio do vinho.",
+     "7": "Mandou vir o seu sobrinho John Graham e com ele se associou na firma William & John Graham & Cº.",
+     "8": "Em 1880 compram, em Lisboa, a Tinturaria e Estamparia do Braço de Prata.",
+     "9": "Tendo tido sucesso e tendo verificado que no Porto seria mais rentável desenvolver os negócios têxteis, fundaram a mais importante fiação, tecelagem e tinturaria do país, a Fábrica de Fiação e Tecidos da Boavista, mais conhecida por fábrica do Graham ou dos ingleses, que aliás eram escoceses."
+    },
+    "ref": "porto-pdm:areas:18"
+   }
+  ],
+  "legenda": null,
+  "nome": "Parque Residencial da Boavista",
+  "tipo": "jardim"
+ }
+]

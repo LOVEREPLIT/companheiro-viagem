@@ -1,0 +1,333 @@
+[
+ {
+  "entidade": "wd:Q66942199",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de Santo António dos Olivais, também referida como Convento de Santo António dos Olivais, Igreja Paroquial de Santo António dos Olivais e Santuário de Santo António dos Olivais, localiza-se na freguesia de Santo António dos Olivais, na cidade, município e distrito de Coimbra, em Portugal.",
+     "10": "Desde então aqui existe de novo um convento franciscano, tendo os frades franciscanos passado a tomar conta da Igreja e da paróquia de Santo António dos Olivais, a partir de novembro de 1974.",
+     "11": "A igreja tem um vestíbulo que lhe dá acesso por um pórtico em ogiva; tem uma só nave e um quadro do pintor italiano Pascoal Parente representando o ato religioso em que Santo António tomou o hábito.",
+     "12": "O acesso à igreja faz-se através de uma imponente escadaria, ladeada por seis capelas com figuras de barro, representando os diversos passos da vida de Cristo.",
+     "2": "A Igreja de Santo António dos Olivais, com o seu adro, escadório e capelas encontra-se classificada como Imóvel de Interesse Público desde 1963.",
+     "3": "A primitiva ocupação religiosa do local remonta à existência de uma capela sob a invocação de Santo Antão, pelo menos no início século XIII.",
+     "4": "Em 1217-1218 foi aqui fundado um convento da Ordem dos Frades Menores que, no entanto, optaram por se transferir para o Convento de São Francisco da Ponte em 1247.",
+     "5": "A capela, entretanto dedicada a Santo António, foi entregue ao cabido catedralício, responsável pela campanha de ampliação da ermida, ocorrida no século XV.",
+     "6": "O pórtico que se observa atualmente, remonta a esta intervenção quatrocentista.",
+     "7": "Durante o século XVI os franciscanos capuchos da Província da Piedade tornaram-se proprietários do templo, que mais tarde foi entregue à Província da Soledade, em função da divisão administrativa da Ordem, em 1673.",
+     "8": "A igreja conheceu nova intervenção arquitectónica no período barroco, que lhe conferiu o aspecto actual.",
+     "9": "Os Frades Menores Conventuais regressaram a Santo António dos Olivais, em 1967, tendo sido Frei Emmanuel Bridio o primeiro frade a retomar a presença franciscana no lugar onde Santo António tomara o hábito franciscano."
+    },
+    "ref": "Q66942199"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de Santo António dos Olivais",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q66942277",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mosteiro de São Marcos de Coimbra (séc. XV – ), atual Palácio de São Marcos, foi um convento masculino pertencente à Ordem de São Jerónimo.",
+     "10": "Ela própria o terá dotado, em 1458, para ir aí viver e vindo aí a falecer em 1466 Mestre Gil de Sousa, arquiteto do rei, orientou o primeiro ciclo das obras de construção, desde cerca de 1452 até à data da sua morte, doze anos mais tarde, tendo sido sepultado na igreja.",
+     "11": "As obras iriam continuar sob a direcção de Nuno Gonçalves, um pedreiro do vizinho lugar de Zouparria.",
+     "12": "Nas sucessivas empreitadas de renovação e ampliação levadas a cabo ao longo dos tempos haveria de participar um notável conjunto de escultores e arquitetos que aí realizaram obas de vulto, entre os quais Diogo Pires-o-Velho, Diogo Pires-o-Moço, Nicolau Chanterene, Diogo de Castilho e João de Ruão.",
+     "13": "O claustro está de acordo com a tipologia dos claustros da renascença coimbrã.",
+     "14": "No primeiro quartel do século XVI (1510; 1522-23) foram executadas obras importantes que alteraram a feição arquitetónica do edifício (portal; capela-mor…).",
+     "15": "Entre as outras obras de renovação/ampliação da igreja destaque-se a construção da capela dos Reis Magos (segunda metade do século XVI), e a construção da frontaria (século XVIII).",
+     "16": "Depois de extintas as ordens religiosas (1834), o convento foi adquirido por um particular e, em 1860, grande parte das edificações foram destruídas por um incêndio, com exceção da igreja e da casa da botica.",
+     "17": "Os edifícios em ruína foram recuperados em meados do século XX (direção do arquiteto Castro Ferreira; projeto inspirado nas casas seiscentistas), após aquisição do conjunto pela Fundação da Casa de Bragança.",
+     "18": "Presentemente o Mosteiro de São Marcos é propriedade do Estado, encontrando-se confiado à Universidade de Coimbra, para exploração, por um período de tempo limitado.",
+     "19": "A Igreja de São Marcos está classificada como Monumento Nacional (decreto n.º 28 536, DG, I Série, n.º 66, de 22-03-1938; decreto de 16-06-1910, DG, n.º 136, de 23-06-1910).",
+     "2": "Situa-se perto de Tentúgal, na quinta de São Marcos, freguesia de São Silvestre, município e diocese de Coimbra.",
+     "20": "Tem planta longitudinal, apresentando um portal em estilo manuelino com decoração naturalista.",
+     "21": "Na capela-mor, concebida por Diogo de Castilho, destaque-se a abóbada de nervuras, o retábulo do altar-mor, em pedra policromada (1522-23; de Nicolau Chanterene), e o acervo de túmulos: à esquerda, o da fundadora do convento, D. Brites de Menezes (de autor desconhecido) e os de Aires Gomes da Silva e Gonçalo Gomes da Silva (de Diogo-Pires-o-Moço); à direita, o de João da Silva (de João de Ruão).",
+     "22": "Na nave da igreja, em frente ao púlpito (de Diogo Pires-o-Moço), encontra-se o túmulo de Fernão Teles de Menezes (de Diogo Pires-o-Velho), num tratamento típico do gótico flamejante.",
+     "23": "Anexa à nave abre-se-se a capela dos Reis Magos (segundo Pedro Dias, a conceção desta capela e o essencial da escultura que incorpora poderão ser de João de Ruão e/ou da sua oficina).",
+     "24": "De características renascentistas – com pórtico em arco redondo, envolvido por pilastras, colunelos, medalhões e com cobertura cupular assente em cornija circular –, a capela acolhe, frente a frente, os túmulos de Aires Gomes da Silva-o-Velho e o de Diogo da Silva e sua esposa (todos datados c.",
+     "25": "1572).",
+     "26": "Sua mãe era da nobre Família Silva, por isso: aqui jaz sepultado André de Almada, mas, numa campa rasa devido à sua simplicidade de padre jesuíta",
+     "3": "Criado no século XV, o mosteiro foi extinto no século XIX, passando para a mão de privados.",
+     "4": "O conjunto de edifícios foi alvo de extensas obras de renovação e ampliação entre os séculos XV e XX.",
+     "5": "Adaptado durante algum tempo, de 1954 a 1976, como residência palaciana dos pretendentes exilados ao trono de Portugal, o Mosteiro de São Marcos encontra-se presentemente sob a tutela da Universidade de Coimbra.",
+     "6": "Devido à sua excepcional riqueza patrimonial, o Mosteiro de São Marcos de Coimbra está classificado como Monumento Nacional.",
+     "7": "A edificação religiosa primitiva, anterior à edificação do mosteiro, foi uma pequena ermida, instituída em 1441 por testamento de João Gomes da Silva (alferes-mor do reino, filho de Gonçalo da Silva, alcaide-mor de Montemor-o-Velho), a cujo filho, Aires Gomes da Silva, D. Afonso V confiscou todos os bens por ter apoiado o Infante D. Pedro, seu opositor na guerra civil que terminaria na batalha de Alfarrobeira.",
+     "8": "Em 1451 D. Afonso V restituiu todos os bens confiscados à viúva de Aires Gomes da Silva, D. Brites de Meneses (aia da rainha).",
+     "9": "D. Brites concedeu aos monges do Mato e de Penha Longa as terras que possuía em São Marcos para que aí fundassem um mosteiro, cuja igreja haveria de tornar-se no panteão dos Silvas."
+    },
+    "ref": "Q66942277"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Marcos, incluindo a Capela dos Reis Magos, o retábulo do altar-mor, os túmulos dos Silvas e a sacristia, e o claustro, a casa do capítulo e as adegas do antigo Convento de São Marcos",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q66942310",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Aqueduto de São Sebastião, popularmente conhecido como os Arcos do Jardim, localiza-se na calçada Martim de Freitas, em frente ao Jardim Botânico da Universidade de Coimbra, na freguesia da Sé Nova, cidade e município de Coimbra, no distrito de Coimbra, em Portugal.",
+     "2": "Encontra-se classificado como Monumento Nacional desde 1910.",
+     "3": "Remonta a um primitivo aqueduto romano, que abastecia a parte alta da povoação.",
+     "4": "O atual aqueduto é obra do final do século XVI, sob o reinado de Sebastião de Portugal, com traça do arquiteto italiano Filipe Terzio.",
+     "5": "Aproveitando o percurso e possivelmente os restos do antigo aqueduto, ligava os morros onde se situavam o Mosteiro de Santana e o Castelo de Coimbra, vencendo uma depressão em vinte e um arcos.",
+     "6": "O Arco de Honra é de cantaria de pedra, e no seu topo destaca-se um conjunto de duas esculturas representando, do lado Norte São Roque, e do lado Sul São Sebastião."
+    },
+    "ref": "Q66942310"
+   }
+  ],
+  "legenda": null,
+  "nome": "Aqueduto de São Sebastião",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q66942404",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Paço das Escolas, também designado por Paços da Universidade de Coimbra e anteriormente denominado Paço Real da Alcáçova (séc. XIII-XVI) e Alcáçova de Coimbra (séc. X-XII), é o conjunto arquitetónico que alberga o núcleo histórico da Universidade de Coimbra.",
+     "10": "Destinada a solenizar a entrada do recinto universitário, a Porta Férrea foi a primeira obra significativa posterior à aquisição do edifício.",
+     "11": "A construção deste conjunto data de 1634 e resultou da iniciativa de D. Álvaro da Costa, então Reitor da Universidade.",
+     "12": "Da autoria do arquiteto António Tavares, foi concebida como um arco triunfal de dupla face (seguindo a tradição da porta-forte militar), e apresenta as principais figuras da instituição da Universidade – D. Dinis, que está na origem da sua fundação, e D. João III, que a instalou definitivamente em Coimbra –, encimados pela figura da Sapiência.",
+     "13": "Nos portais encontramos ainda representações das antigas faculdades – Teologia, Medicina, Leis e Cânones.",
+     "14": "Os grupos escultóricos são da autoria de Manuel de Sousa.",
+     "15": "Da autoria do arquiteto italiano António Cannevari, a Torre da Universidade foi edificada entre 1728 e 1733 em substituição da anterior, de João de Ruão (1561).",
+     "16": "O relógio da Torre tinha papel fulcral no quotidiano universitário, estando associado aos sinais sonoros emitidos pelos sinos, quatro no total, dos quais o mais conhecido ocupa a face voltada para o rio, sendo vulgarmente denominado cabra.",
+     "17": "A Torre foi recentemente alvo de uma intervenção que veio permitir aos visitantes a deslocação até ao seu topo, tornando-se num miradouro elevado com vista para a cidade de Coimbra.",
+     "18": "Designa-se por Via Latina a longa varanda, ritmada por elegante colunata neoclássica, localizada na fachada principal do antigo Paço Real, dominando o Pátio das Escolas.",
+     "19": "Foi construída no reinado de D. João V e a sua configuração atual remonta a 1773.",
+     "2": "Situado na freguesia de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), cidade e município de Coimbra, no (Distrito de Coimbra), foi edificado ao longo de várias centenas de anos, tendo sido Paço Real desde o reinado de D. Dinis até ao século XVI, quando foi adquirido pela Universidade.",
+     "20": "O nome deriva da língua oficial do ensino na Universidade até à Reforma Pombalina de 1772, quando o Português substituiu o Latim como língua oficial.",
+     "21": "Um grande frontão domina o conjunto, destacando-se aí as armas nacionais e, no topo, a omnipresente figura da Sapiência.",
+     "22": "No seu interior, ao centro, pode apreciar-se o pórtico da autoria de Claude Laprade (1682-1738), datado de 1700-1702, ao qual foi adicionado o busto de D. José I na reforma de 1773.",
+     "23": "A sua escadaria permanece ainda hoje o local central para estudantes e antigos alunos, sendo aqui que são realizadas, por exemplo, as fotos de curso por ocasião da colocação das Fitas na pasta académica.",
+     "24": "Também conhecida por Sala dos Capelos (nome dado à capa ornamental usada pelos Doutores da Universidade em ocasiões solenes), a Sala Grande dos Atos é onde se realizam as mais importantes cerimónias da vida académica.",
+     "25": "Das diversas cerimónias que aí têm lugar deve destacar-se a defesa de tese do Doutoramento.",
+     "26": "Antiga Sala do Trono do Paço Real da Alcáçova, nesta sala ocorreram importantes episódios da vida da nação portuguesa tendo sido aqui que, em 1383, se reuniram as Cortes para aclamar Rei de Portugal D. João, Mestre de Avis.",
+     "27": "No século XVII a Sala Grande dos Atos foi definitivamente transformada pelo mestre construtor António Tavares (igualmente responsável por outras obras da Universidade).",
+     "28": "No início do século XVIII foi uma vez mais submetida a obras (na ocasião dirigidas por Gaspar Ferreira), tendo sido renovada a cobertura e reforçadas as paredes, fechando as janelas, varandas e portas manuelinas.",
+     "29": "Os painéis do teto são da autoria de Jacinto Pereira da Costa, datando as obras gerais de pintura de meados do século XVII; em empreitadas de menor vulto trabalharam Inácio da Fonseca e Luís Álvares.",
+     "3": "Devido à sua excecional importância cultural, foi classificado como Monumento Nacional em 1910 e encontra-se inscrito na listagem de Património Mundial da UNESCO desde junho de 2013.",
+     "30": "As telas representando os Reis de Portugal (de D. Afonso Henriques a D. João IV), são da autoria do pintor dinamarquês radicado em Portugal Carlos Falch; as restantes são de diversos autores, entre os quais João Batista Ribeiro e Columbano.",
+     "4": "No conjunto arquitetónico heterogéneo que é hoje a Universidade de Coimbra, destacam-se os históricos Pátio e Paço das Escolas.",
+     "5": "A construção original, a Alcáçova (palácio fortificado onde vivia o governador da cidade no período de domínio muçulmano), foi edificada sob as ordens de Almançor em finais do século X. A partir de 1131, o Paço Real da Alcáçova seria habitado por D. Afonso Henriques, tornando-se no primeiro paço real do país.",
+     "6": "Foi aqui que nasceram praticamente todos os reis da primeira dinastia.",
+     "7": "A partir do reinado de D. Dinis o Paço é progressivamente abandonado, até ao séc. XVI (reinado de D. Manuel I), quando é iniciada uma grande reforma dos edifícios.",
+     "8": "Em 1544, já no reinado de D. João III, seria aí instalada a totalidade das faculdades da Universidade de Coimbra.",
+     "9": "Após aquisição a D. Filipe I, em 1597 o antigo Paço da Alcáçova passou a pertencer à Universidade tomando finalmente a designação de Paço das Escolas."
+    },
+    "ref": "Q66942404"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paço das Escolas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q66942450",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Jardim Botânico da Universidade de Coimbra é um jardim botânico com 13,5 hectares de área, situado em Coimbra, Portugal.",
+     "10": "Este ilustre botânico ampliou o jardim, com a aquisição de um terreno da quinta dos Padres Marianos (1809).",
+     "11": "Em 1873 é nomeado director Júlio Henriques.",
+     "12": "Intensifica a troca de plantas com os principais jardins de Portugal Continental, Açores, Europa e outras partes do mundo, sobretudo da Austrália.",
+     "13": "Refere-se que Júlio Henriques conseguiu do Jardim Botânico de Buitenzorg, em Java, sementes da espécie Cinchona, de cuja cortiça se extrai a quinina, para combater a malária que nessa época, em Portugal e nos territórios ultramarinos, dizimava a população.",
+     "14": "Foi sua a iniciativa de fundar a \"Sociedade Broteriana\", destinada a reunir os botânicos, e outros especialistas interessados também em botânica.",
+     "15": "Em 1880 iniciou-se a publicação do \"Boletim da Sociedade Broteriana\", revista de carácter científico que actualmente continua a publicar-se.",
+     "16": "Foi Júlio Henriques o primeiro que se referiu em Portugal aos trabalhos de Charles Darwin, sendo o primeiro darwinista a manifestar as suas opiniões entre os biólogos portugueses.",
+     "17": "O botânico Luís Wittnich Carrisso, desde o ano em que passou a professor catedrático, de 1918 até à data da sua morte em 1937, ao assumir a direcção deste jardim, enriqueceu-o muito com novas plantas, nomeadamente com plantas exóticas africanas, a maioria originárias de Angola.",
+     "18": "Desde Setembro de 1997 a direcção do jardim organiza um programa de visitas livres e guiadas.",
+     "19": "Entre as colecções das suas plantas destacam-se : Plantas tropicais Colecção de narcisos Ornithogalum Plantas suculentas Colecção de coníferas Colecção sistemática Plantas ornamentais Myrtaceae Leguminosae Aceraceae Rosaceae",
+     "2": "É membro da Associação Ibero-Macaronésica de Jardins Botânicos e da BGCI (Botanical Gardens Conservation International), e apresenta programas de conservação para a International Agenda for Botanic Gardens in Conservation.",
+     "3": "O Jardim Botânico da Universidade de Coimbra encontra-se classificado como Imóvel de Interesse Público desde 1996.",
+     "4": "O Jardim Botânico da Universidade de Coimbra situa-se junto ao Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, na Calçada Martim de Freitas junto ao Aqueduto de S. Sebastião na freguesia de Almedina.",
+     "5": "Telefone: +351 239 855 215 Correio electrónico: jardim.botanico@uc.pt Houve uma primeira tentativa em 1731, de estabelecer um jardim botânico em Coimbra, com um projecto elaborado por Jacob de Castro Sarmento, tendo como referência o Chelsea Physic Garden, de Londres.",
+     "6": "No entanto, apenas em 1772, fundado como parte integrante do \"Museu de História Natural\" instituído pelo Marquês de Pombal, surge o \"Jardim Botânico da Universidade de Coimbra\", como consequência da reforma pombalina dos estudos universitários.",
+     "7": "O projecto de Castro Sarmento foi considerado pelos professores muito modesto pelo que decidiram ampliá-lo para cumprir os requisitos do Marquês de Pombal.",
+     "8": "Os trabalhos iniciaram-se em 1774.",
+     "9": "Ao princípio, as responsabilidades recaíram sobre Domingos Vandelli, e a partir de 1791, a Avelar Brotero, professor de Botânica e Agricultura."
+    },
+    "ref": "Q66942450"
+   }
+  ],
+  "legenda": null,
+  "nome": "Jardim Botânico da Universidade de Coimbra",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q6898348",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mosteiro de Santa Clara-a-Nova, também designado como Convento da Rainha Santa Isabel, localiza-se na freguesia de Santa Clara e Castelo Viegas na cidade, município e distrito de Coimbra, em Portugal.",
+     "10": "Vários edifícios conventuais encontravam-se concluídos em 1677, quando se mudaram as últimas monjas.",
+     "11": "A igreja foi concluída e sagrada em 1696.",
+     "12": "O grande claustro, construído pelo húngaro Carlos Mardel, foi custeado por João V de Portugal em 1733.",
+     "13": "Com a morte da sua última freira, em 1891, extingue-se a antiga comunidade religiosa e a Confraria da Rainha Santa Isabel, graças aos esforços empreendidos pelo bispo D. Manuel Correia de Bastos Pina junto do Governo de Portugal, tornar-se-ia legítima proprietária dos espaços monásticos da igreja, claustro, cerca do corredor, casas do hospício e hospedaria do Mosteiro de Santa Clara-a-Nova, logo a partir de 1896.",
+     "14": "A parte Norte do Mosteiro, bem como as restantes cercas foram cedidas à Acção Missionária, que permitiu à Congregação de São José de Cluny que as utilizasse como colégio missionário, que aí funcionou até à implantação da República.",
+     "15": "Em 1910, a parte Norte foi atribuída ao Exército.",
+     "16": "Em 1911, a pedido do Ministério da Guerra, a hospedaria e, mais tarde, os dois coros e os claustros, foram arrendados ao Exército Português, que devolveu tudo à Confraria em 2006.",
+     "17": "Em 2016 o Estado pretende concessionar o edifício a privados com o compromisso de reabilitação, preservação e conservação por parte dos investidores.",
+     "18": "O concurso para a concessão, em 2023, prevê uma área total de construção de cerca de 13 mil metros quadrados e um contrato de concessão de 50 anos para a requalificação e transformação do monumento num hotel de cinco estrelas e prevê uma renda mínima anual de quase 19 mil euros.",
+     "19": "Na rica igreja em estilo maneirista, o lugar de honra cabe à urna de prata com óculos de cristal contendo o corpo incorrupto da Rainha Santa Isabel, instalado em 1696 e custeado pelo Bispo de Coimbra, D. Afonso de Castelo Branco.",
+     "2": "Foi erguido no século XVII em substituição ao antigo mosteiro medieval de Santa Clara-a-Velha, vítima das inundações periódicas do rio Mondego.",
+     "20": "O túmulo original, de Mestre Pero, em uma única pedra, foi mandado fazer pela própria rainha; situa-se no coro baixo, onde painéis de madeira policromática narram a história da sua vida.",
+     "21": "Relativamente perto do centro histórico de Coimbra e da sua universidade, o antigo mosteiro seiscentista, integrava celas para 80 religiosas, podendo o antigo dormitório das religiosas clarissas ser adaptado a residência universitária, com alojamento para estudantes universitários e até para alguns professores visitantes.",
+     "22": "Ganharia a cidade de Coimbra se valorizasse e adaptasse o património arquitectónico e histórico, a funções que historicamente distinguem esta cidade.",
+     "3": "Era um verdadeiro mosteiro de clausura franciscana e não um simples convento.",
+     "4": "Constitui-se em um importante repositório de arte portuguesa dos séculos XIV a XVIII e guarda as relíquias da Rainha Santa Isabel, fundadora do mosteiro antigo.",
+     "5": "O Mosteiro de Santa Clara-a-Nova encontra-se classificado como Monumento Nacional desde 1910.",
+     "6": "O convento de Santa Clara de Coimbra foi fundado nos inícios do século XIV, à margem esquerda do rio Mondego.",
+     "7": "Santa Isabel de Aragão, Rainha de Portugal, esposa de Dinis de Portugal, foi a principal benfeitora da instituição nos seus inícios, tendo-o escolhido como lugar de seu sepultamento.",
+     "8": "As constantes inundações de que era vítima o primitivo mosteiro levaram à decisão de construir um novo edifício para a comunidade de clarissas.",
+     "9": "Desse modo, as obras do novo convento começaram em 1649, com projeto de João Torriano, frade beneditino, engenheiro-mor do reino e professor de matemática da Universidade de Coimbra."
+    },
+    "ref": "Q6898348"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mosteiro de Santa Clara-a-Nova",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q6974439",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Museu Nacional de Machado de Castro é um dos mais importantes museus de Belas-Artes de Portugal.",
+     "10": "Prescrevia-se ainda que o Museu da Sé, o primeiro museu de arte sacra aberto em Portugal (1884) e que a Lei de Separação do Estado das Igrejas nacionalizara um mês antes, passaria a constituir uma secção do Museu Machado de Castro.",
+     "11": "O segundo diretor, Virgílio Correia, acolheria o conceito de museu regional pelo que diz respeito à origem predominantemente regional das coleções, assumindo o seu pendor «estruturalmente artístico», embora sem deixar de contemplar as restantes valências.",
+     "12": "Em 1935 foi nomeada uma comissão a fim de estudar o plano de conjunto das obras a realizar no Museu, sendo delineado um plano global de intervenção nos edifícios que haveria prolongar-se por dois decénios, alcançando ainda o começo da atuação do terceiro diretor, Luís Reis Santos (1951–1967), que prosseguiu a ideia de privilegiar as coleções de arte.",
+     "13": "Em 1965 o Estado incluiu o Museu Nacional de Machado de Castro na lista dos museus nacionais, reconhecendo-se a sua excecional qualidade; sem deixar de ser primordialmente um museu de arte sacra com proveniência regional, a dupla valência de acervo museológico e edifício histórico fazem dele um museu raro.",
+     "14": "Em 2006 o museu encerrou para uma ampla renovação que incluiu a construção de um novo edifício, tendo reaberto no final de 2012.",
+     "15": "As atuais instalações integram três unidades interligadas: Criptopórtico romano – datado de meados do séc. I, foi edificado pela administração romana para suporte do fórum, que então passou a constituir a sede da vida política, administrativa e religiosa de Emínio, a Coimbra romana.",
+     "16": "Com a sua vasta rede de galerias e espaços comunicantes, o criptopórtico faz hoje parte do percurso de visita ao museu, constituindo um dos seus mais importantes atrativos.",
+     "17": "Antigo paço episcopal – conjunto cujas primeiras edificações poderão datar dos séculos XI ou XII (tempo do qual subsiste a porta da antiga cerca, de arco ultrapassado, coroada de ameias), sofreu sucessivas adaptações ao longo dos séculos de que apenas há registos a partir do séc. XVI.",
+     "18": "Encontra-se classificado como Monumento Nacional desde 1910.",
+     "19": "Hoje amplamente renovado e articulado com os novos espaços, o antigo Paço Episcopal acolhe parte significativa do acervo, salas multimédia e de exposições temporárias, uma loja/livraria, etc. Edifício novo – projetado por Gonçalo Byrne, este amplo edifício articula-se com o criptopórtico e com os espaços do antigo Paço Episcopal.",
+     "2": "Foi assim denominado em homenagem ao destacado escultor conimbricense Machado de Castro.",
+     "20": "Acolhe grande parte da coleção do museu (escultura, pintura, ourivesaria, etc.), incluindo ainda novas zonas de entrada e uma cafetaria/restaurante com esplanada exterior.",
+     "21": "Devido à sua qualidade arquitetónica, esta reconversão do Museu Nacional de Machado de Castro mereceu a atribuição do prémio Piranesi/Prix de Rome 2014.",
+     "22": "O acervo do museu procede maioritariamente da região de Coimbra, dos conventos, mosteiros e igrejas extintos politicamente em 1834, mas também dos colégios universitários e bispados, tendo sido enriquecido ao longo dos anos com algumas aquisições pontuais e doações diversas, totalizando vários milhares de peças de arqueologia, escultura, ourivesaria, joalharia, pintura, desenho, cerâmica, têxteis, mobiliário, etc..",
+     "23": "As limitações do espaço de exposição não permitem a apresentação da totalidade do acervo, permanecendo muitas obras em depósito nas reservas do museu.",
+     "24": "A coleção arqueológica do museu não é muito vasta, provindo na sua maioria de pontos importantes da época romana na parte alta da cidade de Coimbra: muralha e necrópole, centro forense, quarteirão habitacional localizado no topo da colina (atual pátio da Universidade) e outro a oeste do Forum, escavações do criptopórtico, etc. A coleção foi constituída a partir de 1873 e inclui objetos em pedra, bronze, ferro e cerâmica.",
+     "25": "A nível da escultura o Museu Nacional de Machado de Castro possui uma coleção de referência que abrange um longo período de tempo: do século XI ao século XVIII.",
+     "26": "\"O núcleo português é o mais importante e vasto, integrando, além de escultura de pedra – em maior número –, muitas obras de terracota e madeira.",
+     "27": "Abarca vários séculos e tendências artísticas, testemunhando a existência de uma tradição escultórica que converteu a região num dos maiores centros de produção do país\".",
+     "28": "Maioritariamente constituída por esculturas de temática religiosa, a coleção do MNMC inclui o núcleo mais representativo da produção escultórica de Coimbra dos séculos XIV a XVI, frequentemente em pedra de Ançã, destacando-se algumas das obras primas da escultura portuguesa da época, entre as quais Cristo Morto no Túmulo (proveniente do Mosteiro de Santa Clara-a-Velha) e o Cristo Negro (proveniente do Mosteiro de Santa Cruz), ambas de autor desconhecido.",
+     "29": "Entre os autores representados assinalem-se: Mestre Pero (o escultor do túmulo da Rainha Sta. Isabel, Convento de Santa Clara-a-Nova); Gil Eanes; João Afonso; Diogo Pires-o-Velho; Diogo Pires-o-Moço; João de Ruão; Nicolau de Chanterene / Mestre dos Túmulos Reais (\"persiste alguma confusão entre a obra de Chanterenne e a do hipotético Mestre dos Túmulos Reais\"); Hodart (Última Ceia, em terracota).",
+     "3": "O seu espólio inclui importantes núcleos de escultura, pintura e Artes decorativas.",
+     "30": "A coleção inclui também alguns exemplares de escultura flamenga importada (como o Retábulo da natividade, séc. XVI) e de mestres radicados em Coimbra como Olivier de Gand.",
+     "4": "Ocupa o antigo Paço Episcopal de Coimbra e um amplo edifício novo, inaugurado em 2012, localizando-se no Largo Dr. José Rodrigues, freguesia de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra.",
+     "5": "O antigo Paço Episcopal de Coimbra está classificado como Monumento Nacional desde 1910.",
+     "6": "O Museu está integrado desde 2013 na área classificada pela UNESCO como Património Mundial da Humanidade da Universidade de Coimbra - Alta e Sofia.",
+     "7": "O decreto que determinou a criação do Museu Nacional de Machado de Castro data de 1911.",
+     "8": "A abertura ao público aconteceu a 11 de Outubro de 1913, tendo António Augusto Gonçalves como primeiro diretor (1913–1928).",
+     "9": "Os objetivos iniciais do museu eram diversos dos atuais, destinando-se, nas palavras do diretor, a \"oferecer ao estudo público coleções e exemplares da evolução da história do trabalho nacional\", devendo ser ampliado com uma \"secção de artefactos modernos destinada à educação do gosto público e à aprendizagem das classes operárias\"."
+    },
+    "ref": "Q6974439"
+   }
+  ],
+  "legenda": null,
+  "nome": "Museu Nacional de Machado de Castro",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q7162546",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Penedo da Saudade é um parque e miradouro da cidade de Coimbra, construído em 1849, de onde se avista a parte oriental da cidade até ao rio Mondego, a serra do Roxo e a serra da Lousã.",
+     "10": "Veloso, em nome de vários alunos de diversos cursos da Universidade de Coimbra e que tem como tema o próprio Penedo da Saudade: Escuta Penedo, Ouve baixinho, Não tenhas medo Não estás sozinho E quando do além Te mirarmos Não chores por nós, Que não estás abandonado!",
+     "11": "Acena-nos, diz-nos adeus Que havemos de a ti voltar Mas sempre para celebrar!",
+     "12": "Voltaremos para te contar Que o poeta nos ensinou Que o sonho comanda a vida Permanece… Não findou!...",
+     "13": "E a ti diremos, a segredar, Que tens toda a razão: Saudade rima com idade E amor com coração!",
+     "14": "Escuta Penedo, Ouve baixinho, Não tenhas medo Não ficas sozinho!...",
+     "15": "DE TODOS NÓS F.A.C.Veloso Coimbra, Maio de 2008",
+     "2": "Ligado à cultura coimbrã e à sua academia, neste espaço pode encontrar entre uma vegetação diversificada, inúmeras placas comemorativas de eventos ligados à vida académica, além de poesias de alunos.",
+     "3": "A mais antiga data de 1855.",
+     "4": "A \"Sala dos Cursos\" e o \"Retiro dos Poetas\" são dois espaços de visita obrigatória.",
+     "5": "Em junho de 2021, o Executivo da Câmara Municipal de Coimbra vai analisar e votar a aprovação do anteprojecto de ampliação do jardim do Penedo da Saudade, que prevê a criação de um parque urbano na encosta que se estende até à rua Infanta Dona Maria.",
+     "6": "O estudo prévio para esta intervenção, define como objectivo estratégico reforçar a utilização pública do espaço através da criação de novas áreas verdes, construção e reabilitação de caminhos, espécies vegetais, infraestruturas e mobiliário urbano.",
+     "7": "Esta obra conjuga-se com o projecto que a autarquia já aprovou para requalificar a entrada do Penedo da Saudade, pela avenida Marnoco e Sousa, através da criação de uma praça de recepção mais verde e de um quiosque com esplanada, para além da reconfiguração da via e do estacionamento rodoviário.",
+     "8": "Espalhados pelo Penedo da Saudade, encontram-se inúmeros textos inscritos em pedras, onde se incluem poemas de amor e dedicatórias.",
+     "9": "Um exemplo deste tipo de textos que se podem ler no parque é um poema assinado por F.A.C."
+    },
+    "ref": "Q7162546"
+   }
+  ],
+  "legenda": null,
+  "nome": "Penedo da Saudade",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q74474060",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela de Nossa Senhora da Alegria localiza-se na freguesia de Almalaguês, no Município de Coimbra, Distrito de Coimbra, em Portugal.",
+     "2": "Integra um conjunto de construções, todas do século XVII, erguidas sob a invocação de Nossa Senhora da Alegria, dispersas um pouco por todo o o território português.",
+     "3": "Está classificada como Monumento de Interesse Público desde 2011.",
+     "4": "A construção da capela foi iniciada por determinação do pároco Teodósio de Abreu em 1634, de acordo com inscrição, em latim, gravada no púlpito.",
+     "5": "A capela apresenta planta longitudinal, com nave única, capela-mor e sacristia no lado esquerdo.",
+     "6": "A configuração do púlpito, em forma de cálice, a predominância da talha dourada (mandada colocar no retábulo da capela-mor por um ex-voto)e a porta que se rasga na fachada principal, ornamentada com um frontão triangular e um janelão gradeado, são alguns dos elementos que sustentam o pendor maneirista e barroco (devido às reformas do século XVIII) deste templo.",
+     "7": "Na capela-mor e na sacristia, encontram-se várias oferendas de ex-votos, entre as quais quadros, figuras em cera e, em especial, umas correntes (algemas) que encerram uma curiosa lenda, que alimenta a religiosidade dos devotos.",
+     "8": "A cerca de 300m a Nascente há ruinas romanas ainda em escavação arqueológica descobertos em 2011 com a construção da nova IP."
+    },
+    "ref": "Q74474060"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora da Alegria em Almalaguês",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q7603888",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Porta e Torre de Almedina localizam-se na freguesia de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), cidade e município de Coimbra, distrito do mesmo nome, em Portugal.",
+     "10": "Esta era possivelmente uma das torres de maior imponência no perímetro da muralha, devido à sua importância estratégica, uma vez que se constituía no acesso de maior importância, civil e militar, à cidade.",
+     "11": "Neste trecho mais vulnerável da cerca, entre a Porta de Almedina e a Porta de Belcouce, foi necessário reforçar a defesa, erguendo-se uma segunda cintura muralhada — a Barbacã.",
+     "12": "A sua porta, em arco quebrado, típica das fortificações do período manuelino, também chegou aos nossos dias, sendo confundida com a própria porta da Almedina que, na realidade, antecede.",
+     "13": "Atualmente serve de limite entre as freguesias de Almedina e São Bartolomeu.",
+     "2": "Como o próprio nome indica, constituía-se na porta da almedina, entrada principal da cidade intra-muros.",
+     "3": "É acedida a partir da porta da Barbacã, na rua Ferreira Borges, uma das principais artérias da baixa de Coimbra.",
+     "4": "Ambas integram o Núcleo da Cidade Muralhada.",
+     "5": "A Cerca urbana de Coimbra, de que a Porta e Torre de Almedina faz parte, está classificada como Monumento Nacional desde 1910.",
+     "6": "Assente na parte mais baixa da cerca medieval, a sua edificação poderá remontar à época do conde Sesnando Davides, que conquistou Coimbra em 1064, tendo sido ao longo dos séculos por diversas vezes reformada e remodelada.",
+     "7": "Esta porta era defendida, primitivamente, por dois cubelos avançados que, mais tarde, foram ligados por meio de um arco fundo, por sobre o qual foi levantado o forte torreão.",
+     "8": "O seu aspecto atual poderá ser resultante de uma reforma no início do século XVI, por determinação de Manuel I de Portugal.",
+     "9": "Internamente encontra-se decorada com um friso com os baixo-relevos da Virgem com o Menino, ladeada por duas pedras de armas."
+    },
+    "ref": "Q7603888"
+   }
+  ],
+  "legenda": null,
+  "nome": "Porta e Torre de Almedina",
+  "tipo": "monumento"
+ }
+]

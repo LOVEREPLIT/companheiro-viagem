@@ -1,0 +1,396 @@
+[
+ {
+  "entidade": "wd:Q5047893",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Executada na década inicial de novecentos, uma devanture Arte Nova espelha o negócio, num espaço comercial que se completa em montra e ambiente interior, com decorações em estuques, madeiramentos, mobiliário e candeeiros.",
+     "2": "A devanture, em ferro fundido dourado, apresenta-se tripartida com duas montras e entrada ao centro.",
+     "3": "Elementos vegetalistas arqueiam-se em diversos ornatos, emoldurando e recortando os grandes envidraçados.",
+     "4": "O conjunto é rematado por um frontão quebrado, com concha e ornato que a encima tendo no tímpano, sobre folhagem estilizada, o nome «Vicent»."
+    },
+    "ref": "porto-pdm:civ:51"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa Vicent é um antigo estabelecimento comercial na cidade do Porto, em Portugal.",
+     "10": "São disso bons exemplos edificações emblemáticas como o Café Majestic, a Ourivesaria Cunha e a Reis & Filhos, onde o trabalho do ferro fundido se acerca da elaboração da prata lavrada e cinzelada.",
+     "11": "Localizada na Rua de 31 de Janeiro, a fachada da Casa Vicent foi elaborada em plena Primeira Guerra Mundial, entre 1914 e 1915, com materiais provavelmente encomendados à Companhia Aliança, fundada no Porto, em 1852 pelo Barão de Massarelos.",
+     "12": "Desconhece-se o seu arquitecto.",
+     "13": "A designação Vicent vem do comerciante espanhol que nele se instalou, numa época em que esta rua se transformou numa das principais artérias comerciais do quotidiano portuense.",
+     "2": "A Casa Vicent localiza-se no número 174 da Rua de 31 de Janeiro, na freguesia da Santo Ildefonso, em plena Baixa do Porto.",
+     "3": "A Casa Vicent está em vias de classificação, na sequência de Despacho de 24 de Agosto de 1995.",
+     "4": "O edifício destaca-se, sobretudo, pela utilização de ferro fundido dourado na fachada, com contornos constituídos por uma cadeia de elementos arqueados formando motivos vegetalistas, rematada superiormente com uma concha coroada por um elemento vegetal, cujas formas parecem remeter para a sobrevivência de um certo gosto rocaille.",
+     "5": "No interior, o espaço mantém todo o mobiliário original, incluindo vitrinas, balcões e candeeiros, onde o dourado se revela uma constante.",
+     "6": "E é ainda no interior que podemos admirar as paredes forradas a papel, os tectos estucados e pintados, além dos pavimentos de madeira.",
+     "7": "No início do século XX, o Porto ostentava diversos espaços urbanos de elevado requinte e elegância, dispostos numa atmosfera verdadeiramente cosmopolita, em boa parte mercê do desenvolvimento do comércio do vinho do Porto e da enorme influência que a comunidade britânica exercia na cidade.",
+     "8": "Tal como nos principais centros europeus da época, foi no dealbar do século XX que a cidade assistiu ao florescimento do movimento da Arte Nova, cujas linhas arquitectónicas e decorativas eram preferencialmente apostas em edifícios comerciais e cafés.",
+     "9": "Os novos materiais—como o ferro e o vidro—evocavam o poder industrial e o avanço científico-tecnológico operado ao longo do século XIX."
+    },
+    "ref": "Q5047893"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa Vicent",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5047901",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De arquitetura barroca, é composta por dois volumes.",
+     "10": "Formou-se em Engenharia Militar pela Escola Politécnica de Lisboa.",
+     "11": "Depois de uma passagem por Espanha veio para o Porto para dirigir a construção das linhas de caminho-de-ferro para a Póvoa de Varzim e Vila Nova de Famalicão.",
+     "12": "Aqui, foi presidente da Sociedade de Geografia Comercial do Porto (1880) e diretor do Museu Industrial e Comercial do Porto (1884).",
+     "13": "Como político perfilhou filosofias por vezes contraditórias.",
+     "14": "Foi deputado por Viana do Castelo (1883) e pelo Porto (1889) e Ministro da Fazenda (1892-1893).",
+     "2": "O mais alto de dois níveis, tem fachada limitada por cunhais, três vãos de padeira arqueada com pequeno friso e cornija sobre a qual assenta o beiral do telhado.",
+     "3": "O corpo mais baixo apresenta porta e janelas com modinaturas iguais às anteriores.",
+     "4": "Adossado ao volume mais alto está o portão de filiação barroca, cujo arco de padieira sustenta um conjunto de volutas que erguem um ornato em flor de Liz.",
+     "5": "Escultura mural em bronze em homenagem a Oliveira Martins, colocada sobre o muro da casa onde residiu Joaquim Pedro de Oliveira Martins.",
+     "6": "A peça escultórica «Memória a Oliveira Martins» é da autoria de José Rodrigues.",
+     "7": "Casa e jardins que se articulam complementando-se em áreas de contemplação com a presença de estatuária, chafariz com golfinho, bancos e vegetação.",
+     "8": "Personalidade oitocentista, Joaquim Pedro de Oliveira Martins (Lisboa, 30.04.1845; Lisboa, 24.08.1894), foi uma das mais importantes figuras da historiografia contemporânea portuguesa.",
+     "9": "Historiador, romancista e político, a sua vasta obra marcou sucessivas gerações de portugueses."
+    },
+    "ref": "porto-pdm:civ:1815"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa da Pedra ou Casa das Águas Férreas é uma residência localizada na cidade do Porto, em Portugal.",
+     "10": "A casa celebrizou-se então por ser o local de encontro dos intelectuais da Geração de 70, em tertúlias dinamizadas por Antero de Quental, Eça de Queirós, Guerra Junqueiro e Ramalho Ortigão, os quais, com Oliveira Martins, compunham o célebre \"Grupo dos Cinco\".",
+     "11": "Foi nesta casa que Antero de Quental se tentou suicidar pela primeira vez.",
+     "12": "Entre as décadas de 1960 e 1980, a Casa da Pedra foi residência da poetisa vianense Maria Manuela Couto Viana.",
+     "13": "A Casa da Pedra mantém-se, ainda hoje, como propriedade particular com função residencial.",
+     "2": "Nesta casa viveu o escritor e filósofo Joaquim Pedro de Oliveira Martins e foi local de tertúlias da Geração de 70, dinamizadas por Eça de Queirós, Antero de Quental, Guerra Junqueiro e Ramalho Ortigão.",
+     "3": "No século XX, a Casa da Pedra foi ainda a residência da poetisa Maria Manuela Couto Viana.",
+     "4": "A Casa da Pedra localiza-se nos números 25 a 43 da Rua das Águas Férreas, na freguesia da Cedofeita, entre a Rua da Boavista e a linha do Metro do Porto, junto à estação da Lapa.",
+     "5": "A moradia é um corpo de planta rectangular de linhas muito simples, escalonada, constituída por rés-do-chão e primeiro andar articulados com um anexo térreo.",
+     "6": "A Casa da Pedra possui um jardim murado e abre para a rua por um pequeno portal com um frontão recortado, decorado com uma flor-de-lis.",
+     "7": "Este jardim, em desníveis que acompanham as diferentes cotas das ruas limítrofes, inclui uma fonte, um tanque de granito e esculturas decorativas, entre as quais uma em homenagem a Oliveira Martins, da autoria do artista plástico José Rodrigues, aí colocada pela Câmara Municipal do Porto em 1995.",
+     "8": "A Casa da Pedra é um singelo edifício urbano construído no século XVIII, em zona onde uma nascente de águas sulfúreas havia dado origem ao topónimo.",
+     "9": "No último quartel do século XIX serviu de residência ao escritor e filósofo Oliveira Martins, durante a sua estada no Porto para dirigir a construção da via férrea do Porto à Póvoa de Varzim e a Vila Nova de Famalicão."
+    },
+    "ref": "Q5047901"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa da Pedra e Jardim",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q5047957",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa do Infante, ou Casa da Rua da Alfândega Velha é um museu e um dos edifícios mais antigos da cidade do Porto, em Portugal.",
+     "10": "Logo no século XV, D. João I mandou construir um corpo avançado, cujo pórtico rematava por um lintel com uma inscrição e um nicho onde estava a imagem da Virgem, protectora das alfândegas.",
+     "11": "A oriente do edifício principal havia um amplo recinto, onde funcionava a Casa da Moeda, cujas origens remontam também ao século XIV.",
+     "12": "Nas imediações foram-se concentrando outros importantes serviços da Coroa, como a Contadoria da Fazenda e o Paço dos Tabeliães.",
+     "13": "A construção do cais de desembarque e a abertura da então Rua Nova — hoje Rua do Infante D. Henrique — são consequência deste desenvolvimento e desempenharam um papel fundamental no ordenamento urbanístico da zona ribeirinha.",
+     "14": "Aí se localizavam também a Bolsa dos Comerciantes e numerosas casas de oficiais régios e de gente abastada da cidade.",
+     "15": "O edifício da velha Alfândega está intimamente ligado à figura do Infante D. Henrique que, segundo a tradição, teria nascido neste local, em 1394.",
+     "16": "A origem portuense do Infante D. Henrique é conhecida através do cronista Fernão Lopes.",
+     "17": "No Arquivo Histórico Municipal do Porto existe o documento com as despesas efectuadas durante as festas do seu baptizado, em 1394.",
+     "18": "A ligação do nascimento do Infante a este edifício entronca numa tradição popular.",
+     "19": "Sabemos que a torre norte foi habitação do almoxarife do rei, podendo ter sido este o local de estadia da corte.",
+     "2": "A Casa do Infante é tradicionalmente tida como o local de nascimento do Infante D. Henrique, patrono dos descobrimentos portugueses.",
+     "20": "Aliás, o herdeiro do trono, D. Duarte, nascera em Viseu três anos antes e precisamente nas mesmas circunstâncias, em casa do almoxarife.",
+     "21": "A credibilidade da versão popular assenta ainda no facto de se tratar do maior edifício civil do burgo e de ser propriedade da coroa.",
+     "22": "No século XVII, todo o conjunto da Alfândega e Casa da Moeda sofreu profundas alterações.",
+     "23": "A fachada avançou sobre a rua, até ao limite actual.",
+     "24": "Foi demolida a parte superior das torres, as quais deram lugar a dois amplos cobertos.",
+     "25": "Uma inscrição de 1677 assinala esta obra.",
+     "26": "A Casa da Moeda medieval foi parcialmente demolida durante um interregno de laboração (1607-1688), passando a funcionar mais tarde em metade do seu espaço inicial.",
+     "27": "Os serviços alfandegários continuaram a funcionar neste local até ao século XIX, sendo então transferidos para a Alfândega Nova, em Miragaia.",
+     "28": "Depois disso, a Casa do Infante foi utilizada por particulares, como armazém de mercadorias.",
+     "29": "Classificado como Monumento Nacional em 1924, o edifício veio a ser alvo de um grande restauro pela Direcção-Geral dos Edifícios e Monumentos Nacionais, no fim da década de 1950.",
+     "3": "Trata-se de um conjunto edificado que ocupa uma extensa área da zona ribeirinha do Porto e que foi sofrendo sucessivas alterações ao longo dos tempos.",
+     "30": "Foi então entregue à Câmara Municipal do Porto e ocupado pelo Gabinete de História da Cidade.",
+     "4": "Está sediado neste complexo de edifícios, desde os anos oitenta do século XX, o Arquivo Histórico Municipal do Porto.",
+     "5": "Em 1325 o rei D. Afonso IV mandou construir neste local o \"almazém\" régio, contra a vontade do bispo, então senhor do burgo.",
+     "6": "Assim nasceu a Alfândega do Porto, para onde eram encaminhadas todas as mercadorias que aportavam à cidade, a fim de ser cobrado o respectivo imposto.",
+     "7": "O edifício primitivo era constituído por duas altas torres e um pátio central, cuja localização ainda se pode identificar.",
+     "8": "Os pisos mais elevados da torre norte funcionavam como local de habitação.",
+     "9": "O desenvolvimento comercial reflectiu-se na progressiva monumentalização do edifício alfandegário."
+    },
+    "ref": "Q5047957"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa do Infante",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5066766",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Está a uma cota inferior à da via, tendo um tanque rebaixado para receber a água.",
+     "10": "De feição maneirista foi melhorada no século XVII.",
+     "2": "Uma pequena base granítica sobressai do pano de água para pouso do vasilhame.",
+     "3": "Atrás está o espaldar almofadado em cantaria de granito com uma bica ao centro.",
+     "4": "De cada lado apresenta-se uma pilastra estriada rematada por capitel.",
+     "5": "Estes são sobrepujados por grandes modilhões recortados e estriados.",
+     "6": "Ao centro do espaldar surge uma cártula com uma inscrição.",
+     "7": "De feição maneirista, salientam-se as suas cantarias lavradas e a inscrição «Loubado seja o Santíssimo Sacramento e a Puríssima Virgem Nossa Senhora concebida sem pecado original – 1629».",
+     "8": "Data de 1491 a referência às casas sobre a Fonte da Colher.",
+     "9": "Considerada uma das mais antigas fontes da cidade, perto dela se pagava o imposto denominado \"colher\", respeitante ao pão, farinha ou outros bens que chegavam a Miragaia."
+    },
+    "ref": "porto-pdm:civ:868"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Chafariz da Colher, ou Fonte da Colher, localiza-se em Miragaia, na freguesia atual de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade e Distrito do Porto, em Portugal.",
+     "2": "O Chafariz da Colher encontra-se classificado como Imóvel de Interesse Público desde 1938.",
+     "3": "Uma das fontes mais antigas da cidade, foi construída em granito, no ano de 1491.",
+     "4": "Deve o seu nome ao facto da sua construção ter sido custeada com uma parte dum imposto, chamado também de \"colher\", aplicado aos géneros alimentícios que entravam na cidade.",
+     "5": "A sua água foi, à época, considerada uma das melhores da cidade.",
+     "6": "Reconstruída em 1629, necessitou de nova intervenção em 1940, estando hoje situada num local escondido da Rua de Miragaia."
+    },
+    "ref": "Q5066766"
+   }
+  ],
+  "legenda": null,
+  "nome": "Chafariz da Colher",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5066768",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Chafariz barroco assente numa plataforma de três alturas, composto por um tanque octolobado decorado a almofadas relevadas.",
+     "2": "No centro ergue-se uma grossa coluna canelada onde assenta um capitel palmiforme que sustenta uma larga taça polilobada de bordos recortados, decorada com relevos e com quatro carrancas donde jorra água.",
+     "3": "Do centro desta ergue-se nova coluna ricamente ornada e trabalhada onde estão quatro bicas em carrancas para encher a taça.",
+     "4": "Datável do século XVIII, apresenta um desenho ricamente decorado e equilibrado.",
+     "5": "Datável do século XVIII, este chafariz é atualmente identificado por alguns autores como proveniente do claustro do Convento de São Francisco no Porto, do local onde atualmente está o Palácio da Bolsa.",
+     "6": "O chafariz foi trazido para o jardim do Passeio Alegre, projeto de 1870, de Emílio David."
+    },
+    "ref": "porto-pdm:civ:471"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Chafariz do Passeio Alegre é um fontanário localizado na Foz do Douro, freguesia de Aldoar, Foz do Douro e Nevogilde, município do Porto.",
+     "2": "Estando classificado como Monumento Nacional desde 1910, foi projetado pelo arquiteto Nicolau Nasoni, no século XVIII para embelezar os jardins da Quinta da Prelada, propriedade da família Noronha e Meneses.",
+     "3": "Já no século XX, com a compra da Quinta da Prelada pela Câmara Municipal do Porto, com o objectivo de aí instalar o parque de campismo municipal, o chafariz foi desmontado e transferido para o Jardim do Passeio Alegre.",
+     "4": "No entanto, alguns autores (Aguiar: 1982, Pacheco: 1984 e Silva: 2000) afirmam que o chafariz estava originalmente no claustro do Convento de São Francisco do Porto; o cenóbio, que recebeu obras profundas entre 1771 e 1778, foi destruído durante o cerco do Porto, em 1833, sendo edificado, alguns anos depois, no seu lugar, o Palácio da Bolsa."
+    },
+    "ref": "Q5066768"
+   }
+  ],
+  "legenda": null,
+  "nome": "Chafariz do Passeio Alegre",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5066769",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": ".No âmbito do plano de abastecimento de água à cidade do Porto, por pedido dos moradores do largo do Postigo das Virtudes é erguida, em 1772, uma fonte que nos finais do século XVIII é substituída pelo chafariz da rua da Taipas.",
+     "2": "De arquitetura neoclássica em perfeita alvenaria de pedra de granito lavrada abre-se um nicho de arco de volta-perfeita, enquadrado por duas pilastras que terminam ornamentadas num entablamento composto por frisos.",
+     "3": "Acima, os extremos são rematados por duas pinhas e, ao centro, ergue-se em contra-arco um plinto para sustento de um vaso.",
+     "4": "Ocupando a largura de um estreito lote urbano, o nicho abriga um tanque com espaldar piramidal rematado por uma esfera sobre um pé, tudo em pedra de granito.",
+     "5": "Ao meio do espaldar poliédrico está uma bica emoldurada por um medalhão ornamentado que alimenta uma taça semicircular.",
+     "6": "Desta última apresenta-se outra bica que alimenta de água o tanque inferior.",
+     "7": "Chafariz urbano de feição neoclássica executado em alvenaria de pedra de granito lavrada.",
+     "8": "Construção de referência, representativa dos modelos setecentistas para abastecimento de água à população, teve origem no pedido dos moradores do largo do Postigo do Sol que, em 1772, pedem à Câmara a construção de uma fonte.",
+     "9": "O local escolhido motivou a substituição de uma antiga fonte de 1707 na rua das Virtudes e a sua construção foi financiada pelos moradores."
+    },
+    "ref": "porto-pdm:civ:809"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Chafariz da Rua das Taipas localiza-se na Rua das Taipas, na freguesia atual de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade e Distrito do Porto, em Portugal.",
+     "2": "O Chafariz da Rua das Taipas encontra-se classificado como Imóvel de Interesse Público desde 1938.",
+     "3": "No centro histórico da cidade, foi construído em 1772.",
+     "4": "A fonte embutida data do final do século XVII."
+    },
+    "ref": "Q5066769"
+   }
+  ],
+  "legenda": null,
+  "nome": "Chafariz da Rua das Taipas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5120699",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Cinema Batalha é uma sala de espectáculos localizada na Praça da Batalha, na cidade do Porto, em Portugal.",
+     "10": "O Cinema integra arquitectura, escultura e pintura mural, aqui conotadas com a arte cinematográfica.",
+     "11": "Estas obras de arte que vão acentuar o seu carácter polémico - obras de Júlio Pomar (frescos nos foyers), Augusto Gomes (alto relevo na sala principal), António Sampaio (pintura na escadaria de acesso), Américo Soares Braga (baixo relevo na fachada) e Arlindo Rocha (escultura da deusa romana Flora no foyer de acesso à Tribuna), na sua maioria de carácter Neorrealista, algumas das quais irão ser objecto de censura.",
+     "12": "Aquando da inauguração do edifício, um de dois frescos de Júlio Pomar, alusivo às festas de São João do Porto, está inacabado.",
+     "13": "Isto deve-se ao artista estar preso por oposição ao regime salazarista, e por esse motivo só completa os frescos em Outubro do mesmo ano.",
+     "14": "Em Junho de 1948, Luís de Pina, que exerce as funções de Presidente da CMP, ordena que os frescos sejam ocultados, e que o baixo-relevo da autoria de Américo Soares Braga seja alterado para remover uma foice e um martelo a uma ceifeira e a um operário, respectivamente.",
+     "15": "A programação da sessão inaugural é feita por Luís Neves Real, e homenageia grandes cineastas nacionais e estrangeiros, tendo como filme de abertura o documentário Douro, Faina Fluvial (1931) do realizador Manoel de Oliveira.",
+     "16": "O cinema está também ligado à criação do Cineclube do Porto, que aí realiza regularmente sessões e ciclos de cinema.",
+     "17": "A Revolução de 25 de Abril de 1974 traz consigo o fim da censura, e um grande influxo de filmes internacionais comerciais, o que aliado à moda europeia dos cinemas-estúdio (salas de menor dimensão e lotação) leva a que a empresa Neves & Pascaud construa um cinema-estúdio na cave do Cinema Batalha, onde antes existia um espaço de cafetaria.",
+     "18": "A Sala Bebé é inaugurada a 9 de junho de 1976 e tem capacidade para 135 lugares.",
+     "19": "A abertura de um grande número de salas de cinema na cidade do Porto (como o Cinema Charlot no Centro Comercial Brasília, o Cinema Pedro Cem, e duas salas no centro comercial Stop) levam a uma gradual perda de espectadores.",
+     "2": "O Salão High-Life, criado em 1906, que ficava originalmente na Feira de São Miguel, onde hoje se encontra a Rotunda da Boavista, e já se tinha relocalizado uma vez para o Jardim da Cordoaria, instala-se permanentemente na Praça da Batalha em 1908, com o nome Novo Salão High-Life.",
+     "20": "Na década de 1990, a construção de grandes centros comerciais que incluem cinemas multiplex leva ao abandono rápido dos cinemas tradicionais por parte do público.",
+     "21": "A última sessão do Cinema Batalha com grande presença do público é a estreia do filme Titanic em 1998.",
+     "22": "O Cinema fecha finalmente em Agosto de 2000, por falta de rentabilidade.",
+     "23": "Meses depois do encerramento, a CMP arrenda o Cinema e anuncia um projecto de reabilitação com o propósito de integrar a programação da Capital Europeia da Cultura e mais tarde do Fantasporto, o que não virá a realizar-se.",
+     "24": "Volta a abrir ao público em Maio de 2006, por concessão ao Gabinete Comércio Vivo, um ramo da Associação de Comerciantes do Porto.",
+     "25": "Abre como um espaço cultural sob a gerếncia de Laura Rodrigues, filha do arquitecto Artur Andrade.",
+     "26": "O imóvel inclui diversas valências como bar, restaurante, sala principal com 935 lugares, e a Sala Bebé com pouco mais de 100 lugares.",
+     "27": "O Comércio Vivo foi criado para gerir os cinco milhões de euros disponibilizados pelo grupo Amorim para compensar os comerciantes pela inclusão de um shopping no Plano de Pormenor das Antas.",
+     "28": "Em 31 de Dezembro de 2010, chegado ao fim o contrato de gestão, o Gabinete Comércio Vivo não o renovou, alegando graves prejuízos.",
+     "29": "Em 2012 é classificado como monumento de interesse público, e a partir daí é utilizado para eventos pontuais, como o TEDx Porto (2014), o OFFF Porto (2015) e o Desobedoc (2016 e 2017), entre outros.",
+     "3": "É o primeiro cinema a exibir sessões abertas ao público, da responsabilidade de Manuel da Silva Neves e Edmond Pascaud, que iriam criar a empresa Neves & Pascaud, a qual teria um papel de grande relevo na difusão da exibição cinematográfica no Porto.",
+     "30": "Em janeiro de 2017 é anunciado que o Cinema Batalha está arrendado à CMP por 25 anos, por uma mensalidade de dez mil euros.",
+     "4": "Designado como Cinema Batalha desde 1913, é em 1944 que se dão as obras de demolição do edifício do cinema original e a construção do novo Cinema Batalha, que é inaugurado a 3 de junho de 1947.",
+     "5": "A partir da década de 1930, Portugal vive o regime do Estado Novo, que dá origem a um desfasamento cronológico e ideológico entre as vanguardas artísticas europeias e a arte portuguesa.",
+     "6": "A linguagem arquitectónica imposta por este regime enfatiza o nacionalismo e pretende o uso da iconografia popular e da monumentalidade.",
+     "7": "O projecto do novo edifício, pelo arquitecto Artur Andrade, tem um ante-projecto em 1942, uma segunda versão em 1944 e o desenho final, concebido em 1945 e completado em 1947.",
+     "8": "A versão final é uma evolução de um desenho de raiz Déco para um de formas dinâmicas, fruto de imposições da Câmara Municipal do Porto (CMP) e de decisões do autor, que tira proveito das capacidades dos materiais (nomeadamente betão e vidro), e mostra influências do Estilo internacional.",
+     "9": "A sala principal tem 950 lugares distribuídos pela plateia (346), tribuna (222) e balcão (382)."
+    },
+    "ref": "Q5120699"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cine-Teatro Batalha",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q5994345",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja e Colégio de São Lourenço, popularmente conhecida pela Igreja dos Grilos, é um conjunto de edifícios religiosos na cidade do Porto, em Portugal.",
+     "10": "Hoje o conjunto é pertencente ao Seminário Maior que o ocupa desde 1834.",
+     "2": "Construídos pelos jesuítas em 1577 em estilo maneirista barroco-jesuítico, financiados por doações de fiéis, assim como de Frei Luís Álvaro de Távora, Comendador de Leça do Balio, da Ordem de Malta, cujo brasão de armas encima a fachada principal, a Igreja e o Convento de São Lourenço foram erguidos com forte oposição da câmara e da população.",
+     "3": "No entanto, os seguidores de Santo Inácio de Loyola acabaram por conseguir fundar o tão ambicionado colégio com aulas gratuitas, o que conquistou rapidamente um notável êxito.",
+     "4": "A oposição da população não era dirigida aos jesuítas, mas ao colégio que pretendiam instituir devido aos privilégios que os cidadãos tinham que impediam a permanência de nobres e fidalgos dentro da cidade, por um período superior a três dias.",
+     "5": "Assim sendo o colégio que seria construído, chamaria filhos de nobre e fidalgos que obrigatoriamente teriam de residir na cidade, mas através de algumas artimanhas dos religiosos a oposição dos burgueses foi ultrapassada.",
+     "6": "Com a expulsão dos jesuítas em 1759, por ordem do Marquês de Pombal, a igreja foi doada à Universidade de Coimbra até à sua compra pelos Frades Descalços de Santo Agostinho que ali ficaram de 1780 a 1832.",
+     "7": "Estes frades vieram de Espanha em 1663, instalando-se inicialmente em Lisboa, no sítio do Grilo, onde rapidamente ganharam a simpatia da povoação, ganhando o nome de \"frades-grilos\", dando assim o nome a igreja onde estiveram no Porto.",
+     "8": "Durante o Cerco do Porto, os frades viram-se obrigados a abandonar o convento, tendo este sido ocupado pelas tropas liberais de D. Pedro.",
+     "9": "O Batalhão Académico, integrando Almeida Garrett, instalou-se lá."
+    },
+    "ref": "Q5994345"
+   }
+  ],
+  "legenda": null,
+  "nome": "Convento dos Grilos",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q630086",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Biblioteca Pública Municipal do Porto é uma biblioteca localizada no início da Rua de D. João IV, frente ao Jardim de São Lázaro, na freguesia do Bonfim da cidade do Porto, em Portugal.",
+     "10": "É uma Biblioteca considerada, por nacionais e estrangeiros, como a mais numerosa e rica livraria particular que existia em Portugal.",
+     "11": "Segundo Alexandre Herculano, ela constava de 36 mil volumes, além de 300 códices manuscritos.",
+     "12": "Devido a uma questão de herdeiros do prelado que perdurou por vários anos, o governo teve ainda que pagar essa uma quantia que na época era de 24.000$000 réis.",
+     "13": "Os primeiros catálogos que a biblioteca possuía foram de dezesseis volumes manuscritos que naquela época prestavam excelentes serviços.",
+     "14": "Em 1842 a Biblioteca constava de 24.256 obras, em 47.322 volumes, pelo que diz os livros já catalogados.",
+     "15": "Além, deste acervo, havia também 50 mil volumes, entre os quais 4.200 tinham vindo dos conventos extintos de Vila do Conde e imediações.",
+     "16": "Foi nessa época que apareceram os primeiros catálogos impressos da Biblioteca do Porto.",
+     "17": "Encontra-se no prelo um catálogo descritivo, analítico e comentado dos Manuscritos Ultramarinos da Biblioteca Pública Municipal do Porto e organizado para aquele certame pelo Gabinete de História da Câmara Municipal da mesma cidade.",
+     "18": "A coleção de manuscritos raros desta biblioteca enriqueceu em 1877 pelo legado do Conde de Azevedo.",
+     "19": "Esta biblioteca foi transformada em municipal, por determinação da Carta de lei de 27 de Janeiro de 1876, promulgada por D. Luís I, e referendada pelo ministro do Reino António Rodrigues Sampaio, tendo como presidente da Câmara do Porto Francisco Pinto Bessa.",
+     "2": "A Biblioteca está no presente instalada no antigo Convento de Santo António da Cidade, edifício este que se encontra classificado como Imóvel de Interesse Público desde 1974.",
+     "20": "A biblioteca vai encerrar, a partir de 1 de abril de 2024, para ser requalificada.",
+     "21": "O encerramento será feito de forma gradual e o projeto de requalificação é da autoria do arquiteto Souto Moura.",
+     "3": "Foi instituída no dia 9 de Julho de 1833, assinado nos paços reais do Porto por D. Pedro, duque de Bragança e referendado por Cândido José Xavier, ministro secretário de Estado por negócios do reino.",
+     "4": "A criação da biblioteca teve por objetivo expressamente declarado solenizar o aniversário da cidade.",
+     "5": "O nome dado foi Real Biblioteca Pública da cidade do Porto.",
+     "6": "A biblioteca foi inicialmente instalada, em 1841, no Hospício dos Franciscanos, situado na Praça da Cordoaria, e em 1842 foi definitivamente instalada na casa que servia de hospício dos religiosos de Santo António de Val-da-Piedade, o Convento de Santo António da Cidade, junto ao Jardim de São Lázaro/Rua D. João IV.",
+     "7": "Os cargos seriam de nomeação da câmara, exceto o cargo de bibliotecário, cuja nomeação teria de ser feita pelo governo.",
+     "8": "Sendo que o primeiro bibliotecário foi nomeado pelo ministro inspector, e o segundo pelo tríplice enviada pela câmara.",
+     "9": "O primeiro fundo bibliográfico do novo estabelecimento cultural foi constituído principalmente pelas livrarias dos conventos abandonados e pela do prelado da diocese, D. João de Magalhães e Avelar."
+    },
+    "ref": "Q630086"
+   }
+  ],
+  "legenda": null,
+  "nome": "Biblioteca Pública Municipal do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q665878",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Encomendado ao escultor Teixeira Lopes, pai, no ano de 1897, substituiu a pintura a óleo sobre cobre de 1845, atualmente exposta no interior da Igreja de S. José das Taipas, sob a qual se acendiam as velas e se recolhiam esmolas.",
+     "10": "No dia 29 de março de 1809, tropas francesas irrompem pela área do Marquês de Pombal chegando à Ribeira.",
+     "11": "Soldados invadem as ruas e a população foge em direção à Ponte das Barcas, um exíguo caminho de fuga para a mole de gente que se aglomerou.",
+     "12": "Da Serra do Pilar, a bateria fustigava a margem do Porto.",
+     "13": "A ponte, a primeira permanente projetada em 1806 por Carlos Amarante, era feita de passadiços assentes sobre barcaças unidas por cordas, que cedo cedeu ao peso e ao número de gentes que se atropelavam para a atravessar.",
+     "14": "Certamente em pânico por se verem rodeadas de fogo em ambas as margens, vítimas caíram ao rio e afogaram-se nas suas águas, sendo ainda hoje incerto o número de mortos desta tragédia.",
+     "15": "À Confraria das Almas de São José das Taipas foi entregue o sufrágio das almas desses mortos, muitos deles enterrados nos carneiros da sua igreja.",
+     "16": "A confraria tinha o encargo de acender velas no local do desastre e de recolher as esmolas que lhe fossem dedicadas, fazendo também missa e procissão no dia do aniversário em honra das almas reclamadas.",
+     "17": "No local foi então colocado um primeiro memorial em gesso depois substituído por uma pintura a óleo sobre cobre, debaixo da qual se acendiam as velas em honra dos mortos.",
+     "18": "Atualmente exposta e resguardada no interior da Igreja de São José das Taipas, a pintura é datada de 1845 e assinada por A. da Cunha, e foi mandada fazer em substituição do memorial inicial: um baixo-relevo em gesso, atualmente guardado no Arquivo da Irmandade das Almas de São José das Taipas.",
+     "19": "Ao primeiro monumento sensível às intempéries, corresponde uma Gravura do século XIX publicada por esta Irmandade.",
+     "2": "O monumento é composto por um espaldar em mármores rosa e branco sobre um embasamento em pedra de granito.",
+     "20": "Em 1897 é encomendado ao escultor Teixeira Lopes, pai, um memorial do Desastre da Ponte das Barcas.",
+     "21": "Memorial em honra das almas que padeceram no Desastre da Ponte das Barcas em 1809, um acontecimento que marcou a história da cidade do Porto.",
+     "22": "A sua função devocional ainda se mantém, acendendo-se velas na sua base.",
+     "23": "O conjunto constitui um marco na preservação da memória coletiva portuense.",
+     "3": "De desenho neoclássico, duas pilastras decoradas por frisos laterais e duas cruzes, enquadram um painel central delimitado por debaixo de uma cornija sobre quatro mísulas, onde se expõe um baixo-relevo em bronze com figuração alusiva ao Desastre da Ponte das Barcas.",
+     "4": "O memorial é protegido por um alpendre decorado em ferro forjado e sustentado por duas consolas ornamentadas no mesmo material.",
+     "5": "Abaixo manteve-se a caixa de esmolas e uma estrutura de suporte para as velas.",
+     "6": "Arquitetura funerária neoclássica, enquadra um baixo-relevo em bronze, alusivo ao Desastre da Ponte das Barcas, da autoria do escultor Teixeira Lopes, pai.",
+     "7": "O Desastre da Ponte das Barcas ocorreu a 29 de março de 1809.",
+     "8": "O território era então invadido por tropas francesas, tendo o general Soult acampado em S. Mamede Infesta.",
+     "9": "Na cidade do Porto ainda se estabeleciam as baterias de defesa dispostas ao longo de uma linha que ia da Foz a Campanhã."
+    },
+    "ref": "porto-pdm:civ:681"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "As Alminhas da Ponte são umas alminhas localizadas na Ribeira, na cidade do Porto, em Portugal.",
+     "2": "Trata-se de um baixo relevo em bronze realizado em 1897 pelo escultor Teixeira Lopes, pai e que eternizou o dia 29 de Março de 1809 no qual centenas de pessoas, fugindo das tropas do Marechal Soult que atacavam a cidade sob ordens de Napoleão, faleceram na travessia da Ponte das Barcas.",
+     "3": "O peso e a aflição da população em fuga originou o afundamento da ponte que ligava as duas margens do rio Douro.",
+     "4": "Reza a lenda, que em dias de cheia no Rio Douro, surge o grito de Orlando Beirão Valente, o escrivão que atravessou a ponte 16 vezes com idosos e crianças, tendo caído ao rio na sua décima sétima travessia.",
+     "5": "Hoje em dia, os cidadãos depositam velas acesas e flores nas Alminhas da Ponte para lembrar a tragédia."
+    },
+    "ref": "Q665878"
+   }
+  ],
+  "legenda": null,
+  "nome": "Alminhas da Ponte",
+  "tipo": "ponte"
+ }
+]

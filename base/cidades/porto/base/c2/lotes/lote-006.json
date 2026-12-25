@@ -1,0 +1,379 @@
+[
+ {
+  "entidade": "porto-pdm:civ:1023",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição do século XVI para XVII.",
+     "2": "Baixa e larga, em dois níveis abrem-se quatro portas no primeiro nível e três pequenos vãos com alterações de épocas subsequentes.",
+     "3": "No segundo nível apresentam-se quatro varandas individuais com perfil em papo de rola, apoiadas em cachorrada de época.",
+     "4": "Sobre estas abrem-se quatro portas enquadradas por modinaturas simples em granito.",
+     "5": "Por cima, sem acabamento especial, surge o beiral corrido a telhão, com duas gárgulas de canhão para condução das águas.",
+     "6": "Na escadaria interior deste imóvel encontra-se uma coluna com um capitel românico.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos."
+    },
+    "ref": "porto-pdm:civ:364"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição dos séculos XVI para XVII.",
+     "2": "Entre cunhais simples que atingem o entablamento, a casa desenvolve-se em dois níveis.",
+     "3": "O primeiro nível possui três vãos sendo o central porta, encimados por entablamento e uma varanda corrida de sacada em papo de rola, sustentada por quatro cachorros de perfil semelhante.",
+     "4": "No segundo nível apresentam-se duas portas encimadas por entablamento simples e uma cornija com perfil de época.",
+     "5": "Sobre esta está um beiral saliente em telhão sustentado por mãos francesas.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição de quinhentos para seiscentos, com alterações posteriores, datáveis de oitocentos"
+    },
+    "ref": "porto-pdm:civ:349"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Padre Luís Cabral, 889",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1024",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta cinco níveis com o último em ocupação do vão do telhado.",
+     "2": "No primeiro nível surgem dois vãos modificados.",
+     "3": "No segundo nível abrem-se dois vãos de porta e um de janela ao centro em modinaturas de granito, para uma varanda em pedra.",
+     "4": "Um friso decora as vergas e sobre este corre um cachorro contínuo e a varanda do terceiro nível.",
+     "5": "No terceiro e quarto nível repetem-se os vãos e varandas dentro da mesma estética setecentista.",
+     "6": "Remata a fachada uma cornija apoiada num cachorro contínuo, sobre a qual descansam as salientes telhas de beiral.",
+     "7": "Alvenaria, modinaturas e cantarias lavradas em pedra de granito, gradeamentos em ferro forjado e caixilharias em madeira com desenho de época, definem em conjunto a identidade desta arquitetura.",
+     "8": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:902"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, a construção apresenta quatro níveis.",
+     "2": "No primeiro nível abrem-se dois vãos de porta em modinaturas de granito, sobrepujados por uma varanda para a qual se abrem dois vãos de porta em modinaturas de pedra de verga reta que se prolonga em friso ao centro.",
+     "3": "Seguem-se uma pequena cornija e um friso almofadado com seis cachorros nervurados.",
+     "4": "Sobre estes apoia-se a varanda do terceiro nível, para onde se abrem dois vãos de porta de igual estética aos anteriores.",
+     "5": "Aqui terminam em capitéis as pilastras que flanqueiam o alçado repetindo-se frisos, cachorros, varanda e dois vãos de porta no quarto nível.",
+     "6": "A fachada é rematada por um friso com seis cachorros nervurados e uma cornija sobre a qual repousam telhas de beiral saliente.",
+     "7": "Alvenaria, modinaturas e cantaria em pedra de granito, caixilharias em madeira e gradeamentos em ferro forjado definem em conjunto a identidade desta fachada.",
+     "8": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1064"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifícios de Habitação e Comércio, Rua do Almada, 13-17",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1030",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época.",
+     "2": "A fachada, entre cunhais em granito que se prolongam à cornija, apresenta dois pisos, cada com dois vãos de modinaturas em granito, entablamento e varanda corrida.",
+     "3": "Gradeamentos em ferro e beiral saliente em telha completam o conjunto.",
+     "4": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1683"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época.",
+     "2": "A fachada, entre cunhais em granito que se prolongam à cornija, apresenta dois pisos, cada com dois vãos de modinaturas em granito, entablamento e varanda corrida com cachorros.",
+     "3": "Gradeamentos em ferro e beiral saliente em telha completam o conjunto.",
+     "4": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1035"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de S. João da Foz, 54-54A",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:104",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto edificado por diversas campanhas de obras, ostenta arquitetura maneirista, barroca e neoclássica.",
+     "10": "No interior são ainda visíveis os vestígios das pinturas murais policromadas iniciais, salientando-se altares, retábulos em talha dourada, nichos com imaginária, painéis de azulejos de padrão seiscentistas, estuques neoclássicos e diversa figuração, entre muitas e excelentes características decorativas.",
+     "11": "A Igreja e Colégio de São Lourenço, entre outros aspetos, acolhem o Museu de Arte Sacra e Arqueologia e a Biblioteca do Paço Episcopal.",
+     "12": "Do vasto conjunto de obras artísticas, elementos decorativos, figuração ou outros, salienta-se o retábulo de Nossa Senhora da Purificação com nichos de relicários, da autoria de António Rifarto, o órgão de talha policromada, branca e dourada, na capela-mor o túmulo de Frei Luís de Távora com arca assente sobre elefantes e o retábulo-mor com tela de João Batista Ribeiro, representando Cristo inflamando o coração de Santo Agostinho.",
+     "13": "Dos diversos artífices e artistas que contribuíram para a arquitetura e decoração deste conjunto edificado relembram-se os nomes de Silvestre Jorge, Baltazar e Afonso Álvares, Frei Pedro de São Silvestre, António Rifarto, Gonçalo António, Pedro da Silva, Manuel Nunes e Bernardo Correia entre muitos outros.",
+     "14": "A Igreja e Colégio de São Lourenço, entre outros aspetos, acolhem o Museu de Arte Sacra e Arqueologia e a Biblioteca do Paço Episcopal.",
+     "15": "Do vasto conjunto de obras artísticas, elementos decorativos, figuração ou outros, salienta-se o retábulo de Nossa Senhora da Purificação com nichos relicários, da autoria de António Rifarto, o órgão de talha policromada, branca e dourada, na capela-mor o túmulo de Frei Luís de Távora com arca assente sobre elefantes e o retábulo-mor, com tela de João Batista Ribeiro, representando Cristo inflamando o coração de Santo Agostinho.",
+     "16": "Dos diversos artífices e artistas que contribuíram para a arquitetura e decoração deste conjunto edificado, relembram-se os nomes de Silvestre Jorge, Baltazar e Afonso Álvares, Frei Pedro de São Silvestre, António Rifarto, Gonçalo António, Pedro da Silva, Manuel Nunes e Bernardo Correia entre muitos outros.",
+     "17": "Instalados em exíguas dependências na rua da Lada, em 1577, os Jesuítas transferem-se para o seu Colégio Novo, no topo da rua de Sant’Ana.",
+     "18": "Neste ano estaria já iniciada a obra da nova igreja, com desenho de Afonso Álvares.",
+     "19": "Segundo alguns autores, as obras da igreja teriam sido iniciadas no ano de 1614.",
+     "2": "É composto pelo antigo Colégio da Companhia de Jesus adossado lateralmente à sua Igreja de São Lourenço.",
+     "20": "Fruto de doações e financiamento por parte dos fiéis, onde se salientam as ações de Frei Luís de Távora, o conjunto da Igreja de São Lourenço e Colégio da Companhia de Jesus é edificado, sendo a sagração da igreja datável do ano de 1622.",
+     "21": "A sua atual fachada principal foi iniciada em 1690.",
+     "22": "Conforme contrato, no interior da capela-mor foi feito carneiro e no exterior, sobrepujando o janelão entre as duas torres, colocado o brasão de Frei Luís de Távora.",
+     "23": "Já no século XVIII, com a expulsão dos Jesuítas de Portugal, uma carta régia de 1774, de D. José, determina a doação da igreja à Universidade de Coimbra que depois a vende aos Frades Descalços de Santo Agostinho.",
+     "24": "Estes, aqui instalados desde o ano de 1780, dão o nome popular Grilos ao conjunto, denominação transferida pela sua origem lisboeta.",
+     "25": "Durante o Cerco do Porto, o colégio é ocupado pelas tropas liberais do Batalhão Académico, onde integrava Almeida Garrett, tendo sofrido sérios danos.",
+     "26": "Por cedência de D. Pedro IV, em 1834, aqui se instala o Seminário Diocesano do Porto no ano de 1862.",
+     "27": "Novas campanhas de obras são então autorizadas no colégio e igreja, tendo como promotor o bispo cardeal D. Américo.",
+     "28": "Já no século XX, a construção de túneis sob a escarpa onde o conjunto repousa, intensifica os seus problemas estruturais conduzindo, posteriormente, em 1988 e 1991, a obras de estabilização, conservação e restauro.",
+     "29": "Nas dependências do antigo colégio, para além da presença do Seminário Maior do Porto, Seminário Maior de Nossa Senhora da Conceição, está instalada a Biblioteca do Paço Episcopal, obra promovida pelo bispo D. António Barroso, e o Museu de Arte Sacra e Arqueologia, da iniciativa de D. Domingos do Pinho Brandão, inaugurado no ano de 1958.",
+     "3": "Esta última é de planta longitudinal, nave larga e única, com capelas laterais intercomunicantes.",
+     "30": "Templo católico que é referência temporal e identitária da freguesia de São Nicolau e da história da cidade do Porto.",
+     "4": "O transepto é inscrito tendo abóbada de arestas e a capela-mor foi reformada nos finais do século XVIII.",
+     "5": "Nave e capela-mor são de abóbada de berço, com caixotões de pedra, e estuques neoclássicos recobrem as paredes salientando a leitura dos arcos e pilares das capelas laterais, bem como do arranjo do arco triunfal.",
+     "6": "A fachada principal desta igreja, com construção iniciada em 1690 e terminada em 1709, apresenta cinco registos verticalizados flanqueados por altas pilastras que acompanham três níveis de escalonamento do seu desenho.",
+     "7": "Ao centro define-se o eixo de simetria, iniciado no térreo por um ostensivo portal de entrada antecedido por um pórtico de colunas duplas, com entablamento e frontão cimbrado interrompidos, onde se emoldura o brasão da Companhia de Jesus, rematando-se o eixo acima, em empena coroada por uma cruz em pedra.",
+     "8": "Antecede a empena o brasão de Frei Luís de Távora.",
+     "9": "Na simetria do desenho, janelões, nichos, frontões, frisos, cornijas e outros ornatos repetem-se, salientando-se as duas torres sineiras que surgem de aletas e acompanham em altura o eixo central."
+    },
+    "ref": "porto-pdm:civ:104"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja e Convento dos Grilos, incluindo o seu recheio",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1052",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta três níveis, o último em recuado.",
+     "2": "De gaveto, um cunhal em pedra acompanha o corpo principal nas duas fachadas, terminando num capitel onde se apoiam dois frisos seguidos da cornija e telhas de beiral que rematam o volume.",
+     "3": "Para a travessa de Cedofeita, a arquitetura é regular, com vãos em modinaturas de granito.",
+     "4": "Para a rua de Cedofeita, o primeiro nível foi muito alterado pelo comércio tendo, no segundo nível, a varanda em pedra, engradada, para onde abrem dois vãos de porta em modinaturas de granito de verga reta que se prolonga em friso ao centro.",
+     "5": "Acima, o terceiro nível, em recuado, é de desenho simplificado.",
+     "6": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:936"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta três níveis.",
+     "2": "Com o primeiro nível transformado pelo comércio, quatro cachorros lisos sustentam a varanda em pedra do segundo nível.",
+     "3": "Para esta abrem-se dois vãos de porta em modinaturas de granito com verga reta prolongada, ao centro, em friso.",
+     "4": "Neste último inserem-se quatro cachorros lisos, para sustento da varanda em pedra do terceiro nível, onde as aberturas cumprem a mesma estética inferior.",
+     "5": "Uma cornija pouco projetada apoia as telhas de beiral.",
+     "6": "Alvenaria, cantaria e modinaturas em granito, proporções das fenestrações e gradeamentos em ferro, em conjunto, definem a identidade desta arquitetura.",
+     "7": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:931"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação e Comércio, Rua de Cedofeita, 15-19",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1071",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos.",
+     "10": "Desenho arquitetónico, cantarias lavradas em granito e gradeamentos em ferro entre outros elementos, definem em conjunto a identidade desta arquitetura.",
+     "11": "Nesta casa salientam-se os elementos identitários da época construtiva, entre eles as modinaturas e cantarias em pedra de granito, os diversos cachorros nervurados, as gárgulas, os gradeamentos, ferragens e clarabóia.",
+     "12": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "Disposta em socalcos voltados a sul, a sua fachada principal está flanqueada por altas pilastras e apresenta três níveis com um quarto nível em recuado.",
+     "3": "No telhado de quatro águas surge uma claraboia envidraçada.",
+     "4": "No primeiro nível abrem-se as três portas de verga reta em modinaturas de granito.",
+     "5": "Alinhados verticalmente com as suas ombreiras sobrepuja-as seis cachorros nervurados que sustentam a varanda corrida do segundo nível, para onde se abrem três portas unidas entre si por um friso em verga.",
+     "6": "O gradeamento em ferro da guarda desta varanda apresenta a estética oitocentista.",
+     "7": "No terceiro nível surgem duas janelas de peito em modinaturas de pedra, a da direita alinhada pela porta inferior e a da esquerda pela empena dos entre-vãos das portas inferiores.",
+     "8": "Sobrepuja diretamente estas duas janelas o entablamento da fachada, composto por um friso seguido por outro onde se inserem, para sustento da saliente cornija, quatro cachorros nervurados individuais e dois cachorros nervurados duplos nos extremos, donde se projetam gárgulas nervuradas para escoamento das águas das chuvas.",
+     "9": "O conjunto é rematado por um beiral de salientes telhões."
+    },
+    "ref": "porto-pdm:civ:934"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos.",
+     "10": "Acima surge o beiral de salientes telhões.",
+     "11": "Desenho arquitetónico, cantarias lavradas e modinaturas em granito, gradeamentos em ferro e caixilharias em madeira entre outros elementos, definem em conjunto a identidade desta arquitetura.",
+     "12": "Nesta casa salientam-se os elementos identitários da época construtiva, entre eles as modinaturas e cantarias em pedra de granito, os diversos cachorros nervurados, as gárgulas, o nicho, os gradeamentos em ferro fundido, ferragens, clarabóia, madeiramentos e caixilhos.",
+     "13": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "Disposta em socalcos voltados a sul, a sua fachada principal está flanqueada por altas pilastras e apresenta três níveis.",
+     "3": "No telhado de quatro águas surge uma claraboia envidraçada No primeiro nível abrem-se as três portas de verga reta em modinaturas de granito.",
+     "4": "Alinhados verticalmente com as suas ombreiras sobrepuja-as seis cachorros nervurados que sustentam a varanda corrida do segundo nível, para onde se abrem três portas unidas entre si por um friso em verga.",
+     "5": "No terceiro nível surgem duas janelas de peito em modinaturas de pedra, a da esquerda alinhada pela porta inferior e a da direita pela empena dos entre-vãos das portas inferiores.",
+     "6": "Entre estas janelas está um nicho em granito, definido por modinaturas nervuradas, parapeito saliente e verga de arco de volta perfeita cujas impostas em frisos acompanham o seu interior.",
+     "7": "Neste, a meia-abóbada tem acabamento em concha.",
+     "8": "Ao centro do arco exterior ergue-se uma pequena cruz de pontas trifólicas.",
+     "9": "Sobrepuja o conjunto o entablamento da fachada, composto por um friso seguido por outro, onde se inserem para sustento da saliente cornija cinco cachorros nervurados individuais e dois cachorros nervurados duplos nos extremos, donde se projetam gárgulas nervuradas para escoamento das águas das chuvas."
+    },
+    "ref": "porto-pdm:civ:878"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de Francisco da Rocha Soares, 14-16",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1074",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta três níveis iniciais e dois respeitantes à ampliação em altura.",
+     "2": "Flanqueada por altas pilastras, a fachada principal tem dois vãos por piso em modinaturas de granito, sendo dois de porta no primeiro nível e dois de janela nos restantes níveis.",
+     "3": "Friso e cornija com seis cachorros nervurados rematam a fachada principal.",
+     "4": "Acima, um pouco recuado, surgem os níveis de ampliação revestidos com soletos de ardósia."
+    },
+    "ref": "porto-pdm:civ:327"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos, apresenta três níveis, o último em recuado.",
+     "2": "No primeiro nível abrem-se dois vãos de porta geminados em modinaturas de granito e de verga reta.",
+     "3": "Acima, um friso almofadado tem quatro cachorros nervurados para sustento da varanda do segundo nível.",
+     "4": "Para esta abrem-se dois vãos de porta em modinaturas de granito e de verga reta prolongada em friso ao centro.",
+     "5": "Acima surge um friso nervurado seguido de outro almofadado com quatro cachorros nervurados para apoio da varanda do terceiro nível.",
+     "6": "Nesta abrem-se dois vãos de porta iguais aos anteriores, sobrepujados por uma cornija e um beiral saliente em telha.",
+     "7": "Recuado, o último nível apresenta-se revestido com soletos de ardósia.",
+     "8": "Alvenaria, modinaturas e cantarias em pedra de granito, caixilharias em madeira e gradeamentos em ferro forjado, entre outros pormenores, definem a identidade desta arquitetura.",
+     "9": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1074"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, P. de Carlos Alberto, 66-68",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:108",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1947, ferreira e Filhos, Limitada apresenta pedido para construção de um edifício destinado a comércio, escritórios e habitação, com projeto da autoria dos arquitetos Eduardo Raúl da Silva Martins e Manuel da Silva Passos Júnior.",
+     "2": "Definindo metade de um quarteirão que, inusitadamente, tem no seu interior a praça do Bolhão, por onde se acede, em túnel por debaixo da via pública, à garagem do Palácio do Comércio.",
+     "3": "De linguagem modernista, um embasamento em mármore, acompanha as três vias com variação de níveis, diferenciando a utilização comercial, com vãos de montra, janela e porta cadenciados.",
+     "4": "As portas são de dois batentes de abrir em ferro forjado, de desenho Arte Nova, e as janelas enquadradas por ressaltos.",
+     "5": "Acima desta base erguem-se cinco níveis habitacionais, onde se intercalam módulos de varandas corridas com módulos de vãos horizontais com janelas geminadas, conferindo movimento às três fachadas principais.",
+     "6": "Pormenores como resguardos de peito em ferro forjado, ressaltos em frisos graníticos, mísulas e papagaios em granito enquadram as volumetrias.",
+     "7": "Nos gavetos resolvidos em semicírculo, altas pilastras em granito definem três registos verticalizados de janelas de sacada com resguardos em ferro forjado.",
+     "8": "A platibanda alta esconde os telhados tradicionais e os interiores apresentam cuidada escolha nos materiais de revestimento e na decoração, salientando-se os painéis em ferro forjado e envidraçados que acompanham os elevadores.",
+     "9": "Generosas áreas de circulação e habitação são servidas por pátios e saguões."
+    },
+    "ref": "porto-pdm:civ:1773"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1943, ferreira e Filhos, Limitada apresenta pedido para construção de um edifício, com projeto da autoria do arquiteto Manuel da Silva Passos Júnior.",
+     "2": "De implantação em “L” ao longo das ruas de Sá da Bandeira e Firmeza e gaveto resolvido em semicírculo, erguem-se seis níveis habitacionais com desenho modernista.",
+     "3": "O rés-do-chão é revestido a mármore, com vãos retilíneos, caixilharias metálicas e gradeamentos com desenho de época.",
+     "4": "No gaveto, um conjunto horizontalizado de janelas estreitas, surge nivelando as diferentes pendentes das vias.",
+     "5": "Acima, módulos de varandas com janelas recolhidas alternam com módulos de janelas à face, animando as fachadas.",
+     "6": "Gradeamentos em ferro de desenho Déco, caixilharias em madeira com desenho de época, paredes divisórias das varandas e verticalização dos eixos das entradas habitacionais, ambos revestidos a granito, completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:108"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício Ferreira e Filhos, Limitada, Rua de Sá da Bandeira, 562-614",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1095",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Templo católico de planta longitudinal, nave única com seis capelas colaterais e capela-mor, edificado ao gosto maneirista.",
+     "10": "Igreja integrada nas vivências da comunidade local, constituindo uma referência para a identidade da população da Foz do Douro.",
+     "2": "De linhas severas e robustas, a porta abre-se centralizada na fachada, coroada a frontão interrompido por um nicho, com a imagem do santo padroeiro, coroado a frontão curvo.",
+     "3": "Lateralmente, dois outros nichos se abrem, e três janelões são acima dispostos.",
+     "4": "Cornija saliente com algerozes em forma de canhão, onde se assenta, entre as duas torres sineiras, um pano liso recortado, encimado por frontão curvo.",
+     "5": "No interior destacam-se a talha dourada, a pedra-de-armas da Ordem de São Bento, a pia batismal, e o retábulo da capela-mor, dos mestres entalhadores Manuel da Rocha e Manuel da Costa Andrade.",
+     "6": "Reformando-se a Fortaleza da Foz, e deixando os Beneditinos de ter acesso à sua igreja, tornou-se necessária a construção de uma nova igreja paroquial.",
+     "7": "Em terrenos com casas, cedidos pelo Deão D. Jerónimo de Noronha e Távora Leme Cernache, a construção é iniciada em 1709 e 1713.",
+     "8": "A capela-mor é terminada no ano de 1726/27 e consagrada em 1739.",
+     "9": "As campanhas arquitetónicas e decorativas sucederam-se durante a primeira metade do século XVIII e, em 1843/45, ergue-se a sacristia e a área residencial para os frades."
+    },
+    "ref": "porto-pdm:civ:1095"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja e Casa Paroquial de São João Batista da Foz do Douro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1103",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa de tipologia setecentista, apresenta cinco níveis.",
+     "10": "Para ela se abrem três vãos de porta em modinaturas de granito que também completam e rematam o pano de fachada deste quinto nível.",
+     "11": "Uma cornija em pedra onde pousam as telhas de beiral, acompanha os volumes deste piso.",
+     "12": "Alvenarias, modinaturas e cantarias lavradas e gradeamentos em ferro forjado, entre outros pormenores, definem a identidade desta arquitetura.",
+     "13": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "Foi recuperada para habitação estudantil, fazendo parte da rede de Residências Universitárias da Universidade do Porto.",
+     "3": "A fachada apresenta, no primeiro nível, cinco vãos de verga reta em modinaturas de granito, o do centro correspondendo à porta de entrada.",
+     "4": "Acima corre uma varanda em pedra com gradeamento em ferro forjado.",
+     "5": "Para esta abrem três vãos de porta com dois vãos de janela intercalados, todos de verga em arco abatido.",
+     "6": "Seis cachorros nervurados e decorados seguem os alinhamentos das ombreiras das portas inferiores, sustentando acima três varandas individuais em pedra, com gradeamento em ferro forjado.",
+     "7": "Para cada uma destas se abre um vão de porta de verga em arco abatido, intercalando-se dois vãos de janela iguais aos anteriores.",
+     "8": "No quarto nível, um longo friso une os cinco vãos de janela de verga em arco abatido e em modinaturas de granito.",
+     "9": "Sobrepuja-o uma varanda corrida com gradeamento em ferro forjado."
+    },
+    "ref": "porto-pdm:civ:486"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, a casa apresenta três registos e três níveis voltados à rua da Bandeirinha, com ocupação do vão do telhado e extenso logradouro.",
+     "10": "Remata este conjunto um friso em arco abatido, sobrepujado por uma base de fogaréu com volutas recortadas e ornato ao centro.",
+     "11": "O registo lateral à direita cumpre a mesma estética, diferenciando-se por uma janela de verga em arco abatido abaixo.",
+     "12": "O logradouro é extenso e nele se salientam elementos arqueológicos de exceção.",
+     "13": "Desenho de composição setecentista, nela se destacam as cantarias lavradas, as modinaturas e os ferros forjados.",
+     "14": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "15": "No extenso logradouro desta casa salientam-se vestígios arqueológicos de exceção.",
+     "2": "Na fachada principal, acompanhando a pendente da rua e enquadrado por pilastras, o registo central tem no primeiro nível uma estreita janela à direita, em modinaturas de granito.",
+     "3": "Acima, no segundo nível que corresponde à cota de entrada, surgem dois vãos de janela de padieira em arco abatido.",
+     "4": "No terceiro nível, três vãos de janela cumprem a estética dos anteriores mas com verga inserida em friso.",
+     "5": "Sobrepuja o conjunto uma cornija em pedra, sobre a qual repousam telhas e uma platibanda em pedra.",
+     "6": "Os dois registos laterais enquadrados por modinaturas de granito, são de leitura verticalizada.",
+     "7": "No registo à esquerda abre-se o vão da porta de entrada com verga em arco abatido.",
+     "8": "A porta é de dois batentes em madeira, com uma bandeira em ferro forjado.",
+     "9": "Acima está um óculo oitavado alternando quatro semicírculos e quatro esquadros."
+    },
+    "ref": "porto-pdm:civ:1700"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua da Bandeirinha, 62",
+  "tipo": "monumento"
+ }
+]

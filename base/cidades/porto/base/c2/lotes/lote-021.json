@@ -1,0 +1,303 @@
+[
+ {
+  "entidade": "porto-pdm:civ:844",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Por alvará de 1 de fevereiro de 1758, do Marquês de Pombal, é mandado construir o Farol de Nossa Senhora da Luz.",
+     "10": "Cerca de 1536, D. Miguel da Silva manda construir no topo do monte que existia à beira-mar, uma ermida com uma torre, onde três candeias de azeite ardiam com as cores do Sagrado Símbolo Trinitário.",
+     "11": "Na pequena capela existiriam três altares – o de Nossa Senhora da Luz, o de Santa Ana e o de S. Frei Pedro Gonçalves – e, no exterior da torre, uma pedra-de-armas de D. Miguel da Silva.",
+     "12": "Ao cuidado dos devotos é, no século XVII, registada a sua ruína, através de uma petição para a sua reconstrução, dos Mordomos de Nossa Senhora da Luz ao Bispado do Porto.",
+     "13": "Reedificada, no seu exterior foi colocada uma lápide com a indicação do ano de 1680.",
+     "14": "No reinado de D. José I, o serviço de farolagem passa a constituir uma organização oficial, atribuída à então Junta do Comércio, por alvará do Marquês de Pombal, de 1 de fevereiro de 1758.",
+     "15": "Neste, um conjunto de faróis são mandados construir, tendo o farol de Nossa Senhora da Luz sido a primeira estrutura a entrar em funcionamento, em 1761.",
+     "16": "Farol setecentista de referência para a implementação do sistema nacional oficial de farolagem, documentando funcionalmente a tipologia de equipamento e os seus sucessivos melhoramentos.",
+     "17": "Este farol aproveitou anteriores estruturas.",
+     "2": "Em local elevado com referências à existência de anterior facho, o Farol foi composto por torre de base quadrada com as faces orientadas aos pontos cardeais, estando a principal voltada a poente e a do leste encoberta pela residência do faroleiro, mais tarde partilhada com os serviços de telégrafo que lhe ficaram anexos.",
+     "3": "As fachadas sul e poente deste farol têm pedras lavradas, destacando-se três níveis através de frisos nos seus alçados.",
+     "4": "A fachada poente tem, no segundo nível, umas antigas Armas Nacionais, inseridas numa pedra quadrilonga encimada por pequena cornija sobrepujada por outra pedra almofadada.",
+     "5": "Após o friso que marca o piso, abre-se uma janela de arco de volta perfeita, com frisos e ornatos de época.",
+     "6": "Na fachada sul, no segundo nível, está uma pedra quadrilonga com um escudo privado, acima da qual estão duas janelas de arco de volta perfeita.",
+     "7": "Atualmente, o conjunto é terminado por entablamento, cornija e telhado.",
+     "8": "Outrora, a cornija sustentava uma varanda em ferro de cercadura do terraço onde estava a torre Lanterna do Farol.",
+     "9": "A Lanterna tinha base octogonal, sendo em estrutura de ferro e grossos vidros, tendo no centro a lâmpada e mecanismos do farol."
+    },
+    "ref": "porto-pdm:civ:844"
+   }
+  ],
+  "legenda": null,
+  "nome": "Farol de Nossa Senhora da Luz, também denominado «Farol da Luz» ou «Farol da Senhora da Luz»",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:846",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Obra setecentista barroca, o espaldar deste chafariz é monumental acompanhando a empena voltada ao rio de um edifício pertencente às ruas de S. João e dos Mercadores.",
+     "10": "Chafariz barroco, nele salientam-se as cantarias lavradas, as armas nacionais e os restantes ornatos.",
+     "11": "Ao centro tem uma escultura do S. João da autoria de João Cutileiro.",
+     "12": "É datável de setecentos.",
+     "13": "Foi mandado construir por João de Almada e Melo em substituição de uma outra fonte construída em 1678 no meio da praça da Ribeira.",
+     "14": "O início da sua construção poderá datar do ano de 1783, tendo sido concluído no ano de 1786.",
+     "15": "Em 2000 foi-lhe adicionada uma escultura de S. João da autoria de João Cutileiro, no nicho superior que terá sido anteriormente ocupado por uma imagem de S. Pantaleão.",
+     "2": "Em alvenaria e cantaria lavrada de pedra de granito, o espaldar apresenta três níveis e três registos flanqueados por altas pilastras.",
+     "3": "No primeiro está o tanque semicircular em pedra, adossado a um volume recortado e avançado, rematado por uma cornija encimada ao centro por uma urna.",
+     "4": "Duas bicas estreladas vertem a água para o tanque.",
+     "5": "Acima deste arranjo surge uma cornija que antecede o segundo nível.",
+     "6": "Um alto nicho, em arco de volta perfeita, abre-se ao centro, evidenciando a escultura do S. João, da autoria do escultor João Cutileiro.",
+     "7": "De cada lado do nicho surgem ornatos de festões suspensos por laços.",
+     "8": "No terceiro registo apresenta-se, ao centro, as Armas de Portugal e, de cada lado, ornatos de medalhões, folhas e berloques suspensos por um laço.",
+     "9": "Após os capitéis dóricos das pilastras surge a arquitrave que antecede um conjunto de cachorros que sustentam a varanda gradeada do quinto piso do edifício."
+    },
+    "ref": "porto-pdm:civ:846"
+   }
+  ],
+  "legenda": null,
+  "nome": "Chafariz da Rua de S. João (restos)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:848",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Entre os anos de 1860 e 1870 é construído o edifício da nova Alfândega do Porto, com projeto do arquiteto Jean F. G. Colson.",
+     "10": "Entre os anos de 1869 e de 1871 são feitas demolições nesta frente urbana ribeirinha, para abertura e regularização da rua Nova da Alfândega.",
+     "11": "Em 1888 é construído o ramal ferroviário entre a Alfândega e a Estação de Campanhã.",
+     "12": "Extinguindo-se a necessidade de se manter este equipamento nesta localização, o edifício é reservado para a instalação do Museu dos Transportes e Comunicações, criado em 1992.",
+     "13": "Em 1993 é desenvolvido pelo arquiteto Souto de Moura o projeto da sua requalificação para instalação de um centro de congressos.",
+     "2": "Equipamento que se pretendia à escala económica da cidade da época, a sua edificação transformou e reestruturou o espaço público envolvente, bem como as comunicações e ligações ferroviárias da altura.",
+     "3": "Dispondo-se longitudinalmente face ao rio Douro, esta construção em alvenaria de pedra de granito bem aparelhada, articula espaços de armazenagem com pátios e circulações de proporções industriais, potenciando a ventilação e o arejamento dos locais.",
+     "4": "A base do edifício embebe-se no cais construído para o efeito, numa estrutura apertada de arcarias e abóbadas em alvenaria de pedra.",
+     "5": "No exterior erguem-se três grandes volumes com fachadas organizadas na métrica oitocentista neoclássica, que se intercalam com outros mais pequenos respeitantes aos pátios.",
+     "6": "No seu interior surgem estruturas portantes em ferro fundido ou em madeira para os telhados que contribuem para os seus ambientes industrializados de grandes áreas de armazenagem.",
+     "7": "Em 1856 Fontes Pereira de Melo contrata o arquiteto francês Jean F. G. Colson para o Ministério das Obras Públicas, onde este elabora o anteprojeto para a nova Alfândega do Porto, depois desenvolvido pelo engenheiro Plácido da Cunha e Abreu.",
+     "8": "Empréstimos são contraídos pelo governo de então e a obra decorre entre os anos de 1860 e 1870.",
+     "9": "Durante a sua execução as alterações ao projeto são da autoria dos engenheiros Alberto e Torcato Álvares Ribeiro."
+    },
+    "ref": "porto-pdm:civ:848"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício da Alfândega Nova, incluindo o guindaste exterior, Rua Nova da Alfândega, 275-525",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:849",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De arquitetura renascentista remodelada em 1853, tem nave e capela-mor retangulares, sendo a primeira abóbada abatida e a segunda de canhão.",
+     "2": "Arquitetura singela, a fachada apresenta ao centro o portal emoldurado por cantarias flanqueadas por colunas estriadas.",
+     "3": "Sobrepuja-o um entablamento com cornija, sobre a qual está um frontão de volutas com um nicho ao centro.",
+     "4": "Neste está a figura em barro de Nossa Senhora de Agosto.",
+     "5": "Acima surge um janelão de modinaturas recortadas nos ângulos.",
+     "6": "As restantes fachadas desta capela dispensam ornamentos.",
+     "7": "Nesta construção salientam-se as cantarias lavradas de estereotomia renascentista e, no seu interior, o teto de caixotões de cantaria e retábulo-mor de talha dourada, com pinturas.",
+     "8": "Em terreno exíguo doado, em 1554 a Irmandade dos Alfaiates manda construir uma capela em frente à Sé, integrando o quarteirão demolido nos anos 30 do século XX, para abertura do terreiro da Sé.",
+     "9": "A capela foi desmontada no ano de 1936 e erguida nos ângulos das ruas do Sol e de S. Luís."
+    },
+    "ref": "porto-pdm:civ:849"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora de Agosto (Capela dos Alfaiates)",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:850",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Armazém Real foi mandado construir por D. Afonso IV, iniciando-se as obras em 1325 e terminando em 1354, compondo-se, então, por um pátio central pelo qual se acedia, com duas construções em torre em lados opostos.",
+     "10": "As Casas da Moeda estariam adossadas a norte da Alfândega.",
+     "11": "Consolidando a sua propriedade régia, D. João I promove a abertura da Rua Nova, que teve início em 1395.",
+     "12": "Para tal são demolidas algumas casas e desaparece a rua que vai do armazém real para as Congostas.",
+     "13": "Na sua sequência é ampliada a Casa da Moeda que passa a ocupar um vasto terreiro no tardoz da Alfândega, com uma entrada independente para a Rua Nova, assinalada com a pedra de armas nacionais de D. João I na fachada e a de D. Pedro II no pórtico.",
+     "14": "Em 1656 são ordenadas novas ampliações das instalações, face à exiguidade das mesmas perante o movimento de mercadorias que se verificava.",
+     "15": "Numa primeira fase as novas construções foram adaptadas às estruturas existentes, salientando-se a construção de um corpo avançado na frontaria.",
+     "16": "Mais tarde, novas obras reestruturam o funcionamento interior do complexo alfandegário, com alteração das torres e a regularização do pátio central.",
+     "17": "Na época, a Casa da Moeda não funcionava desde 1607, servindo de armazém de cereais, tendo sido reaberta em 1688, com a nomeação de D. Pedro II do Superintendente da Amoedação.",
+     "18": "A Casa da Moeda passa então a ocupar a área mais recuada da Alfândega, mantendo-se a ligação pela viela para a Rua Nova, atual rua do Infante D. Henrique.",
+     "19": "Em 1721, a mando de D. João V, é fechada a porta da Casa da Moeda.",
+     "2": "Num dos seus cunhais norte existe uma inscrição gótica com o nome do Mestre responsável pela construção: João Eanes Melacho.",
+     "20": "Já no século XIX, a construção do edifício da Nova Alfândega do Porto leva ao abandono do complexo da Casa do Infante, sendo a mesma descrita como um cárcere, velha e mal iluminada.",
+     "21": "Em 1958, o edifício é doado à Câmara Municipal do Porto, com o objetivo de aí se criar um museu.",
+     "22": "No âmbito da Celebração do V Centenário da Morte do Infante D. Henrique, e após os primeiros projetos, a Direção Geral dos Edifícios e Monumentos Nacionais financia um vasto conjunto de obras na Casa da Alfândega Velha, primeiro com obras de “beneficiação geral” e depois com “obras de restauro e consolidação”.",
+     "23": "Diversas alterações foram introduzidas no complexo e nas suas fachadas.",
+     "24": "Edificação de origens medievais que se relaciona materialmente e imaterialmente com a população do Porto.",
+     "25": "É identificada, por alguns autores, enquanto lugar de nascimento do Infante D. Henrique.",
+     "3": "A construção inicial tinha duas funções: residencial e de serviços.",
+     "4": "A torre sul e o piso térreo da torre norte seriam utilizadas para o despacho aduaneiro, com controlo de pesos e conteúdos das mercadorias para aferição dos impostos a aplicar.",
+     "5": "Os níveis superiores da torre norte estavam dedicados à função residencial.",
+     "6": "Em diversas épocas ampliada, melhorada ou restaurada, a sua alvenaria em pedra de granito, cantarias, arcos e outros elementos construtivos, para além dos diversos vestígios arqueológicos que encerra, documentam sete séculos de existência.",
+     "7": "Para além das questões construtivas que ilustram várias épocas, salientam-se peças de cantaria lavrada, pedras de armas, lápide comemorativa de 1894, madeiramentos, ferragens e mobiliário, entre muitos outros pormenores.",
+     "8": "Propriedade régia, à Alfândega edificada por D. Afonso IV entre 1325 e 1354, juntam-se outros serviços como a Contadoria da Fazenda e a Casa da Moeda, os primeiros a associarem-se-lhe.",
+     "9": "A eles referem-se cartas de 1390 e 1391."
+    },
+    "ref": "porto-pdm:civ:850"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa da Rua da Alfândega Velha",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:855",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Palacete neoclássico de gramática Beaux-Arts e jardins.",
+     "10": "Conjunto de construções contextualizadas na história social e académica do Porto.",
+     "2": "Nos jardins inserem-se os Pavilhões de Aulas que constituem exemplares da arquitetura moderna e um conjunto ilustrativo de inovação pedagógica.",
+     "3": "Entre os artefactos arquitetónicos está uma \"obra-prima\" do arquiteto Carlos Ramos.",
+     "4": "Moradia e jardins, exemplares de oitocentos.",
+     "5": "A casa inicial salienta-se pela sua dimensão, pelo talhe fino da pedra e madeiras exóticas utilizadas, e o seu jardim pelo desenho, espécies plantadas, grupos escultóricos e pavilhões de aulas de desenho modernista.",
+     "6": "António Ribeiro Fernandes Forbes constrói, em 1866, o seu opulento palacete rodeado de jardins.",
+     "7": "Já no séc. XX, o mesmo é adquirido pelo Estado para instalação da ESBAP, construindo-se nos seus jardins os pavilhões para a escola.",
+     "8": "Os jardins projetados por Florent Claes, mantêm parte da sua estrutura inicial relacionável com a moradia, ostentando espécies exóticas.",
+     "9": "Entre estas, estão conjuntos de artefactos escultóricos e arquitetónicos que, do ponto de vista da escultura e da arquitetura, documentam momentos históricos e vivenciais da Escola de Belas Artes do Porto e da geração “Escola do Porto” que neste espaço se referenciava."
+    },
+    "ref": "porto-pdm:civ:855"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Belas Artes da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:861",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1923, Carlos Alberto Cabral, 2º Conde de Vizela herda a Quinta de Lordelo, e o seu irmão Diogo a Quinta de Mata Sete.",
+     "2": "As duas propriedades juntam-se e inicia-se um processo de transformação do espaço e renovação da casa que culmina no ano de 1944.",
+     "3": "Com projeto iniciado por Charles Siclis, foi depois desenvolvido, alterado e executado pelo arquiteto José Marques da Silva, com intervenção posterior de Émile-Jacques Ruhlmann e Alfred Porteneuse.",
+     "4": "De estilo Art-Déco, é um dos mais emblemáticos projetos de arquitetura moderna no Porto.",
+     "5": "A casa apresenta três pisos, um em cave, articulando-se com a capela através de um pátio.",
+     "6": "Nela se destacam os envidraçados que formalmente a ligam aos jardins, e as soluções Déco de Marques da Silva que ultrapassam o puro decorativismo.",
+     "7": "Com intervenção de nomes emblemáticos na área da arquitetura, urbanismo e da arte, casa, capela e parque constituem um conjunto de relevante interesse artístico.",
+     "8": "Um dos mais relevantes exemplos de paisagismo modernista, o parque de Serralves apresenta áreas de jardim, mata, lagos, socalcos, área agrícola, estábulos, tanques e outros diversos elementos que, em conjunto, constituem uma importante mancha verde na área urbana em que se insere."
+    },
+    "ref": "porto-pdm:civ:861"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casal de Santa Maria (conjunto edificado e zona envolvente), também denominado «Parque de Serralves» ou «Quinta do Riba de Ave» (primitiva Quinta do Conde de Vizela - Carlos Alberto Cabral)",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "porto-pdm:civ:863",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Datando de 1527, torre robusta de planta quadrada no exterior e octogonal no interior, executada em pedra de granito aparelhada.",
+     "10": "Fora, na fachada voltada ao rio está uma inscrição latina: “Miguel da Silva, Bispo Eleito de Viseu, fez esta torre para governo da entrada dos navios e deu e consignou campos comprados com o seu dinheiro para que, do respetivo rendimento, se acendessem da torre fogos perpetuamente.",
+     "11": "Ano de M.D.XXVIII”.",
+     "12": "Em 1841 foi-lhe adossado o edifício para instalação da Guarda-Fiscal e, em 1852, a torre de três pisos, onde esteve instalada uma estação telegráfica.",
+     "13": "Mercê do alargamento e regularização da estrada marginal e respetivos cais, e das obras efetuadas na zona do Passeio Alegre, atualmente a estrutura é rodeada de uma plataforma nivelada.",
+     "14": "Esta torre é um exemplar único em Portugal e considerada uma das estruturas mais antigas da Europa, construída para o efeito de baliza e facho.",
+     "15": "Esta torre é uma construção de referência para o entendimento do processo histórico da navegabilidade do rio Douro até à cidade do Porto, e das vivências das populações ribeirinhas.",
+     "16": "Toma, igualmente, especial significado pela sua raridade nacional e por constituir um dos artefactos construídos para sinalização marítima, considerado dos mais antigos na Europa.",
+     "17": "Esta estrutura é considerada uma obra inovadora.",
+     "18": "É também complexa apesar da sua aparente simplicidade.",
+     "19": "A sua localização e posicionamento foram especialmente calculados para que, em conjunto com as restantes marcas, nomeadamente com a do monte de Massarelos, embarcação que debandasse a barra do rio Douro tivesse o enfiamento e trajeto correto para a boa navegação.",
+     "2": "No interior, uma escada de caracol estruturada na parede, permite o acesso à cobertura em abóbada oitavada com respiro.",
+     "20": "A torre – facho inclui em si mesma, o conhecimento construtivo da época relacionado com o funcionamento otimizado deste tipo de estruturas sinalizadoras da navegação.",
+     "3": "Trata-se do único exemplar, de época, construído em Portugal, para o propósito de sinalizar a entrada na barra do rio.",
+     "4": "Salienta-se o revestimento azulejar da torre de três pisos, construída em 1852, para instalação de uma estação telegráfica.",
+     "5": "Foi construído em 1527, com o propósito de baliza para o trânsito das embarcações que debandavam a barra do rio Douro.",
+     "6": "Obra do mestre italiano Francesco de Cremona, foi mandada executar pelo bispo D. Miguel da Silva.",
+     "7": "Sobre um maciço rochoso que penetrava o rio, ergueu-se uma robusta torre em granito onde, no interior, ardia um facho para sinalização da barra.",
+     "8": "A torre, de planta exterior quadrada, é octogonal no seu interior, com três nichos em formato de concha, para figuração, abertos na parede voltada ao rio.",
+     "9": "Uma escada de caracol estruturada na parede da porta de entrada, permite o acesso ao topo da estrutura, coberta por abóbada oitavada com um respiro."
+    },
+    "ref": "porto-pdm:civ:863"
+   }
+  ],
+  "legenda": null,
+  "nome": "Torre, Capela ou Ermida de S. Miguel-o-Anjo",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:865",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em alvenaria e cantaria lavrada de pedra de granito erguem-se dois pilares piramidais com dezoito metros de altura.",
+     "10": "O seu tabuleiro estava suspenso por 8 cabos metálicos (quatro em cada margem) suportados por 4 torres/obeliscos de granito com 18 metros de altura (dois em cada margem).",
+     "11": "Os cabos estavam ligados superiormente por travessas em ferro sem função estrutural, uma com a inscrição “D.",
+     "12": "Maria II – 1842”, e ancorados nas rochas das margens através de 32 amarras (16 em cada margem).",
+     "13": "O tabuleiro em madeira, com 6 metros de largura e passeios laterais, elevava-se a 10 metros de altura do nível do rio e vencia 170 metros de vão.",
+     "14": "Por término do contrato com a empresa construtora, a ponte passa para a posse e exploração do Estado, até 1887, data em que se inicia o seu desmonte.",
+     "15": "Com a retirada dos cabos desaparecem as duas torres do lado de Gaia restando, do lado do Porto, os dois obeliscos com duas inscrições: ”Conde de Clarenges Lucotte/Empresário” e “Luiz da Silva Mouzinho de Albuquerque/Inspector-Geral das Obras do Reino”.",
+     "16": "A ponte Pênsil facilmente deixou de corresponder às cada vez maiores solicitações de travessia do rio tendo, em 1880, sido lançado um concurso internacional para construção de nova ponte.",
+     "17": "Em 1881 é iniciada a construção da ponte de D. Luís, inaugurada em 1886 no dia do aniversário deste rei.",
+     "18": "Elementos construídos que são referência temporal e identitária da história do desenvolvimento urbano da cidade do Porto.",
+     "2": "Em conjunto com outros dois pilares na margem sul, oito cabos metálicos eram suportados por estas estruturas em pedra e ancorados às rochas nas margens, para suporte do tabuleiro da ponte que se erguia dez metros acima das águas do rio.",
+     "3": "A necessidade de atravessar o rio fez uso da utilização de diversos tipos de embarcações e de sistemas de passadiços assentes sobre barcaças, denominados pontes de barcas, de carácter provisório.",
+     "4": "A primeira ponte de barcas permanente foi inaugurada em 1806, com o projeto de Carlos Amarante.",
+     "5": "Esta ponte ficou famosa em 1809, a quando da 2ª invasão francesa, por ter cedido face à mole de gentes que a atravessava em fuga para Gaia.",
+     "6": "Reparada, incendiada e depois reconstruída, ter-lhe-ão seguido outras duas até ao aparecimento da Ponte Pênsil.",
+     "7": "A Ponte Pênsil, projeto e construção da autoria do engenheiro Estanislaus Bigot, foi inaugurada em 1843 com o nome de Ponte de D. Maria II.",
+     "8": "A sua construção, a cargo da empresa Claranges Lucotte & C.ª, iniciou-se em 1841 e concluiu-se em 1842.",
+     "9": "Foi a primeira ponte de carácter permanente sobre o rio Douro, integrando a primeira geração de pontes nascidas da tecnologia da Revolução Industrial."
+    },
+    "ref": "porto-pdm:civ:865"
+   }
+  ],
+  "legenda": null,
+  "nome": "Pilares (2) que sustentavam a ponte pênsil",
+  "tipo": "ponte"
+ },
+ {
+  "entidade": "porto-pdm:civ:866",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1930 o Jornal “O Comércio do Porto” apresenta pedido para construção de um edifício destinado a garagem e a escritórios, com projeto do arquiteto Rogério de Azevedo.",
+     "10": "Nos extremos destes panos de fachada surge em cada um alto registo verticalizado que corresponde aos acessos pedonais.",
+     "11": "O mesmo inicia-se num vão de porta de duas folhas de abrir metálicas com desenho em xadrez que se coroam com lintel seguido de cornija.",
+     "12": "Acima desta prolonga-se verticalmente um alto e estreito vão envidraçado com finos caixilhos metálicos.",
+     "13": "As ombreiras são ressaltadas e o vão é coroado por um lintel saliente encimado por outra cornija em ressaltos.",
+     "14": "Um friso percorre os limites superiores dos volumes dos alçados laterais marcando o último piso que surge recuado, antecedido por varandas individuais que se definem entre pilares e se abrigam no beiral aparentemente saliente.",
+     "15": "No gaveto, logo acima da pala das entradas de carros e apoiado por um cachorro geometrizado, está um elemento publicitário da época em luzes néon, que se faria acompanhar em projeto pelos mapas das estradas de Portugal.",
+     "16": "Este edifício é considerado uma das obras-primas do modernismo portuense.",
+     "2": "O pedido é apresentado na continuidade da construção do Edifício-Sede do jornal, encomenda respondida por Rogério de Azevedo.",
+     "3": "Capacitado em múltiplas linguagens, Rogério de Azevedo quebra nesta construção a linha estética seguida no Edifício-Sede.",
+     "4": "Com uma estética modernista e exploradora das capacidades plásticas do betão armado, o edifício é ancorado na funcionalidade contemporânea de garagem coletiva, referida como “espelho da juventude do motor de explosão” em memória descritiva.",
+     "5": "Arquitetura de grande plasticidade, um alto eixo vertical é definido no gaveto, nascendo de um expressivo pilar circular que define as duas entradas de carros.",
+     "6": "As decorações são singelas, em frisos e caneluras.",
+     "7": "Ultrapassando a pala que acompanha as entradas, o pilar adquire a forma de torre cilíndrica que se ergue acima da cobertura, onde um outro cilindro mais estreito termina à feição de chaminé modernista.",
+     "8": "Estabelecida a torre como eixo de simetria, em cada frente de rua se repete a articulação de registos verticais com horizontais, que respondem diferencialmente à funcionalidade interior.",
+     "9": "Nos primeiros três níveis abrem-se três vãos envidraçados verticalizados, compensados pelo volume em ressalto dos dois níveis superiores que apresentam cada, um único vão horizontal preenchido por várias janelas geminadas entre pilaretes."
+    },
+    "ref": "porto-pdm:civ:866"
+   }
+  ],
+  "legenda": null,
+  "nome": "Garagem do Jornal \"O Comércio do Porto\"",
+  "tipo": "monumento"
+ }
+]

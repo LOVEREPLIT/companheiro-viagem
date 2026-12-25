@@ -1,0 +1,41 @@
+{
+ "recolhido": "2026-12-24",
+ "indicadores": [
+  {
+   "chave": "populacao",
+   "rotulo": "População residente",
+   "valor": 142208.0,
+   "unidade": "Número (N.º)",
+   "ano": 2023,
+   "fonte": "INE, Instituto Nacional de Estatística (CC BY)",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0008273"
+  },
+  {
+   "chave": "envelhecimento",
+   "rotulo": "Índice de envelhecimento",
+   "valor": 162.5,
+   "unidade": "Número (N.º)",
+   "ano": 2023,
+   "fonte": "INE, Instituto Nacional de Estatística (CC BY)",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0008258"
+  },
+  {
+   "chave": "poder_compra",
+   "rotulo": "Poder de compra per capita",
+   "valor": 105.73,
+   "unidade": "Não aplicável (-)",
+   "ano": 2021,
+   "fonte": "INE, Instituto Nacional de Estatística (CC BY)",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0008614"
+  },
+  {
+   "chave": "ganho_medio",
+   "rotulo": "Ganho médio mensal",
+   "valor": 1450.37,
+   "unidade": "Euro (€)",
+   "ano": 2024,
+   "fonte": "INE, Instituto Nacional de Estatística (CC BY)",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0012653"
+  }
+ ]
+}

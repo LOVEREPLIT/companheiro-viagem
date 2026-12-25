@@ -1,0 +1,208 @@
+[
+ {
+  "entidade": "porto-pdm:areas:46",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro de iniciativa municipal; foi construído na década de 70/80 e é constituído por 397 fogos; distribuídos por 15 blocos.",
+     "2": "Conjunto arquitetónico residencial multifamiliar.",
+     "3": "Habitação económica de promoção pública municipal, enquadrada no Plano de Melhoramentos do Porto (2.ª fase).",
+     "4": "Conjunto de grande dimensão composto por edifícios multifamiliares em banda de quatro pisos, formando quarteirões abertos."
+    },
+    "ref": "porto-pdm:areas:46"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial do Falcão /Bairro do Falcão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:47",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Edificado de pequenas moradias térreas de construção simples datadas do início do século XX, com pequenos quintais, na rua da Travagem.",
+     "3": "A rua direita da Travagem é caraterizada por construções de finais do século XIX e arquitetura do século XX."
+    },
+    "ref": "porto-pdm:areas:47"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial Rua da Travagem / Rua Direita de Francos",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:48",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana e importante eixo viário de saída da cidade.",
+     "2": "Eixo viário principal de saída da cidade em direção à Maia e Matosinhos.",
+     "3": "O topónimo atribuído \" Burgo\" faz alusão, aos seixos rodados e eles existem em grande quantidade no leito e nas margens do vizinho rio Leça."
+    },
+    "ref": "porto-pdm:areas:48"
+   }
+  ],
+  "legenda": null,
+  "nome": "Rua Monte dos Burgos",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:49",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana e de arquitetura de autor.",
+     "2": "Até 20 de Agosto de 1942 chamou-se rua das Valas.Salientam-se neste arruamento a Igreja de Nossa Senhora de Fátima, da Oficina ARS - Arquitectos, o edifício Parnaso de José Carlos Loureiro e Pádua Ramos e a Casa-Museu Marta Ortigão Sampaio.",
+     "3": "Algumas habitações unifamiliares ainda pautam a frente urbana desta rua."
+    },
+    "ref": "porto-pdm:areas:49"
+   }
+  ],
+  "legenda": null,
+  "nome": "Rua Nossa Senhora de Fátima",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:5",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Contém o antigo Posto Alfandegário da Circunvalação.",
+     "3": "O Porto está cercado, em grande parte (exceto na parte oriental) por uma estrada dupla, a Estrada da Circunvalação (N12).",
+     "4": "Esta estrada tem origem e traçado militar: a placa central era originalmente um fosso, com 2 a 3 metros de profundidade, e com postos de sentinela a cada 150 metros.",
+     "5": "Construída entre 1889 e 1896, servia como barreira alfandegária, para taxar os bens de consumo que entravam no Porto.",
+     "6": "Existiam ao longo dela, nas estradas de acesso à cidade, 13 edifícios onde os funcionários da Coroa, do Bispado e do Município estavam instalados e cobravam as taxas.",
+     "7": "Apenas subsistem 7 atualmente, tendo sido vendidas ou demolidas após a extinção, em 1922, do imposto \"Real de Água \""
+    },
+    "ref": "porto-pdm:areas:5"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de Costa Cabral/ Estrada da Circunvalação",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:50",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1929, a Companhia de Seguros Garantia apresenta pedido para construção de um bairro composto por 14 casas para alugar, com projeto do arquiteto Alberto Fernandes Gomes.",
+     "2": "De arquitetura revivalista, os conjuntos de dois pisos têm implantação longitudinal, definindo duas ruas internas no terreno.",
+     "3": "Modinaturas e gradeamentos de feição Déco, caixilharias em madeira e painéis cerâmicos de azulejo colorido ornamentam e completam a identidade desta arquitetura.",
+     "4": "As “vivendas” são individualizadas com o nome de uma província nacional.",
+     "5": "Salientam-se frisos, painéis e registos cerâmicos, um em hexágono com a inscrição «Companhia de Seguros Garantia», a rosa-dos-ventos e a orientação solar, em azulejo polícromo."
+    },
+    "ref": "porto-pdm:civ:288"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto arquitetónico residencial unifamiliar de habitação económica de promoção privada.trata se de conjunto residencial de pequena dimensão, composto por casas geminadas de dois pisos, com logradouro no tardoz, formando quarteirões.",
+     "2": "Conjunto habitacional constituído por 14 edifícios com 28 habitações, servido por duas ruas paralelas, com 8 metros de largura, até há poucos anos eram fechadas por portões e grades de ferro.",
+     "3": "Edifícios com unidade arquitetónica única , constituídos por cave, rés-do-chão e andar, ostentando nas fachadas painéis de azulejos decorativos, cachorros com floreiras e molduras dos vãos destacadas.",
+     "4": "Interiormente apresenta três ou quatro quartos, sala de jantar, cozinha, instalação sanitária e pátio.",
+     "5": "Coberturas diferenciadas com telhados de múltiplas águas, sendo os correspondentes às cozinhas mais estreitos.",
+     "6": "No ano de 1835, surge a \"Garantia\", Companhia de Seguros com sede na Rua Ferreira Borges, nº 37 no Porto.",
+     "7": "A criação de habitação para pessoas de rendimentos reduzidos coloca-se como problema urbano desde que, com a revolução industrial, houve um aumento significativo de moradores nas cidades, e as companhias de seguros tornam-se promotoras de habitação para os mais desfavorecidos."
+    },
+    "ref": "porto-pdm:areas:50"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro (Companhia de Seguros Garantia)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:6",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Colmatação da frente marítima com o limite do concelho; englobando a frente do Parque da Cidade O Parque da Cidade do Porto do risco do arquiteto paisagista Sidónio Pardal, é o maior parque urbano do país ocupando um total de 83 hectares e cerca de 10 km de caminhos.",
+     "2": "Em 1932, no Prólogo ao Plano de Urbanização da Cidade do Porto, Ezequiel de Campos defendia a criação de um espaço verde junto à Estrada da Circunvalação.",
+     "3": "A sua construção teve início em 1990 e nele está inserido o Pavilhão da Água (proveniente da Expo 1998), o Sea Life Center e o Queimódromo."
+    },
+    "ref": "porto-pdm:areas:6"
+   }
+  ],
+  "legenda": null,
+  "nome": "Frente marítima do Parque da Cidade",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "porto-pdm:areas:7",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Construção de habitação operária; primeira iniciativa de promoção pública municipal para a edificação de habitação económica; 1917 com 130 casas.",
+     "2": "Conjunto arquitetónico residencial unifamiliar..",
+     "3": "Conjunto operário de grande dimensão; composto por casas geminadas térreas; agrupadas em quatro; com logradouro junto à fachada principal; formando quarteirões."
+    },
+    "ref": "porto-pdm:areas:7"
+   }
+  ],
+  "legenda": null,
+  "nome": "Colónia Dr Manuel Laranjeira/Rua Augusto Lessa",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:8",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana e de arquitetura de autor.",
+     "2": "Na rua de Artur Loureiro e no largo António Ramalho o edificado é caraterístico dos anos 60 e 70 do século XX, constituido por moradias unifamiliares ou blocos de 2 pisos.",
+     "3": "Alguns do risco de reputados arquitetos da cidade.",
+     "4": "Na rua Tenente Valadim os lotes são de moradias unifamiliares com grandes jardins, sendo ocupado ainda por edifícios de serviços que ocuparam os lotes de antigas e grandes quintas.",
+     "5": "Destaca-se nesta artéria a casa da Fundação Engº António de Almeida com jardim de valor paisagístico."
+    },
+    "ref": "porto-pdm:areas:8"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial Rua Tenente Valadim / Rua Artur Loureiro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:9",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Bairro erguido em 1955, da autoria do arqtº Mário Bonito sendo que a sua construção obedeceu a três fases.",
+     "2": "Conhecido como \"Bairro dos Músicos\".",
+     "3": "À maneira Corbusiana, as unidades habitacionais apresentavam jardim de inverno/estacionamento por vezes interiorizado e cores primárias nos paramentos conferido lhe uma certa unidade urbana.",
+     "4": "É um dos mais notáveis exemplos da arquitectura moderna na cidade do Porto.",
+     "5": "Foi projetado em 1950 pelo arquiteto Mário Bonito a convite da cooperativa de habitação \"O Lar Familiar\", uma associação de moradores com fundos privados.",
+     "6": "O bairro organiza-se em torno de uma praça central e todas as habitações são moradias unifamiliares de dois pisos."
+    },
+    "ref": "porto-pdm:areas:9"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro de Casas Económicas da Cooperativa o Lar Familiar",
+  "tipo": "monumento"
+ }
+]

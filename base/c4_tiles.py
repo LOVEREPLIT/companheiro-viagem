@@ -4,6 +4,7 @@
 Uso:
   python -X utf8 base/c4_tiles.py --modo dev   --versao AAAA-MM-DD --saida PASTA [--raiz PASTA]
   python -X utf8 base/c4_tiles.py --modo final --versao AAAA-MM-DD [--saida PASTA] [--raiz PASTA]
+  --cidades junta as raízes base/cidades/<slug> (só entram as entidades com factos).
 
 dev:   inclui quarentena + publicada, marca estado "dev", recusa escrever dentro de docs/ (exige --saida).
 final: inclui so publicada, marca estado "auditado", escreve em docs/base/ por defeito (apaga t/*.json antes).
@@ -14,6 +15,7 @@ Entradas (sob --raiz, por defeito a raiz do projecto):
 Saidas: indice.json e t/<gh6>.json (uma linha JSON por tile, UTF-8, LF).
 """
 import argparse
+import glob
 import gzip
 import hashlib
 import json
@@ -202,12 +204,68 @@ def sha1(txt):
     return hashlib.sha1(txt.encode("utf-8")).hexdigest()
 
 
+def junta_pesquisa(caminho, entidades, facts):
+    """Factos trazidos por pesquisa manual: conferidos na página, ditos por palavras nossas, com a ligação."""
+    if not os.path.exists(caminho):
+        return
+    with open(caminho, encoding="utf-8") as fh:
+        for s in json.load(fh):
+            igual = [e for e in entidades if s.get("tipo") != "concelho" and e["nome"].lower() == s["nome"].lower() and e.get("concelho") == s["concelho"]
+                     and c1_geo.dist_m(e["geo"]["p"][0], e["geo"]["p"][1], s["p"][0], s["p"][1]) < 300]
+            if s.get("tipo") == "concelho":      # história do concelho: vai para a ficha, depois da já lá posta
+                eid = next(e["id"] for e in entidades if e["tipo"] == "concelho" and e["concelho"] == s["concelho"])
+            elif igual:
+                eid = igual[0]["id"]
+            else:
+                eid = "pesq:" + sha1(s["concelho"] + s["nome"])[:10]
+                entidades.append({"esquema": 2, "id": eid, "nome": s["nome"], "tipo": "monumento", "wd": None,
+                                  "geo": {"p": s["p"]}, "freguesia": s["concelho"], "concelho": s["concelho"],
+                                  "outros": [], "pessoa_viva_possivel": False, "prio": 0, "textos": []})
+            for f in s["factos"]:
+                h = sha1(f["texto"])[:12]
+                facts.append({"esquema": 2, "id": "f:" + h, "chave_dito": "base:f:" + h, "entidade": eid,
+                              "faceta": f["faceta"], "texto": f["texto"], "gancho": f["texto"].split(". ")[0][:140],
+                              "licenca": "facto citado", "confianca": "B", "ordem": 10000, "estado": "publicada",
+                              "verif": {"auto": "ok", "auditado": s["recolhido"], "veredicto": "ok"},
+                              "fonte": {"titulo": s["titulo"], "url": s["url"]}})
+
+
+def fichas_concelho(raiz, concelhos, factos_c, entidades, facts, versao):
+    """docs/base/c/<slug>.json: história e economia do concelho, indicadores INE e sítios em destaque."""
+    out = {}
+
+    def publico(f):
+        return {"faceta": f["faceta"], "texto": f["texto"], "chave_dito": f["chave_dito"], "licenca": f["licenca"],
+                "fonte": {"url": f["fonte"]["url"], "titulo": f["fonte"]["titulo"]}}
+    ordem = {"historia": 0, "curiosidade": 1, "economia": 2}
+    for e in concelhos:
+        slug = e["id"].split(":", 1)[1]
+        meus = sorted((f for f in factos_c if f["entidade"] == e["id"]),
+                      key=lambda f: (ordem.get(f["faceta"], 3), f.get("ordem", 0), f["id"]))
+        ine = os.path.join(raiz, "base", "cidades", slug, "base", "bruto", "ine.json")
+        with open(ine, encoding="utf-8") as fh:
+            indicadores = json.load(fh)["indicadores"]
+        destaques = []
+        por_ent = {}
+        for f in facts:
+            por_ent.setdefault(f["entidade"], []).append(f)
+        sitios = sorted((x for x in entidades if x.get("concelho") == e["concelho"] and x["id"] in por_ent),
+                        key=lambda x: (not x["id"].startswith("wd:"), -x.get("prio", 0), x["id"]))   # primeiro os sítios com artigo
+        for x in sitios[:40]:
+            f = sorted(por_ent[x["id"]], key=lambda f: (f["faceta"] not in ("historia", "nome"), f["id"]))[0]
+            destaques.append(dict(publico(f), nome=x["nome"], p=[round(v, CASAS) for v in x["geo"]["p"]]))
+        out[slug] = {"esquema": 2, "concelho": e["concelho"], "versao": versao,
+                     "factos": [publico(f) for f in meus], "indicadores": indicadores, "destaques": destaques}
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--modo", required=True, choices=["dev", "final"])
     ap.add_argument("--versao", required=True)
     ap.add_argument("--saida", default=None)
     ap.add_argument("--raiz", default=RAIZ_PADRAO)
+    ap.add_argument("--cidades", action="store_true")
     a = ap.parse_args(argv)
 
     raiz = os.path.abspath(a.raiz)
@@ -228,11 +286,33 @@ def main(argv=None):
     if not os.path.exists(fac_path):
         print("ERRO: não existe %s" % fac_path)
         return 2
-    entidades = sorted(ler_jsonl(ent_path), key=lambda e: e["id"])
-    ent_por_id = {e["id"]: e for e in entidades}
     estados = {"quarentena", "publicada"} if a.modo == "dev" else {"publicada"}
-    facts = sorted([f for f in ler_jsonl(fac_path) if f.get("estado") in estados],
-                   key=lambda f: f["id"])
+    entidades = ler_jsonl(ent_path)
+    facts = [f for f in ler_jsonl(fac_path) if f.get("estado") in estados]
+    if a.cidades:
+        ids = {e["id"] for e in entidades}
+        pasta = os.path.join(raiz, "base", "cidades")
+        for slug in sorted(os.listdir(pasta)):
+            fac = os.path.join(pasta, slug, "base", "factos", "factos.jsonl")
+            if not os.path.exists(fac):
+                continue
+            novos = [f for f in ler_jsonl(fac) if f.get("estado") in estados]
+            com = {f["entidade"] for f in novos}
+            es = [e for e in ler_jsonl(os.path.join(os.path.dirname(fac), "entidades.jsonl"))
+                  if e["id"] in com and e["id"] not in ids]
+            ids |= {e["id"] for e in es}
+            entidades += es
+            facts += [f for f in novos if f["entidade"] in {e["id"] for e in es}]
+    if a.cidades:
+        for fich in sorted(glob.glob(os.path.join(raiz, "base", "cidades", "pesquisa*.json"))):
+            junta_pesquisa(fich, entidades, facts)
+    entidades.sort(key=lambda e: e["id"])
+    facts.sort(key=lambda f: f["id"])
+    ent_por_id = {e["id"]: e for e in entidades}
+    # homónimos em sítios diferentes: cada um leva a sua chave, para a app não calar o segundo
+    nomes = {}
+    for e in entidades:
+        nomes.setdefault(c1_geo.norm(e["nome"]) if hasattr(c1_geo, "norm") else e["nome"].lower(), []).append(e)
 
     # Validacoes
     erros = []
@@ -247,6 +327,14 @@ def main(argv=None):
         for e in erros[:20]:
             print("ERRO:", e)
         return 1
+
+    # o concelho não é um sítio: vai para a ficha, não para os tiles
+    concelhos = [e for e in entidades if e["tipo"] == "concelho"]
+    entidades = [e for e in entidades if e["tipo"] != "concelho"]
+    ids_c = {e["id"] for e in concelhos}
+    factos_c = [f for f in facts if f["entidade"] in ids_c]
+    citados = [f["fonte"]["url"] for f in facts if f["licenca"] == "facto citado"]   # inclui os dos concelhos
+    facts = [f for f in facts if f["entidade"] not in ids_c]
 
     # Geometria e casa de cada entidade
     info = {}
@@ -298,6 +386,9 @@ def main(argv=None):
                "freguesia": e["freguesia"]}
         if e.get("outros"):
             ent["outros"] = e["outros"]
+        if e.get("concelho") and len(nomes[c1_geo.norm(e["nome"]) if hasattr(c1_geo, "norm") else e["nome"].lower()]) > 1:
+            onde = e["concelho"] + " %.3f %.3f" % tuple(e["geo"]["p"])
+            ent["chaves"] = ["%s (%s)" % (e["nome"], onde)]
         if e["tipo"] == "via":
             ent["partes"] = d["simp"]
             for t in sorted(d["toca"]):
@@ -327,6 +418,9 @@ def main(argv=None):
     atrib = list(ATRIBUICAO_FIXA)
     if any(f["fonte"]["titulo"].startswith("Património (CML)") for f in facts):
         atrib.insert(1, {"fonte": "Câmara Municipal de Lisboa, Património", "licenca": "CC0", "url": CC0_URL})
+
+    if any(f["fonte"]["titulo"].startswith("Câmara Municipal do Porto") for f in facts):
+        atrib.insert(1, {"fonte": "Câmara Municipal do Porto, Carta de Património", "licenca": "CC0", "url": CC0_URL})
 
     estado = "dev" if a.modo == "dev" else "auditado"
 
@@ -384,8 +478,21 @@ def main(argv=None):
             saida_aneis.append(arredonda(seq))
         freg[nome] = saida_aneis
 
+    # páginas sem licença aberta: só factos, por palavras nossas; a fonte fica declarada
+    for nome, url in (("Câmara Municipal de Leiria", "https://www.cm-leiria.pt/"),
+                      ("Câmara Municipal de Aveiro", "https://www.cm-aveiro.pt/"),
+                      ("Câmara Municipal de Gaia", "https://www.cm-gaia.pt/"),
+                      ("porto.pt", "https://www.porto.pt/"), ("Jornal de Notícias", "https://www.jn.pt/")):
+        if any(u.startswith(url) for u in citados):
+            atrib.append({"fonte": nome, "licenca": "factos citados por palavras nossas", "url": url})
     indice = {"esquema": 2, "versao": a.versao, "estado": estado, "atribuicao": atrib,
               "tiles": indice_tiles, "freguesias": freg}
+    fichas = fichas_concelho(raiz, concelhos, factos_c, entidades, facts, a.versao) if a.cidades else {}
+    if fichas:
+        indice["atribuicao"] = atrib + [{"fonte": "INE, Instituto Nacional de Estatística", "licenca": "CC BY 4.0",
+                                        "url": "https://creativecommons.org/licenses/by/4.0/"}]
+    if fichas:
+        indice["concelhos"] = {slug: {"nome": f["concelho"], "hash": sha1(dumps(f))[:10]} for slug, f in fichas.items()}
     txt_indice = dumps(indice)
 
     # Verificacoes do que se publica
@@ -400,6 +507,12 @@ def main(argv=None):
         apaga_tiles(saida)
     for t, txt in resultado_textos:
         escreve(os.path.join(saida, "t", t + ".json"), txt)
+    for slug, f in fichas.items():
+        txt = dumps(f)
+        escreve(os.path.join(saida, "c", slug + ".json"), txt)
+        print("ficha %s: %d factos, %d indicadores, %d destaques, gzip %d" % (
+            slug, len(f["factos"]), len(f["indicadores"]), len(f["destaques"]),
+            len(gzip.compress(txt.encode("utf-8"), 9))))
     escreve(os.path.join(saida, "indice.json"), txt_indice)
 
     soma_facts = sum(v["n_factos"] for v in indice_tiles.values())

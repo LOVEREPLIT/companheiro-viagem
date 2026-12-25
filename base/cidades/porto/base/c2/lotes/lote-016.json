@@ -1,0 +1,295 @@
+[
+ {
+  "entidade": "porto-pdm:civ:634",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1887 é fundada a Fraternidade da Ordem Terceira dos Capuchinhos ficando a mesma a ser dirigida pelo Padre José Pinto de Moura.",
+     "10": "Acima a empena é triangular terminando num conjunto de frisos e cornija.",
+     "11": "Ao centro ergue-se um elemento em campanário com duas janelas geminadas, com uma cruz missionária em ferro por remate.",
+     "12": "Em 1887 é fundada a Fraternidade da Ordem Terceira dos Capuchinhos ficando a mesma a ser dirigida pelo Padre José Pinto de Moura.",
+     "13": "Sendo necessárias maiores instalações, em 1894 é comprado o terreno para construção da capela da Fraternidade que se inicia em 1896 na rua dos Bragas.",
+     "14": "Inaugurada em 1897, as obras prolongam-se por se encontrar incompleta.",
+     "15": "Em 1901, com o início da campanha contra as Ordens Religiosas que culmina com a publicação da Lei de 1911, da Separação do Estado das Igrejas, o Padre José Pinto de Moura passa a ser o proprietário da capela no sentido de acautelar os bens da Fraternidade.",
+     "16": "As obras continuam datando de 1905 a substituição dos altares provisórios e a colocação do órgão de 1868, de 1908 o projeto de alteração das fachadas e outros arranjos, e de 1909 a substituição do portal de entrada.",
+     "17": "Já entregue aos Franciscanos, a capela é encerrada em 1910 face à vigência do Decreto de extinção e desapropriação dos Bens das Ordens Religiosas.",
+     "18": "Em 1918, por sentença de tribunal, a capela é restituída ao seu legítimo proprietário e reaberta ao público.",
+     "19": "O Padre Moura morre no ano de 1921, deixando em testamento a capela e a residência para serem entregues à Diocese, sendo seu desejo depois cumprido a restituição dos bens aos Franciscanos.",
+     "2": "Sendo necessárias maiores instalações, em 1894 é comprado o terreno para construção da capela da Fraternidade que se inicia em 1896 na rua dos Bragas.",
+     "3": "Foi inaugurada, ainda incompleta, no ano de 1899.",
+     "4": "Em 1908, João Gomes da Silva apresenta pedido para reconstrução da fachada desta capela, acompanhando a obra com a reconstrução do muro de vedação e outros arranjos.",
+     "5": "De arquitetura eclética, ergue-se em alvenaria e cantaria de pedra de granito dois níveis, apresentando as fachadas rebocadas, à exceção da principal revestida com azulejo de padrão.",
+     "6": "Nesta, no primeiro nível, antecede a entrada um pórtico em pedra sobre colunas de capitel coríntio, de frontão triangular rematado ao centro por uma cruz céltica.",
+     "7": "De cada lado da entrada abre-se um vão de janelas geminadas com um alto-relevo da cruz de Malta ou de S. João ao centro.",
+     "8": "Acima, após uma cornija em pedra abrem-se, em modinaturas de granito, três vãos geminados de janelas de arco quebrado apoiado sobre colunelos de capitel compósito.",
+     "9": "Flanqueiam este registo dois colunelos de capitel coríntio, inseridos na esquadria dos cunhais em pedra."
+    },
+    "ref": "porto-pdm:civ:634"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora dos Anjos",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:636",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa de habitação de Domingos Barbosa, Cónego Magistral da Sé do Porto, que a mandou construir entre os anos de 1730 e 1746.",
+     "10": "No interior, a cantaria lavrada e a clareza do seu corte na disposição das circulações interiores dão continuidade à arquitetura definindo a identidade construtiva desta casa de habitação.",
+     "11": "Antiga casa de habitação onde se salienta o desenho das suas cantarias lavradas, madeiramentos e ferros de época.",
+     "12": "Foi mandada construir por Domingos Barbosa, Cónego Magistral da Sé do Porto, entre os anos de 1730 e 1746, sucedendo-lhe na propriedade o seu irmão Manuel Barbosa de Albuquerque.",
+     "13": "Deste foi herdeiro o sobrinho Fernando Barbosa de Albuquerque.",
+     "14": "De D. Sancha Augusta de Lemos Barbosa de Albuquerque a propriedade passa a seu sobrinho Francisco de Sales Pinto de Mesquita Carvalho e depois aos herdeiros deste.",
+     "15": "D. Maria Isabel Guerra Junqueiro, viúva do irmão de Francisco, compra a casa aos herdeiros para instalar as coleções do seu pai Abílio Manuel Guerra Junqueiro.",
+     "16": "Em 1940, juntamente com a sua mãe Filomena Neves, doam a propriedade e as coleções à Câmara Municipal e o museu é inaugurado no ano de 1942.",
+     "2": "De traço inicialmente atribuído a Nicolau Nasoni, a sua reavaliação indica o desenho de António Pereira segundo alguns autores.",
+     "3": "De desenho barroco, a casa volta a fachada lateral para a rua de D. Hugo apresentando um volume com três vãos em modinaturas de granito à largura, em três níveis.",
+     "4": "Cornija e beiral em telha dão depois lugar ao meio volume em torre do último nível.",
+     "5": "Através de um portão que se recolhe ligeiramente em arco acede-se ao pátio central para onde se volta a fachada principal que se adossa, à esquerda, ao muro do claustro velho da Sé.",
+     "6": "Neste alçado interiorizado define-se um eixo central verticalizado, composto pela porta de entrada encimada por um janelão recortado, e depois por um vão de sacada coroado por um frontão ondulado interrompido.",
+     "7": "De cada lado deste eixo abre-se um vão de porta arqueado no primeiro nível, seguido de dois vãos de janela em modinaturas recortadas.",
+     "8": "Após uma leve cornija onde se inserem as sacadas surgem, no terceiro nível, dois vãos de porta de verga reta com bandeira recortada, o da esquerda com flor de liz ao centro e o da direita com frontão triangular.",
+     "9": "Após o entablamento de frisos e cornija onde assenta o beiral saliente em telha, surge de cada lado um volume em torre de cantos chanfrados com varanda de pedra em terraço."
+    },
+    "ref": "porto-pdm:civ:636"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa do Dr. Domingos Barbosa, onde está instalado o Museu de Guerra Junqueiro",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "porto-pdm:civ:637",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de oitocentos ergue-se em alvenaria e cantaria de pedra de granito, com vãos regulares definidos por modinaturas de pedra.",
+     "2": "Na fachada flanqueada por pilastras abrem-se três vãos, dois de porta nos extremos e um de janela ao centro.",
+     "3": "As caixilharias são em madeira, de dois batentes de abrir, almofadados e com frestas em ferro forjado, e bandeira gradeada nas portas, e de dois batentes de abrir na janela.",
+     "4": "Após um friso surge no segundo nível outros três vãos, sendo dois de janela e o do centro de porta sobre uma varanda individual.",
+     "5": "Para o terceiro nível um friso antecede uma varanda corrida para onde se abrem três vãos de porta.",
+     "6": "Um simples friso e uma cornija amparam as salientes telhas de beiral do telhado tradicional.",
+     "7": "Alvenaria e cantaria lavrada em pedra de granito, caixilharia em madeira com desenho de época, gradeamentos em ferro forjado e azulejo relevado a revestir a fachada, entre outros pormenores, completam a identidade desta arquitetura.",
+     "8": "Nesta casa salientam-se as cantarias lavradas, os gradeamentos em ferro forjado e o azulejo relevado que reveste a fachada."
+    },
+    "ref": "porto-pdm:civ:977"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de setecentos, composta por dois níveis em alvenaria e cantaria de pedra de granito.",
+     "2": "No primeiro nível abrem-se dois vãos de porta, dois de janela e um de garagem substituindo outros dois anteriores vãos de janela.",
+     "3": "Acima, quatro vãos de janela de verga reta unem-se pela mesma no friso que antecede a cornija de desenho singelo.",
+     "4": "Tipologia arquitetónica datável de setecentos, representativa do tipo de construção de época."
+    },
+    "ref": "porto-pdm:civ:637"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edificio de habitação, Passeio das Fontainhas, 45-48",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:638",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Localizada num alto à berma da via, a igreja compõe-se de corpo, capela-mor, torre sineira e duas sacristias.",
+     "10": "Do século XIV data a escultura de Nossa Senhora de Campanhã e de 1714 a construção/reconstrução da atual igreja que terá substituído a primitiva ermida.",
+     "11": "Este templo foi saqueado durante as Invasões Francesas tendo, anos mais tarde durante o Cerco do Porto, sido também alvo de danos.",
+     "12": "Em 1896 e 1905 foi sofreu obras de ampliação.",
+     "13": "Entre lendas e histórias antigas, numa extensa área dedicada à agricultura, a imagem de Nossa Senhora de Campanhã ou Senhora da Entrega seria alvo de orações por chuva, boas colheitas e saúde.",
+     "14": "Numa procissão, no ano de seca de 1722, a imagem da Senhora terá caído do andor e partido uma das mãos e no local, rua de Bonjóia, brotou água tendo-se mais tarde construído a fonte.",
+     "15": "A imagem venerada em calcário, estofada e policromada, tem uma mão em madeira que segura o ceptro.",
+     "16": "Carregada de sagrado vê-la é reservado a dias de grande festa e tocar-lhe poderia implicar desgraça ou milagre.",
+     "2": "As fachadas principal e da torre são revestidas a azulejo e a sua arquitetura ornamentada em vocabulário barroco.",
+     "3": "Templo barroco reedificado em 1714, onde sobressai o azulejo, as molduras, os frisos, as cornijas e os remates em granito.",
+     "4": "No interior salientam-se o teto de caixotões, os estuques, a talha dourada, bem como a escultura de Nossa Senhora de Campanhã.",
+     "5": "A fachada é risco do arquiteto José Francisco Paiva.",
+     "6": "Nesta igreja trabalharam o mestre-pedreiro António José Fernandez e o carpinteiro José de Sousa.",
+     "7": "A primeira referência à igreja de Santa Maria de Campanhã data do século XIII, na atribuição do padroado ao Bispo do Porto desconhecendo-se, contudo, a sua localização exata.",
+     "8": "Uma lenda diz-nos que no local da batalha entre mouros e cristãos terá aparecido uma imagem da virgem tendo-lhe a vitória sobre os mouros sido atribuída.",
+     "9": "Foi então construída a igreja de Santa Maria de Azáres, depois de Nossa Senhora da Entrega."
+    },
+    "ref": "porto-pdm:civ:638"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de Santa Maria de Campanhã",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:644",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "A igreja e o seu hospital são exemplares da transição do barroco para o neoclássico, articulando o esplendor do primeiro com o funcionalismo do segundo.",
+     "10": "Nos extremos, a estatuária e, ao centro, ergue-se a torre sineira, no seu primeiro nível com relógio e rematada a fogaréus.",
+     "11": "Estreitando acima, quatro nichos, flanqueados por pilastras, abrigam os sinos, sucedendo-lhes um conjunto de frisos e cornija recortada.",
+     "12": "Sobre esta última está a base do telhado, em pedra, de pináculo rematado por uma esfera coroada pela cruz de Cristo.",
+     "13": "Com abóbadas de berço, o seu interior decora-se em retábulos de talha dourada, flanqueados por pilastras que terminam num expressivo entablamento de diversos frisos e varanda em cornija.",
+     "14": "O reboco branco salienta as modinaturas, nichos, cintas, frisos, varandas e outros elementos em pedra, bem como os gradeamentos em ferro.",
+     "15": "O hospital abraça a igreja nas duas frentes de rua laterais, apresentando uma arquitetura neoclássica com disposição regular de vãos em modinaturas de granito.",
+     "16": "No segundo nível, os vãos coroam-se com cornijas.",
+     "17": "Caixilharias em madeira de dois batentes e bandeira, ou de guilhotina, ferros forjados com desenho de época, azulejos de padrão a revestir as fachadas que acompanham a igreja, e cantaria lavrada ornamentam esta arquitetura.",
+     "18": "Nesta igreja saliente-se a tribuna-mor, da autoria do arquiteto José Marques da Silva.",
+     "19": "Fundada em 1755, a Celestial Ordem Terceira da Santíssima Trindade esteve instalada em diversos locais até adquirir terrenos próprios para construção da sua igreja.",
+     "2": "A igreja é de nave única com capela-mor e transepto curto, centrando-se e rodeando-se pelo hospital.",
+     "20": "Encomendando, em 1804, o projeto ao arquiteto Carlos Amarante, a obra teve início no ano de 1809, com a igreja e, em 1815, com o hospital.",
+     "21": "As obras prolongaram-se até finais de oitocentos.",
+     "3": "A fachada é toda em cantaria de pedra de granito.",
+     "4": "No primeiro nível, abrem-se três vãos de porta de acesso ao nártex, em arco de volta perfeita, com portões e bandeira em ferro forjado, flanqueados por pilastras com capitéis dóricos.",
+     "5": "Acima, baixos-relevos e ao centro o brasão da ordem.",
+     "6": "Frisos estreitos, um alto e uma saliente cornija, decorada com elementos denteados, antecedem o segundo nível.",
+     "7": "Neste abrem-se três vãos de janela, nas laterais com verga em arco, encimadas por frontões cimbrados e, ao centro, com verga reta coroada por um frontão triangular.",
+     "8": "Preenchidos por vitrais, pilastras flanqueiam os vãos, terminando em capitéis, sobrepujadas por um entablamento composto por frisos salientes, cornija e frontão cimbrado.",
+     "9": "Aqui apoiam os peitoris dos terraços, em pedra almofadada, com uma secção em balaústres."
+    },
+    "ref": "porto-pdm:civ:644"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja e Antigo Hospital da Ordem da Trindade",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:646",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edifício de planta trapezoidal com fonte adossada, o primeiro datável do século XIX e a fonte datável do século XVIII.",
+     "10": "Neste quarto nível as fachadas laterais são revestidas com soletos de ardósia, repetindo-se a estética da cornija e platibanda em pedra na sua fachada face ao largo.",
+     "11": "Nesta construção a arquitetura cumpre a métrica oitocentista apresentando vãos de disposição regular em verga curva, delimitados por modinaturas em pedra de recorte singelo, pilastras, varandas individuais e corridas, todas engradadas por ferro forjado.",
+     "12": "O revestimento dos seus três alçados é feito com azulejo de meia-cara azul e branco.",
+     "13": "Em 1823, Joaquim da Costa Lima apresenta planta para a reforma da Fonte da Rua das Oliveiras, sendo a mesma transferida para o Largo Alberto Pimentel em 1879.",
+     "14": "Em 1881, Joaquim Pereira Mendes apresenta licença para construção no terreno por detrás da fonte.",
+     "15": "Em 1993, a fonte é classificada como de Interesse Municipal.",
+     "2": "Voltado ao largo de Alberto Pimentel, na base do conjunto surge a fonte barroca com espaldar delimitado por pilastras de pedra fendida e rematado por cornija.",
+     "3": "O tanque é semicircular e servido ao centro por uma bica em forma de golfinho disposto numa concha.",
+     "4": "Lateralmente apresentam-se outras duas bicas em forma de flores.",
+     "5": "Na almofada central do espaldar está a inscrição «Fonte das Oliveiras» com a data «Restaurada em 1941».",
+     "6": "A fonte adossa-se a um edifício de gosto neoclássico ocupando grande parte do seu primeiro nível.",
+     "7": "Sobrepuja-a dois níveis de cinco vãos de janela à largura.",
+     "8": "Ao centro apresenta-se um último nível centralizado na fachada voltada ao largo, com três vãos de janela à largura.",
+     "9": "Este último volume é recuado face às ruas dos Mártires da Liberdade e do General Silveira, cujas fachadas apresentam como remate cornijas em pedra sobre as quais descansam as platibandas com secções abalaustradas e rematadas por vasos."
+    },
+    "ref": "porto-pdm:civ:646"
+   }
+  ],
+  "legenda": null,
+  "nome": "Fonte das Oliveiras e edifício anexo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:698",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Marcando a arquitetura portuense de oitocentos surgem moradas cuja arquitetura eclética de cuidada gramática arquitetónica e decorativa imprime um carácter marcado a determinadas frentes urbanas.",
+     "10": "À direita desta última está a casa com o número 200 erguida em 1889 por Casimiro José da Silva acompanhando a estética dominante.",
+     "11": "Segue-se-lhe as moradas de Francisco Antunes de Barros Lima, uma de 1900 e a outra de 1884.",
+     "12": "Ambas de três níveis e ocupação das águas furtadas, apresentam cantarias lavradas e ornatos em pedra salientados pelos azulejos retangulares biselados que revestem as fachadas principais.",
+     "13": "Caixilharias em madeira, ferros forjados e fundidos, balaustres e outros pormenores completam as moradas.",
+     "14": "Conjunto de arquiteturas ecléticas de feição neoclássica que se destacam pela cuidada gramática arquitetónica e decorativa oitocentista.",
+     "15": "Nelas salientam-se as cantarias lavradas, os diversos gradeamentos em ferro forjado e fundido, as caixilharias em madeira com talhe, frisos e ornatos, os azulejos que revestem as fachadas, estuques, pinturas e madeiramentos entre outros pormenores.",
+     "2": "Na avenida de Rodrigues de Freitas destaca-se um conjunto de cinco habitações de feição neoclássica.",
+     "3": "Da esquerda para a direita nesta frente urbana, ao número 204 pertence a construção que o Visconde de Gândara manda construir em 1890 fazendo gaveto com a rua do Visconde de Bóbeda.",
+     "4": "Anteriormente inserida em jardim, a habitação ergue-se três níveis sendo o último em piso amansardado protegido por telhado tradicional com uma clarabóia.",
+     "5": "As três fachadas livres são cuidadosamente desenhadas por cantarias lavradas em pilastras de pedra fendida, embasamentos, sacadas e varandas engradadas, vãos de verga arqueada em modinaturas de pedra de granito, baixos-relevos, balaústres e diversos ornatos.",
+     "6": "A fachada principal apresenta três registos, sendo o central de dois níveis rematados por um grande frontão triangular com a pedra de armas no tímpano.",
+     "7": "Acompanhando a arquitetura, as caixilharias sobressaem pelo desenho que apresentam com talhes, frisos e ornatos, e os ferros pelo rendilhado.",
+     "8": "Do lado direito desta casa está a do número 202, mandada construir em 1883 por João Luís Smidt.",
+     "9": "Mais modesta no porte que a primeira ostenta cantarias lavradas, ferros forjados e fundidos, azulejos relevados a revestir a fachada principal e caixilharias em madeira decoradas por travessas talhadas, almofadas e frisos decorados."
+    },
+    "ref": "porto-pdm:civ:698"
+   }
+  ],
+  "legenda": null,
+  "nome": "Prédios na Avenida de Rodrigues de Freitas, 192, 194, 200 e 204",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:712",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Implantado no topo norte da praça da Regeneração (atual praça da República), o quartel desenvolve-se em quatro alas um torno de um pátio interior atravessado por um eixo central de circulação.",
+     "10": "Construção de referência para a memória da identidade portuense, uma vez que foi palco de diversos acontecimentos de especial relevância simbólica ou histórica.",
+     "2": "O desenho arquitetónico é de inspiração neoclássica marcando com clareza, através de um volume com arcadas em pedra à vista, a centralidade do alçado principal correspondente à área interior funcionalmente “enobrecida”.",
+     "3": "As alas respeitam a métrica imposta pela época traduzindo, também, a regularidade e simplicidade militar na ausência de elementos espúrios à sua função.",
+     "4": "O Quartel de Santo Ovídio foi construído por ordem Régia, de 20 de fevereiro de 1790, para albergar o 2º Regimento de Infantaria do Porto que fora criado em 1762 e instalado nos Celeiros da Cordoaria.",
+     "5": "O seu risco tem sido atribuído a Reinaldo Oudinot, um dos influentes engenheiros-militares da reforma urbanística do período dos Almadas.",
+     "6": "Contudo, também tem sido apontado como presumível autor José da Costa e Silva, um dos arquitetos da Lisboa pombalina.",
+     "7": "Certo é que as obras foram conduzidas por Teodoro de Sousa Maldonado, falecido em 1799, sendo substituído por José Francisco de Paiva.",
+     "8": "As obras arrastaram-se entre 1790 e 1805-1806, recorrendo-se às pedreiras da Lapa e da Fontinha e ao aparelho retirado do troço demolido da muralha Fernandina, entre as Portas do Sol e de Cima de Vila.",
+     "9": "O edifício pertence a um conjunto de edificações neoclassicisantes do Porto, marcado por uma enorme simplicidade decorativa."
+    },
+    "ref": "porto-pdm:civ:712"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quartel de Santo Ovídio",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:713",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1954, José Correia de Oliveira e Maria Feliciana de Sousa Ortigão Sampaio Correia de Oliveira apresentam pedido para construir um prédio para habitação, comércio, e equipamento cultural, com projeto dos arquitetos José Carlos Loureiro (assina) e Luís Pádua Ramos e engenheiro Alcino José Salvador Paixão.",
+     "2": "Em memória descritiva é referido que “houve a preocupação de o fazer dobrar o gaveto com uma articulação correta, refletida claramente nos volumes da construção da forma mais evidente”.",
+     "3": "A solução projetada apresenta os princípios do movimento moderno aplicados à integração do artefacto arquitetónico na sua envolvente, na utilização das soluções em galeria, no jardim e recato propostos da cave em “piso térreo”, na plasticidade do jogo dos volumes, na variedade funcional dos espaços interiores dos vários tipos de ocupação e materiais utilizados."
+    },
+    "ref": "porto-pdm:civ:713"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício Parnaso, Rua de Nossa Senhora de Fátima, 231",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:72",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Torre ameada datável do século XIV que apresenta o exterior totalmente em pedra com algumas aberturas que refletem diversas fases construtivas.",
+     "2": "Anexo a esta Torre está o palácio dos Marqueses de Terena, uma construção setecentista composta por três corpos, jardim e pátio.",
+     "3": "Modinaturas e brasão em granito, caixilharias em madeira e gradeamentos em ferro, completam a identidade destas arquiteturas.",
+     "4": "Entre 1336 e 1341, Pedro do Sem ou Docém, cavaleiro da rainha Santa Isabel e ouvidor e chanceler-mor de Dom Afonso IV, manda construir a sua casa, a Torre de Pedro Sem, falsamente denominada da Marca.",
+     "5": "Por herança, em 1492, esta habitação passa para o fidalgo João Sanchez e sua mulher Isabel Brandoa.",
+     "6": "Destes descendeu Luís Brandão de Mello Pereira Lacerda que, na segunda metade do século XVIII, manda construir uma casa junto à Torre.",
+     "7": "O seu filho José Maria Brandão de Mello casa com a filha do primeiro marquês de Terena e a neta de José Maria com D. Filipe de Sousa Holstein, primeiro marquês de Monfalim.",
+     "8": "Não havendo descendência deste último casamento a casa é herdada por sobrinhas, uma delas professante e madre superiora da Congregação das Irmãs de Santa Doroteia.",
+     "9": "É esta Ordem que em 1921 vende a Torre e a casa à Mitra do Porto."
+    },
+    "ref": "porto-pdm:civ:72"
+   }
+  ],
+  "legenda": null,
+  "nome": "Torre do Palácio dos Terenas",
+  "tipo": "monumento"
+ }
+]

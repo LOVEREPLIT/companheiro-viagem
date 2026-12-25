@@ -1,0 +1,100 @@
+[
+ {
+  "concelho": "Aveiro",
+  "nome": "Aveiro",
+  "url": "https://www.cm-aveiro.pt/municipio/historia/aveiro",
+  "titulo": "Câmara Municipal de Aveiro: Aveiro",
+  "recolhido": "2026-12-24",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "O registo mais antigo do nome Aveiro está num testamento de 959, em que a condessa Mumadona Dias legou ao mosteiro de Guimarães as terras de Alauario e as salinas."
+   },
+   {
+    "faceta": "economia",
+    "texto": "Aveiro viveu desde cedo do sal e do comércio naval, que foram as suas grandes riquezas."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "Em bairros como o Alboi e a Beira Mar há casas de rés-do-chão cobertas de azulejo, ligadas a antigos salineiros e pescadores."
+   },
+   {
+    "faceta": "economia",
+    "texto": "Os fornos cerâmicos de Eixo mostram que a olaria da região já existia, pelo menos, no período tardo-romano ou medieval."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "A ria chega às portas de Aveiro, recortada por canais e pequenas ilhas. Entre ela e o mar ficam as dunas de São Jacinto, protegidas por uma reserva natural."
+   },
+   {
+    "faceta": "historia",
+    "texto": "As mamoas e os dólmens do concelho mostram que já havia gente por aqui, pelo menos, desde a Pré-História recente."
+   }
+  ]
+ },
+ {
+  "concelho": "Aveiro",
+  "nome": "Aveiro em Datas",
+  "url": "https://www.cm-aveiro.pt/municipio/historia/aveiro-em-datas",
+  "titulo": "Câmara Municipal de Aveiro: Aveiro em Datas",
+  "recolhido": "2026-12-24",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Em 1187, D. Sancho I deu Aveiro de presente à irmã, D. Urraca Afonso."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Aveiro queria fazer sal sem limites. Em 1361, os seus procuradores pediram que acabassem as leis que o impediam."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Parte das pedras dos molhes da barra veio das antigas muralhas de Aveiro, desfeitas no século XIX. Tinham sido erguidas por iniciativa de D. João I, por volta de 1418, quando a vila se refez de um grande incêndio."
+   },
+   {
+    "faceta": "economia",
+    "texto": "Em 1434, D. Duarte deu a Aveiro o privilégio de uma feira anual, e quem vinha comprar ou vender pagava só meia sisa. A feira manteve-se até aos nossos dias, mas passou para março."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Em 1485, D. João II cedeu a vila à irmã, a infanta D. Joana, cuja presença ajudou a terra a crescer."
+   },
+   {
+    "faceta": "nome",
+    "texto": "O bairro do Albói ter-se-á chamado Alavô ou Alabó, talvez por ter nascido ao pé de um pântano."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Foi em 1759 que D. José I fez de Aveiro uma cidade."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Em 1808, a barra de Aveiro foi aberta de forma artificial, trabalho de Reinaldo Oudinot e Luís Gomes Carvalho."
+   },
+   {
+    "faceta": "historia",
+    "texto": "A Avenida Dr. Lourenço Peixinho começou a ser aberta em 1918, com o nome de Avenida Central, e só ficou pronta na década de 30."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "Em 1965, a princesa Santa Joana passou a ser oficialmente a patrona de Aveiro e da sua diocese."
+   }
+  ]
+ },
+ {
+  "concelho": "Aveiro",
+  "nome": "Aveiro",
+  "url": "https://www.cm-aveiro.pt/municipio/historia/armas-da-cidade",
+  "titulo": "Câmara Municipal de Aveiro: Armas da Cidade",
+  "recolhido": "2026-12-24",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "No brasão de Aveiro há uma águia de prata sobre fundo verde, com um sol de ouro e uma lua de prata por companhia. A envolver tudo está o colar de uma condecoração, a Torre e Espada."
+   }
+  ]
+ }
+]

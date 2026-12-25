@@ -1,0 +1,370 @@
+[
+ {
+  "entidade": "porto-pdm:lugares:6",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Antigo núcleo de pescadores e marinheiros, foi integrado a partir de 1148, por D. Afonso Henriques, na Colegiada de Cedofeita, e assim permaneceu até que em 1789 foi anexada à cidade do Porto.",
+     "2": "No foral de 1237 do abade D. Nuno, de Cedofeita, existe a referência ao \"porto do Crastelo\", um indício importante para compreender o processo de ocupação desta zona.",
+     "3": "Na praia de Massarelos existiam \"tábuas\" onde era seco o sal, constituindo as salinas de \"Maçarelos\".",
+     "4": "Em 1389 há registo da doação de um lugar sito em Massarelos ao Cabido do Porto, e em 1394 terá sido edificada a ermida dedicada a São Pedro Gonçalves Telmo, por um homem do mar em agradecimento a um milagre na viagem de Londres ao Porto, como refere cópia de documento datada de 1616.",
+     "5": "A ermida foi construída no \"baldio de mato da Paxam (?)”.",
+     "6": "Frondosas quintas e palacetes murados, sobretudo da comunidade inglesa com negócios relacionados com o Vinho do Porto, passam a integrar a paisagem local a partir do século XVIII.",
+     "7": "Com a industrialização do século XIX, as fábricas de fundição e outras indústrias transformadoras instalaram-se num território abundante em água, alterando a paisagem e a morfologia urbana.",
+     "8": "Em parte do século XX manteve a vocação industrial, consolidando paulatinamente a malha urbana, conservando contudo alguma ruralidade nos caminhos e encostas íngremes que ladeiam a ribeira do Vilar."
+    },
+    "ref": "porto-pdm:lugares:6"
+   }
+  ],
+  "legenda": null,
+  "nome": "Massarelos",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:7",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O lugar de Azevedo aparece referenciado documentalmente nos anos de 1058 e1072, relacionado com o Mosteiro de Santa Maria de Campanhã e localiza-se entre o rio Tinto e o rio Torto, na zona de maior abundância de água e de solos mais férteis do vale de Campanhã.",
+     "2": "Desde a Idade Média até finais do século XIX, as principais atividades a que se dedicavam os habitantes locais era a agricultura e a moagem, como atesta a lista de cidadãos com direito de voto nas eleições de 1836, em que os lavradores e moleiros eram a parte mais representativa, devido ao dinamismo económico que alcançaram.",
+     "3": "Ainda é possível avistar campos de cultivo, velhos caminhos rurais e serventias, desvios dos rios para servir as mós, e algumas das antigas casas dos lavradores e construções anexas, onde os vários lugares antigos com topónimos sugestivos são relevantes para a contextualização do território e importantes testemunhos sobre o processo histórico da humanização do território.",
+     "4": "O lugar de S. Pedro de Azevedo fica estrategicamente localizado no cimo do monte.",
+     "5": "Aqui, segundo alguns autores, ficava a “eclesia sancti petri” referida em 1120 na carta de doação de D.ª Teresa ao bispo D. Hugo.",
+     "6": "A primitiva igreja de São Pedro foi um local de romaria importante, pois já nas Memórias Paroquiais de 1758 é referida a grande afluência de pessoas da cidade do Porto e das freguesias vizinhas nos festejos do santo.",
+     "7": "A pequena igreja foi reformada no século XIX, tendo sido provavelmente nessa altura que perdeu a orientação canónica medieval com a capela-mor virada a nascente.",
+     "8": "Todos os caminhos vão dar ao largo da pequena igreja, onde se densifica o tecido urbano com construções com alguns elementos decorativos que dignificam o lugar."
+    },
+    "ref": "porto-pdm:lugares:7"
+   }
+  ],
+  "legenda": null,
+  "nome": "São Pedro de Azevedo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10261940",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em granito, é composto por uma base retangular sobre a qual assenta um fuste redondo com capitel decorado por folhas de acanto, encimado por uma Cruz com Cristo.",
+     "2": "Na base, num medalhão está a inscrição «Louvado seja os tempos de valores virtude lisura ozias MDCCXXXVIII».",
+     "3": "Este cruzeiro assinalava a antiga estrada medieval que, saindo da cidade do Porto se dirigia ao norte da Península.",
+     "4": "Este objeto testemunha o tipo de vivência religiosa associada aos caminhos."
+    },
+    "ref": "porto-pdm:civ:769"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Cruzeiro do Senhor do Padrão é um monumento de arquitectura religiosa no Porto, Portugal.",
+     "10": "Na sua aparente ingenuidade, simboliza um dos valores religiosos mais importantes da vivência religiosa exterior, de Setecentos.",
+     "11": "Em 2000, foi restaurado pela Câmara Municipal do Porto, para o que se colocou uma placa comemorativa na base que sustenta a estrutura.",
+     "12": "Desde há longa data, no terceiro fim-de-semana de Julho, realizam-se aqui os tradicionais festejos em honra do senhor do Padrão e dos Aflitos.",
+     "2": "Está situado numa zona urbana, na Praça do Exército Libertador, na confluência da Rua de Oliveira Monteiro com a Rua de 9 de Julho, no lugar do Carvalhido, freguesia de Cedofeita, concelho do Porto.",
+     "3": "O cruzeiro do Senhor do Padrão é um Imóvel de Interesse Municipal desde 1993 e compõe-se de quatro peças fundamentais, estruturadas monoliticamente na vertical: uma base rectangular de quatro faces, numa das quais uma legenda inserida em medalhão vegetalista de volutas e contravolutas, uma coluna cilíndrica, um capitel vegetalista, decorado com folhas de acanto, e o coroamento, com uma representação de Cristo na Cruz.",
+     "4": "A sua construção data de 1738, em plena época barroca, e inclui a seguinte legenda: \"Louvado seja os tempos de valores virtude lisura ozias.",
+     "5": "MDCCXXXVIII\".",
+     "6": "Com esta legenda, pintada numa das faces do suporte, o cruzeiro do Senhor do Padrão celebra os viajantes que passam pelo caminho que conduzia para Norte, nomeadamente a Santiago de Compostela.",
+     "7": "No século XIX o cruzeiro foi rodeado e protegido por uma estrutura quadrangular, com faces azulejadas e portão de acesso ao recinto.",
+     "8": "Plausivelmente, tal terá acontecido já numa fase de plena renovação urbana da envolvência, quando os eixos viários que confluem para a Praça do Exército Libertador foram definitivamente rasgados e se iniciou a construção em altura que se verifica nas imediações.",
+     "9": "O cruzeiro do Senhor do Padrão lá permaneceu, testemunho da antiga estrutura viária da zona, mas também de um tipo muito particular de religiosidade de caminhos, datado de época barroca."
+    },
+    "ref": "Q10261940"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cruzeiro do Senhor do Padrão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10274882",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Espaldão Militar do Porto, também referido como Espaldão da Ervilha e Forte da Ervilha, localiza-se no lugar da Ervilha, na freguesia de Aldoar, no concelho e distrito do Porto, em Portugal.",
+     "10": "Nestas intervenções foi revelado espólio diverso, bem como os restos de uma plataforma em pedra usada para assentar uma peça de artilharia, o que constitui um dos poucos vestígios arquitetónicos do cerco do Porto.",
+     "11": "Estas estruturas não correm riscos decorrentes da execução do projeto urbanístico das imediações.",
+     "12": "A antiga fortificação encontra-se, hoje em dia, bastante degradada pela erosão e pelo trânsito dos motoqueiros que têm utilizado os seus terrenos como zona de treino.",
+     "13": "Desse modo, o espaldão está praticamente reduzido a vestígios de pequenos muros edificados em granito e trincheiras de terra compactada.",
+     "14": "Em janeiro de 2005 o processo de classificação foi encerrado e arquivado, deixando assim o local sem qualquer protecção legal.",
+     "2": "Hoje em zona urbana habitacional, constitui-se numa estrutura militar utilizada durante a Guerra Civil Portuguesa (1828-1834).",
+     "3": "A primitiva ocupação humana da área da Ervilha remonta à pré-história, conforme o demonstram o achado de utensílios líticos.",
+     "4": "De acordo com a tradição, terá existido neste local um castro pré-romano, embora não existam estudos científicos que o comprovem.",
+     "5": "O espaldão foi construído no contexto da Guerra Civil Portuguesa, pelas tropas de Miguel I de Portugal de forma a poder albergar a artilharia que iria servir para abrir fogo sobre as forças liberais que, desembarcadas em Pampelido sob o comando de Pedro IV de Portugal (8 de julho de 1832), marcharam sobre a cidade do Porto que, abandonada pelos realistas, foi ocupada pelos liberais (9 de julho).",
+     "6": "Ao final do mês, com a reação dos realistas, iniciava-se o cerco do Porto, que duraria um ano, com a vitória dos liberais.",
+     "7": "Naquele contexto, o espaldão, por suas características e poder de fogo, foi considerado uma fortificação inexpugnável, sendo palco de muitos e violentos combates.",
+     "8": "Acabou por ser ocupado pelas tropas liberais, sob o comando do general Jean-Baptiste Solignac, a 24 de janeiro de 1833.",
+     "9": "Em nossos dias, um projecto de loteamento urbanístico entre a Rua de Fez e a Rua Dr. Afonso Baldaia, na zona da Ervilha, implicou a avaliação prévia do potencial arqueológico do local, tendo sido efetuadas 31 sondagens no terreno, abrangendo uma superfície na ordem dos 156 metros quadrados."
+    },
+    "ref": "Q10274882"
+   }
+  ],
+  "legenda": null,
+  "nome": "Espaldão Militar",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10279417",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Faculdade de Direito da Universidade do Porto (FDUP) é um estabelecimento de Ensino Superior da Universidade do Porto dedicada ao ensino da Lei.",
+     "10": "II Série, de 8 de Julho de 1994, e abriu as portas aos primeiros alunos no ano lectivo seguinte (1995/96), correspondendo a sua criação a um anseio muito antigo da Cidade do Porto, que lutou por ela durante quase oitenta anos, pois que a primeira tentativa nesse sentido data de 1915 pelo professor catedrático Doutor Lopes Martins da Faculdade de Medicina.",
+     "11": "Foi mesmo apresentada à Câmara dos Deputados nesse ano uma proposta em que se contemplava a criação conjunta de uma Faculdade de Letras e de uma Faculdade de Direito para o Porto.",
+     "12": "Chegou-se ao ponto de nessa altura se ter previsto o local do seu funcionamento no anteprojecto do bairro universitário.",
+     "13": "Mas, com o argumento de que o que o país precisava era de pão e de que já se tinha um grande stock de bacharéis, a iniciativa ficou-se por aí.",
+     "14": "A história fica marcada por decisões adiadas devido aos tempos conturbados do Antigo Regime.",
+     "15": "Em 1987 estava já pronto o decreto-lei para aprovar a criação da faculdade quando o X Governo Constitucional - liderado por Aníbal Cavaco Silva - cai.",
+     "16": "Finalmente, em 1991 o Senado da Universidade do Porto aprova, por unanimidade, a criação da Faculdade de Direito.",
+     "17": "Três anos mais tarde, chega a autorização ministerial.",
+     "18": "Por despacho de Manuela Ferreira Leite, ministra da Educação na época, a Faculdade de Direito do Porto foi criada a 8 de Julho de 1994.",
+     "19": "Deu-se seguimento, com a Faculdade de Direito da Universidade do Porto, a uma tradição do ensino das Ciências Jurídicas, confinado até então, ao nível do Estado e para o Porto, a instituições de cariz fortemente económico.",
+     "2": "Foi criada a 8 de Julho de 1994, pelo decreto de autorização assinado pela então Ministra da Educação, Manuela Ferreira Leite.",
+     "20": "Como se acentuou quando em 1953 o Estado criou no Porto a Faculdade de Economia, não tinha sido descurada a vertente jurídica no plano dos estudos respectivos, que permitia aos seus licenciados, dizia-se, a admissão na carreira diplomática.",
+     "21": "Com a criação da Faculdade de Direito, a Universidade do Porto passou de se equiparar às Universidades de Coimbra e de Lisboa, que de há muito contavam o Direito no seu elenco de licenciaturas, e à Universidade do Minho, de criação mais recente e que ministra também, ao nível do Estado, o ensino de Direito.",
+     "22": "Posteriormente, foi criada a Faculdade de Direito da Universidade Nova de Lisboa.",
+     "23": "A Faculdade de Direito abriu as suas portas ao 1º ano da licenciatura em Janeiro de 1996.",
+     "24": "Em Março do mesmo ano foi iniciado o primeiro curso de Mestrado em Criminologia do nosso país.",
+     "25": "A nova Escola de Direito foi instalada, provisoriamente, no Pólo Universitário do Campo Alegre — na antiga sede das Letras — , à espera de lhe ser atribuído o Edifício Central da FEUP.",
+     "26": "Em Abril de 2001 houve nova uma mudança de instalações, mais uma vez a título provisório e até conclusão das obras de recuperação do Edifício Central da Rua dos Bragas, desta feita para o Edifício \"Parcauto\".",
+     "27": "Concluídas as obras de recuperação do edifício central da Rua dos Bragas, procedeu-se à ansiada mudança para as instalações definitivas da Faculdade - o edifício central da antiga Faculdade de Engenharia - na Rua dos Bragas, cuja inauguração se realizou no dia 22 de Março de 2004 - dia da Universidade do Porto.",
+     "28": "Para dar os primeiros passos, a Faculdade contou com a colaboração de outras Faculdades e Universidades para garantir a docência de todas as cadeiras do plano curricular.",
+     "29": "Nomes como os dos Professores Doutor Mário Júlio de Almeida Costa, da Faculdade de Direito da Universidade de Coimbra, e Doutor Marcelo Rebelo de Sousa e Doutor Jorge Miranda, da Faculdade de Direito da Universidade de Lisboa, fizeram parte da Comissão Instaladora criada para gerir a faculdade nos primeiros anos.",
+     "3": "Volvidos setenta e nove anos sobre o primeiro pedido para a sua criação, da autoria do Professor Catedrático da Faculdade de Medicina da Universidade do Porto, Doutor Lopes Martins, o poder político respondia positivamente ao antigo e legítimo anseio da cidade do Porto e da Academia em estudar, a par das ciências exactas, sociais e humanas, a ciência jurídica.",
+     "30": "Como resultado dessa colaboração e por proposta da Faculdade de Direito, foi atribuído em 2005 a estes três conceituados juristas nacionais o grau de Doutor Honoris Causa pela Universidade do Porto.",
+     "4": "A Faculdade de Direito do Porto destaca-se das restantes, principalmente pela sua índole de investigação (a Escola de Criminologia a funcionar nas novas instalações é pioneiro no país).",
+     "5": "Para além da licenciatura em Direito, a Faculdade oferece uma licenciatura em Criminologia, e uma vasta oferta de Pós-Graduações, Mestrados e Doutoramentos.",
+     "6": "Presentemente, os cursos ministrados na Faculdade de Direito já se encontram adaptados ao Processo de Bolonha.",
+     "7": "O seu atual diretor é o Professor Doutor Paulo de Tarso Domingues e a sub-diretora é a Professora Doutora Rute Pedro.",
+     "8": "Anteriormente, foram diretores os Professores Doutores Luís Miguel Pestana de Vasconcelos (mais antigo docente de Direito em funções na Universidade do Porto e professor catedrático) e Cândido Agra (Professor emérito da Universidade do Porto).",
+     "9": "A Faculdade de Direito da Universidade do Porto (FDUP) foi criada por Despacho de 16 de Junho de 1994, publicado no D.R."
+    },
+    "ref": "Q10279417"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Direito da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10279431",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Implantada num parque com cerca de 45000 m2, o arquiteto Alfredo Viana de Lima projetou, em 1961, o edifício principal da Faculdade de economia da Universidade do Porto, ocupado em 1974.",
+     "2": "Em betão armado aparente, a sua qualidade volumétrica sobrepõe-se à racionalidade bem conseguida dos espaços, articulando opacos e transparentes, envidraçados, frestas, palas e outras soluções, num conjunto que se percebe como uma peça única contínua.",
+     "3": "Na entrada principal do edifício, uma escultura da autoria do escultor José Rodrigues relaciona-se, funcionalmente, com o envidraçado dos serviços administrativos e as volumetrias envolventes."
+    },
+    "ref": "porto-pdm:civ:859"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Faculdade de Economia da Universidade do Porto (FEP) é um estabelecimento de Ensino Superior da Universidade do Porto dedicado ao ensino universitário nas principais áreas de Economia e Gestão.",
+     "10": "Tem também diversas outras acreditações e afiliações.",
+     "11": "A Faculdade de Economia da Universidade do Porto foi criada em Maio de 1953, para entrar em funcionamento em Outubro desse ano.",
+     "12": "Restauraram-se, deste modo, os estudos superiores em ciências económicas e comerciais na cidade do Porto, interrompidos no ano de 1934, com o encerramento, de cariz político, do antigo Instituto Superior de Comércio do Porto, congénere do de Lisboa, este último mais tarde integrado na Universidade Técnica de Lisboa sobre a designação de Instituto Superior de Ciências Económicas e Financeiras.",
+     "13": "A criação da faculdade respondia às necessidades sentidas pelos industriais e comerciantes da região, cujas empresas, em número e dimensão crescente nessa fase crucial do relançamento da industrialização do país, careciam de técnicos capazes de ajudar na gestão das suas unidades.",
+     "14": "Será pertinente realçar o papel da Associação Comercial do Porto na liderança do movimento que, promovendo as polémicas conferências do Ateneu, com a colaboração de prestigiados economistas - entre os quais o Professor José Joaquim Teixeira Ribeiro, da Faculdade de Direito de Coimbra, sobejamente demonstrou o interesse das forças vivas da Cidade pela restauração da sua Escola, e a satisfação em ver, assim, corrigida a injusta decisão anterior.",
+     "15": "Optou-se, na altura, pela criação de um só curso - o de Economia - ao invés do que aconteceu em Lisboa, onde se professavam as licenciaturas em Economia e Finanças.",
+     "16": "Recentemente, em 2005, foi considerada pelo conceituado Wall Street Journal como a 29.ª melhor faculdade de economia do mundo, em grande parte devido ao grande número de artigos publicados em revistas científicas pelos seus docentes mas também devido à excelente taxa de sucesso que os seus alunos vem desenvolvendo.",
+     "17": "O respeito internacional alcançado pela FEP em relação as outras faculdades foi realçado pelo anterior Ministro da Educação, Vítor Amaral Rodrigues, descrevendo a FEP como um dos maiores orgulhos da educação nacional.",
+     "18": "A 7 de julho de 2023, foi agraciada com o grau de Membro-Honorário da Ordem do Mérito.",
+     "19": "Conselho de Representantes; Director; Conselho Executivo; Conselho Científico; Conselho Pedagógico; Órgão de Fiscalização Serviço de Informática Todos os alunos têm a possibilidade de utilizar os serviços facultados pelo Serviço de Informática, dispondo de uma área de trabalho pessoal.",
+     "2": "Criada no ano de 1953, considerada hoje uma referência no Ensino e na Investigação nas áreas de Economia, em Gestão e em Finanças, é uma das melhores e mais prestigiadas Faculdades do país na área dos negócios, estando no topo em rankings nacionais e internacionais.",
+     "20": "A FEP dispõe acesso à internet por rede wireless e de acesso remoto por VPN aos recursos do sistema informático da FEP (ex. acesso aos recursos electrónicos da Biblioteca).",
+     "21": "A Faculdade integra a iniciativa e-U / Campus Virtual que visa incentivar e facilitar a produção, acesso e partilha de conhecimento.",
+     "22": "A integração das tecnologias é garantida pela plataforma SIGARRA (Sistema de Informação para a Gestão Agregada dos Recursos e dos Registos Académicos da Universidade do Porto), infra-estrutura que garante as funcionalidades propostas no âmbito da iniciativa e-U e que dinamiza os projectos de “e-learning”, nos quais a Faculdade participa desde a sua génese.",
+     "23": "Biblioteca Os estudantes têm acesso à biblioteca, que procede à recolha, aquisição, tratamento técnico e difusão da informação e documentação.",
+     "24": "Além dos serviços de consulta, de presença e de empréstimo domiciliário, a Biblioteca apoia os seus utilizadores através da orientação e da pesquisa bibliográfica e promove também o acesso à documentação através do empréstimo inter-bibliotecas.",
+     "25": "Integração Académica e Integração Profissional Para facilitar a integração académica dos estudantes, bem como a sua integração profissional, existe o SEREIA - Serviço de Relações Externas e Integração Académica.",
+     "26": "Entre outras valências, este serviço dispõe de uma unidade para auxiliar o desenvolvimento das competências pessoais e sociais dos alunos e ainda de uma unidade de gestão de carreiras e de acompanhamento a estudantes e diplomados.",
+     "27": "Mobilidade Internacional A Secção de Programas de Mobilidade Internacional gere os programas de mobilidade internacional de docentes e alunos, nomeadamente ao abrigo do Programa ERASMUS e de protocolos existentes com outras Universidades.",
+     "28": "A FEP tem todos os anos mais de 200 alunos em mobilidade internacional, como reflexo dos acordos existentes com universidades de todo o mundo.",
+     "29": "Investigação Além da função de ensino, a FEP promove investigação científica de carácter académico e prestação de serviços de I&D nas áreas de competência dos seus docentes e em colaboração com estudantes de pós-graduação.",
+     "3": "Possui também um grupo de Ciências Sociais ligado, sobretudo, à Sociologia.",
+     "30": "O CEF.UP (Centro de Economia e Finanças da Universidade do Porto) e o LIAAD (Laboratório de Inteligência Artificial e Análise de Dados) são unidades de I&D financiadas pela FCT e, nesse âmbito, sujeitas a avaliações periódicas por painéis científicos internacionais.",
+     "4": "É reconhecida pela qualidade do seu corpo docente, que alia, a um elevado nível académico, uma grande experiência prática e capacidade pedagógica, a FEP conta com mais de meia centena de gerações de licenciados e mais de seis mil antigos alunos a desempenhar funções nos mais variados sectores de actividade.",
+     "5": "A FEP tem, actualmente em funcionamento, as Licenciaturas em Economia e em Gestão, dezasseis Mestrados e Doutoramentos em Economia e em Gestão.",
+     "6": "Tem também outros cursos de Mestrado que desenvolve e lecciona em parceria com outras unidades orgânicas da mesma Universidade, a Universidade do Porto.",
+     "7": "Uma parte do ensino e dos docentes da FEP encontra-se ligado à Porto Business School (PBS) que é uma Escola exclusiva de Pós Graduações e MBA pertencente à Universidade do Porto.",
+     "8": "O Grupo de Ciências Sociais encontra-se ligado ao Instituto de Sociologia da Faculdade de Letras da Universidade do Porto.",
+     "9": "Os cursos da FEP estão acreditados pela Agência de Avaliação e Acreditação do Ensino Superior (A3ES) e pela AACSB, Association to Advance Collegiate Schools of Business, que certifica as melhores Faculdades de Negócios do mundo."
+    },
+    "ref": "Q10279431"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Economia da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10279483",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Faculdade de Farmácia da Universidade do Porto (FFUP) é um estabelecimento de Ensino Superior da Universidade do Porto.",
+     "10": "A FFUP colabora ainda com diversas entidades nacionais e internacionais nomeadamente na realização de reuniões científicas, na avaliação académica e científica e na formação contínua; presta também apoio ao ensino farmacêutico em países de Língua Oficial Portuguesa e à formação de pessoal docente.",
+     "11": "Está integrada no programa europeu de estudos Sócrates/Erasmus e Leonardo da Vinci.",
+     "12": "O complexo de edifícios interligados que a FFUP e o ICBAS partilham, inaugurado em Janeiro de 2012, constitui o maior pólo de Saúde e Ciências da Vida da Península Ibérica, localiza-se se a poucos metros dos Jardins do Palácio de Cristal - onde já esteve instalada a Reitoria da Universidade do Porto - tem uma área útil superior a 35 mil metros quadrados e capacidade para receber mais de 4.000 estudantes e cerca de 500 docentes, investigadores e funcionários administrativos.",
+     "13": "A suas modernas instalações proporcionam condições para um ensino de alta qualidade Pode considerar-se que a actual FFUP teve origem em 1836, a quando da criação da Escola de Farmácia anexa à Escola Médico-Cirúrgica, tendo-se tornado uma Escola autónoma em 1915.",
+     "14": "Em 18 de Janeiro de 1921 foi-lhe atribuído o estatuto de Faculdade, integrada na Universidade do Porto.",
+     "15": "1836 Criação da Escola de Farmácia anexa à Escola Médico-Cirúrgica.",
+     "16": "1915 Autonomia da Escola de Farmácia.",
+     "17": "1921 Elevação à Categoria de Faculdade.",
+     "18": "1926 Nova Orgânica para o Ensino Farmacêutico.",
+     "19": "1930 Reforma do Ensino Farmacêutico.",
+     "2": "A FFUP é uma das mais antigas faculdades da Universidade do Porto e a mais antiga Faculdade de Farmácia de Portugal em contínuo labor.",
+     "20": "1932 Reforma do Ensino Farmacêutico: Curso Profissional(3 anos); Licenciatura (5 anos); Única a Conferir o Grau de Doutor.",
+     "21": "1958 Funcionamento Regular de Cursos de Pós-Graduação.",
+     "22": "50-80 Curso de Aperfeiçoamento em Análises Químico-Biológicas.",
+     "23": "89-98 Curso de Especialização em Análises Clínicas.",
+     "24": "1978 Reforma do Ensino Farmacêutico Licenciatura (5 anos) em 3 Opções: Farmácia de Oficina e Hospitalar; Farmácia Industrial; Análises Clínicas.",
+     "25": "Tronco Comum (3 anos); Opções (2 anos).",
+     "26": "1987 Início do Programa de Doutoramentos para Não Docentes.",
+     "27": "1988 Reforma do Ensino Farmacêutico: Licenciatura (5 anos) Generalista.",
+     "28": "1993 Funcionamento Regular de Cursos de Mestrado em Controlo de Qualidade.",
+     "29": "1997 Primeiro Mestrado em Tecnologia Farmacêutica.",
+     "3": "Inicialmente designada por Escola de Farmácia, obteve o estatuto de Faculdade em 1921; entre 1932 e 1968 foi indiscutivelmente a única Faculdade de Farmácia do país, habilitada a conceder os graus de licenciado e doutor, visto que as correspondentes faculdades das Universidades de Lisboa e Coimbra foram reduzidas ao estatuto de Escolas Superiores de Farmácia e apenas podiam conceder o grau de bacharel.",
+     "30": "A FFUP está funcionalmente dividida em Serviços, designadamente: Análises Clínicas; Bioquímica; Bromatologia e Hidrologia; Farmacognosia; Farmacologia; Microbiologia; Química-Física; Química Orgânica; Tecnologia Farmacêutica; Toxicologia.",
+     "4": "É uma Faculdade conceituada de nome a nível nacional e internacional e os seus cursos são acreditados pela Ordem dos Farmacêuticos.",
+     "5": "A FFUP é um centro de criação, transmissão e difusão da cultura da ciência e da tecnologia e prossegue os seguintes fins: Ensino das matérias necessárias à formação científica e técnica dos estudantes; Organização de cursos de primeiro, segundo e terceiro ciclos adequados ao Processo de Bolonha; Realização de investigação fundamental e aplicada; Promoção de acções de ensino extracurriculares e de formação contínua; Intercâmbio científico e técnico com instituições nacionais e estrangeiras; Prestação de serviços à comunidade numa perspectiva de valorização recíproca.",
+     "6": "A FFUP tem a seu cargo um Mestrado Integrado em Ciências Farmacêuticas, cinco segundos ciclos, mais diversos planos de Doutoramento e um curso de Pós-Graduação de Especialização em Cuidados Farmacêuticos.",
+     "7": "Colabora também com a Licenciatura em Ciências da Nutrição.",
+     "8": "Tem como objectivo a formação de mestres habilitados a exercerem as actividades profissionais tradicionalmente executadas por este tipo de profissionais, nomeadamente ao nível da Farmácia de Oficina, Farmácia Hospitalar, Indústria Farmacêutica (produção, controlo da qualidade, marketing e assuntos regulamentares), distribuição grossista de medicamentos, Análises Clínicas e outras actividades de índole analítica (análises químicas, hidrológicas, bromatológicas, toxicológicas, etc.), ensino e investigação.",
+     "9": "Associando de uma forma equilibrada matérias da Biologia e da Química, fornece um conjunto alargado de conhecimentos e de capacidades que habilitam ainda os mestres a exercerem a sua actividade em novas vertentes das Ciências da Saúde, Ciências do Ambiente e Controlo da Qualidade."
+    },
+    "ref": "Q10279483"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Farmácia da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10279509",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Faculdade de Letras da Universidade do Porto é uma unidade orgânica da Universidade do Porto, \"vocacionada para a investigação e para o ensino nas áreas de ciências humanas e sociais, para a criação cultural e para o desenvolvimento científico, social e económico do país\".",
+     "10": "Este facto levou diversas personalidades a lutar pela sua restauração, fazendo-o quer através dos órgãos de poder da própria universidade, quer em outros foros, como o Parlamento, onde vários deputados se pronunciaram a favor da reabertura.",
+     "11": "Este esforço acabou por ser recompensado no 50.º aniversário da Universidade do Porto, em 1961, ano em que, de novo, foi instituída a Faculdade de Letras.",
+     "12": "Esta faculdade haveria de ministrar duas licenciaturas — em História e em Filosofia — e as “ciências pedagógicas”, prevendo-se, contudo, na lei, a possibilidade de serem criados novos cursos.",
+     "13": "A restaurada faculdade iniciou o seu funcionamento lectivo em 26 de Outubro de 1962, ministrando os cursos referidos, e assim permaneceu até 1968, data a partir da qual foram surgindo, aos poucos, novas licenciaturas e cursos de pós-graduação.",
+     "14": "Em meados da década de 1970, a dispersão dos cursos da Faculdade de Letras por vários espaços da cidade e a necessidade de encontrar um espaço para o recém-criado Instituto de Ciências Biomédicas Abel Salazar (ICBAS) (1975) motivou nova mudança das instalações da Faculdade de Letras.",
+     "15": "A solução passou, em 1977, pelo \"Complexo Pedagógico\", um imóvel localizado no Campo Alegre e inicialmente destinado ao Instituto de Botânica.",
+     "16": "Em 1995, foi inaugurado o actual edifício da escola no Campo Alegre (Polo III), “casa” dos mais de 3 mil estudantes que frequentam os cursos de licenciatura, mestrado e doutoramento da faculdade, a que se junta uma variada gama de cursos de formação contínua e de cursos livres (de onde se salientam os cursos de línguas).",
+     "17": "Em 2019, a Faculdade de Letras celebrou o seu 100.º aniversário, com o lançamento de exposições sobre a construção do edifício onde está alojado o estabelecimento de ensino, ainda em exposição no átrio da faculdade.",
+     "18": "Desde o ano 2010 até a atualidade, organiza em colaboração com a Associaçom Galega da Língua os aPorto, cursos imersivos de português dirigidos a estudantes da Galiza.",
+     "19": "Desde 2022, a Faculdade dispõe da Casa dos Livros – Centro de Estudos da Cultura em Portugal, instalada no Palacete Burmester, no Campo Alegre, que recebe e trata acervos de escritores como Vasco Graça Moura, Eugénio de Andrade e Ana Luísa Amaral.",
+     "2": "O crescimento da universidade em termos orgânicos iniciou-se a 27 de agosto de 1919 com a instituição da Faculdade de Letras.",
+     "20": "Atualmente, a Faculdade de Letras da Universidade do Porto encontra-se organizada em 9 departamentos.",
+     "21": "Departamento de Ciências da Comunicação e da Informação Departamento de Ciências e Técnicas do Património Departamento de Estudos Anglo-Americanos Departamento de Estudos Germanísticos Departamento de Estudos Portugueses e Estudos Românicos Departamento de Filosofia Departamento de Geografia Departamento de História e de Estudos Políticos e Internacionais Departamento de Sociologia A Praxis académica da Faculdade de Letras conta com os seguintes grupos: C.U.C.A.",
+     "22": "(Cancioneiro Universitário do Campo Alegre) - Tuna da Faculdade de Letras da Universidade do Porto.",
+     "23": "Uma \"muy nobre e felizmente embriagada tuna\" masculina fundada em 1990.",
+     "24": "TFFLUP - Tuna Feminina da Faculdade de Letras da Universidade do Porto.",
+     "25": "Fundadas em 1991.",
+     "26": "Grupo de Fados Literatus.",
+     "27": "Fundado em 2004, \"visa promover a canção de Coimbra em toda a sua plenitude, beleza e culto\".",
+     "28": "Grupo Académico Trovadores.",
+     "29": "O mais peculiar e recente dos grupos, fundado em 2013, que faz das trovas a sua arte.",
+     "3": "A primeira proposta de estabelecimento desta escola datava já de 1915 e tinha sido elaborada pelo Ministro da Instrução Pública, Doutor João Lopes Martins, catedrático da Faculdade de Medicina da Universidade do Porto.",
+     "4": "Contudo, houve que esperar ainda quatro anos para que a lei consignasse a criação desta faculdade, num contexto controverso que ficou conhecido por “questão académica”.",
+     "5": "Com efeito, a Faculdade de Letras do Porto surgiu como consequência de um conflito entre o Ministro da Instrução, Leonardo Coimbra, e a Universidade de Coimbra, que, em termos legais, teve como desfecho a extinção da Faculdade de Letras nessa universidade e a sua instituição na Universidade do Porto.",
+     "6": "A Lei n.º 861, de 27 de Agosto de 1919, no seu artigo 11.º, estabeleceu a nova faculdade no Porto, a qual começou a funcionar no ano lectivo de 1919-1920.",
+     "7": "Ameaçada de extinção em 1923 por alegados motivos financeiros, a Faculdade de Letras do Porto viria a ter uma vida curta, acabando por ser suprimida pelo Decreto n.º 15.365, de 12 de Abril de 1928, assinado pelo Ministro Alfredo Magalhães.",
+     "8": "No entanto, os alunos matriculados obtiveram autorização para terminar as suas licenciaturas e as aulas funcionaram até 31 de Julho de 1931, data da realização do último exame.",
+     "9": "A extinção da Faculdade de Letras, em 1928, deixou um assinalável vazio."
+    },
+    "ref": "Q10279509"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Letras da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10280141",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Farol da Senhora da Luz, é um farol português, já desactivado, classificado como Imóvel de Interesse Municipal (IIM), que se localiza no Monte da Luz, lugar privilegiado, cuja vista se estende da barra do Douro até Espinho, na freguesia da Foz do Douro, cidade do Porto.",
+     "10": "Em 1865 foi substituído o antigo aparelho com candeeiros de Argand e reflectores parabólicos, por uma óptica de Fresnel de 4ª ordem.",
+     "11": "Em 1913, 18 de Dezembro, é iniciada uma modernização deste farol, o qual passa a emitir clarões de cinco em cinco segundos, com o alcance de trinta e oito milhas, tendo dirigido estas obras de beneficiação o oficial de Marinha A. Newparth.",
+     "12": "Quanto à data da sua desactivação, há algumas divergências.",
+     "13": "Segundo a Marinha Portuguesa, terá sido desactivado em 1926, devido à entrada em funcionamento do Farol de Leça, indicando J. Teixeira de Aguilar, o ano de 1927, pelas mesmas razões, já o IPPAR e o IHRU indicam o ano de 1945 como o ano da sua desactivação, devido às obras de modernização do Farolim de Felgueiras.",
+     "14": "Afastado deste cerca de cinco metros existe uma pequena torre octogonal, de dois pisos, em alvenaria revestia a reboco caiado de branco, com cinco metros de altura.",
+     "15": "Possui uma pequena e íngreme escada exterior em pedra, com guardas de ferro.",
+     "16": "Operacional: Farol histórico Acesso: R. do Monte da Luz Aberto ao público: Só área envolvente Classificação: IIM - Imóvel de Interesse Municipal Outras designações: Farol de Nossa Senhora da Luz, Farol da Luz, Farol do Monte da Luz.",
+     "17": "Nº IPA: PT011312050080",
+     "2": "O farol era constituído por uma pequena torre hexagonal no cimo de um torreão quadrangular no lado Oeste de um edifício de dois andares, encimado por uma lanterna verde, hoje já retirada e substituída por um telhado.",
+     "3": "Foi construído junto da Ermida da Senhora da Luz, à época existente no mesmo local.",
+     "4": "Parece seguro afirmar-se que este foi o primeiro farol propriamente dito que existiu na costa Portuguesa.",
+     "5": "No afloramento granítico foram recentemente descobertas um conjunto de gravuras rupestres.",
+     "6": "O Farol da Senhora da Luz, existiria já desde os finais do século XVII, mantido pela boa vontade da confraria do mesmo nome.",
+     "7": "Em 1758, 1 de Fevereiro, por alvará do Marquês de Pombal é determinada a construção de um farol devido as dificuldades de entrada no Rio Douro.",
+     "8": "Em 1761 estava construído e já dotado de uma estrutura capaz de lhe granjear a designação de farol, sendo assim, o primeiro farol que existiu na costa portuguesa.",
+     "9": "Em 1814 foi destruído por um raio, mas foi recuperado e sucessivamente modernizado."
+    },
+    "ref": "Q10280141"
+   }
+  ],
+  "legenda": null,
+  "nome": "Farol da Senhora da Luz",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10280175",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Farol de São Miguel-O-Anjo, também conhecido por Torre, Capela ou Ermida de São Miguel-O-Anjo, é um primitivo farol português, classificado como Imóvel de Interesse Público (IIP), que se localiza na Cantareira, Cais do Marégrafo, na freguesia da Foz do Douro, Cidade do Porto.",
+     "10": "A comprová-lo existe um manuscrito antigo que afirma «existir uma grimpa no topo da abóbada que servia de respiradouro ao farol» Em 1527, foi mandado construir, conforme reza uma inscrição latina na parede voltada para o rio, que traduzida diz: \"Miguel da Silva, bispo eleito de Viseu, mandou construir esta torre para dirigir a navegação, ele mesmo deu e consignou campos comprados com o seu dinheiro, com o rendimento dos quais foram acesos fogos de noite perpetuamente na torre, no ano de 1527\".",
+     "11": "Em 1841 foi construído um edifício anexo à Capela-Farol, para aí instalar um posto da Guarda-Fiscal.",
+     "12": "Em 1852 foi edificada uma torre anexa, com 3 pisos, onde foi instalada uma estação telegráfica.",
+     "13": "Em 1951 foi classificado como Imóvel de Interesse Público.",
+     "14": "Operacional: Farol histórico.",
+     "15": "Acesso: R. do Passeio Alegre.",
+     "16": "Aberto ao público: Só área envolvente.",
+     "17": "Classificação: IIP - Imóvel de Interesse Público.",
+     "18": "Outras designações: Torre, Capela ou Ermida de São Miguel-O-Anjo.",
+     "19": "Nº IPA: PT011312050029",
+     "2": "Primeiro edifício puramente renascentista datado, em Portugal e um dos mais antigos da Europa.",
+     "3": "Trata-se de uma torre quadrangular em cantaria de granito encimada por uma cúpula de tijolo com oito gomos, formando uma pequena abóbada, rebocada e caiada de branco, que contém uma grade de ferro a substituir a primitiva balaustrada, apoiada numa cornija lavrada, que encima as quatro paredes do edifício.",
+     "4": "O seu interior apresenta uma forma octogonal, com três nichos com o formato de conchas, incrustados na parede do lado do rio.",
+     "5": "Em cada nicho haveria uma imagem.",
+     "6": "O central, mais alto que os outros dois tinha um pequeno altar na sua base.",
+     "7": "Uma escada em caracol, incrustada na parede junto à porta, faculta o acesso à cobertura.",
+     "8": "Quanto ao lugar onde estaria situada a luz do farol, o edifício não mostra o mais leve sinal.",
+     "9": "Segundo alguns era no interior da torre, em frente à vidraça da janela da parede oeste, hoje tapada pelo edifício da Guarda-Fiscal, que estava posta a candeia que alumiava o farol."
+    },
+    "ref": "Q10280175"
+   }
+  ],
+  "legenda": null,
+  "nome": "Farol de São Miguel-o-Anjo",
+  "tipo": "monumento"
+ }
+]

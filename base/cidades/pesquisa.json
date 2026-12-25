@@ -1,0 +1,99 @@
+[
+ {
+  "concelho": "Porto",
+  "nome": "Túnel da Ribeira",
+  "p": [
+   41.141414,
+   -8.611841
+  ],
+  "url": "https://www.porto.pt/pt/noticia/historias-da-cidade-a-ribeira-teve-o-primeiro-tunel-rodoviario-do-pais",
+  "titulo": "porto.pt: Histórias da cidade, o Túnel da Ribeira",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "arquitectura",
+    "texto": "Aberto em 1952 e com cerca de 200 metros, o Túnel da Ribeira foi o primeiro túnel rodoviário construído em Portugal."
+   },
+   {
+    "faceta": "antes",
+    "texto": "O túnel nasceu de um plano falhado. A ideia inicial era levar a marginal da Ponte Luiz I até à Foz e, na Ribeira, a estrada passaria por cima de grandes arcos de granito. Nunca se fez."
+   },
+   {
+    "faceta": "historia",
+    "texto": "As obras do Túnel da Ribeira começaram em 1947, e logo nesse ano abateu parte da Capela do Ferro. A inauguração foi a 28 de maio de 1952, pelo Presidente da República, general Craveiro Lopes."
+   },
+   {
+    "faceta": "nome",
+    "texto": "Só em 2011 o nome Túnel da Ribeira passou a constar oficialmente da toponímia do Porto."
+   }
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "nome": "Jardim de João Chagas",
+  "p": [
+   41.145664,
+   -8.616478
+  ],
+  "url": "https://www.jn.pt/arquivo/artigo/nomes-e-actividades-de-certas-ruas-da-cidade/934186",
+  "titulo": "Jornal de Notícias: Nomes e actividades de certas ruas da cidade (2008)",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Toda a gente continua a dizer Cordoaria, mas o nome oficial é Jardim de João Chagas. Segundo o Jornal de Notícias, num texto de 2008, nenhum topónimo oficial do Porto recorda os cordoeiros."
+   }
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "nome": "Rua de Azevedo de Albuquerque",
+  "p": [
+   41.145797,
+   -8.618533
+  ],
+  "url": "https://www.jn.pt/arquivo/artigo/nomes-e-actividades-de-certas-ruas-da-cidade/934186",
+  "titulo": "Jornal de Notícias: Nomes e actividades de certas ruas da cidade (2008)",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Esta rua chamou-se Rua dos Fogueteiros, por causa das oficinas que faziam os foguetes das romarias do Norte. O nome actual homenageia Azevedo de Albuquerque, professor da Escola Politécnica e um dos homens por trás da revolta republicana de 31 de Janeiro."
+   }
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "nome": "Travessa do Campo 24 de Agosto",
+  "p": [
+   41.150527,
+   -8.597224
+  ],
+  "url": "https://www.jn.pt/arquivo/artigo/nomes-e-actividades-de-certas-ruas-da-cidade/934186",
+  "titulo": "Jornal de Notícias: Nomes e actividades de certas ruas da cidade (2008)",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Este arruamento chamava-se Travessa da Feiticeira. Um edital da Câmara, em 1875, acabou com esse nome e ligou-a ao 24 de Agosto, data que dá nome ao campo vizinho."
+   }
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "nome": "Rua de Mouzinho da Silveira",
+  "p": [
+   41.144845,
+   -8.611345
+  ],
+  "url": "https://www.jn.pt/arquivo/artigo/nomes-e-actividades-de-certas-ruas-da-cidade/934186",
+  "titulo": "Jornal de Notícias: Nomes e actividades de certas ruas da cidade (2008)",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "antes",
+    "texto": "Para abrir a Rua de Mouzinho da Silveira, desapareceu a Rua da Biquinha. Devia o nome a uma fonte que havia por ali, e o povo acreditava que a sua água tratava doenças dos olhos."
+   }
+  ]
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "concelho": "Aveiro",
+  "nome": "Aveiro",
+  "url": "https://www.cm-aveiro.pt/municipio/historia/aveirenses-ilustres",
+  "titulo": "Câmara Municipal de Aveiro: Aveirenses Ilustres",
+  "recolhido": "2026-12-24",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "gente",
+    "texto": "Antónia Rodrigues terá nascido em Aveiro, provavelmente em 1580, e aos quinze anos partiu para Mazagão apresentando-se como homem. Acabou nomeada cavaleira aveirense pelas suas ações."
+   },
+   {
+    "faceta": "gente",
+    "texto": "Aires Barbosa nasceu em Aveiro em 1470, foi professor em Salamanca e recebeu o epíteto de Mestre Grego."
+   }
+  ]
+ }
+]

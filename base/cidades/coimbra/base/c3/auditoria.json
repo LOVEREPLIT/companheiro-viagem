@@ -1,0 +1,307 @@
+{
+ "amostra_sha256": "e6fe4e41ab759c564d9b5a4e4e12b15a9c16d55c08293cc5c28c319618e47931",
+ "data": "2026-12-24",
+ "auditor": "claude-opus",
+ "itens": [
+  {
+   "id": "f:00e51e68cc53",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:02b7f0e51ff9",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:083812a22b27",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0d9ebef5b332",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0e564eddaf23",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0f005361d371",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:10095bf8ad55",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:16847aeb2e54",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:196fbce7ec5b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1da063259ce4",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:20d4a5e42657",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2338316a86e8",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:29fa9c1e5583",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2bfa49290117",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2c6186b538a3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:321c1833a05d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4971335e15ca",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4e658d796063",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4f629a45d8a3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4fedb928217b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:539d4a5e8beb",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5c4ab22bb038",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5dda0f0df509",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5edf2f733434",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:664a5b8c8e46",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:6664ca2c1617",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:68975a5a90e2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:6e2769b5c15f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:79c8a7062caa",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8366b2025866",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:87508ec5651a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:93c79ededd01",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ace083a9b3ef",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ad7b10af7082",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:affde370938c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b03bf462f22a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b35ccc59c18f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b3f7bcb684ac",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b891cb66f4d3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:baa77235c382",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:bb81e1c26455",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c0ec95eb15d1",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c1bc6a8756fd",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c2b3b6f0a503",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c4feab01fd4e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:cdb7541ed35b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d0af7e4cc0c0",
+   "veredicto": "distorcido",
+   "problema": "Facto de outro sítio: a frase citada refere-se ao convento de Santa Clara fundado nos inícios do século XIV (o primitivo, Santa Clara-a-Velha); o texto e o gancho atribuem-no a Santa Clara-a-Nova, como se a Rainha Santa tivesse sido benfeitora deste edifício e o tivesse escolhido para sepultura."
+  },
+  {
+   "id": "f:d16499af186f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d27d7ac47c6d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d72202827d5c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d76b15d800f7",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:db84a3977193",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e5f629a88a9d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:eac7f461f14d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:f04823500b0d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:f64407008525",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:f9b3615b3fa2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:fadbb7c45fa4",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:fc5c82eb141e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ff9333b0a9c0",
+   "veredicto": "ok",
+   "problema": ""
+  }
+ ]
+}

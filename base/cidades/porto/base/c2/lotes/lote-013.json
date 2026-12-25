@@ -1,0 +1,330 @@
+[
+ {
+  "entidade": "porto-pdm:civ:22",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Passo de Santa Anastácia faz parte de um conjunto de cinco capelas/estações construídas entre 1764 e 1767 pelo mestre pedreiro Manuel dos Santos Porto, pertencentes à procissão do Senhor dos Passos.",
+     "10": "A esta confraria competia a organização da procissão do Senhor dos Passos, no quarto domingo da Quaresma.",
+     "11": "Para tal eram armadas todos os anos nas ruas por onde o cortejo passava, um conjunto de estruturas em madeira.",
+     "12": "Sendo esta procissão uma das mais importantes para a paróquia de São João da Foz e terras vizinhas, em 1752 é expressa pelos confrades a vontade de construir estruturas amovíveis em alguns dos passos de Cristo que engrandecessem a sua procissão.",
+     "13": "Em 1764 é celebrado contrato com o mestre pedreiro Manuel dos Santos Porto para construção de cinco capelas que foram abertas ao público no ano de 1767.",
+     "14": "Capela que faz parte de um conjunto de cinco passos pertencentes à antiga e significativa procissão do Senhor dos Passos, acontecimento de especial significado para as populações da Foz do Douro e terras vizinhas.",
+     "2": "Esta pequena capela de arranjo barroco é composta por um só corpo em alvenaria de pedra.",
+     "3": "A frente tem um embasamento com duas almofadas em alto-relevo, dela partindo lateralmente os cunhais em cantaria que emolduram as portas envidraçadas com caixilhos de prumos e ornatos em ferro.",
+     "4": "O vão rematado por um arco policêntrico tem a eixo no entablamento um medalhão de motivos vegetalistas.",
+     "5": "Por cima a cornija é recortada.",
+     "6": "Pequenos ornatos em folha de acanto completam o conjunto.",
+     "7": "Dentro da capela a figuração respeita à posição do passo na procissão.",
+     "8": "Este passo teve em tempos coberto e uma outra porta que lhe foram retirados.",
+     "9": "A Confraria de Nosso Senhor dos Passos e de Nossa Senhora da Soledade tem a sua fundação datável do século XVII, e o título de Real atribuído em 1903 pelo rei D. Carlos."
+    },
+    "ref": "porto-pdm:civ:24"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Passo da Rua de Alto de Vila faz parte de um conjunto de cinco capelas/estações construídas entre 1764 e 1767 pelo mestre pedreiro Manuel dos Santos Porto, pertencentes à procissão do Senhor dos Passos.",
+     "10": "A esta confraria competia a organização da procissão do Senhor dos Passos, no quarto domingo da Quaresma.",
+     "11": "Para tal eram armadas todos os anos nas ruas por onde o cortejo passava, um conjunto de estruturas em madeira.",
+     "12": "Sendo esta procissão uma das mais importantes para a paróquia de São João da Foz e terras vizinhas, em 1752 é expressa pelos confrades a vontade de construir estruturas amovíveis em alguns dos passos de Cristo que engrandecessem a sua procissão.",
+     "13": "Em 1764 é celebrado contrato com o mestre pedreiro Manuel dos Santos Porto para construção de cinco capelas que foram abertas ao público no ano de 1767.",
+     "14": "Capela que faz parte de um conjunto de cinco passos pertencentes à antiga e significativa procissão do Senhor dos Passos, acontecimento de especial significado para as populações da Foz do Douro e terras vizinhas.",
+     "2": "Esta pequena capela de arranjo barroco é composta por um só corpo em alvenaria de pedra.",
+     "3": "A frente tem um embasamento com duas almofadas em alto-relevo, dela partindo lateralmente os cunhais em cantaria que emolduram as portas envidraçadas com caixilhos de prumos e ornatos em ferro.",
+     "4": "O vão rematado por um arco policêntrico tem a eixo no entablamento um medalhão de motivos vegetalistas.",
+     "5": "Por cima a cornija é recortada.",
+     "6": "Pequenos ornatos em folha de acanto completam o conjunto.",
+     "7": "Dentro da capela a figuração respeita à posição do passo na procissão.",
+     "8": "Este passo teve em tempos coberto e uma outra porta que lhe foram retirados.",
+     "9": "A Confraria de Nosso Senhor dos Passos e de Nossa Senhora da Soledade tem a sua fundação datável do século XVII, e o título de Real atribuído em 1903 pelo rei D. Carlos."
+    },
+    "ref": "porto-pdm:civ:22"
+   }
+  ],
+  "legenda": null,
+  "nome": "Passos da Freguesia de S. João da Foz do Douro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:224",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1926, o Padre José Ferreira Gomes apresenta pedido para construção de uma capela, sob a responsabilidade do mestre-de-obras Domingos da Silva Leça.",
+     "10": "Um rendilhado de sucessivas folhas de acanto acompanha, como cercadura, as modinaturas em pedra deste alçado.",
+     "11": "Nesta Capela do Monte Pedral destaca-se o revestimento da sua fachada principal, com azulejos de fabrico da Fábrica do Carvalhinho, em Vila Nova de Gaia.",
+     "12": "Neles estão quatro registos figurativos, três de cenas alusivas à vida de Cristo representando o Bom Pastor, a Paixão e a Salvação, e um da Imaculada Conceição.",
+     "13": "Um rendilhado de sucessivas folhas de acanto acompanha, como cercadura, as modinaturas em pedra deste alçado.",
+     "14": "Foi mandada construir em 1926, por D. António Barbosa Leão, sendo sua padroeira a Imaculada Conceição.",
+     "15": "As obras terminam no ano de 1928, ficando a capela confiada à Congregação dos Padres do Espírito Santo que mais tarde dela se desvinculam.",
+     "16": "Em 1930 são-lhe executadas obras de ampliação que se prolongam por cinco anos.",
+     "17": "Deste período data o revestimento da sua fachada, com painéis de azulejo de fabrico da Fábrica do Carvalhinho, em Vila Nova de Gaia.",
+     "18": "Em 1991, a capela é novamente ampliada e restaurada com projeto do engenheiro Almeida d’Eça Guimarães e da arquiteta Maria Júlia Corte Real.",
+     "2": "Posicionando-se no terreno cercada por pátios, é composta por nave com capela-mor inscrita, seguida da sacristia num corpo mais baixo.",
+     "3": "À entrada, por umas escadas em caracol ascende-se ao coro-alto.",
+     "4": "Em alvenaria e cantaria de pedra de granito, é de arquitetura singela, com vãos definidos por modinaturas de granito decoradas, que sobressaem nas paredes rebocadas a branco.",
+     "5": "Na fachada principal, flanqueada por cunhais de capitel decorado, o portal abre-se ao centro, em arco de volta perfeita acentuado por frisos.",
+     "6": "Sobrepuja-o um friso em arco que se une à rosácea de vitrais coloridos, acompanhados por uma cercadura em pedra decorada por quatro pontas de diamante.",
+     "7": "O entablamento, composto por frisos e cornija, ergue-se em empena triangular, rematada nos extremos por dois vasos com fogaréus e ao centro por uma cruz em pedra.",
+     "8": "Este alçado está revestido por azulejos de fabrico da Fábrica do Carvalhinho, em Vila Nova de Gaia.",
+     "9": "Neles estão quatro registos figurativos, três de cenas alusivas à vida de Cristo representando o Bom Pastor, a Paixão e a Salvação, e um da Imaculada Conceição."
+    },
+    "ref": "porto-pdm:civ:224"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Monte Pedral",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:23",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Passo da Rua Bela faz parte de um conjunto de cinco capelas/estações construídas entre 1764 e 1767, pelo mestre pedreiro Manuel dos Santos Porto, pertencentes à procissão do Senhor dos Passos.",
+     "10": "A esta confraria competia a organização da procissão do Senhor dos Passos, no quarto domingo da Quaresma.",
+     "11": "Para tal eram armadas todos os anos nas ruas por onde o cortejo passava, um conjunto de estruturas em madeira.",
+     "12": "Sendo esta procissão uma das mais importantes para a paróquia de São João da Foz e terras vizinhas, em 1752 é expressa pelos confrades a vontade de construir estruturas amovíveis em alguns dos passos de Cristo que engrandecessem a sua procissão.",
+     "13": "Em 1764 é celebrado contrato com o mestre pedreiro Manuel dos Santos Porto para construção de cinco capelas que foram abertas ao público no ano de 1767.",
+     "14": "Capela que faz parte de um conjunto de cinco passos pertencentes à antiga e significativa procissão do Senhor dos Passos, acontecimento de especial significado para as populações da Foz do Douro e terras vizinhas.",
+     "2": "Esta pequena capela de arranjo barroco é composta por um só corpo em alvenaria de pedra.",
+     "3": "A frente tem um embasamento com duas almofadas em alto-relevo, dela partindo lateralmente os cunhais em cantaria que emolduram as portas envidraçadas com caixilhos de prumos e ornatos em ferro.",
+     "4": "O vão rematado por um arco policêntrico tem a eixo no entablamento um medalhão de motivos vegetalistas.",
+     "5": "Por cima a cornija é recortada.",
+     "6": "Pequenos ornatos em folha de acanto completam o conjunto.",
+     "7": "Dentro da capela a figuração respeita à posição do passo na procissão.",
+     "8": "Este passo teve em tempos coberto e uma outra porta que lhe foram retirados.",
+     "9": "A Confraria de Nosso Senhor dos Passos e de Nossa Senhora da Soledade tem a sua fundação datável do século XVII, e o título de Real atribuído em 1903 pelo rei D. Carlos."
+    },
+    "ref": "porto-pdm:civ:23"
+   }
+  ],
+  "legenda": null,
+  "nome": "Passos da Freguesia de S. João da Foz do Douro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:244",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De arquitetura revivalista tem implantação em “L”, dispondo de duas frentes de rua e dois corpos que se articulam através de um pátio interior.",
+     "10": "Um friso longitudinal com relevos antecede a platibanda em azulejo relevado de desenho intrincado que se remata com uma fiada de merlões denteados cerâmicos.",
+     "11": "Ao centro da fachada surge um baixo-relevo alusivo à indústria, inserido num frontão triangular geometrizado e coroado por um vaso geometrizado que se repete em ambos os extremos.",
+     "12": "A fachada voltada à rua da Conceição apresenta quatro vãos de porta de verga reta no primeiro nível, todos gradeados com ferro fundido.",
+     "13": "Entre as finas modinaturas em pedra dos vãos surgem painéis figurativos de azulejo.",
+     "14": "No segundo nível apresentam-se cinco vãos, quatro de janela de peito com avental em azulejo pintado com balaústres e ao centro um de sacada, todos de arco em volta perfeita.",
+     "15": "As modinaturas são em pedra de granito que se completa com cercaduras decorativas pintadas no azulejo que reveste a fachada.",
+     "16": "O entablamento preenche-se com frisos de azulejo relevado e remata-se com merlões geometrizados.",
+     "17": "Ao centro, um frontão apresenta um baixo-relevo alusivo à indústria.",
+     "18": "No interior deste edifício destacam-se as decorações em estuque, azulejo, ferro fundido que surge em colunas e na estrutura reticulada do teto no segundo nível, madeiramentos e lambris entre muitos outros pormenores decorativos.",
+     "19": "Construção que se destaca pela riqueza dos aspetos técnicos e decorativos dos seus revestimentos em cerâmica, também utilizados enquanto elementos funcionais como guardas, pelas caixilharias em madeira, diversos estuques, painéis decorativos, elementos e gradeamentos em ferro fundido.",
+     "2": "Com dois níveis e ocupação do vão do telhado, a fachada voltada à rua de José Falcão apresenta um revestimento azulejar revivalista em estilo neoárabe com apontamentos Arte Nova, e a fachada voltada à rua da Conceição um estilo mais clássico.",
+     "20": "A Fábrica de Cerâmicas das Devesas foi fundada em 1865 por António Almeida da Costa, José Joaquim Teixeira Lopes e Feliciano Rodrigues da Rocha apresentando, em 1899, pedido de construção do seu depósito de materiais na cidade do Porto, erguido no ano de 1901.",
+     "21": "Este edifício serviria enquanto armazém, mostruário e comercialização dos materiais produzidos por uma das mais importantes e inovadoras indústrias do ramo.",
+     "22": "Após a morte de António Almeida da Costa, em 1915, e de José Joaquim Teixeira Lopes, em 1918, a fábrica entra em declínio, passando a dedicar-se à produção de materiais para a construção civil.",
+     "23": "Encerra na década de 1980.",
+     "3": "Na primeira surgem cinco vãos de arco pleno, o do centro em porta, todos gradeados com duas folhas de abrir com bandeira fixa em ferro fundido.",
+     "4": "Nos aventais das janelas surgem painéis de azulejos com cercadura e os vãos apresentam modinaturas recortadas e moduladas flanqueadas por pilastras em azulejo decorativo relevado, que se salientam num expressivo “tapete” de azulejo polícromo com cercaduras.",
+     "5": "Acima, no segundo nível, abrem-se cinco vãos com ombreiras cerâmicas de pequenas colunas com capitéis decorados, sendo o central servido por uma varanda com guardas em faiança decorativa.",
+     "6": "Para esta abre-se um vão de porta de arco em ferradura apontado, delimitado por cercaduras em meios círculos e modinaturas cerâmicas relevadas extremamente ornamentadas.",
+     "7": "De cada lado deste elemento central apresenta-se um conjunto de dois vãos, cada um com duas janelas geminadas em arco de ferradura coroado por modinaturas relevadas.",
+     "8": "Os aventais apresentam-se decorados e os paramentos revestidos por “tapetes” com cercaduras.",
+     "9": "As caixilharias em madeira acompanham a profusão da decoração com ressaltos, talhe e bandeiras decorativas."
+    },
+    "ref": "porto-pdm:civ:244"
+   }
+  ],
+  "legenda": null,
+  "nome": "Depósito de Materiais da Companhia Cerâmica das Devesas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:246",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Mandou edificar esta capela e casa da quinta João António Monteiro de Azevedo, descendente de Manuel Monteiro, enfiteuta dos terrenos do Casal do Pinheiro, em 1725 pertença da Misericórdia.",
+     "10": "Em 1788, o padre Agostinho Rebelo da Costa descreve a quinta «enriquecida com uma asseada capela», na qual se inicia a construção «de uma grande casa em figura de palácio, pertencente a João António Monteiro de Azevedo, cavaleiro professo na Ordem de Santiago».",
+     "11": "Em 1853, Maria Maximiana de Sousa Pimentel e Camilo Aureliano da Silva Sousa hipotecam a Quinta do Pinheiro e em 1880 transfere-se para esta quinta o Instituto Escolar de S. Domingos instalado na rua da Sovela.",
+     "12": "Cerca de 1882, Manuel Francisco da Silva origina a Escola Académica através da fusão de outras três: o Instituto Minerva, o Instituto de S. Domingos e o Colégio de S. Lázaro.",
+     "13": "Local de culto, referência da comunidade.",
+     "2": "Com risco atribuído por alguns autores a Nicolau Nasoni, o pequeno templo é de uma só nave com capela-mor embebida e dedicado a Nossa Senhora da Conceição.",
+     "3": "Na sua fachada está uma inscrição em latim.",
+     "4": "Confrontando do seu lado esquerdo está uma casa de grande porte de gosto classicizante que ostenta a arquitetura de época.",
+     "5": "As suas referências remontam ao ano de 1508 como «campo no Casal do Pinheiro, junto aos Carvalhos do Monte», então vendido por João Rodrigues de Avelar e sua mulher Grácia Luís.",
+     "6": "No ano de 1533, este casal é descrito com várias árvores de fruto e pombal.",
+     "7": "Em 1661, conhecida como Quinta do Laranjal de Cima, a quinta passa para a posse da Misericórdia que a empraza em 1725 a Manuel Monteiro.",
+     "8": "Em 1747, a propriedade é retalhada para urbanização e a rua do Pinheiro aberta como rua da Misericórdia.",
+     "9": "Em 1761, João de Almada e Melo iniciou o seu o Plano de Urbanização que incluía a abertura de várias vias, entre elas as ruas dos Almadas e da Conceição."
+    },
+    "ref": "porto-pdm:civ:246"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Pinheiro ou de Nossa Senhora da Conceição e Casa anexa",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:25",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Passo do Largo do Rio da Bica faz parte de um conjunto de cinco capelas/estações construídas entre 1764 e 1767 pelo mestre pedreiro Manuel dos Santos Porto, pertencentes à procissão do Senhor dos Passos.",
+     "10": "A esta confraria competia a organização da procissão do Senhor dos Passos, no quarto domingo da Quaresma.",
+     "11": "Para tal eram armadas todos os anos nas ruas por onde o cortejo passava, um conjunto de estruturas em madeira.",
+     "12": "Sendo esta procissão uma das mais importantes para a paróquia de São João da Foz e terras vizinhas, em 1752 é expressa pelos confrades a vontade de construir estruturas amovíveis em alguns dos passos de Cristo que engrandecessem a sua procissão.",
+     "13": "Em 1764 é celebrado contrato com o mestre pedreiro Manuel dos Santos Porto para construção de cinco capelas que foram abertas ao público no ano de 1767.",
+     "14": "Capela que faz parte de um conjunto de cinco passos pertencentes à antiga e significativa procissão do Senhor dos Passos, acontecimento de especial significado para as populações da Foz do Douro e terras vizinhas.",
+     "2": "Esta pequena capela de arranjo barroco é composta por um só corpo em alvenaria de pedra.",
+     "3": "A frente tem um embasamento com duas almofadas em alto-relevo, dela partindo lateralmente os cunhais em cantaria que emolduram as portas envidraçadas com caixilhos de prumos e ornatos em ferro.",
+     "4": "O vão rematado por um arco policêntrico tem a eixo no entablamento um medalhão de motivos vegetalistas.",
+     "5": "Por cima a cornija é recortada.",
+     "6": "Pequenos ornatos em folha de acanto completam o conjunto.",
+     "7": "Dentro da capela a figuração respeita à posição do passo na procissão.",
+     "8": "Este passo teve em tempos coberto e uma outra porta que lhe foram retirados.",
+     "9": "A Confraria de Nosso Senhor dos Passos e de Nossa Senhora da Soledade tem a sua fundação datável do século XVII, e o título de Real atribuído em 1903 pelo rei D. Carlos."
+    },
+    "ref": "porto-pdm:civ:25"
+   }
+  ],
+  "legenda": null,
+  "nome": "Passos da Freguesia de S. João da Foz do Douro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:252",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "A Quinta da Revolta, complexo agrícola e residencial, localiza-se numa plataforma elevada, tendo origem entre os séculos XVII e XVIII.",
+     "10": "Em 1690 aqui vivia Miguel Alvo Godinho, que viria a morrer solteiro, sendo herdeiro seu irmão Pantaleão Alvo Godinho Perestrelo, casado na Casa de Azevedo.",
+     "11": "Sucedeu-lhe o filho José Alvo Godinho Brandão Perestrelo de Azevedo, membro da Junta Provisional do Governo Supremo, instituída em 1822.",
+     "12": "Posteriormente, a Quinta entrou na posse dos Viscondes de Balsemão, que a venderam em 1867, a José Duarte de Oliveira, grande viticultor e escritor.",
+     "13": "Já em 1918, passou para a posse da firma Moreira da Silva & Filhos, atual proprietária.",
+     "14": "Espaço organizado pela articulação da casa de habitação com os seus jardins e terrenos de exploração agrícola, documentando vivências setecentistas.",
+     "2": "A casa apalaçada tem planta em L e desenvolve-se em piso térreo e andar nobre, no qual se abrem sete vãos, dois deles de sacada.",
+     "3": "Em frente, um terreiro com jardim que se estrutura em torno de um tanque circular.",
+     "4": "A capela, adossada à extremidade direita da fachada principal, é da invocação de Nossa Senhora da Conceição.",
+     "5": "Nela se salienta o portal de verga curva, coroado por um frontão e janelão.",
+     "6": "No portão encontram-se esculpidas as armas dos Alvo Brandão de Azevedo, em estilo rocaille.",
+     "7": "De contexto barroco, a casa ostenta o formulário e elementos decorativos próprios de época construtiva.",
+     "8": "Na capela salientam-se os azulejos policromados oitocentistas.",
+     "9": "Do nome Revolta pouco se sabe, vindo talvez de alguma revolta na sua envolvência, durante as invasões francesas ou de outra época."
+    },
+    "ref": "porto-pdm:civ:252"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa e Quinta da Revolta",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "porto-pdm:civ:253",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1914, Alfredo Pinto da Cunha apresenta pedido para construção da sua ourivesaria, com projeto do arquiteto Francisco de Oliveira Ferreira.",
+     "10": "De gosto Arte Nova e Rocaille esta devanture é considerada um dos trabalhos de excelência da arte do ferro.",
+     "11": "Devanture em ferro fundido enquadrada por modinaturas em mármore Lioz lavrado com aplicações em ferro e peça escultórica «Grupo de Amores» a coroar o conjunto.",
+     "12": "É considerada uma das mais relevantes devantures da “arquitetura do ferro” com referências à Arte Nova e Rocaille, executada nas oficinas da Companhia Aliança.",
+     "2": "No primeiro nível do edifício de gosto Arte Nova, abre-se à esquerda uma porta de arco pleno em modinaturas de mármore, com ombreiras estriadas e finalizadas com dois frisos nas impostas, tendo a da direita uma cártula em ferro com um camafeu ao centro, estética que se repete simetricamente na montra.",
+     "3": "Geminando nesta imposta, surge à direita o arco abatido do vão da loja, de caixilharia tripartida em ferro fundido.",
+     "4": "Ao centro está a porta cuja padieira é em frontão com volutas, com folha montante ao centro.",
+     "5": "Duas guirlandas e dois pendentes de folhagens completam o conjunto.",
+     "6": "Abaixo, os socos das montras são em mármore almofadado contracurvado em volutas ornamentadas por frisos e aplicações de ferro fundido.",
+     "7": "Sobrepuja o arco abatido da loja um frontão de volutas quebrado.",
+     "8": "Ao centro deste está a peça escultórica «Grupo de Amores», da autoria do escultor José de Oliveira Ferreira, irmão do arquiteto projetista.",
+     "9": "No interior do estabelecimento destacam-se as peças de mobiliário, os estuques trabalhados e pintados."
+    },
+    "ref": "porto-pdm:civ:253"
+   }
+  ],
+  "legenda": null,
+  "nome": "Imóvel onde se encontra a Ourivesaria Cunha, incluindo a Ourivesaria Cunha e o seu recheio, Rua de 31 de Janeiro, 200-202",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:256",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa de habitação dos bispos portuenses, a construção do paço inicial data do segundo quartel do século XII tendo posteriormente sofrido diversos períodos de obras de ampliação, renovação e conservação.",
+     "10": "Em 1394 é celebrado o casamento entre D. João I e D. Filipa de Lencastre nessa primitiva casa.",
+     "11": "Entre 1454 e 1456, durante o bispado de D. Luís Pires foram executadas obras, entre elas uma grande escadaria sobre arcos de cantaria com as armas do bispo.",
+     "12": "Entre 1507 e 1537, o paço é ampliado e recebe as armas do bispo D. Pedro da Costa.",
+     "13": "Novamente, em 1574-1578, sofre obras da lavra do bispo D. Aires da Silva em diversas áreas.",
+     "14": "Entre 1619 e 1627, o bispo D. Rodrigo da Cunha remodela o portal principal com as suas armas e várias salas e, entre 1673 e 1683, surgem novas remodelações sob a responsabilidade do bispo D. Fernando Correia de Lacerda.",
+     "15": "Nos finais de seiscentos, Frei Manuel Pereira de Novais refere-se ao antigo paço como uma magnífica e ricamente decorada habitação, com salas, escadaria e uma vista soberba sobre o rio Douro.",
+     "16": "De 1707 a 1717 são executados diversos melhoramentos, abertas novas janelas e construída a nova Casa da Câmara Eclesiástica sob a alçada do bispo D. Tomás de Almeida que, indo para Lisboa pouco depois, deixa a diocese em sede vacante.",
+     "17": "Durante este período, o Cabido assegura diversas obras de remodelação, conservação e reforma, dando em 1734 o projeto principal ao arquiteto Nicolau Nasoni.",
+     "18": "Em 1771-1783, segundo Agostinho Rebelo da Costa, o bispo D. Frei João Rafael de Mendonça manda reedificar o paço, obras que se prolongam no tempo uma vez que só nos inícios do século XIX é construída a clarabóia sobre a escadaria monumental e realizado o revestimento com estuques e pinturas.",
+     "19": "Durante o Cerco do Porto o Paço Episcopal é danificado, nele instalando-se uma bateria de defesa.",
+     "2": "De feição barroca, rococó e neoclássica, um imponente volume em “U” ergue-se no terreiro da Sé, com o prolongamento da ala da fachada principal para nascente que, em tardoz, acompanha o jardim intimista voltado à paisagem do rio Douro.",
+     "20": "Os estragos são reparados entre 1843 e 1854 e outras obras se lhes sucedem.",
+     "21": "Aqui se instalaram os Paços do Concelho entre os anos de 1916 e 1956.",
+     "3": "Com três níveis, expressivos cunhais em pedra flanqueiam o alçado principal, organizado com um imponente eixo verticalizado que se inicia ao centro no portal de entrada e se prolonga verticalmente numa porta de sacada, coroada por uma ostensiva pedra de armas.",
+     "4": "Esta prolonga-se lavrada no entablamento, encimada por um frontão curvo interrompido.",
+     "5": "De cada lado deste eixo repetem-se seis vãos de janelas e de janela de sacada por nível, todos em modinaturas recordadas de pedra de granito ostentando um desenho hierarquizado.",
+     "6": "Em todas as restantes fachadas surgem iguais pormenores decorativos que acompanham a regularidade das fenestrações.",
+     "7": "No interior salientam-se os madeiramentos, o granito sempre presente, ou no pavimento ou nas cantarias lavradas e ornamentos, estuques e pinturas entre muitos outros pormenores.",
+     "8": "Construção que se prolongou e completou ao longo de séculos, ostenta belas cantarias lavradas em pedra de granito, gradeamentos em ferro forjado, caixilharias em madeira, madeiramentos e estuques pintados, nela salientando-se entre outros elementos, a sua escadaria interior com as suas decorações.",
+     "9": "Casa de habitação dos bispos portuenses, a construção do paço inicial data do segundo quartel do século XII."
+    },
+    "ref": "porto-pdm:civ:256"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paço episcopal",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:27",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Sobre uma anterior implantação datável de 1923, em 1949, Francisco Manuel Fernandes Borges apresenta pedido para modificar a sua habitação, com projeto dos arquitetos Viana de Lima e Agostinho Ricca.",
+     "10": "Ao centro está uma larga taça diretamente assente no solo, alimentada por uma bica inserida numa cártula de volutas, encimada por um arranjo decorativo de meios vasos coroados por folhas de acanto.",
+     "11": "Um frontão curvo flanqueia-se por volutas e apoia dois fogaréus que enquadram um ornato.",
+     "12": "A casa de habitação rodeia-se por um jardim de contemplação, conjunto em tempos completado pela existência de um frondoso parque no seu logradouro.",
+     "13": "O jardim estrutura-se em canteiros relvados que ainda apresentam altas árvores acompanhadas de arbustos e outra vegetação, relacionando o espaço exterior com o da habitação.",
+     "14": "Nos relvados dispõem-se lagos e uma fonte monumental de feição barroca executada em pedra de granito lavrada.",
+     "2": "A casa apresenta implantação longitudinal posicionando-se paralela à Rua de Pereira Reis.",
+     "3": "Rodeia-a um extenso jardim de contemplação estruturado por canteiros relvados com altas árvores e arbustos que relembram a anterior mata do seu logradouro.",
+     "4": "Com três níveis, a fachada principal apresenta uma certa moderna monumentalidade campestre, marcando a entrada principal com um pórtico sobre quatro colunas dóricas que se desenvolve num largo terraço no nível superior.",
+     "5": "De cada lado deste eixo central surgem largos vãos que permitem o usufruto visual do jardim.",
+     "6": "Diversos volumes articulam-se e recortam-se do corpo principal animando as volumetrias dos telhados de várias águas.",
+     "7": "Esta arquitetura completa-se nas expressivas molduras e caixilharias dos vãos que se salientam pela cor e nos gradeamentos que acompanham o terraço e as diversas varandas, tudo pontuado de sóbrios pormenores.",
+     "8": "No exterior, a habitação estende-se no jardim que ainda mantém uma fonte monumental em pedra.",
+     "9": "De feição barroca, esta tem um alto espaldar recortado por modinaturas decoradas com festões em contra-arco."
+    },
+    "ref": "porto-pdm:civ:27"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício na Rua de Pereira Reis",
+  "tipo": "monumento"
+ }
+]

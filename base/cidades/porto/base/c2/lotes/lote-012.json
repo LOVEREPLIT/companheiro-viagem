@@ -1,0 +1,334 @@
+[
+ {
+  "entidade": "porto-pdm:civ:1774",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Templo barroco com características maneiristas, apresenta nave única e capela-mor retangular com a torre sineira quadrangular adossada.",
+     "10": "Acima está um frontão triangular ressaltado, com o símbolo do sol no tímpano.",
+     "11": "Na prumada das altas pilastras laterais surgem quatro fogaréus e, ao centro, uma cruz em pedra, sobre acrotério de volutas e folhagens.",
+     "12": "As restantes fachadas desta igreja apresentam-se rebocadas, com embasamento em pedra de granito, cunhais e modinaturas de pedra nas fenestrações.",
+     "13": "A torre sineira é em cantaria aparente, e rematado por coruchéu em pedra rematado por uma cruz metálica inserida em esfera sobre um pináculo.",
+     "14": "No interior, decorações em estuque lavrado na abóbada de berço, talha dourada e gradeamentos em ferro forjado sobressaem nas paredes, pilastras e outros ornatos em cantaria lavrada aparente.",
+     "15": "Um coro-alto sobre um arco abatido acolhe o órgão de tubos datável de 1869, da autoria do organeiro José Joaquim da Fonseca.",
+     "16": "Retábulos, sanefas, varandins dos púlpitos e outros elementos são em talha dourada.",
+     "17": "Neste templo salienta-se as suas cantarias lavradas, os retábulos em talhada dourada, os gradeamentos em ferro forjado, azulejos e figuração entre outros pormenores, Em 1874, um incêndio lavrou no interior desta igreja, destruindo-lhe o altar de Nossa Senhora da Vitória.",
+     "18": "Foi então encomendado ao escultor Soares dos Reis uma escultura para substituição da primeira.",
+     "19": "O rosto da senhora passou então a ter uma compleição modesta e única, que não sendo do agradado da Confraria enquanto imagem digna para a santa, a mesma mandou modificar com a troca da cabeça por outra de imagem mais consentânea.",
+     "2": "A norte está a sacristia e a residência paroquial.",
+     "20": "A cabeça original é guardada na igreja.",
+     "21": "Cerca de 1539 é edificada uma primitiva capela, pelo bispo D. Frei Marcos de Lisboa, no lugar da antiga Judiaria Nova.",
+     "22": "Em 1583 é criada a paróquia da Senhora da Vitória e a capela passa a exercer as funções de igreja paroquial.",
+     "23": "Sendo um templo pequeno, em 1604 inicia-se a sua ampliação que termina no ano de 1638.",
+     "24": "Entre 1756 e 1766, o bispo D. Frei António de Sousa manda substituir renovar novamente esta igreja, construindo-se um novo templo inaugurado no ano de 1769, durante um período de sede vacante.",
+     "25": "Durante o Cerco do Porto, face à sua localização, esta igreja é por diversas vezes danificada pela artilharia miguelista, sendo a paróquia transferida para a Igreja de S. Bento da Vitória.",
+     "26": "Desta época restam marcas de impacto na sua parede sul.",
+     "27": "A reconstrução deste templo inicia-se em 1852, terminando um ano depois.",
+     "28": "Em 1874 um incêndio destrói o retábulo de Nossa Senhora da Vitória.",
+     "3": "A fachada é em cantaria de granito aparente, flanqueada por altas pilastras geminadas sobre um embasamento saliente.",
+     "4": "Ao centro abre-se o portal de verga reta, antecedido por duas colunas coríntias, uma de cada lado.",
+     "5": "Após o entablamento, interrompido pela pedra de armas do bispo D. Frei António de Sousa, surge um frontão curvo ressaltado, encimado por um janelão gradeado.",
+     "6": "Este tem verga reta e uma pilastra com capitel de folhas de acanto de cada lado.",
+     "7": "Acima, é rematado por um frontão ondulado interrompido.",
+     "8": "De cada lado deste janelão está um nicho de arco pleno, sobrepujado por um frontão com volutas, interrompido com um ornato em concha.",
+     "9": "Segue o entablamento recortado em ressaltos, ornamentado por frisos e um cimácio, sobre o qual surge uma cornija recortada."
+    },
+    "ref": "porto-pdm:civ:1774"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de Nossa Senhora da Vitória",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1776",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos.",
+     "2": "A fachada principal apresenta janela e porta no primeiro piso, sobrepujadas por quatro cachorros e uma varanda corrida com perfil de época.",
+     "3": "Para esta, no segundo piso, abrem duas portas de lintel corrido.",
+     "4": "Uma cornija remata o conjunto sustentando um beiral de telhões.",
+     "5": "Modinaturas em granito e gradeamento completam a identidade desta arquitetura.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:257"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica que apresenta ao nível do primeiro e segundo pisos, elementos construtivos datáveis de quinhentos.",
+     "2": "Salientando-se pela raridade construtiva fora dos então limites administrativos da cidade do Porto, o primeiro nível apresenta porta e janela e constitui o embasamento de pedra sobre o qual assentavam os restantes pisos da construção inicial, em frontais de madeira.",
+     "3": "Lateralmente tem ainda os avanços das empenas, onde se apoiavam as vigas da anterior fachada.",
+     "4": "Segundo e terceiros níveis apresentam dois vãos em janelas de peito cada, de feição oitocentista.",
+     "5": "Alvenaria e modinaturas em granito completam a identidade arquitetónica desta arquitetura.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos."
+    },
+    "ref": "porto-pdm:civ:1864"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Casal do Pedro, 10",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:178",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, apresenta dois níveis face à via e outros dois em sucessivos recuados.",
+     "2": "No primeiro nível abrem-se quatro vãos de porta geminados, em modinaturas de granito, três deles atualmente dedicados ao comércio.",
+     "3": "Apoiados nas ombreiras, seis cachorros nervurados, dois duplos, sustentam a varanda de pedra do segundo nível.",
+     "4": "Para esta abrem-se dois conjuntos simétricos, cada um composto por dois vãos geminados de porta-janela.",
+     "5": "Logo acima corre uma cornija de peito de rola, onde apoiam telhas de beiral muito salientes.",
+     "6": "Recuado no telhado, erguem-se dois volumes singelos de construção aligeirada, o da direita com uma pequena estufa em ferro forjado na frente.",
+     "7": "Alvenaria e cantaria lavrada de pedra de granito, caixilharias em madeira com desenho de época, gradeamentos em ferro forjado e desenho, proporções e disposição dos vãos, definem em conjunto a identidade desta arquitetura.",
+     "8": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:957"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta quatro níveis, dois face à rua, um muito recuado e o último em ocupação do vão de telhado.",
+     "2": "Em alvenaria e cantaria lavrada de pedra de granito, abrem-se sete vãos no primeiro nível, sendo porta-porta-postigo-porta- postigo -porta-porta, o segundo e o penúltimo transformados em janela, todos em modinaturas de granito.",
+     "3": "Sobrepuja cada um dos vãos de porta, dois cachorros nervurados para sustento de cinco varandas em pedra, cada uma com um vão de porta.",
+     "4": "O entablamento é composto por friso e cornija em pedra, sobre a qual descansam as telhas salientes de beiral.",
+     "5": "Três telhados de três águas terminam num volume muito recuado, com vários vãos de janela e telhado de quatro águas com janelas trapeiras.",
+     "6": "Alvenaria e cantaria lavrada de pedra de granito, caixilharias em madeira, gradeamentos em ferro forjado com pinhas de remate e pisos recuados de construção aligeirada, definem em conjunto a identidade desta arquitetura.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:178"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação e Comércio, Rua de Santo Ildefonso, 269-273",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1780",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Templo de construção setecentista, é composto por nave, capela-mor, sacristia e edifício da confraria.",
+     "10": "Lateralmente, no quarto nível, erguem-se as duas torres sineiras emolduradas por pilastras que terminam nos frisos seguidos de cornija, sobre a qual, nas quatro faces do telhado dos campanários, se dispõem ornatos encimados por uma cruz em ferro.",
+     "11": "A fachada está totalmente revestida por azulejo cerâmico.",
+     "12": "Nas restantes fachadas rebocadas, as janelas têm modinaturas de granito com ornatos salientando-se na fachada tardoz voltada ao rio Douro, um painel cerâmico a azul e branco com as imagens de São Telmo e do Infante D. Henrique confrade desta igreja.",
+     "13": "Por cima estão a data 1394 e a cruz pátea.",
+     "14": "Azulejos exteriores e interiores, pinturas de Silvestro Silvestri, figuração dos altares, arcaz, talha dourada e outros elementos, alguns pertencentes ao Tesouro da Confraria.",
+     "15": "Em 1394, conta a lenda que um conjunto de mareantes a bordo do navio S. Pedro passou por um temporal que o danificou irremediavelmente.",
+     "16": "Desgovernado, a tripulação pediu auxílio a São Pedro Gonçalves Telmo.",
+     "17": "O santo ter-lhes-á aparecido no topo do mastro abrandando a fúria do mar e permitindo que o barco acostasse para conserto.",
+     "18": "Os homens, em troca desta salvação, prometeram construir uma ermida a São Telmo e ao Corpo Santo.",
+     "19": "Voltados ao Porto, o capitão do navio doou terreno para a construção da capela no baldio do Paxam, tendo-se constituído a Confraria das Almas de Massarelos.",
+     "2": "A sua fachada principal apresenta quatro níveis e está dividida em três registos por pilastras.",
+     "20": "A confraria granjeou fama e poder no desempenho de funções bancárias, comerciais e de defesa, chegando a ter frota própria.",
+     "21": "Desta primeira igreja nada resta.",
+     "22": "Em 1640 ter-se-á edificado uma outra, da qual resta a capela-mor sobre o rochedo.",
+     "23": "A igreja atual começou a ser construída em 1776 e passou a igreja matriz quando a igreja de Nossa Senhora da Boa Viagem ficou em ruínas e a respetiva freguesia foi extinta.",
+     "3": "No primeiro nível apresenta-se a porta ao centro, ladeada por colunas e frisos com volutas.",
+     "4": "Acima da verga surge um entablamento decorado e uma cornija onde assenta um frontão partido que emoldura um nicho igualmente decorado e de volta perfeita.",
+     "5": "Dentro está São Telmo.",
+     "6": "A ladear a porta apresentam-se duas janelas engradadas de verga arqueada, com decorações em volutas e concha a eixo.",
+     "7": "No segundo nível surgem outras quatro janelas de formato igual às referidas atrás.",
+     "8": "Unifica este corpo da igreja um largo entablamento entre frisos e cornija, todos circundando um largo óculo ao centro, decorado a eixo com ornatos.",
+     "9": "Acima, no terceiro nível, estão dois relógios emoldurados com pedra e a empena central com volutas, pilastras, friso e cornija, sobre a qual repousam lateralmente dois vasos com fogaréu e ao centro uma alta cruz sobre acrotérios e duas volutas."
+    },
+    "ref": "porto-pdm:civ:1780"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja da Confraria das Almas do Corpo Santo de Massarelos",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1796",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa de habitação oitocentista de quatro níveis, o último em vão do telhado.",
+     "2": "Entre altas pilastras apresenta no primeiro piso cinco vãos em porta-janela-porta-janela-porta, todos de verga em arco abatido e limitados por modinaturas em pedra de granito.",
+     "3": "Acima corre um friso com uma varanda ao centro onde, no segundo nível, abrem três vãos de porta em modinaturas de granito, com um vão de janela em cada extremo.",
+     "4": "No terceiro nível, um friso longitudinal está sobrepujado por aventais em pedra almofadados, correspondentes a cinco vãos de janelas, emoldurados por modinaturas de granito.",
+     "5": "Remata esta fachada um friso e uma cornija que sustentam uma platibanda em pedra.",
+     "6": "Alvenaria, modinaturas e cantaria em pedra de granito, gradeamentos em ferro forjado e fundido e caixilharias em madeira, entre outros pormenores, completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:1857"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De três níveis, a fachada principal apresenta os vãos em modinaturas de granito, ornatos e gradeamentos em ferro ao gosto da época, salientando-se a porta de entrada ao centro, sobrepujada por ornatos e uma varanda individual no segundo nível.",
+     "2": "Está revestida com azulejo de padrão.",
+     "3": "Cantaria e ornatos em pedra de granito, gradeamentos em ferro forjado e fundido, caixilharias em madeira, clarabóia e azulejo de padrão, entre outro pormenores, salientam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:1796"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua da Restauração, 432",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1841",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, apresenta três níveis.",
+     "2": "Conjunto de duas edificações, datáveis do século XVII e XVIII, que apresentam modinaturas e varandas em pedra de granito, cachorros e caixilharias em madeira, com desenho de época e gradeamentos em ferro forjado.",
+     "3": "Arquitetura seiscentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:964"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, são de três níveis, a da direita apresentando mais um nível já modernizado, em recuado.",
+     "2": "Entre pilastras almofadadas, as casas caracterizam-se por vãos em modinaturas de granito de verga reta, algumas decoradas a friso.",
+     "3": "As varandas corridas são sustentadas por cachorros nervurados e gradeadas com ferro forjado.",
+     "4": "Nos remates das fachadas surgem salientes cornijas em pedra almofadada, a da direita com cinco cachorros nervurados, sustentando os beirais em telha dos telhados.",
+     "5": "Alvenaria, cantaria e modinaturas em pedra de granito, gradeamentos em ferro forjado, caixilharias em madeira e revestimento das fachadas a azulejo padrão, em conjunto definem a identidade destas arquiteturas.",
+     "6": "Arquiteturas setecentistas, representativas de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1841"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto de Dois Edifícios de Habitação, Campo dos Mártires da Pátria, 46-47-48",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:203",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1908, o Liceu do Porto desmembra-se em duas unidades, uma delas o Liceu Central da Zona Oriental, depois Liceu Central Alexandre Herculano.",
+     "10": "As fachadas são rebocadas sobre um embasamento em pedra aparelhada, e os vãos dispõem-se ritmadamente definidos por modinaturas em pedra recortadas.",
+     "11": "Conforme a hierarquia dos espaços alternam vergas arqueadas com retas, vãos simples com compostos e decorações em cantaria que se completam no desenho das caixilharias em madeira.",
+     "12": "Simétrica e eclética, a arquitetura desta Escola traduz as teorias e práticas pedagógicas em voga à época, completando-se em espaços ajardinados e pátios intimistas.",
+     "13": "Com projeto da autoria do arquiteto Marques da Silva, esta Escola representa a evolução do ensino secundário no Porto, tendo dotado a sua zona oriental de uma escola equipada funcionalmente segundo as mais modernas teorias e práticas pedagógicas da época.",
+     "2": "Instalado em apertadas instalações cedo se prova necessário a aquisição de maior casa que culmina na construção de um edifício de raiz.",
+     "3": "Com projeto da autoria do arquiteto Marques da Silva, a primeira pedra foi lançada no ano de 1916 e as obras prolongam-se até 1931.",
+     "4": "O terreno está delimitado por um muro de vedação em alvenaria de pedra, escalonado nas laterais e engradado na frente com ferro forjado e fundido.",
+     "5": "Diversos portões apoiam-se em altos esteios em cantaria lavrada.",
+     "6": "No interior, a Escola organiza-se em planta tripartida.",
+     "7": "Ao centro apresenta-se um corpo ladeado por dois volumes laterais que se prolongam, em tardoz, em duas alas.",
+     "8": "Estas encontram um terceiro volume transversal e paralelo ao primeiro organizando um pátio interior.",
+     "9": "De cada lado deste conjunto central, recuando o seu alinhamento, surge um conjunto de três volumes que se articulam formando no seu interior outro pátio."
+    },
+    "ref": "porto-pdm:civ:203"
+   }
+  ],
+  "legenda": null,
+  "nome": "Liceu Alexandre Herculano",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:21",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": ".O Passo do Passeio Alegre faz parte de um conjunto de cinco capelas/estações construídas entre 1764 e 1767 pelo mestre pedreiro Manuel dos Santos Porto, pertencentes à procissão do Senhor dos Passos.",
+     "10": "A esta confraria competia a organização da procissão do Senhor dos Passos, no quarto domingo da Quaresma.",
+     "11": "Para tal eram armadas todos os anos nas ruas por onde o cortejo passava, um conjunto de estruturas em madeira.",
+     "12": "Sendo esta procissão uma das mais importantes para a paróquia de São João da Foz e terras vizinhas, em 1752 é expressa pelos confrades a vontade de construir estruturas amovíveis em alguns dos passos de Cristo que engrandecessem a sua procissão.",
+     "13": "Em 1764 é celebrado contrato com o mestre pedreiro Manuel dos Santos Porto para construção de cinco capelas que foram abertas ao público no ano de 1767.",
+     "14": "Capela que faz parte de um conjunto de cinco passos pertencentes à antiga e significativa procissão do Senhor dos Passos, acontecimento de especial significado para as populações da Foz do Douro e terras vizinhas.",
+     "2": "Esta pequena capela de arranjo barroco é composta por um só corpo em alvenaria de pedra.",
+     "3": "A frente tem um embasamento com duas almofadas em alto-relevo, dela partindo lateralmente os cunhais em cantaria que emolduram as portas envidraçadas com caixilhos de prumos e ornatos em ferro.",
+     "4": "O vão rematado por um arco policêntrico tem a eixo no entablamento um medalhão de motivos vegetalistas.",
+     "5": "Por cima a cornija é recortada.",
+     "6": "Pequenos ornatos em folha de acanto completam o conjunto.",
+     "7": "Dentro da capela a figuração respeita à posição do passo na procissão.",
+     "8": "Este passo teve em tempos coberto e uma outra porta que lhe foram retirados.",
+     "9": "A Confraria de Nosso Senhor dos Passos e de Nossa Senhora da Soledade tem a sua fundação datável do século XVII, e o título de Real atribuído em 1903 pelo rei D. Carlos."
+    },
+    "ref": "porto-pdm:civ:21"
+   }
+  ],
+  "legenda": null,
+  "nome": "Passos da Freguesia de S. João da Foz do Douro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:211",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1859, Joaquim José de Oliveira apresenta pedido para construção da sua casa, depois melhorada em 1879 pelo engenheiro José Joaquim Guimarães Pestana da Silva que também manda construir a sua capela.",
+     "10": "Acompanhada por contrafortes coroados por gárgulas zoomórficas e pináculos elaborados, a nave é única e a capela-mor em semicírculo.",
+     "11": "Altas janelas de arco apontado estão preenchidas por vitrais coloridos que acompanham as fachadas laterais da capela.",
+     "12": "Do seu lado esquerdo, junto à passagem de ligação com a casa, surge uma torre ortogonal e depois o volume da sacristia.",
+     "13": "A nave é coberta por abóbadas de nervuras quadripartidas com toros duplos e fechos decorados.",
+     "14": "As colunas são decoradas por capitéis vegetalistas e as paredes e os tetos são estucados e com pinturas inspiradas nas da Sainte Chapelle.",
+     "15": "O púlpito é em pedra e o altar-mor em bronze com sete nichos abertos com imagens.",
+     "16": "Considerada um dos raros exemplares neogóticos existentes, ostenta figuração da autoria do escultor Soares dos Reis, estuques, pinturas, cantarias lavradas e altar-mor em cobre, entre muitos outros elementos e pormenores decorativos inspirados no gótico.",
+     "2": "Raro exemplar neogótico, a capela desta casa é da autoria do engenheiro José de Macedo Araújo Júnior e surge no seu jardim com entrada pela rua do Almada.",
+     "3": "Um corpo em estrutura decorada de ferro fundido e vidro permite a passagem entre a casa e a sua capela que se ergue sobre um piso dedicado à habitação do capelão.",
+     "4": "Na frente um muro de vedação em cantaria apresenta gradeamentos e portão em ferro fundido, acedendo-se por uma escadaria à porta do templo.",
+     "5": "Esta é antecedida por uma torre que se eleva sobre uma abóbada de cruzaria quadripartida flanqueada por contrafortes.",
+     "6": "No segundo registo da torre surge uma rosácea quadrilobada preenchida por vitrais coloridos.",
+     "7": "Logo acima está um relógio e, por último, surge em cada face um conjunto de duas janelas geminadas de arco quebrado antecedendo um entablamento em friso e cornija que se quebram ao centro em frontões triangulares.",
+     "8": "Elaborados pináculos e ornatos acompanham esta base donde se ergue um coruchéu piramidal em pedra com respiros trilobados e rematado por uma cruz ornamentada em ferro.",
+     "9": "Na fachada da capela, ladeando a torre, estão dois baldaquinos com a figura de S. José à esquerda e de S. Joaquim à direita, esculturas da autoria de Soares dos Reis."
+    },
+    "ref": "porto-pdm:civ:211"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Divino Coração de Jesus, também denominada «Capela dos Pestanas»",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:212",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto barroco e neoclássico de dois corpos, um inicial remodelado e outro datável de oitocentos, com a igreja ao centro em alinhamento mais avançado.",
+     "10": "Conjunto barroco onde se salientam as cantarias lavradas de pedra de granito, azulejos de revestimento, painéis, altares em talha dourada, estuques e madeiramentos entre outros pormenores.",
+     "11": "Em 1718 morre o Padre Manuel de Passos Castro que deixa em legado à Misericórdia do Porto, um avultado valor que deveria reverter a favor de órfãs.",
+     "12": "Em 1722 é aprovado pela Irmandade a constituição de um Recolhimento para as Meninas Órfãs sendo escolhido um terreno em S. Lázaro onde a Misericórdia já possuía uma igreja.",
+     "13": "Com desenho do Mestre António Pereira, as obras iniciam-se em 1724, sendo concluídas, após diversos legados e dádivas, no ano de 1763 com a conclusão da igreja.",
+     "14": "Já em oitocentos, as instalações sofrem diversas obras, sendo alargadas, melhoradas e adaptadas face ao crescente número de jovens que as utilizavam.",
+     "15": "De referir, segundo alguns autores, a eventualidade de Nicolau Nasoni ter contribuído para o desenho da planta da igreja de Nossa Senhora da Esperança, sem ter acompanhado a obra.",
+     "2": "O Recolhimento apresenta desenho singelo e regular, de dois níveis, com vãos enquadrados em modinaturas de granito.",
+     "3": "A igreja salienta-se pela sua decoração mais exuberante, apresentando uma fachada flanqueada por cunhais com o portal ao centro.",
+     "4": "Este emoldura-se, em ressaltos, por duas pilastras almofadadas, encimadas por um entablamento de frisos e ornatos.",
+     "5": "Sobre a cornija deste último descansa um frontão interrompido pela peanha de um nicho barroco, que acolhe a imagem de Nossa Senhora da Esperança.",
+     "6": "De cada lado deste está um janelão recortado, e sobrepuja-o um óculo que interrompe o entablamento da fachada.",
+     "7": "Acima ergue-se o frontão interrompido ondulado com a Pedra de Armas da Casa Real no tímpano.",
+     "8": "Nos extremos elevam-se castiçais em pedra, seguidos de vasos com flores e, ao centro, de uma cruz em pedra sobre uma peanha ornamentada.",
+     "9": "De uma nave e capela-mor, a torre sineira ergue-se recolhida à direita, com dois campanários, rematada por dois fogaréus com uma cruz sobre peanha ao centro."
+    },
+    "ref": "porto-pdm:civ:212"
+   }
+  ],
+  "legenda": null,
+  "nome": "Recolhimento dos Órfãos",
+  "tipo": "monumento"
+ }
+]

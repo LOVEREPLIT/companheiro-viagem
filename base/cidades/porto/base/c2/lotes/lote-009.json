@@ -1,0 +1,363 @@
+[
+ {
+  "entidade": "porto-pdm:civ:126",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos.",
+     "2": "Entre fortes cunhais almofadados, a fachada principal apresenta três pisos, cada de dois vãos.",
+     "3": "O primeiro dispõe de duas portas sobre as quais, a eixo, estão quatro cachorros nervurados e uma varanda corrida de pedra almofadada.",
+     "4": "Para esta, no segundo piso, abrem duas portas sobre as quais, a eixo, estão quatro cachorros nervurados e outra varanda corrida de pedra almofadada.",
+     "5": "Sobre as duas portas que para esta se abrem, corre o entablamento e o beiral saliente.",
+     "6": "Modinaturas em granito, cachorros, varandas, gradeamentos em ferro e caixilharias em madeira completam a identidade desta arquitetura.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos."
+    },
+    "ref": "porto-pdm:civ:1637"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de setecentos.",
+     "2": "A fachada apresenta três pisos com três vãos cada em verga arqueada.",
+     "3": "Está rematada por cornija, sobre a qual surge um último piso outrora revestido por soletos de ardósia.",
+     "4": "Modinaturas em granito e gradeamentos em ferro completam a identidade desta arquitetura.",
+     "5": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:126"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Cristelo, 20-26",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1274",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos.",
+     "2": "A fachada principal, emoldurada por altas pilastras, tem no primeiro piso duas portas unidas pelo prolongamento das vergas, sobrepujadas por um entablamento almofadado com uma cachorrada nervurada que sustenta um varanda corrida.",
+     "3": "Para esta, no segundo piso, abrem-se duas portas também unidas pelo prolongamento das vergas.",
+     "4": "Sucede novo entablamento almofadado, cachorrada nervurada e varanda corrida, para a qual se abrem duas portas no terceiro piso.",
+     "5": "Acima da verga das portas está uma cornija onde apoia o beiral em telhões salientes.",
+     "6": "Modinaturas em granito, gradeamentos em ferro e caixilhos em madeira, completam a identidade desta arquitetura.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:585"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos.",
+     "2": "A fachada principal, emoldurada por altas pilastras, tem no primeiro piso duas portas unidas pelo prolongamento das vergas, que antecedem um entablamento almofadado com uma cachorrada nervurada que sustenta a varanda corrida.",
+     "3": "Para esta, no segundo piso, abrem-se duas portas sobrepujadas, a eixo no terceiro piso, por duas janelas de peito unidas pelas vergas.",
+     "4": "Acima está a cornija que sustenta o beiral saliente em telhões.",
+     "5": "Modinaturas em granito, gradeamentos em ferro e caixilhos em madeira completam a identidade desta arquitetura.",
+     "6": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:1422"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua da Fonte de Massarelos, 18",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1288",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta quatro níveis com o último em ocupação do vão do telhado.",
+     "2": "No primeiro nível abrem-se três vãos de porta geminados em modinaturas de granito de verga reta.",
+     "3": "Nas prumadas das ombreiras apresentam-se quatro cachorros lisos para apoio das duas varandas individuais do segundo nível.",
+     "4": "Em cada uma destas abre-se um vão de porta em modinaturas de granito recortadas nas ombreiras.",
+     "5": "No terceiro nível surgem dois vãos de janela em modinaturas de pedra também recortadas nas ombreiras.",
+     "6": "Remata a fachada um friso e uma cornija onde assenta o beiral do telhado.",
+     "7": "Um último nível ocupa o vão do telhado, projetando janelas trapeiras.",
+     "8": "Construção em alvenaria de pedra, modinaturas e cantarias em pedra de granito, gradeamentos em ferro forjado e caixilharias em madeira definem, em conjunto, a identidade desta arquitetura.",
+     "9": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:94"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, o edifício apresenta três níveis com o último recuado.",
+     "2": "No primeiro nível abrem-se três vãos de porta em modinaturas de granito de verga reta unida em friso ao centro.",
+     "3": "Acima, na prumada de cada ombreira anterior, surgem seis cachorros nervurados que apoiam uma varanda corrida em pedra de granito.",
+     "4": "Para esta abrem-se três vãos de porta em modinaturas de granito de verga reta unida em friso ao centro.",
+     "5": "Remata este pano de fachada uma cornija sobre a qual assenta o beiral do telhado de quatro águas.",
+     "6": "Recuado, o último nível apresenta dois vãos de janelas geminadas em modinaturas de madeira.",
+     "7": "Aqui o beiral é em madeira e o telhado de duas águas.",
+     "8": "Alvenaria, modinaturas e cantarias em pedra de granito, gradeamentos em ferro forjado, caixilharias em madeira com desenho oitocentista, madeiramentos e revestimento da fachada com azulejo de padrão de época, em conjunto definem a identidade desta arquitetura.",
+     "9": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:272"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Conde de Vizela, 92-96",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1333",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta três níveis.",
+     "2": "No primeiro nível, em modinaturas de granito, estão dois vãos de porta geminados de verga reta ostentando, à direita, uma porta de época em madeira maciça com uma fresta em ferro forjado.",
+     "3": "Acima, sustentada por três cachorros, surge uma varanda em pedra com gradeamento em ferro forjado.",
+     "4": "Para esta abrem-se dois vãos de porta geminados.",
+     "5": "No Terceiro nível repete-se a estética anterior, rematando-se a fachada por uma cornija onde assenta uma platibanda em granito, ornamentada por três meias rosetas.",
+     "6": "A do centro ergue uma figura em faiança.",
+     "7": "Revestida a azulejo de padrão, alvenaria e cantaria em pedra de granito, ferros forjados, caixilharias em madeira e estátua em faiança, em conjunto definem a identidade desta arquitetura.",
+     "8": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:292"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, apresenta quatro níveis.",
+     "2": "Entre pilastras almofadadas abrem-se, no primeiro nível, dois vãos de porta em modinaturas de granito e de verga reta.",
+     "3": "Acima corre um friso e três cachorros nervurados que sustentam uma varanda almofadada.",
+     "4": "Para esta abrem-se dois vãos de porta com arranjo estético semelhante.",
+     "5": "Sobrepuja o conjunto, um friso que termina nos capitéis das pilastras, sobre o qual pousam quatro cachorros nervurados e uma gárgula, à esquerda, inserida na cornija em pedra.",
+     "6": "Acima, surge o terceiro nível, com dois vãos geminados de porta, com grade corrida em ferro forjado.",
+     "7": "Uma platibanda remata este pano de fachada sendo o varandim do terraço do último nível recuado.",
+     "8": "Alvenaria, modinaturas e cantarias lavrada em pedra de granito e gradeamentos em ferro forjado, entre outros pormenores, definem a identidade desta arquitetura.",
+     "9": "Arquiteturas seiscentos, representativas de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1369"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Campo dos Mártires da Pátria, 60-61",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1340",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Neoclássica, tem dois níveis e três registos na fachada em cantaria lavrada de pedra de granito aparente.",
+     "10": "Ao centro está o brasão da ordem com a coroa real.",
+     "11": "Numa platibanda que sobrepuja todo o conjunto, uma estátua da Fé eleva-se ao centro, ladeada pela da Esperança e a da Caridade.",
+     "12": "Com nave única longitudinal de seis tramos e capela-mor mais baixa de três tramos, são de abóbada de berço sustentada por arcos torais, com uma janela de verga em arco em cada tramo.",
+     "13": "As paredes e tetos são rebocados e pintados com estuques relevados e pinturas a fresco.",
+     "14": "Os retábulos são em talha dourada e o arco triunfal é de volta perfeita, sobrepujado por ornamentos de cantaria e decorado pelo brasão da Ordem e de Portugal com coroa régia.",
+     "15": "A sacristia é de teto em abóbada de barrete de clérigo, decorada por relevos e pinturas.",
+     "16": "Construção neoclássica onde se salientam as cantarias lavradas, madeiramentos, estatuária, pinturas a fresco, retábulos e outras decorações exteriores e interiores.",
+     "17": "A Irmandade foi fundada no ano de 1633, tendo o seu primeiro local de culto na Capela de Santa Isabel, nos claustros do Convento de S. Francisco.",
+     "18": "Em 1639 é construída uma capela privada e crescendo o número de irmãos, no ano de 1681 iniciam a construção de uma capela nova no lugar da atual igreja.",
+     "19": "Após um incêndio na Casa do Despacho, em 1746, iniciam-se procedimentos para o financiamento da construção da nova igreja e cemitério, com risco encomendado a António Pinto de Miranda e Vicente Mazzoneschi.",
+     "2": "No primeiro nível abre-se o portal ao centro, de verga reta em modinaturas de pedra, ornamentado com uma porta de madeira maciça entalhada, de duas folhas e bandeira.",
+     "20": "A construção inicia-se no ano de 1794, com intervenções de Luís Chiari, Manuel Moreira da Silva, Francisco Vieira e João Salgado de Almeida, entre outros.",
+     "21": "Em 1799, as estátuas que se apresentam na fachada, a Humildade e a Penitência, são encomendadas a Manuel Joaquim Alves Sousa Alão que as modela e a Bernardo Moreira que as executa.",
+     "22": "De 1800-1803, Custódio José Teixeira executa as pinturas a fresco para o teto da igreja e da sacristia.",
+     "23": "Em 1802 é ampliado o cemitério privativo da Irmandade, rompendo o chão da Capela de Santo António e unindo-o ao cemitério velho sob a Casa do Despacho.",
+     "3": "Acima mostra-se um entablamento clássico com uma inscrição «Pavete ad sanctuarium meum.",
+     "4": "Ego dominus.».",
+     "5": "De cada lado da porta, sobre um soco maciço saliente, está uma estátua entre duas colunas dóricas, acompanhadas por pilastras no paramento: a Humildade e a Penitência.",
+     "6": "Um entablamento recortado sobrepuja este nível, com frisos, ornatos e denteados sob uma cornija que se projeta.",
+     "7": "No segundo nível surgem três vãos de janela gradeados com ferro forjado, inseridos em modinaturas de pedra em ressalto e coroados por cornijas.",
+     "8": "À direita e à esquerda avança um volume em base, sobre o qual se apoiam duas colunas de capitel jónico, co correspondências às pilastras no paramento da fachada.",
+     "9": "Após um entablamento surge um frontão triangular de tímpano quebrado."
+    },
+    "ref": "porto-pdm:civ:1340"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja da Ordem Terceira de São Francisco",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1384",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Fundada por Maria de Santa Eufrásia, a Congregação de Nossa Senhora da Caridade do Bom Pastor constrói cento e dez casas de acolhimento em diversos países, incluindo em Lisboa e no Porto.",
+     "10": "Nascida Maria Anna Johanna Droste zu Vischering, em 1863, Maria do Divino Coração chega a Lisboa em 1894 sendo nesse ano nomeada Madre Superiora do Convento do Bom Pastor no Porto.",
+     "11": "Morreu em 1899, mantendo-se o seu corpo incorrupto trinta e sete anos depois.",
+     "12": "Foi beatificada em 1975 sendo conhecida pela Santa de Paranhos.",
+     "13": "O Convento do Vale Formoso, com duas capelas para culto público, tornou-se então local de peregrinação e de especial afeição na freguesia de Paranhos.",
+     "14": "Em 1910, o Decreto de 8 de outubro extingue as companhias, congregações, conventos, colégios, associações e missões religiosas, passando os seus bens a pertencer ao Estado.",
+     "15": "Criado em 1810 como Corpo Telegráfico Militar, esta unidade passa depois a pertencer ao Corpo Real de Engenheiros que, em 1911 se subdivide em dois Corpos de Engenharia: um no ativo e outro na reserva.",
+     "16": "Este último, o regimento de Sapadores Mineiros n.º 2, instala-se no Porto, no Quartel do Vale Formoso, nos terrenos do Recolhimento do Bom Pastor.",
+     "17": "Em 1970, reorganizando-se o funcionamento dos regimentos, é criada a Arma de Transmissões que, em 1977, origina a Escola Prática de Transmissões.",
+     "18": "No Porto, em 1993, esta escola é transferida para o Quartel do Viso.",
+     "2": "Nos finais do século XIX, o Recolhimento do Bom Pastor estava instalado na Quinta Amarela na rua do Vale Formoso, ocupando a casa principal face à rua, dispondo de um vasto terreno de cultivo.",
+     "3": "Cuidando das necessidades educacionais dos mais necessitados, a casa é ampliada e construído um grande edifício dedicado à instalação de lavandarias, engomadorias e confeção de roupas.",
+     "4": "Este último edifício serve depois de sede para o regimento de Sapadores Mineiros n.º 2, ficando o local conhecido por Quartel do Vale Formoso.",
+     "5": "De arquitetura regular, simples modinaturas de granito acompanham os vãos de portas e janelas em ambos os edifícios de implantação em “L”.",
+     "6": "Nas dependências ocupadas pelo quartel, um volume central ergue-se quatro níveis, entre outros dois que se dispõem lateralmente com dois níveis.",
+     "7": "À direita, dois volumes, em esquadria dos primeiros, contribuem para a definição de um grande pátio central.",
+     "8": "Referenciada desde o ano de 1835, a Congregação de Nossa Senhora da Caridade do Bom Pastor foi fundada por Maria de Santa Eufrásia, nascida Rose Virginie Pelletier.",
+     "9": "O trabalho desta Madre Superiora levou à fundação de cento e dez casas em diversos países, que cuidavam de acolher, educar e proteger jovens raparigas."
+    },
+    "ref": "porto-pdm:civ:1384"
+   }
+  ],
+  "legenda": null,
+  "nome": "Recolhimento do Bom Pastor / Quartel do Vale Formoso",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1387",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Construção composta por dois pisos e ocupação do vão do telhado, apresentando a arquitetura característica de finais do século XVII.",
+     "2": "Nela se salienta a estrutura das modinaturas em granito, os cachorros e o seu revestimento azulejar.",
+     "3": "Arquitetura representativa do tipo de construção seiscentista."
+    },
+    "ref": "porto-pdm:civ:1843"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa de época.",
+     "2": "O conjunto de casas sobressai na frente urbana pela sua regularidade de desenho dotado das características setecentistas associadas aos «Prospectos Gerais» da Junta das Obras Públicas.",
+     "3": "Arquitetura representativa do tipo de construção setecentista."
+    },
+    "ref": "porto-pdm:civ:1387"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação e Comércio, Rua de Cedofeita, 178-192",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1405",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De feição e plano maneirista, o templo é de cruz latina, nave única de abóbada de berço de caixotões, com capelas laterais intercomunicantes e transepto inscrito.",
+     "10": "Destacando-se dos registos centrais finalizados pelos frontões erguem-se lateralmente as duas sineiras rematadas por cornijas sobre as quais assentam as platibandas com quatro fogaréus nos extremos.",
+     "11": "Um corujéu coroado completa o conjunto.",
+     "12": "No interior destaca-se o retábulo-mor com um painel central alusivo à Visão de Santo Agostinho da autoria do pintor João Glama Stroberle, na capela dedicada a Santa Rita de Cássia, de 1741 o retábulo em talha dourada e o revestimento com painéis de azulejo assinados por Bartolomeu Antunes, a capela do Senhor dos Passos no coro-alto, o cadeiral e o órgão de tubos entre outros elementos e decorações.",
+     "13": "Ao lado esquerdo da igreja está a fachada mais regular das suas antigas dependências conventuais.",
+     "14": "Estas eram estruturadas em torno de um claustro de três níveis com arcaria de arco pleno no primeiro nível, de arcos abatidos no segundo e fechado com janelas de guilhotina no terceiro.",
+     "15": "Arquitetura religiosa de referência para a estética maneirista da Cidade, salientando-se a composição das suas volumetrias em cantarias lavradas e ornamentadas em pedra de granito, gradeamentos em ferro, caixilharias, abóbada de berço de caixotões em granito, painéis de azulejo, figuração e talha dourada entre muitos outros elementos artísticos e decorativos.",
+     "16": "Nela se destacam os nomes do desenhador João Pereira dos Santos (1700), do carpinteiro Frutuoso da Maia (1643), do entalhador Filipe da Silva (1700), do pintor João Glama (1757-1766) e Bartolomeu Antunes (azulejos, 1741), do escultor de imaginário Manuel Miranda e Pantaleão Cardoso, e de D. Frei António de Sousa (retábulo da capela-mor), entre outros.",
+     "17": "Sobre a igreja de S. João Batista, sede da extinta paróquia de S. João de Belomonte, instituída em 1583 e extinta em 1592, os frades Agostinhos Eremitas Calçados ou Eremitas de Santo Agostinho, iniciam a construção do seu mosteiro, sob a invocação de S. João de Sahagun ou S. João Facundo.",
+     "18": "A construção inicia-se em 1613 pelas dependências conventuais seguindo-se, em 1638, o claustro e, em 1672, a igreja que implicou a demolição da anterior.",
+     "19": "De feição maneirista, foi erguida entre os anos de 1672 e 1779, o último coincidente com a finalização das torres.",
+     "2": "A fachada apresenta cinco níveis com os registos laterais simétricos.",
+     "20": "A extinção das ordens religiosas em 1834 permite que, em 1863, o Tribunal Criminal e Correcional do Porto se instale na área conventual.",
+     "21": "Construção de especial significado e de referência para o entendimento da evolução urbana, social e cultural da cidade do Porto.",
+     "3": "No primeiro nível abre-se ao centro a porta de entrada de verga reta encimada por um frontão triangular.",
+     "4": "Está ladeada por duplas colunas dóricas que sustentam um frontão interrompido que ao centro ostenta o símbolo da Ordem: um coração atravessado por setas.",
+     "5": "De cada lado da porta surge uma janela engradada de verga reta encimada por um frontão curvo e em ambos os extremos um estreito postigo horizontal.",
+     "6": "A eixo vertical destes últimos apresentam-se no segundo nível duas janelas de verga reta encimadas por um frontão curvo, seguindo-se um entablamento composto por frisos com ornamentos geométricos e uma cornija.",
+     "7": "No terceiro nível surgem cinco vãos de janela, nos extremos corados por um frontão triangular e depois por uma janela cega em “olho-de-boi” ornamentada por volutas, folhagens e panejamento.",
+     "8": "Ao centro destas últimas está a alta janela central de verga reta sobrepujada pela águia bifronte, símbolo de Santo Agostinho, seguida de um nicho com a imagem do santo.",
+     "9": "Coroa este conjunto um elevado entablamento rematado por um frontão cimbrado interrompido e uma alta cruz em pedra, flanqueado por dois frontões cimbrados interrompidos com dois fogaréus."
+    },
+    "ref": "porto-pdm:civ:1405"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja e Mosteiro de S. João Novo, incluindo a Capela de N.ª S.ª da Esperança",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1417",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos com alterações subsequentes, apresenta a estereotomia dos antigos sistemas construtivos em taipa e alvenaria de pedra, acompanhando as frentes urbanas da viela da Ilha do Ferro, escadas do Monte dos Judeus e beco do Preto.",
+     "10": "Na viela da Ilha do Ferro ergue-se um primeiro nível em alvenaria de pedra de granito de estereotomia medieval.",
+     "11": "Aqui abrem-se porta e janela com modinaturas em pedra aparelhada.",
+     "12": "A alvenaria do nível térreo acompanha o gaveto e a pendente da encosta, apresentando para as escadas do Monte dos Judeus um vão cuja pedra de verga tem inscrições medievais com “@”.",
+     "2": "Na viela da Ilha do Ferro ergue-se um primeiro nível em alvenaria de pedra de granito de estereotomia medieval.",
+     "3": "Aqui abrem-se porta e janela com modinaturas em pedra aparelhada.",
+     "4": "Dois níveis anteriormente em taipa, erguem-se acima do primeiro.",
+     "5": "A alvenaria do nível térreo acompanha o gaveto e a pendente da encosta, apresentando para as escadas do Monte dos Judeus um vão cuja pedra de verga tem inscrições medievais com “@”.",
+     "6": "Um quarto nível surge a meio do lote, constituindo o segundo nível para o beco do Preto.",
+     "7": "Nesta construção salientam-se a alvenaria em pedra de granito de estereotomia medieval e a pedra com inscrições voltada às escadas do Monte dos Judeus.",
+     "8": "Em tempos medievais eram utilizadas na escrita determinadas abreviaturas. “Ad”, significando “casa de “ ou “em”, era abreviado pelo símbolo @ (arroba).",
+     "9": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos, com alterações subsequentes, apresenta a estereotomia dos antigos sistemas construtivos em taipa e alvenaria de pedra, acompanhando as frentes urbanas da viela da Ilha do Ferro, escadas do Monte dos Judeus e beco do Preto."
+    },
+    "ref": "porto-pdm:civ:1711"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, apresenta a estereotomia dos antigos sistemas construtivos em taipa e alvenaria de pedra.",
+     "2": "Com três níveis, tem no primeiro nível um vão de porta em modinaturas de granito.",
+     "3": "Acima surge a eixo da porta uma janela.",
+     "4": "Segue-se um pequeno balanço sobre a rua com o frechal salientado por madeira pintada.",
+     "5": "Neste terceiro nível abrem-se dois vãos de janela sobrepujados por um pequeno beiral de nível em madeira.",
+     "6": "Estereotomia dos antigos sistemas construtivos em taipa e alvenaria de pedra, alvenaria e modinaturas em pedra de granito e madeiramentos, entre outros pormenores definem a identidade desta arquitetura.",
+     "7": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1417"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, V. da Ilha do Ferro, 10",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1448",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta cinco níveis com o último em ocupação do vão do telhado.",
+     "2": "De feição neoclássica, a fachada reveste-se com azulejo de padrão em tons azuis salientado as modinaturas de granito, recortadas e ornamentadas com frisos, mísulas, volutas e frontões no terceiro nível.",
+     "3": "Varandas individuais e, no quarto nível, uma corrida acompanham os vãos de porta.",
+     "4": "As primeiras têm gradeamentos em ferro forjado de desenho setecentista e a última apresenta gradeamento em ferro forjado com desenho oitocentista.",
+     "5": "No primeiro nível estão duas devantures.",
+     "6": "Alvenaria, modinaturas e cantaria lavrada em pedra de granito, gradeamentos em ferro forjado com desenho de época, caixilharias em madeira de dois batentes e bandeira com desenho de época, e revestimento de fachada com azulejo de padrão completam-se na identidade desta arquitetura.",
+     "7": "Nesta construção salienta-se as modinaturas e as cantarias lavradas em pedra de granito, os gradeamentos em ferro forjado com desenho de época, as caixilharias em madeira com desenho de época e o revestimento da fachada com azulejo de padrão.",
+     "8": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1723"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta quatro níveis.",
+     "2": "No primeiro nível está um espaço comercial.",
+     "3": "No segundo nível flanqueado por pilastras com capitéis, abrem-se três vãos de janela em modinaturas de granito de verga reta que se une em friso ao centro.",
+     "4": "Sucede-lhe um conjunto de quatro cachorros que sustentam a varanda corrida do terceiro nível, para onde se abrem dois vãos de porta e um de janela em modinaturas de granito com vergas retas unidas em friso ao centro, repetindo-se esta estética no quarto nível.",
+     "5": "Remata a fachada revestida com azulejo de padrão relevado rosa, uma cornija em pedra sobre a qual assentam as salientes telhas de beiral.",
+     "6": "Alvenaria, modinaturas e cantaria em pedra de granito, gradeamentos em ferro forjado, caixilharias em madeira com desenho de época e revestimento da fachada com azulejo relevado rosa, entre outros pormenores, definem em conjunto a identidade desta arquitetura.",
+     "7": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1448"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício, Rua dos Clérigos, 70-74",
+  "tipo": "monumento"
+ }
+]

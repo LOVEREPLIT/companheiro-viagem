@@ -1,0 +1,362 @@
+[
+ {
+  "entidade": "porto-pdm:civ:1185",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto de duas construções com tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de seiscentos para setecentos.",
+     "10": "No terceiro nível repete-se a mesma estética rematando-se a fechada com um friso e cornija para suporte das telhas de um beiral saliente.",
+     "11": "No telhado de quatro águas está uma claraboia e surge uma janela trapeira.",
+     "12": "Arquitetura de época, alvenarias, modinaturas e cantarias em pedra de granito, caixilharias em madeira com desenho de época, gradeamentos em ferro forjado e revestimentos das fachadas com azulejo retangular biselado verde definem em conjunto a identidade desta arquitetura.",
+     "13": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "A casa à esquerda apresenta três níveis com o último em recuado após o telhado de três águas.",
+     "3": "A casa à direita apresenta quatro níveis com o último em ocupação do vão do telhado.",
+     "4": "À esquerda abrem-se dois vãos de porta em modinaturas de granito de verga reta decorada com duas cornijas.",
+     "5": "Acima surgem duas varandas individuais em pedra que se unem ao centro num friso.",
+     "6": "Para elas abre-se um vão de porta em cada.",
+     "7": "A fachada é rematada por uma cornija onde repousam as telhas do beiral saliente.",
+     "8": "Na casa do lado surgem três vãos de porta geminados em modinaturas de granito no primeiro nível.",
+     "9": "Acima apresenta-se um friso e uma varanda em pedra para onde se abrem, no segundo nível, dois vãos de porta com vergas retas decoradas por cornija."
+    },
+    "ref": "porto-pdm:civ:674"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto de dois edifícios de tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresentando quatro níveis com o último em ocupação do vão do telhado.",
+     "2": "Revestido com azulejo de padrão, o conjunto organiza-se na métrica setecentista definindo vãos de disposição regular em modinaturas de granito e de vergas retas unidas em friso ao centro.",
+     "3": "As varandas são corridas e gradeadas com ferro forjado, e as caixilharias são em madeira de dois batentes com desenho de época.",
+     "4": "A fachada é rematada por uma cornija onde assenta um saliente beiral em telha.",
+     "5": "Ocupando o vão do telhado, o volume do último nível surge com vãos em modinaturas de madeira, caixilharias e beiral em madeira.",
+     "6": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1566"
+   }
+  ],
+  "legenda": null,
+  "nome": "Dois Edifícios de Habitação e Comércio",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1187",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição dos séculos XVI-XVII.",
+     "2": "Entre cunhais almofadados que atingem o entablamento, desenvolvem-se dois pisos.",
+     "3": "O primeiro nível possui dois vãos encimados por entablamento e uma varanda corrida em peito de rola com cachorrada nervurada, para a qual, no segundo nível, se abrem duas portas.",
+     "4": "O entablamento superior suporta a cornija, sobre a qual está o beiral muito saliente em telha.",
+     "5": "As modinaturas são em granito, os caixilhos em madeira e os gradeamentos em ferro.",
+     "6": "Arquitetura datável da transição de quinhentos para seiscentos, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:161"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição dos séculos XVI-XVII.",
+     "2": "Entre cunhais almofadados que atingem o entablamento, desenvolvem-se dois pisos.",
+     "3": "O primeiro nível possui dois vãos, porta e janela encimados por entablamento e uma varanda corrida sobre cachorrada, para a qual, no segundo nível, se abrem duas portas.",
+     "4": "O entablamento superior suporta cornija e beiral saliente em telha.",
+     "5": "As modinaturas são em granito, os caixilhos em madeira e os gradeamentos em ferro.",
+     "6": "Arquitetura datável da transição de quinhentos para seiscentos, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1187"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de Raul Brandão, 12-18",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1189",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, apresenta quatro níveis num lote estreito e profundo, os três primeiros edificados em alvenaria de granito e o último em taipa.",
+     "10": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "Entre duas altas pilastras que terminam em friso e em capitel, no primeiro nível abre-se um vão de porta de verga reta em modinaturas de granito.",
+     "3": "Dois cachorros nervurados repousam na prumada das ombreiras para sustento da varanda em pedra.",
+     "4": "Para esta, no segundo nível, abre um vão de porta de verga reta em modinaturas de granito, encimado por duas almofadas e dois cachorros nervurados na prumada das suas ombreiras.",
+     "5": "Logo acima surge a base de pedra da varanda do terceiro nível onde se repete a estética anterior.",
+     "6": "Rematando a fachada em alvenaria de pedra estão quatro cachorros nervurados, duplos nos extremos, sustentando a anterior cornija da casa, agora uma varanda do quarto nível.",
+     "7": "Neste piso em sistema de taipa, abre-se um vão de porta em modinaturas de madeira.",
+     "8": "Acima, o beiral é em madeira e apresenta os topos dos caibros.",
+     "9": "Alvenaria, cantaria lavrada e modinaturas em granito, caixilharias em madeira com desenho oitocentista, modinaturas em madeira e madeiramentos, entre outros pormenores, definem a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:958"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de finais de seiscentos, apresenta cinco níveis, os três primeiros à face da via, os dois últimos em sucessivos recuados.",
+     "2": "Com uma alta pilastra no extremo esquerdo, a fachada principal apresenta no primeiro nível, dois vãos de porta de verga reta em modinaturas de granito, sobrepujados por um friso de pedra almofadada onde se inserem quatro cachorros nervurados.",
+     "3": "Acima, no segundo nível, está a varanda para onde abrem dois vãos de porta de verga reta em modinaturas de granito que se unem em friso ao centro.",
+     "4": "Segue-se um friso de pedra almofadada com quatro cachorros nervurados para sustento da varanda do terceiro nível, onde os vãos de porta repetem a estética anterior.",
+     "5": "Remata a fachada um entablamento composto por um friso de pedra almofadada com quatro cachorros nervurados para suporte da cornija saliente.",
+     "6": "À esquerda, no seguimento da pilastra, está um cachorro duplo nervurado.",
+     "7": "Um telhado de uma água dá lugar ao quarto nível recuado com dois vãos de janela, sucedido pelo quinto nível, também em recuo e de estética semelhante.",
+     "8": "Alvenaria, cantarias lavradas e modinaturas em pedra de granito, gradeamentos em ferro e caixilharias em madeira com desenho oitocentista, entre outros pormenores, definem a identidade desta arquitetura.",
+     "9": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:929"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de Miragaia, 166-168",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1209",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos, salientam-se na fachada os seguintes elementos: Azulejo de padrão, estampilhado a azul-cobalto, de produção referenciada à segunda metade do século XIX, com tardoz sem marca; Azulejo de friso estampilhado a duas cores com apontamento manual, de produção referenciada à segunda metade do século XIX, com tardoz sem marca; Balaústre redondo liso em faiança vidrado, de produção referenciada à segunda metade do século XIX.",
+     "2": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos, salientam-se na fachada os seguintes elementos: Azulejo de padrão, estampilhado a azul-cobalto, de produção referenciada à segunda metade do século XIX, com tardoz sem marca; Azulejo de friso estampilhado a duas cores com apontamento manual, de produção referenciada à segunda metade do século XIX, com tardoz sem marca; Balaústre redondo liso em faiança vidrado, de produção referenciada à segunda metade do século XIX."
+    },
+    "ref": "porto-pdm:civ:59"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos, salientam-se na fachada os seguintes elementos: azulejos de padrão estampilhado a duas cores com apontamento manual, de produção referenciada à segunda metade do século XIX, da Fábrica de Louça de Santo António de Vale de Piedade, Gaia; Azulejo de friso estampilhado a três cores com apontamento manual, de produção referenciada à segunda metade do século XIX, da Fábrica de Louça de Santo António de Vale de Piedade, Gaia; balaústre quadrado liso em faiança vidrado, de produção referenciada à segunda metade do século XIX.",
+     "2": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos, salientam-se na fachada os seguintes elementos: azulejos de padrão estampilhado a duas cores com apontamento manual, de produção referenciada à segunda metade do século XIX, da Fábrica de Louça de Santo António de Vale de Piedade, Gaia; Azulejo de friso estampilhado a três cores com apontamento manual, de produção referenciada à segunda metade do século XIX, da Fábrica de Louça de Santo António de Vale de Piedade, Gaia; balaústre quadrado liso em faiança vidrado, de produção referenciada à segunda metade do século XIX."
+    },
+    "ref": "porto-pdm:civ:1209"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Monte dos Judeus, 26-32",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1222",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de setecentos que apresenta três níveis com telhado tradicional.",
+     "2": "Em alvenaria e cantaria de pedra de granito, os vãos são de verga reta e emoldurados a pedra.",
+     "3": "No primeiro nível abrem-se três vãos de porta encimados por duas varandas em pedra gradeadas com ferro forjado de desenho rendilhado.",
+     "4": "Para cada uma destas varandas abre um vão de porta repetindo-se a mesma estética no terceiro nível.",
+     "5": "A fachada é rematada por uma cornija sobre a qual assentam as telhas de beiral muito salientes.",
+     "6": "Alvenaria e cantaria lavrada de pedra de granito, gradeamentos em ferro forjado e caixilharias em madeira, de duas folhas de abrir com bandeira fixa, em conjunto com outros pormenores, definem a identidade desta arquitetura.",
+     "7": "Nesta construção salienta-se as cantarias lavradas, os gradeamentos em ferro forjado com desenho rendilhado e as caixilharias em madeira com desenho de época.",
+     "8": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:283"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de oitocentos que apresenta três níveis com telhado tradicional.",
+     "2": "Em alvenaria e cantaria de pedra de granito, os vãos são emoldurados por pedra e a fachada está revestida por azulejo de época.",
+     "3": "No primeiro nível abrem-se três vãos de porta de verga arqueada e decorada com friso.",
+     "4": "Acima surgem três vãos de janela de verga reta unidas pelas padieiras.",
+     "5": "No terceiro nível apresenta-se uma varanda corrida gradeada com ferro forjado, para onde se abrem três vãos de porta de verga reta.",
+     "6": "Uma cornija muito saliente apoia uma platibanda abalaustrada rematando a fachada.",
+     "7": "Cantarias lavradas em pedra de granito, fachada revestida por azulejos de época e gradeamentos em ferro forjado, entre outros pormenores, definem a identidade desta arquitetura.",
+     "8": "Nesta construção salientam-se as cantarias lavradas e os gradeamentos em ferro forjado.",
+     "9": "Arquitetura oitocentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1222"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, P. de D. Filipa de Lencastre, 191-195",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1223",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1951, os Missionários Redentoristas apresentam pedido para construção da sua igreja, com responsabilidade do arquiteto Fernando Tudela, do gabinete ”Fernando Tudela-Fernando Barbosa, Arquitetos”.",
+     "10": "Os restantes seis vãos encontram-se preenchidos por seis painéis cerâmicos, de 1956, da autoria do escultor abstracionista Fernando Fernandes, designados «A Glória de São Gerardo Majela», o último assinado e com figuração em relevo.",
+     "11": "Acima, surge um volume projetado sobre a rua, com sete módulos reticulados formando redes retangulares de 4x4.",
+     "12": "Termina esta fachada, um nível composto por vãos de janelas que acompanham os eixos definidos pelas redes inferiores.",
+     "13": "A fachada lateral esquerda apresenta a mesma estética volumétrica do alçado descrito.",
+     "14": "No interior, dois balcões laterais acompanham a nave, intersetando-se e apoiando-se numa estrutura de pilares inclinados e curvos, que se dilui numa abóbada de arco parabólico.",
+     "15": "No arco triunfal está uma pintura mural de Dordio Gomes, ilustrando a Assunção da Virgem.",
+     "16": "Lateralmente, apresentam-se conjuntos de vitrais executados em Madrid, pela empresa Maumejean.",
+     "17": "À esquerda, doze peças ilustram a história de Nossa Senhora do Perpétuo Socorro e, à direita, quinze outras respeitam aos mistérios do Rosário.",
+     "18": "Para além da excelência das volumetrias, destacam-se as peças artísticas que decoram o exterior e o interior, nomeadamente: seis painéis cerâmicos, de 1956, da autoria do escultor abstracionista Fernando Fernandes, designados «A Glória de São Gerardo Majela», o último assinado e com figuração em relevo, uma pintura mural de Dordio Gomes, ilustrando a Assunção da Virgem, e dois conjuntos de vitrais executados em Madrid, pela empresa Maumejean, sendo doze peças respeitantes à história de Nossa Senhora do Perpétuo Socorro e quinze outras respeitantes aos mistérios do Rosário.",
+     "2": "Considerada uma referência para a Arquitetura Moderna, uma nave longitudinal faz a frente da rua do Dr. Alves da Veiga, pelo comprimento, acompanhada por um muro de vedação que em semicírculo desenha o gaveto das duas vias.",
+     "3": "Este último recorta-se para vencer a pendente, apresentando prumos salientes dispostos ritmadamente, cujos interstícios estão revestidos por azulejo cinja.",
+     "4": "Em esquadria com a rua do Dr. Alves da Veiga, encontra-se a fachada principal da igreja, com torre posicionada à direita e, à esquerda, sobre pilotis intersetados por uma pala ondulada, sobrepõe-se um volume reticulado saliente a um grande envidraçado.",
+     "5": "Uma singela cruz ergue-se ao centro.",
+     "6": "A torre eleva-se apresentando nos seus alçados, um reticulado duplo de postigos quadrados, que acompanha a altura do seu volume principal.",
+     "7": "Sobrepuja-o um volume de base mais estreita, com pilotis de secção redonda nas esquadrias, e alçados compostos por painéis reticulados salientes.",
+     "8": "Na frente de Alves da Veiga abre-se adossado à torre, no primeiro de sete pórticos criados pelos pilotis, um vão de porta interiorizado.",
+     "9": "Aqui, uma pala ondulada projeta-se sobre a rua."
+    },
+    "ref": "porto-pdm:civ:1223"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja dos Redentoristas/Igreja de Nossa Senhora do Perpétuo Socorro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:1224",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de oitocentos, a fachada voltada à rua da Arménia apresenta, para além das portas em madeira com desenho de época, o beiral do telhado com telhas de beiral em faiança pintada.",
+     "2": "Estas telhas de beiral são em faiança moldada e relevada, estampilhadas a azul sobre fundo branco.",
+     "3": "São de eventual produção de fábrica do Porto ou de Vila Nova de Gaia e datáveis de cerca de 1860-1890."
+    },
+    "ref": "porto-pdm:civ:90"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edifício de três níveis de tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de quinhentos para seiscentos.",
+     "2": "De alvenaria desemparelhada em pedra de granito, é de feição chã caracterizando-se pelo irregular posicionamento dos vãos, pelo piso superior de construção mais leve e pelas ligações aéreas a outros prédios, construídas em estrutura de madeira.",
+     "3": "Alvenaria e modinaturas simples em pedra de granito, caixilharias, beirais e estruturas em madeira definem entre outros pormenores a identidade desta arquitetura.",
+     "4": "Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:218"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua Arménia, 90-92",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1232",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edifício de habitação de tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos, com alterações de setecentos.",
+     "2": "De três níveis e telhado em três águas, é de arquitetura singela com dois vãos por nível.",
+     "3": "No primeiro nível surgem duas portas geminadas em modinaturas retas de granito e nos restantes, em cada, duas janelas em modinaturas retas de granito.",
+     "4": "Remata esta fachada um beiral saliente em telha.",
+     "5": "Sistema construtivo antigo, regularidade e singeleza do desenho definem em conjunto a identidade desta arquitetura.",
+     "6": "Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:615"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edifício de habitação de tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de quatrocentos para quinhentos.",
+     "2": "De quatro níveis e telhado em quatro águas apresenta a estereotomia dos antigos sistemas construtivos, salientando-se a presença dos muros de meação com balanços para sustento de vigas.",
+     "3": "No primeiro nível abrem-se dois vãos de porta de verga reta.",
+     "4": "Acima surge um pequeno balanço sobre a rua correspondente ao segundo nível, onde se abrem três janelas, a central mais pequena.",
+     "5": "Sobrepuja-o um outro pequeno balanço que respeita ao terceiro e quarto nível, cada um com duas janelas.",
+     "6": "O conjunto é rematado por um beiral saliente de nível em madeira com os caibros à vista.",
+     "7": "Sistema construtivo antigo, regularidade e singeleza do desenho, alvenarias de pedra e madeiramentos definem a identidade desta arquitetura.",
+     "8": "Arquitetura quatrocentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:469"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1233",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta quatro níveis.",
+     "2": "No primeiro e segundo nível surge um espaço comercial que alterou a estética setecentista do edifício.",
+     "3": "No terceiro nível, para uma varanda corrida engradada com ferro forjado, abrem-se três vãos de porta geminados em modinaturas de granito decoradas por friso.",
+     "4": "Acima, de um friso almofadado surgem quatro cachorros nervurados para sustento da varanda em pedra do terceiro nível.",
+     "5": "Com gradeamento igual ao anterior, para esta abrem-se outros três vãos de porta de igual estética.",
+     "6": "A fachada é rematada por um friso almofadado com quatro cachorros nervurados que suportam a cornija em pedra.",
+     "7": "Sobre esta descansam as telhas do beiral do telhado.",
+     "8": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1571"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta três níveis com o primeiro já alterado pelo comércio.",
+     "2": "No segundo nível abrem-se dois vãos de porta em modinaturas de granito de verga reta prolongada em friso ao centro, para uma varanda em pedra.",
+     "3": "Acima corre um cachorro contínuo de rolo que antecede outra varanda em pedra repetindo-se, no terceiro nível, a mesma estética nos vãos.",
+     "4": "Remata a fachada uma cornija sobre a qual descansa o beiral do telhado de três águas.",
+     "5": "Modinaturas e cantaria lavrada em pedra de granito, gradeamentos em ferro forjado e caixilharias em madeira, definem em conjunto a identidade desta arquitetura.",
+     "6": "Arquitetura setecentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1483"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício, Rua dos Clérigos, 28-32",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:125",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Paisagem construída que abrange épocas antigas onde se destaca uma conjunto de edificado de origens mais humildes, caracterizado por alvenaria de pedra e baixas cérceas, disposto em torno do morro coroado pela Capela de Santa Catarina, antiga matriz de Lordelo e baliza para quem demandava o Douro para chegar ao Porto.",
+     "10": "Este local isolado desenvolve-se associado à faina marítima e ao contrabando de bens, longe dos olhares dos direitos aduaneiros exercidos pela cidade do Porto.",
+     "11": "Servido por um regato (ribeira da Granja), à beira-rio a “Ponte Escura” permitiria a passagem para as bandas de S. João da Foz.",
+     "12": "Em 1395, D. João I doa terreno aos marinheiros para construção de uma capela no topo do morro sobranceiro ao rio.",
+     "13": "Datando do século XIV/XV, a Capela de Santa Catarina, matriz de Lordelo, era baliza para quem navegava o Douro e ocupava inicialmente a área da sua atual capela-mor.",
+     "14": "Posteriormente, a capela foi alterada e ampliada.",
+     "15": "No sopé do morro o areal desimpedido com inclinação para instalação de rampas de botamento, as redondezas cercadas por matas para fornecimento de madeira e a maior largura do rio Douro facilitadora de manobras para embarcações de maior calado, são características que conduziram à instalação das Taracenas do Ouro.",
+     "16": "Em 1586 este já seria o principal estaleiro que servia o Porto, satisfazendo encomendas de navios de guerra que incluíam galeões, caravelas, zavras e patachos.",
+     "17": "Se no período medieval ainda predomina a definição de taracena na construção de navios, associada a toda a estrutura e espaço necessário para tal fábrica, em finais do século XV a mesma é substituída pela designação de Ribeira das Naus ou simplesmente Ribeira – Ribeira do Ouro -, estruturas vocacionadas para a satisfação das encomendas da marinha real portuguesa.",
+     "18": "No século XVI surge o termo Trem como expressão que identifica os complexos e espaços militares.",
+     "19": "Já no século XVII, durante a união dinástica e depois de 1640, resultado do estreitamento da ligação entre a Coroa e a autoridade militar, cria-se o Trem da Marinha ou Trem do Ouro depois Trem da Fazenda Nacional frente aos estaleiros do Ouro.",
+     "2": "No sopé do morro estavam as Taracenas, os estaleiros que equipavam as encomendas reais.",
+     "20": "Mais tarde, nas suas instalações surge, durante dez anos, o Arsenal Real do Porto.",
+     "21": "No Trem da Marinha o seu Conservador seria o Corregedor Civil da Relação do Porto (1673) e em 1720, para garantia do cumprimento do Regimento dos Armazéns, surge o cargo de Superintendente da Ribeira, Fábrica e Estaleiro do Ouro.",
+     "22": "Este cargo extingue-se mais tarde e surge a Intendência da Marinha, novamente sob a superintendência do Corregedor do Porto (1798).",
+     "23": "O Superintendente da Ribeira, Fábrica e Estaleiro do Ouro estava encarregue de supervisionar os cortes das madeiras para a construção naval e para as carretas de artilharia, necessitando para tal de estar junto ao local de produção e seleção dos materiais.",
+     "24": "O mesmo ficaria instalado nas dependências do Trem do Ouro, na Casa da Superintendência e Armazéns Reais com data de1768 gravada nas padieiras de alguns dos seus vãos.",
+     "25": "Na sua fachada principal está o brasão de armas de Portugal.",
+     "26": "O impulsionamento da construção naval atrai mestres, contramestres, capitães, carpinteiros, calafates e toda uma restante população de artífices ligados à arte de navegar.",
+     "27": "O núcleo populacional cresce à beira rio com a capela da sua devoção no topo do morro constituindo uma paisagem construída que abrange os testemunhos construídos e os vestígios da atividade económica exercida nesta encosta do monte de Santa Catarina, ao longo dos séculos.",
+     "28": "Paisagem construída que mantém as características identitárias da sua origem transportadas para os tempos atuais sem grandes mudanças alteradoras.",
+     "29": "O espaço caracteriza-se pela área dos antigos estaleiros no areal, construções de baixas cérceas e uma quinta com áreas de cultivo na encosta, e uma capela-baliza no seu topo.",
+     "3": "Com data de 1768 inscrita em algumas das suas padieiras, aqui se destaca a Casa da Superintendência e Armazéns Reais com o brasão de armas de Portugal na sua fachada principal, que acolhia o Superintendente da Ribeira, Fábrica e Estaleiro do Ouro.",
+     "30": "Esta encosta voltada a sul do morro de Santa Catarina ainda documenta o papel temporal que exerceu constituindo um conjunto natural e construído de relevante interesse arqueológico, histórico, paisagístico e simbólico.",
+     "4": "A meio da encosta ainda é possível testemunhar os espaços das antigas quintas agrícolas com a sua casa rural e dependências de apoio, tudo em alvenaria de pedra de granito.",
+     "5": "Nesta quinta da Murta o regadio ainda é feito através de caneiros tradicionais com pedra de lousa em pequenas comportas.",
+     "6": "O Ouro é um lugar de ocupação remota que durante a romanização corresponderia a um ponto de travessia do rio Douro seguindo a direção da via romana Via Veteris, a estrada velha.",
+     "7": "Era terra erma com penhascos, charnecas e moutados.",
+     "8": "Finda a época conturbada de invasões, após a estabilização do território do condado portucalense, em 1144, D. Afonso Henriques fez Carta de Doação do couto do ermo de Santa Eulália, no termo de Bouças, ao cisterciense João Cirita que aqui constitui uma granja com exploração das salinas e recursos pesqueiros.",
+     "9": "A presença do rio, campos e pinheirais atrai e promove a proximidade das gentes à vida marítima e à pesca."
+    },
+    "ref": "porto-pdm:civ:125"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto no Ouro, não aplicável",
+  "tipo": "monumento"
+ }
+]

@@ -1,0 +1,442 @@
+[
+ {
+  "entidade": "wd:Q6940603",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Museu Militar do Porto é uma instituição pertencente ao Exército Português, vocacionada para a preservação da história militar.",
+     "10": "É ex-libris do Museu Militar do Porto a colecção de miniaturas da evolução do soldado, desde a pré-história à actualidade.",
+     "11": "Esta colecção é representada por cerca 16.000 miniaturas, provenientes das mais famosas fábricas de miniaturas europeias, como: Britains, CBG Mignot, Segom, Heyde, Elastolin e Lineol, entre outras.",
+     "12": "Dispõe também o Museu de uma sala dedicada à Revolta de 31 de Janeiro de 1891.",
+     "13": "O acervo museológico é constituído ainda de Bocas de fogo, abarcando um período, entre os séculos XV e XX, que se encontra no parque de Armas Pesadas e no Pavilhão de Armas.",
+     "14": "Neste último espaço, pode observar-se a evolução das armas brancas e algumas colecções de armas de fogo, entre outras peças de interesse histórico-militar, tornando-se um complemento aos conteúdos programáticos do ensino da História Pátria e Mundial.",
+     "15": "Dentro desse espírito, de dar a conhecer a História de Portugal, possui igualmente telas pintadas por Carlos Alberto Santos.",
+     "16": "Possui além disso, o Museu, uma pequena biblioteca temática que está ao dispor dos consulentes.",
+     "17": "O edifício, onde está instalado o Museu Militar do Porto, foi inicialmente destinado à habitação de D. Maria Coimbra, sendo mandado construir nos finais do século XIX.",
+     "18": "É uma construção característica de finais oitocentistas, concebido para residência familiar.",
+     "19": "Albergou freiras espanholas, durante a Guerra Civil Espanhola, e, depois de 1936 o Estado alugou o imóvel para nele instalar a PIDE/DGS.",
+     "2": "Entre as suas competências, vê se a investigação e estudo da história militar portuguesa, divulgar os valores culturais ligados à história militar e conservar património lhe atribuído.",
+     "20": "Em 1948, o Estado acabou por adquirir o edifício a D. Ismênia Aurora Pinto Coimbra, por 450 contos.",
+     "3": "A vontade de criar um Museu Militar partiu do meio civil, liderado pela Câmara Municipal do Porto e à volta da colecção do pintor portuense Joaquim Vitorino Ribeiro, corria o ano de 1920, quando o Presidente da República, Dr. António José de Almeida, inaugurou uma exposição sobre a Revolução Portuguesa de 1820, nesta cidade.",
+     "4": "A Instituição Militar, em 1957, através da Região Militar Norte (então Comando da 1.ª Região Militar), tentou fazer um levantamento das tradições histórico-militares e adaptar o Castelo de S. João da Foz para museu.",
+     "5": "A partir de 1970, procura-se uma alternativa ao referido Castelo de S. João da Foz, para instalar o Museu Militar, devido ao custo elevado da adaptação do imóvel.",
+     "6": "Esse espaço surgiu em 1977, num edifício da Rua do Heroísmo, onde funcionara a delegação da PIDE/DGS, no Porto, desde a década de 40 até 1974.",
+     "7": "O Conselho da Revolução, pelos decretos-lei 947/76 de 31 de Dezembro e 242/77 de 8 de Junho, define os objectivos e cria o Museu Militar do Porto.",
+     "8": "A inauguração solene do Museu Militar do Porto efectuou-se em 21 de Março de 1980, pelo então Presidente da República, General Ramalho Eanes, e ficando definitivamente ao dispor do público.",
+     "9": "O acervo do Museu tem duas proveniências: de ofertas particulares e de material do Exército, com interesse histórico e museológico."
+    },
+    "ref": "Q6940603"
+   }
+  ],
+  "legenda": null,
+  "nome": "Museu Militar do Porto",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q7128888",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio de São João Novo localiza-se em Miragaia na freguesia de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade e Distrito do Porto, em Portugal.",
+     "10": "Devido a sinais de degradação, potenciados por um incêndio ocorrido em 1984, o palácio encontra-se encerrado desde 1992.",
+     "11": "O acervo do museu foi depositado em diversos museus, com vista à sua protecção.",
+     "12": "Em 2023, o então Presidente da Câmara do Porto, Rui Moreira, manifestou o desejo de que o Estado passe a gestão do Palácio de São João Novo para o município, para depois reabilitar o edifício e ali instalar o núcleo central do Museu do Porto.",
+     "13": "Em 2025, o Presidente da Câmara do Porto, Pedro Duarte, anunciou o compromisso de reabilitar o palácio, onde será instalado um núcleo do Museu do Porto.",
+     "2": "O Palácio funcionou como hospital militar, acolhendo as tropas liberais na altura do Cerco do Porto, como Tipografia Comercial Portuense e como Museu de Etnografia e História.",
+     "3": "Um incêndio ocorrido em 1984 originou a degradação do imóvel, que se encontra encerrado desde 1992.",
+     "4": "O Palácio de São João Novo está classificado como Imóvel de Interesse Público desde 1977.",
+     "5": "Foi edificado em finais do século XVIII, para habitação de um funcionário público do Porto e, depois da morte do seu primeiro proprietário, foi habitado por algumas das mais ilustres famílias da cidade.",
+     "6": "De estilo barroco, desde a década de 60 fora atribuído o seu projeto a Nicolau Nasoni, contudo, com a descoberta do contrato de encomenda do palácio, ficou comprovado que o desenho, na verdade, foi realizado pelo arquitecto António Pereira.",
+     "7": "O fundo do edifício está quase encostado às Muralhas Fernandinas.",
+     "8": "Aquando a segunda invasão francesa em 1809 foi ocupado pelas forças invasoras, tendo servido como hospital militar às tropas liberais na altura do Cerco do Porto.",
+     "9": "No final das Guerras Liberais, o palacete foi devolvido aos seus proprietários que o viriam a alugar à Tipografia Comercial Portuense e posteriormente à Junta da Província do Douro Litoral que, em 1945, lá instalou o Museu de Etnografia e História do Douro Litoral."
+    },
+    "ref": "Q7128888"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio de São João Novo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q7128893",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Construção setecentista de gosto neoclássico posteriormente alterada.",
+     "10": "Em 1893 é fundado o “Real Velo-Club do Porto” com sede no Palácio de Cristal.",
+     "11": "D. Carlos, um notável “sportsman” da época e presidente honorário do “Real Velo Club”, autoriza a construção do segundo velódromo do país nos terrenos lavradios do seu Paço, sendo-lhe atribuído o nome da Rainha D. Amélia.",
+     "12": "O conjunto edificado destaca-se pela privacidade propiciada por uma cortina de árvores no perímetro do prédio, acolhendo no seu interior a casa com um jardim de buxo em canteiros estruturados no seu pátio central, camélias, lago, tanques e fontanários que em conjunto com o velódromo constituem uma unidade de forte presença urbanística.",
+     "2": "A casa tem implantação em “U” com alas de prolongamento que, em conjunto com outra, fecham o conjunto num pátio interior ajardinado com escadaria monumental.",
+     "3": "Em alvenaria de pedra de granito, a fachada apresenta três registos com o do centro salientado e coroado por um frontão decorado por três festões.",
+     "4": "Arquitetura de época, nela se salientam as cantarias lavradas e os diversos ornatos em pedra de granito, os arranjos dos jardins, escadarias, gradeamentos de ferro forjado com desenho de época, caixilharias em madeira, estuques de Luigi Chiari e as pinturas de teto de Vieira Portuense, entre muitos outros pormenores.",
+     "5": "Em 1785, D. Brites Maria Felizarda de Castro adquire vários terrenos, para construção de uma grande casa de habitação e fábrica, com projeto atribuído aos arquitetos Joaquim da Costa Lima Sampayo e José Francisco de Paiva.",
+     "6": "Já em setecentos, a família Moraes e Castro instala-se, passando a casa a ser conhecida por “Carrancas”, alcunha adquirida em anterior local de habitação.",
+     "7": "Em 1809, foi residência do general Soult e utilizado como quartel do general Wellesley e, em 1832, residência de D. Pedro V. Nos terrenos desta casa foi inaugurado, em 1894, o velódromo.",
+     "8": "Em 1937, o palácio é adaptado a museu e, em 1940, instala-se o Museu Nacional de Soares dos Reis.",
+     "9": "Estando a indústria automóvel ainda em desenvolvimento tornam-se moda os passeios de bicicleta e, consequentemente, as suas corridas."
+    },
+    "ref": "porto-pdm:civ:603"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio dos Carrancas localiza-se na freguesia de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade, município e Distrito do Porto, em Portugal.",
+     "10": "O projeto é, tradicionalmente, atribuído a Joaquim da Costa Lima Sampaio, que também participou em obras como a Feitoria Inglesa e o Hospital de Santo António, da autoria do arquiteto inglês John Carr, fazendo parte de um conjunto de obras fundamentais do movimento neoclássico que teve lugar no Porto.",
+     "11": "Constituiu, na sua origem, um exemplo de arquitetura privada, com influência palladiana.",
+     "12": "De acordo com as descrições da época, os espaços interiores foram tratados com elegância; a imponência tal como a que se observa na fachada principal, de uma gramática arquitetónica de influência clássica.",
+     "13": "As paredes dos salões estavam recobertas de majestosas alegorias e paisagens pintadas a fresco por pintores italianos.",
+     "14": "Numa coluna no periódico O Jornal do Porto de 17 de agosto de 1859, ficou expressa a necessidade da família real ter uma residência no Porto, uma vez que quando os monarcas vinham à cidade, ficavam em casas particulares.",
+     "15": "Por outro lado, a presença de um palácio real iria criar um novo polo turístico no Porto.",
+     "16": "Devido aos elevados custos envolvidos na construção de um novo edifício, foi proposta a adaptação de um já existente para este uso, tendo-se considerado que só existiam dois edifícios na cidade com monumentalidade suficiente para tal: o Paço Episcopal, e o Palácio dos Carrancas, que na altura estava à venda, embora existissem poucos interessados, devido ao avultado preço.",
+     "17": "Em 1861 o palácio foi adquirido por Pedro V de Portugal para servir de residência real e alojar os soberanos quando em visita ao norte do país.",
+     "18": "Durante esse período foi conhecido como Palácio Real da Torre da Marca.",
+     "19": "Embora necessitado de obras de reparação e melhoramentos, o edifício não sofreu alterações significativas, excetuando a extinção das instalações da fábrica.",
+     "2": "Atualmente alberga o Museu Nacional de Soares dos Reis.",
+     "20": "Tanto como residência da família Morais e Castro como da família real, o palácio foi o lugar escolhido para alojar (nem sempre com o consentimento dos seus proprietários) importantes figuras de historia de Portugal e Europeia.",
+     "21": "Foi a residência oficial do General Soult, em 1809, durante as Invasões Francesas.",
+     "22": "Após a fuga das tropas de Napoleão, o Duque de Wellington, estabeleceu ali o seu quartel-general e residência.",
+     "23": "Mais tarde alojaram-se ali muitas outras personalidades do exercito libertador tais como o General Beresford e o príncipe Guilherme de Nassau.",
+     "24": "Durante o Cerco do Porto serviu também de quartel general ao rei de Portugal, D. Pedro IV, que, temendo que a artilharia miguelista pudesse entrar na cidade, ali se instalou quatro meses.",
+     "25": "Com distinta extensão nas suas visitas, o palácio acolheu o rei D. Luís I e a rainha D. Maria Pia, o rei D. Carlos e a rainha D. Amélia, bem como o Rei D. Manuel II.",
+     "26": "Excetuando as visitas soberanas, o palácio encontrava-se praticamente sem utilização.",
+     "27": "Esta situação agravou-se com a Implantação da República Portuguesa a 5 de Outubro de 1910 e o consequente exilio real.",
+     "28": "Manuel II de Portugal, no seu testamento datado de 1915, e conhecido após a sua morte em 1932 determinou a entrega do palácio à Santa Casa da Misericórdia, para que nele se instalasse um hospital.",
+     "29": "O Estado adquiriu o palácio à Misericórdia para sede do Museu Nacional de Soares dos Reis, que foi inaugurado em 1942.",
+     "3": "O Palácio dos Carrancas está classificado como Imóvel de Interesse Público desde 1934.",
+     "30": "A partir de 1992 o palácio sofreu uma profunda remodelação e expansão, com projeto de autoria do arquiteto Fernando Távora, concluída em 2001.",
+     "4": "O Palácio dos Carrancas tem uma história complexa tanto no que respeita à edificação como aos seus proprietários.",
+     "5": "Foi mandado construir a partir de 1795 para alojar a residência e a fábrica da família Morais e Castro.",
+     "6": "Os irmãos Morais e Castro eram então proprietários da Fábrica Tirados de Ouro e Prata na Rua das Carrancas, que lhes garantiu grande prosperidade.",
+     "7": "A um dos irmãos, Manuel Mendes de Morais e Castro, foi outorgado pela rainha D. Maria II a 10 de Maio de 1836 o título de primeiro barão de Nevogilde.",
+     "8": "O nome de Palácio dos Carrancas, pelo qual o palácio ainda hoje é conhecido, foi popularmente atribuído em referência ao carácter pouco simpático do seu proprietário.",
+     "9": "A construção daquela que se tornou a mais importante residência da cidade decorreu durante o período urbanístico coordenado por Francisco de Almada e Mendonça."
+    },
+    "ref": "Q7128893"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio dos Carrancas",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q7232168",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Da autoria do arquiteto Siza Vieira, o espaço organiza-se em duas alas, uma a norte contínua e outra a sul composta por quatro volumes.",
+     "2": "Entre elas articula-se um espaço triangular.",
+     "3": "De forte identidade, o betão armado é a sua essência construtiva possibilitando consolas e vãos de elevado desenvolvimento."
+    },
+    "ref": "porto-pdm:civ:1160"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Faculdade de Arquitectura da Universidade do Porto (FAUP) é um establecimento de ensino superior da Universidade do Porto dedicado ao ensino da Arquitetura.",
+     "10": "O projeto foi da autoria de Álvaro Siza Vieira, antigo aluno e professor catedrático jubilado da instituição.",
+     "11": "Numa primeira fase, entre 1985 e 1986, foi projetada a renovação da casa da Quinta da Póvoa, usualmente referida como a Casa Cor de Rosa, e a construção de um novo pavilhão nos seus jardins cujo nome foi atribuído a Carlos Ramos.",
+     "12": "O pavilhão fora inicialmente pensado como uma instalação provisória e de programa simples, mas Siza transformou-o em algo mais permanente.",
+     "13": "A forma em U do pavilhão foi condicionada em planta e volume pela presença das árvores e das suas raízes.",
+     "14": "A segunda fase desenvolveu-se num terreno bastante maior (cerca de 5000 m²) anexo à Quinta.",
+     "15": "A força da paisagem fez Siza abrir o complexo para o rio, fragmentando-o em vários volumes, sobressaindo quatro torres interligadas quer por uma galeria transversal semienterrada, quer pelo espaço exterior, conectando-as também a um edifício do lado norte ele próprio igualmente decomposto em quatro partes, albergando o bar, a administração e o auditório, o museu, e a biblioteca.",
+     "16": "A sua localização adjacente e pertencente à Quinta da Póvoa não foi descurada - novos muros de pedra relacionam as cotas do jardim da quinta com a plataforma do novo edifício.",
+     "17": "Além disso, Siza afirma que procurou encontrar na Casa Cor de Rosa “as dimensões, as alturas e mesmo o ritmo – relação espaço-volume – dos pavilhões”, tal como “as proporções e o alinhamento dos edifícios”.",
+     "18": "A introdução de elementos marcadamente modernistas num terreno e envolvente ainda algo rurais invoca o conflito eterno entre urbanidade e ruralidade que se trava nas margens do Douro, e particularmente nas encostas da Arrábida e de Massarelos.",
+     "19": "Esta intervenção exercida na paisagem pode ser assim considerada a concretização derradeira da Escola do Porto, a escola como uma materialização da Escola.",
+     "2": "Criada em 1979, é a sucessora do curso de Arquitetura leccionado na Escola Superior de Belas-Artes do Porto, frequentado por arquitetos como Fernando Távora, Álvaro Siza Vieira e Eduardo Souto de Moura.",
+     "20": "Adalberto Dias Alcino Soutinho Alexandre Alves Costa Álvaro Siza Vieira Arménio Losa Eduardo Souto de Moura Fernando Távora Pedro Ramalho Sérgio Fernandez Viana de Lima",
+     "3": "É conotada como a herdeira viva da Escola do Porto, uma das mais influentes correntes da história da arquitetura portuguesa.",
+     "4": "A Faculdade de Arquitectura foi constituída em 1979, por transformação da secção de Arquitetura da Escola Superior de Belas-Artes do Porto (ESBAP), atual Faculdade de Belas Artes da Universidade do Porto.",
+     "5": "As novas instalações, no entanto, apenas começaram a ser construídas em 1985, e o processo de transição inicialmente previsto para durar até 1987 acabou por estender-se até 1996.",
+     "6": "O ensino na FAUP segue a matriz da tradição pedagógica e artística da Escola do Porto, antecedida por José Marques da Silva e Carlos Ramos e inaugurada por Fernando Távora.",
+     "7": "É atribuída uma forte importância ao desenho no processo criativo de arquitetura, tal como à contextualização e ligação da obra com o seu lugar.",
+     "8": "Na Faculdade é ministrado o mestrado integrado em Arquitectura, o programa de doutoramento em Arquitectura, e, juntamente com a Faculdade de Engenharia da Universidade do Porto, o mestrado em Planeamento e Projecto Urbano.",
+     "9": "As instalações da faculdade situam-se no Pólo do Campo Alegre da Universidade, num local panorâmico sobre o rio Douro junto à antiga Quinta da Póvoa."
+    },
+    "ref": "Q7232168"
+   }
+  ],
+  "legenda": null,
+  "nome": "Faculdade de Arquitetura da Universidade do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q7322292",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Praça da Ribeira é um largo histórico localizado no bairro de São Nicolau, na freguesia atual de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, numa das zonas mais antigas e típicas da cidade do Porto, em Portugal.",
+     "10": "O cônsul britânico John Whitehead foi uma das figuras que colaborou na remodelação da praça, propondo a construção de uma arcada que fecharia os lados poente e nascente do espaço uma grande unidade.",
+     "11": "A norte, a praça seria aberta para as ruas de São João e dos Mercadores.",
+     "12": "Quanto ao lado sul, seria construída uma ampla escada de acesso à parte superior das Muralhas Fernandinas, criando-se uma área de circulação que dominava simultaneamente o rio e o interior da praça.",
+     "13": "O programa de remodelação abrangeu também a Porta da Ribeira e a Capela de Nossa Senhora do Ó (que lhe ficava por cima).",
+     "14": "As obras tiveram o seu início em 1776, encontrando-se parcialmente concluídas em meados da década de 1780.",
+     "15": "O plano almadino apenas foi concretizado nas frentes norte — com o monumental Chafariz da Rua de São João — e poente.",
+     "16": "A sul, a muralha acabou por ser derrubada em 1821 e a nascente, as construções medievais sobrevivem até hoje.",
+     "17": "Na década de 1980 foram feitas intervenções arqueológicas no local, pondo a descoberto um chafariz do século XVII, no centro da praça.",
+     "18": "Reconstruído no seu local de origem, o chafariz foi coroado por uma peça escultórica da autoria de José Rodrigues, conhecida vulgarmente por \"Cubo da Ribeira\".",
+     "19": "A 24 de junho de 2000 foi inaugurada, no nicho da Fonte da Praça da Ribeira, uma estátua de São João Baptista, da autoria do escultor João Cutileiro.",
+     "2": "O conjunto urbano da Praça da Ribeira e área envolvente está classificado como Imóvel de Interesse Público desde 1971.",
+     "20": "Atualmente a Praça da Ribeira é um lugar de visita indispensável a quem passa pela cidade, dispondo de muitos restaurantes e espaços de animação noturna.",
+     "21": "Chafariz almadino da Rua de São João com estátua de São João Batista, da autoria do escultor João Cutileiro.",
+     "22": "Conjunto de casas medievais, do lado nascente da praça.",
+     "23": "\"Cubo da Ribeira\" de José Rodrigues.",
+     "24": "Rio Douro.",
+     "25": "Estação São Bento (600 m para NE) Linhas: ZR, 900, 901 e 906 dos STCP.",
+     "3": "A praça foi buscar o seu nome ao cais, em alusão à beira-rio do Porto.",
+     "4": "Considerada uma das mais antigas praças da cidade, a Praça e o Cais da Ribeira já eram mencionados em cartas régias de 1389.",
+     "5": "De origem medieval, quando ali já existia uma grande atividade económica, devido à presença de um porto a poucos quilómetros da foz do rio Douro, foi uma zona de intenso comércio, com tendas de venda e uma lota do peixe.",
+     "6": "A Cerca Nova, concluída por volta de 1370, vedou o acesso direto da praça ao rio que passou a ser feito através da Porta da Ribeira, localizada na esquina sudeste da praça.",
+     "7": "Em 1491, houve um grande incêndio na zona, ao qual se sucedeu um processo de reconstrução, tendo-se optado por casas com colunas e por lajear o piso da praça.",
+     "8": "Situada num ponto fulcral para o desenvolvimento comercial, a Praça da Ribeira sempre mereceu a atenção das autoridades responsáveis pelo urbanismo e pela gestão da cidade, pelo que não podia passar despercebida a João de Almada e Melo que, no século XVIII, a reformulou, procurando conferir um cariz monumental a esse espaço.",
+     "9": "Houve, também, a preocupação de criar um corredor para facilitar o escoamento de produtos e a deslocação de pessoas, que ia da Praça da Ribeira, pela Rua de S. João, Largo de São Domingos, Rua das Flores e finalmente Rua do Almada."
+    },
+    "ref": "Q7322292"
+   }
+  ],
+  "legenda": null,
+  "nome": "Praça da Ribeira",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q73760200",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1937, Elisa Chambers Marques e Amélia Chambers de Sousa apresentam pedido para construção de um edifício destinado a garagens e escritórios, com projeto do arquiteto Mário Abreu.",
+     "10": "Inscritos no conceito garagem, os letterings publicitários e os néons completam a identidade desta peça.",
+     "2": "Em 1939, um aditamento propõe mais dois pisos, sendo a construção destinada a garagem, comércio, escritórios e habitação no último andar.",
+     "3": "Modernista, em embasamento em aparelho regular de pedra de granito, marca o primeiro nível estabelecendo uma grande entrada para a garagem, com o volume dos escritórios à esquerda.",
+     "4": "Do interior partem quatro elementos em frisos salientes que, abraçando a fachada, a percorrem com evidente plasticidade, contrapondo a sua verticalidade com a horizontalidade dos volumes salientes e grandes envidraçados, do segundo ao quarto nível.",
+     "5": "À esquerda, ergue-se, à face, um volume em torre, que se ornamenta num envidraçado vertical, compensado por frisos horizontais que o cruzam e se prolongam acima na fachada, culminando na base do piso do relógio.",
+     "6": "Um mapa das estradas de Portugal, desenhado por néons sobre uma estrutura metálica com vidros coloridos, ganha protagonismo pela forma como se completa com a estrutura metálica das restantes caixilharias.",
+     "7": "No interior, pequenos apontamentos volumétricos, cores primárias, envidraçados, luz, conjugação de materiais, pedra, betão, azulejo, cavan, desenho das portas com vidros coloridos e outros elementos, remetem para a presença dos conceitos Stijl na conceção dos ambientes.",
+     "8": "De forte caráter modernista, esta garagem espelha a evolução da sociedade que a constrói, impondo em torno da presença do automóvel, todo um conjunto de utilidades associadas, como sejam a engraxataria, a cafetaria ou barbearia.",
+     "9": "O forte caráter que a arquitetura evidencia nas suas volumetrias exteriores, completa-se nos diversos materiais de revestimentos, caixilharias, Mapa de Portugal, cores, portas e envidraçados interiores e outros elementos, onde os conceitos Stijl articulam função, forma e decoração, com os usos, a luz e o conforto de utilização."
+    },
+    "ref": "porto-pdm:civ:1081"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Garagem Passos Manuel é um edifício construído em estilo Art Déco situado na Rua de Passos Manuel, na Baixa da cidade do Porto, Portugal.",
+     "10": "O programa à data da inauguração incluía uma zona comercial no piso térreo, com stand envidraçado na fachada principal, barbearia, loja de tabacos, aperitivos, engraxadores ladeando uma ampla área de lubrificação especializada e lavagem de viaturas.",
+     "11": "Este piso era iluminado por grandes claraboias e janelas e profusamente decorado com revestimentos cerâmicos e metais cromados.",
+     "12": "No piso 1, mais modestamente decorado, estava localizado o salão de viaturas usadas.",
+     "13": "O piso 2 era destinado a recolhas e o piso 3 a reparações mecânicas, chapeiro e estofador.",
+     "14": "No piso 4 encontrava-se um complexo de escritórios, onde laboravam, entre outros, a firma exploradora Amorim Brito e Sardinha Lda., o gabinete de arquitetura de Mário Abreu e a fábrica de cosméticos Bento amorim e Cª.",
+     "15": "No último piso instalou-se a residência do gerente do edifício, encimado ainda por uma torre miradouro.",
+     "16": "O edifício mantém hoje a funcionalidade de estacionamento e recolha nos pisos 0 a 3.",
+     "17": "Nos piso 4 e 5 opera o projeto cultural Maus Hábitos, que engloba a Associação Cultural Saco Azul, e o restaurante Vícios de Mesa.",
+     "18": "O espaço, fundado em 2002 por Daniel Pires, alberga restaurante, bar, galeria de arte, sala de espetáculos e clubbing, mantendo uma filial na cidade de Vila Real.",
+     "19": "O edifício está em vias de ser totalmente reabilitado.",
+     "2": "Foi projetado pelo arquiteto Mário Abreu, escolhido em concurso.",
+     "20": "A obra de reabilitação está em preparação desde 2021 e deverá ter início em 2024.",
+     "21": "O projeto de arquitetura é da autoria do gabinete Nuno Valentim - Arquitetura e Reabilitação e a vertente de engenharia do gabinete Prof. Eng. Vasco Peixoto de Freitas.",
+     "22": "References Sampaio, Maria da Luz, Vale, Clara Pimenta do: \"The Garage Building: An Answer to the New Automobile Mobility in Porto During the Decade of 1930\" in \"Tradition and Inovation\" edited by Monteiro, Maria do Rosáio and Kong, Mário S. Ming; CRC Press, Taylor & Francis Group 2021 Leal, Carolina: \"A Obra de Mário Abreu. uma aproximação.\" Tese de Mestrado Integrado de Arquitetura, Faculdade de Arquitetura da Universidade do Porto, 2012. https://sigarra.up.pt/spup/pt/pub_geral.pub_view?pi_pub_base_id=541660 \"Garagem Passos Manuel nos 174 a 178 da rua com o mesmo nome Porto\", Edit.",
+     "23": "Pathos Bravos, 2023 https://pathosbravos.pt/ http://www.monumentos.gov.pt/Site/APP_PagesUser/SIPA.aspx?id=23935 https://portocanal.sapo.pt/um_video/9hgt8mwYZjfiSgjIZK42",
+     "3": "O processo de licenciamento foi iniciado em Setembro de 1937 e o seu deferimento data de 25 de Novembro do mesmo ano.",
+     "4": "O processo de construção teve início em 1938 e o edifício foi inaugurado em Março de 1939, pouco mais de um ano depois.",
+     "5": "Localização O terreno situado nos entre os números 172 e 178 da Rua de Passos Manuel foi adquirido por Elisa Chambers Marques (Porto 1880 – 1961) e Maria Amélia Chambers Sousa (Porto 1907-1966) promotoras da obra, com capital proveniente do Brasil.",
+     "6": "O lote mantinha à data fachada murada com altura do r/c, e albergava diversas atividades lúdicas, entre as quais espetáculos de Circo.",
+     "7": "O impulsionador do projeto foi Bento de Sousa Amorim (Vila do Conde 1897-1982), empresário e político, primo de Elisa Chambers Marques e, a partir de 1938, marido de Maria Amélia Chambers de Sousa que constituiu a sociedade arrendatária e exploradora - Amorim Brito e Sardinha Lda com mais dois sócios, Arnaldo Moreira da Rocha Brito (1880 -1969) e António Sardinha, ambos empresários ligados ao ramo automóvel.",
+     "8": "O edifício permanece propriedade de Inês Maria Chambers de Sousa Amorim (Porto 1946-), filha do casal e é, desde Abril de 2023, explorado pela empresa GPM174 Lda.",
+     "9": "Pensado inicialmente com 4 pisos, o projeto foi objeto de um aditamento já em fase de construção, que o ampliou em altura com a adição de um piso de garagem, e um piso de habitação."
+    },
+    "ref": "Q73760200"
+   }
+  ],
+  "legenda": null,
+  "nome": "Garagem Passos Manuel",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q7826991",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Nas traseiras do Palácio dos Terenas encontramos a Torre de Pedro Sem, também chamada Torre do Palácio dos Terenas.",
+     "10": "Uma lenda popular conta que Pedrossem teria caído na ruína por ter desafiado Deus.",
+     "11": "Quando viu do topo da torre as suas naus entrando na barra do Douro terá exclamado: “Agora, mesmo Deus querendo, eu não posso ficar pobre!”.",
+     "12": "Nesse preciso momento uma tempestade abate-se sobre a frota, e Pedrossem será forçado a mendigar para o resto da vida, dizendo: “Esmola para Pedro Cem que tudo teve e nada tem!”.",
+     "13": "O que é certo é que Pedrossem terá mesmo perdido a sua fortuna, embora nunca tenha mendigado.",
+     "14": "Em 1919, em virtude das profundas obras das quais resultou a abertura da Avenida dos Aliados e a construção dos novos Paços do Concelho do Porto, a edilidade foi instalar-se, a título provisório, no Paço Episcopal, junto à Sé do Porto.",
+     "15": "Por conseguinte, a Diocese do Porto foi transferida para o Palácio dos Terenas, adjacente à Torre de Pedro Sem.",
+     "16": "Nessa altura, a Torre de Pedro Sem terá sido alvo de sucessivas remodelações, como demonstram as janelas assimétricas.",
+     "17": "Sabemos que lhe foi acrescentado um terceiro andar porque uma gravura publicada no Tripeiro em 1909 mostra que as janelas superiores ainda não existiam na altura.",
+     "18": "As modificações, no entanto, incidiram sobretudo sobre o seu interior, pelo que o seu traço continua a ser tipicamente medieval, contudo, de estilo românico-gótico.",
+     "19": "Em 1986 a torre foi restaurada de forma a constituir-se um anexo residencial da diocese, segundo projeto do arquiteto Abrunhosa de Brito, remodelando-se por completo o seu interior.",
+     "2": "Em certos textos é ainda intitulada erroneamente Torre da Marca, mas esta última trata-se de uma torre militar mandada construir por D. João III, em 1542, para orientar os navios que entravam na barra do Douro.",
+     "20": "Em 1995 o mesmo espaço daria lugar à Fundação SPES, criada por disposição testamentária do bispo do Porto, D. António Ferreira Gomes.",
+     "21": "Está classificada pelo IPPAR como Monumento Nacional desde 1910.",
+     "3": "Esta torre, erguida na primeira metade do século XIV, situava-se na chamada Quinta da Boa Vista, nos arredores do Porto medieval.",
+     "4": "O responsável pela sua construção foi Pero Docem (ou Pero do Sem), fidalgo aragonês que foi chanceler-mor de D. Afonso IV, como forma de assinalar a sua quinta (mais tarde apelidada pelo povo de \"Quinta da Boa Vista\"), nos arredores do burgo medieval.",
+     "5": "Um dos seus descendentes venderá a sua propriedade à família Brandão, encabeçada por João Sanches e Isabel Brandoa, no final do século XV.",
+     "6": "Será esta família a responsável pela anexação do Palácio dos Terenas.",
+     "7": "No Renascimento, existiu aqui o Hospital dos Epidemiados, usado para o isolamento de doentes.",
+     "8": "A torre ficaria associada, contudo, a um outro burguês, Pedro Pedrossem da Silva.",
+     "9": "Este último foi um mercador hamburguês rico, diretor da Companhia dos Vinhos e Juiz de Confraria."
+    },
+    "ref": "Q7826991"
+   }
+  ],
+  "legenda": null,
+  "nome": "Torre de Pedro-Sem",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q81792536",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Museu do Vinho do Porto é um dos núcleos museológicos do Museu da Cidade do Porto, em Portugal.",
+     "10": "Agora, reunidos, contam a história de como o comércio e produção do vinho do Porto levou ao estabelecimento de controlos e vistorias que asseguravam a fiabilidade do produto — que leva o nome da cidade pespegado no rótulo.",
+     "11": "O primeiro piso é dedicado aos barcos.",
+     "12": "Os esquemas e maquetas de barcos contam a história do transporte do vinho no Douro.",
+     "13": "Os desenhos, à pena e a lápis, nunca estiveram expostos antes.",
+     "14": "As maquetas, construídas nos anos 1960, já eram conhecidas, mas ganham um novo pouso.",
+     "15": "Acima, vem a aferição.",
+     "16": "Parte da grande coleção de metrologia (instrumentos de medição e vistoria) da autarquia vai agora aqui ficar, em expositores que foram desenhados como caixas de joias.",
+     "17": "Os aferidores mais antigos vieram do Museu Soares dos Reis e datam do reino de D. João V. Com largas aberturas para o rio, nos pisos fundeiros do edifício principal, vai nascer um ‘wine bar’.",
+     "18": "Aqui, os visitantes poderão experimentar vários vinhos, pondo em prática aquilo que se aprende nos outros andares.",
+     "19": "O espaço museológico está fechado ao público e encontra-se em remodelação desde Janeiro de 2024.",
+     "2": "Inaugurado em 2004, o Museu do Vinho do Porto esteve instalado, até Dezembro de 2018, no Armazém do Cais Novo, nas margens do rio Douro, onde funcionou um armazém vinícola e depósito da Alfândega Nova.",
+     "20": "O museu tinha como objetivo dar a conhecer a história e a importância do comércio do vinho do Porto no desenvolvimento histórico da cidade, através de diversos painéis e postos multimédia que ilustram toda a atividade comercial, a região vinhateira, a linha férrea do Douro, os barcos rabelos, a evolução das garrafas e diversos objetos relacionados com o famoso néctar.",
+     "21": "O Museu do Vinho do Porto é um dos núcleos do Museu da Cidade.",
+     "22": "A nova exposição do Museu do Vinho do Porto tem como tema “O Governo da Cidade e o Vinho”.",
+     "23": "Uma parte das funções originais das cidades primitivas, surgidas no Próximo Oriente há 5 milénios, atravessam os séculos, estão documentadas nos arquivos municipais do Porto e chegam aos nossos dias.",
+     "24": "Uma prioridade constante são os mantimentos da cidade: quantidade, qualidade e preço.",
+     "25": "O vinho faz parte desta vasta área temática do governo no Porto, debaixo de muitas designações, por exemplo – vinhos de Riba de Douro, ou de Cima do Douro, de Lamego, Verde, da Beira, das Canárias, de Bordéus, de Lisboa, de Colares, vinhos dos terços, de cutelo, de ramo, vinhos de embarque, de lotação.",
+     "26": "O Vinho do Porto é uma designação tardia para uma das variedades de vinho de Cima do Douro que circulam na cidade, em parceria com tantos outros, mas que marcará a cidade de forma significativa.",
+     "27": "As cidades são grandes reservatórios de energia humana, produto de uma enorme mobilização de vitalidade, poder e riqueza.",
+     "28": "Local de encontro de diferentes raças, culturas, tradições tecnológicas e línguas, veem o seu crescimento dependente da entrada de alimentos, matérias-primas, mão-de-obra qualificada e gente.",
+     "29": "A função secular do Governo da cidade em garantir o seu aprovisionamento desdobra-se na sua obtenção, no armazenamento e na distribuição e inclui a decisão e fiscalização quanto a categorias, modalidade de venda, locais de descarga, locais de venda, transportes, circulação, higiene, vendedores e vendedeiras, vasilhas, padrões de medidas, tabelamento de preços.",
+     "3": "Desde Março de 2019, funciona em novas instalações na Rua da Reboleira, 33-37, num edifício reabilitado para o novo Museu do Vinho do Porto e a sua magnifica exposição permanente.",
+     "30": "O percurso que propomos no Museu gira em torno de exemplos de três categorias de oficiais municipais que ao longo dos séculos lidaram com o vinho: Vereadores, Almotacés e Aferidores.",
+     "4": "O novo Museu do Vinho do Porto inaugurado em 5 de março de 2019, é uma iteração diferente da versão que esteve instalada desde 2004 no Armazém do Cais Novo, na zona de Massarelos.",
+     "5": "A diferença na disposição do espaço (que se muda de um rés-do-chão amplo para uns estreitos seis pisos), foi uma oportunidade para mudar a abordagem.",
+     "6": "Agora, o fio condutor é a história do controlo e circulação dos comestíveis na cidade.",
+     "7": "O espólio vai desde maquetas de barcos a aparelhos de metrologia e aferição.",
+     "8": "Mas também documentos, pintura, escultura e mobiliário.",
+     "9": "As peças são todas da autarquia portuense e estavam espalhadas por vários lugares: o Museu Soares dos Reis, a Biblioteca Pública, as reservas da câmara."
+    },
+    "ref": "Q81792536"
+   }
+  ],
+  "legenda": null,
+  "nome": "Museu do Vinho do Porto",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q8262619",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Pequena capela urbana erguida em alvenaria e cantaria lavrada de pedra de granito, com cunhais e portal de arco em volta perfeita encimado por entablamento sobrepujado por frontão interrompido com o símbolo de Cristo ao centro.",
+     "2": "Um conjunto de oratórios seiscentistas estabeleciam o percurso da procissão do Senhor dos Passos ou da Via Sacra.",
+     "3": "Do conjunto inicial restam duas capelas: esta, a de S. Sebastião, pertencente à Igreja de S. Lourenço, e a capela de S. Francisco."
+    },
+    "ref": "porto-pdm:civ:805"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela do Senhor dos Passos ou Oratório da Capela de São Sebastião é uma capela localizada na Rua de São Sebastião, freguesia da Sé, na cidade do Porto, em Portugal.",
+     "2": "Esta capela fazia parte de um conjunto de oratórios que pertenceram ao Convento dos Grilos e existiam nas ruas por onde era costume passar a procissão do Senhor dos Passos, na Quaresma.",
+     "3": "Em 1834 as ordens religiosas foram extintas, as procissões foram suspensas e os oratórios foram desaparecendo.",
+     "4": "Hoje, restam apenas dois, o de São Sebastião e o da Rua de São Francisco, que foi transferido para a Rua Nova da Alfândega, em frente à Igreja de São Nicolau."
+    },
+    "ref": "Q8262619"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Senhor dos Passos (Porto)",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9054487",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "À beira-rio, em terrenos de pronunciado declive, em 1733, D. Jerónimo de Távora de Noronha Leme Cernache, Deão da Sé do Porto, mandou construir o seu palácio de recreio nos terrenos da sua Quinta do Freixo.",
+     "10": "Nos anos subsequentes, o palácio sofreu alterações e parte dos jardins foram ocupados pelos edifícios da Fábrica de Moagens Harmonia.",
+     "11": "Adquirida pela Câmara Municipal do Porto, é remodelada e restaurada em 2001 e, em 2009, é cedida para pousada.",
+     "2": "Com risco de Nicolau Nasoni, nele trabalharam António da Silva, Manuel Pereira e Pedro Pereira mestres-pedreiros, e José de Sousa Barros mestre-carpinteiro.",
+     "3": "Sofrendo alterações e degradação ao longo dos tempos, em 2001, Fernando Távora apresenta o projeto para a sua remodelação e restauro.",
+     "4": "O Palácio constitui um excelente exemplar de arquitetura rocaille inserida em jardins formais, conjunto sabiamente implantado na difícil orografia local.",
+     "5": "A Quinta do Freixo, encomenda feita ao arquiteto italiano Nicolau Nasoni em 1733, constituiu um dos mais belos edifícios rocaille em Portugal.",
+     "6": "Exemplarmente implantado em difícil orografia, jardins e construções harmonizam-se na linguagem barroca, completadas pelos interiores ricos nas formas, materiais, cores e ambientes propostos.",
+     "7": "É considerado um dos melhores conjuntos artísticos do país.",
+     "8": "Em 1671, o Cabido da Sé arrenda a Quinta do Freixo ao Capitão Roque Peres Picão que, por herança, a deixa a seu neto, D. Jerónimo de Távora de Noronha Leme Cernache, Deão da Sé do Porto, que ali mandou construir o seu palácio de recreio, entre 1733 e 1763, entregando o risco ao italiano Nicolau Nasoni.",
+     "9": "A Quinta manteve-se na família do Deão até cerca de 1850, altura em que o 2º Visconde de Azurara a vendeu a António Afonso Velado, brasileiro e grande capitalista, mais tarde criado único Barão e Visconde do Freixo (1876)."
+    },
+    "ref": "porto-pdm:civ:763"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio do Freixo localiza-se na freguesia de Campanhã, cidade, município e distrito do Porto, em Portugal.",
+     "10": "Fez substituir as antigas pedras de armas dos Távora pelo escudo partido de Afonso e Cunha.",
+     "11": "Ainda no século XIX o palácio passou para a posse do alemão Gustavo Nicolau Alexandre Petres, que converteu a fábrica de sabão em uma destilaria de cereais, que viria a ser destruída por um violento incêndio.",
+     "12": "Em meados da década de 1850, a propriedade foi retalhada em lotes, sendo a habitação e os jardins envolventes adquiridos pela Companhia de Moagens Harmonia, que fez erguer uma fábrica de moagem a escassos metros do palácio, agora transformado em sede da empresa, assim como um silo com cerca de quarenta e cinco metros de altura.",
+     "13": "O palácio foi classificado como Monumento Nacional em 1910, embora, à época, na prática, sem qualquer zona de proteção.",
+     "14": "Caiu desde então em abandono.",
+     "15": "Em 1986 o palácio e a envolvente foram adquiridos pela Câmara Municipal do Porto, à Moagens Harmonia, para aí instalar um Centro de Formação Profissional.",
+     "16": "No âmbito do projecto \"Metropólis\" foi objeto de um minucioso projeto de restauro assinado pelo arquiteto Fernando Távora (1923-2005) e seu filho José Bernardo, descendentes dos primitivos proprietários.",
+     "17": "Os trabalhos de consolidação e restauro tiveram lugar de 2000 a 2003.",
+     "18": "A partir de então o conjunto foi palco de inúmeros eventos.",
+     "19": "Posteriormente, o palácio foi cedido pela Câmara Municipal ao Grupo Pestana para a instalação da maior das Pousadas de Portugal, a Pousada do Freixo, requalificada em 2009.",
+     "2": "É um dos exemplares mais representativos do barroco civil no país.",
+     "20": "O palácio foi erguido em estilo barroco, com influências portuguesas e traços pessoais de Nasoni.",
+     "21": "O acentuado declive do terreno não impediu Nasoni de tirar partido da riqueza cenográfica envolvente.",
+     "22": "Além de ter aproveitado este fator, também rodeou a casa com terraços dispostos em planos diferentes, constelados de jardins recheados de esculturas e fontanários.",
+     "23": "O edifício apresenta planta retangular, enquadrada por quatro torreões salientes em cada ângulo, recobertos por telhados em pirâmide.",
+     "24": "Muros ondulantes e escadarias interiores e exteriores completam uma descrição genérica do edifício.",
+     "25": "O maior desafio residiu na disposição do palácio em quatro fachadas diferentes.",
+     "26": "Cada uma tem desenho distinto, sendo a que está voltada a leste a mais movimentada.",
+     "27": "Os frontões são decorados com grinaldas de flores, medalhões, máscaras, cachos de frutos e por uma pedra de armas.",
+     "28": "A balaustrada que corre sobre o andar nobre é ornamentada.",
+     "29": "São ainda vários os pináculos que se encontram ao longo da balaustrada das fachadas e nos torreões.",
+     "3": "O Palácio do Freixo está classificado como Monumento Nacional desde 1910.",
+     "30": "Nasoni inspirou-se na escultura de elementos aquáticos típica do barroco, como algas, peixes, vieiras, líquenes e golfinhos (símbolo da família Távora e Noronha).",
+     "4": "A Quinta do Freixo, num terreno em declive junto ao rio Douro, perto da desembocadura do rio Tinto, existe desde o século XVII.",
+     "5": "O palácio foi erguido pelo cónego D. Jerónimo de Távora e Noronha, senhor abastado de Entre Douro e Minho, herdeiro do deão da Sé do Porto, D. João Freire.",
+     "6": "Responsável pela vinda do arquitecto italiano Nicolau Nasoni para a cidade do Porto em 1725, escolheu-o para o projeto, executado em meados do século XVIII.",
+     "7": "A propriedade foi legada a seu irmão mais novo, Vicente Távora e Noronha, cavaleiro da Ordem de Malta.",
+     "8": "Um dos seus descendentes, Jorge António Salter de Mendonça (1804-1872), 2.º Visconde de Azurara vendeu-a em 1850 a António Afonso Velado, rico comerciante do Porto, enriquecido no Brasil e que seria nobilitado por Luís I de Portugal como Barão (1866) e Visconde do Freixo (1870).",
+     "9": "Velado aqui estabeleceu residência, redecorando o palácio a seu gosto e estabelecendo-lhe uma fábrica de sabão em anexo."
+    },
+    "ref": "Q9054487"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio do Freixo",
+  "tipo": "monumento"
+ }
+]

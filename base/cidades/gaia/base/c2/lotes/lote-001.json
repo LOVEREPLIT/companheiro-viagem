@@ -1,0 +1,304 @@
+[
+ {
+  "entidade": "wd:Q10286951",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Fábrica de Cerâmica das Devesas é uma antiga fábrica localizada perto da Estação Ferroviária das Devesas, na cidade e no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal.",
+     "10": "Em 2010 um projecto do arquitecto Joaquim Massena, (ainda durante o mandato de Luís Filipe Menezes), previa para o local a construção de 137 casas, 215 lugares de estacionamento e 10 espaços comerciais não se concretizou, pois o promotor entrou em insolvência.",
+     "11": "Em 2018, a Câmara Municipal de Vila Nova de Gaia quer comprar ao Millennium BCP, por 2,5 milhões de euros, parte da antiga fábrica para lá instalar um museu sobre a história da cidade, com uma sala de conferências, e um parque de estacionamento subterrâneo com 600 lugares.",
+     "2": "Foi fundada em meados da década de 1860 e, durante décadas, foi gerida por uma sociedade constituída por António Almeida da Costa (canteiro ornatista), José Joaquim Teixeira Lopes (estatuário e ceramista) e Feliciano Rodrigues da Rocha (canteiro ornatista).",
+     "3": "Terá sido a mais importante produtora de artefatos cerâmicos para aplicação na Arquitetura no país.",
+     "4": "Até 1915, ano da morte de António Almeida da Costa, a fábrica dominou o espectro da produção de azulejaria de fachada, de estatuária e outra ornamentação cerâmica para platibandas e jardins.",
+     "5": "Nas oficinas de Vila Nova de Gaia ou do Porto - onde ainda hoje existe o edifício da fábrica, na Rua José Falcão - produziram-se ainda artefatos em ferro fundidos e em bronze, maquinaria, cantarias de mármore, túmulos, ornatos para tetos em estuque, e outros.",
+     "6": "A fábrica dispunha ainda de uma sucursal junto à Estação Ferroviária da Pampilhosa do Botão, onde se produziam materiais de construção.",
+     "7": "Foi premiada em várias exposições nacionais e internacionais, em finais do século XIX e inícios do século XX.",
+     "8": "Depois da morte de António Almeida Costa, em 1915, e de José Joaquim Teixeira Lopes, em 1918, a fábrica das Devesas entra num longo processo de declínio, abdicando da produção de obras de arte e passando a dedicar-se essencialmente ao fabrico de materiais para a construção civil.",
+     "9": "A fábrica encerra definitivamente na década de 1980."
+    },
+    "ref": "Q10286951"
+   }
+  ],
+  "legenda": null,
+  "nome": "Fábrica de Cerâmica das Devesas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10300015",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja Matriz de Arcozelo, ou Igreja de São Miguel, localiza-se no largo da Igreja, na freguesia de Arcozelo, no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal.",
+     "2": "Estima-se que este antigo templo remonte a algum momento entre os fins do século XII e o início do século XIII.",
+     "3": "De pequenas dimensões, apresenta planta retangular, com uma torre de planta quadrangular do lado esquerdo.",
+     "4": "Por detrás desta ergue-se a sacristia.",
+     "5": "A fachada do templo é inteiramente revestida de azulejos.",
+     "6": "O adro que a rodeia serviu, em tempos, de cemitério.",
+     "7": "Internamente é constituída por uma só nave."
+    },
+    "ref": "Q10300015"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja Matriz de Arcozelo",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10306339",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Jardim do Morro é um espaço verde na freguesia de Santa Marinha, em Vila Nova de Gaia, Portugal.",
+     "10": "O espaço verde, que atrai muitos turistas, terá um anfiteatro ao ar livre, um parque geriátrico e uma cafetaria.",
+     "11": "A gruta e o lago serão preservados.",
+     "12": "O Teleférico de Vila Nova de Gaia liga a Praça de Super Bock no Cais de Gaia ao Jardim do Morro foi inaugurado em 1 de Abril de 2011, numa distância de 560 metros.",
+     "13": "O Teleférico de Gaia funciona entre as 10:00 e 18:00 no inverno e 10:00 e 20:00 no verão.",
+     "2": "Localizado no sopé da Serra do Pilar, junto ao tabuleiro superior da Ponte Luiz I, constitui um magnífico miradouro para a zona histórica do Porto.",
+     "3": "Tem um lago, um coreto e uma vasta variedade de espécies vegetais, entre as quais se encontram 22 tílias alinhadas ao longo do tramo final da Avenida da República.",
+     "4": "O Jardim do Morro foi construído em 1927 em Gaia.",
+     "5": "Desde então, o desenho pouco mudou apesar de em 2016 ser vizinho do metro e local de passagem de milhares de turistas.",
+     "6": "Mas o jardim histórico tem vindo a perder vivacidade, acentuando-se os sinais de degradação.",
+     "7": "Restam os tocos de árvores cortadas, papeleiras velhas, bancos grafitados e um lago sem água a envolver a gruta.",
+     "8": "O Jardim do Morro, em Gaia, será requalificado durante o verão de 2016.",
+     "9": "As obras custarão meio milhão de euros e serão suportadas pela Câmara."
+    },
+    "ref": "Q10306339"
+   }
+  ],
+  "legenda": null,
+  "nome": "Jardim do Morro",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10332614",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mosteiro da Serra do Pilar ou Mosteiro de Santo Agostinho da Serra do Pilar localiza-se numa elevação denominada Serra do Pilar, em Vila Nova de Gaia, Portugal.",
+     "10": "Da memória dessa devoção resta, para além da denominação do mosteiro, a feira anual que ocorre junto ao mosteiro na data da antiga romaria (15 de agosto).",
+     "11": "A fundação deste mosteiro masculino, originalmente da invocação de Cristo, São Salvador do Mundo, deve-se à necessidade de transferência da comunidade do Mosteiro de Grijó (cujos edifícios se encontravam em elevado estado de degradação), da Ordem dos Cónegos regrantes de Santo Agostinho, para um local próximo da cidade do Porto.",
+     "12": "Foi escolhido um local proeminente na margem sul do rio Douro, na serra de São Nicolau de Vila Nova, defronte dessa cidade.",
+     "13": "A origem da iniciativa remonta a 1527, data a partir da qual o rei D. João III e Frei Brás de Barros se empenharam na união de todos os mosteiros dessa ordem numa única congregação com sede em Santa Cruz de Coimbra e a nova localização visava facilitar a ligação às restantes casas de Entre-Douro-e-Minho.",
+     "14": "Desconhece-se ao certo quem traçou as edificações originais, mas os nomes de Diogo de Castilho e João de Ruão figuram em fontes documentais da época e tudo indica ter-se tratado de uma obra de autoria conjunta, embora, com elevado grau de probabilidade, de acordo com um esquema geral gizado por Frei Brás de Barros, traduzindo certas ideias filosóficas, teológicas e arquitetónicas então correntes na corte que refletiam a renovação do pensamento ocorrida no renascimento.",
+     "15": "A construção iniciou-se em 1538 e a mudança dos religiosos para a nova casa ocorreu quatro anos mais tarde, ainda para instalações provisórias, tendo a igreja primitiva sido sagrada em 1544.",
+     "16": "O essencial do mosteiro ficaria pronto em 1564 prolongando-se a finalização do claustro até 1583.",
+     "17": "A configuração original do mosteiro pouco duraria; em 1597 deu-se o arranque da construção de uma nova igreja, de maiores dimensões, por se considerar a inicial demasiado pequena e acanhada, desconhecendo-se a autoria da nova traça arquitetónica; pensa-se ainda que essa nova edificação terá ocorrido em simultâneo uma primeira deslocação do claustro, realizada com aproveitamento dos elementos originais, o que parece comprovar-se pelas características dos principais elementos de cantaria (as colunas ou portais), estilisticamente datáveis da primeira metade do século XVI (na sequência da fundação da nova igreja, em 1599 a invocação do mosteiro passou a ser de Santo Agostinho).",
+     "18": "As obras desta fase foram particularmente demoradas, ficando a construção da cúpula da igreja parada por longos anos.",
+     "19": "A edificação seria terminada entre 1669 e 1672, tendo a nova inauguração tido lugar em 17 de julho de 1672.",
+     "2": "O edifício está no lado oposto do Rio Douro do Porto, com vista para a Ponte Luís I e para o Centro Histórico do Porto.",
+     "20": "Em 1690 foram assinados dois contratos de pedraria com vista a uma nova alteração de vários edifícios, visando em particular abrir espaço para a construção de um retro coro anexo à capela-mor (traça de Domingos Lopes), o que implicou, uma vez mais, o desmonte e reconstrução do claustro renascentista; no ano imediato era contratado Filipe Silva para executar um retábulo para o altar-mor.",
+     "21": "Os trabalhos desta última fase foram rápidos e levaram, no essencial, à atual configuração do mosteiro.",
+     "22": "A relevância geo-militar do mosteiro resultante da sua localização privilegiada sobre o rio Douro, Vila Nova de Gaia e a cidade do Porto, foi manifesta durante as invasões francesas (1807-1814), o Cerco do Porto (1832-1833), e a Maria da Fonte (1846-1847), levando à construção de um sistema fortificado.",
+     "23": "Em 1835, um ano depois de ser decretada a extinção das ordens religiosas e de o edifício ser incorporado no património do Estado, o sítio da Serra do Pilar era elevado a Praça de Guerra de 1ª classe.",
+     "24": "As guerras ocorridas ao longo dos anos deixaram várias edificações arruinadas, em particular a ala sul, e em 1927 era dado início à sua reconstrução.",
+     "25": "Em 1947 parte das instalações foram cedidas ao Regimento de Artilharia Pesada nº2 para aí ser instalado um pequeno museu; dez anos mais tarde a igreja abriu ao culto e a partir do final do século XX foram realizadas novas obras de manutenção.",
+     "26": "O Mosteiro da Serra do Pilar é um exemplar raro da adaptação à construção monástica de modelos destinados à arquitetura civil.",
+     "27": "Trata-se de um conjunto edificado onde confluem elementos típicos do renascimento e do maneirismo, sendo constituído por um núcleo central que integra a igreja (de planta circular, com cobertura em cúpula), a capela-mor e o retro coro (retangulares) e o claustro (também circular, de 1 piso), e duas alas, a norte e a sul desse conjunto, onde se dispõem as restantes dependências conventuais.",
+     "28": "É um exemplar único de convento com igreja e claustro de planta circular.",
+     "29": "Começado em 1537 e só muito tardiamente terminado, o claustro terá sido deslocado por duas vezes, tendo a última ficado assinalada na platibanda pela inscrição \"ANNO/DOMINI/NOTRI/1692\".",
+     "3": "O Mosteiro pertencia à Ordem de Santo Agostinho e a sua edificação teve início em 1538 e prolongou-se pelos séculos seguintes, em diversas etapas de construção que alteraram significativamente o desenho inicial.",
+     "30": "Este claustro configura um caso singular em claustros nacionais, materializando um tipo de pátio circular criado pelo arquiteto e teórico Francesco di Giorgio (1439–1501) para a arquitetura civil; George Kubler assinala, pelo seu lado, as características predominantemente quinhentistas do claustro e as suas afinidades com o grande pátio do Palácio de Carlos V em Granada.",
+     "4": "Actualmente serve como local religioso, cultural e militar.",
+     "5": "O mosteiro é considerado um dos mais notáveis edifícios da arquitetura clássica europeia devido ao seu excepcional valor arquitetónico e ao caráter singular da sua igreja e do seu claustro, ambos circulares e com a mesma dimensão.[carece de fontes]?",
+     "6": "A Igreja e o Claustro foram classificados como Monumento Nacional, em 1910, e a sala do capítulo, refeitório, cozinha, torre e capela foram classificados como imóvel de interesse público, em 1935.",
+     "7": "Em 1996 juntamente com o Centro Histórico do Porto e a Ponte Luís I passou a estar classificado como Património Mundial da Unesco.",
+     "8": "Desde a sua origem este mosteiro teve várias denominações; foi designado por Mosteiro do Salvador do Porto (1542, 1553, 1566, 1572), por Mosteiro Novo do Salvador (1559), por Mosteiro do Salvador de Vila Nova (1570), por Mosteiro da Serra (1694, 1737, 1740), por Mosteiro ou Convento de Santo Agostinho da Serra (1720, 1746), ou ainda Mosteiro de Santo Agostinho da Serra do Pilar.",
+     "9": "O nome popular pelo qual é hoje mais conhecido – Mosteiro da Serra do Pilar –, teve origem na devoção à Virgem do Pilar, que remonta ao período da dinastia filipina (segundo algumas fontes uma imagem da Virgem do Pilar terá sido colocada na capela-mor do Mosteiro da Serra do Pilar em 1678)."
+    },
+    "ref": "Q10332614"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mosteiro da Serra do Pilar",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10332627",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mosteiro de Pedroso localiza-se em Pedroso, na atual freguesia de Pedroso, no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal.",
+     "10": "Mas existem provas documentais dos óbitos nos assentos paroquiais que mencionam sepultamentos no Clastro pelo menos até 25 de Fevereiro de 1838.",
+     "2": "O Mosteiro de Pedroso foi classificado como Monumento de Interesse Público, pela Portaria n.º 309/2014 publicada no Diário da República do dia 14 de Maio de 2014.",
+     "3": "Trata-se de um antigo mosteiro da Ordem de São Bento.",
+     "4": "De acordo com frei Luís de São Tomás, foi fundado em 867 por doação de D. Gondezinho.",
+     "5": "Fontes documentais, entretanto, referem que foi fundado na passagem do século X para o século XI, com base em uma escritura de doação com data de 24 de fevereiro de 1046, onde Trastina Pinioliz afirma que, juntamente com seu esposo, Ederónio Alvitiz, tinham edificado o Mosteiro de Pedroso.",
+     "6": "O mosteiro acolheu no seu seio, como abade comandatário, frei Pedro Julião, futuro Papa João XXI.",
+     "7": "Acolheu também em 1667, devido a sua prisão, determinada pelo Santo Ofício, o padre António Vieira, (embora o processo nunca mencione tal facto) Após a expulsão dos jesuítas do país (1759), a propriedade foi retalhada e vendida.",
+     "8": "A igreja permaneceu como matriz da freguesia, mas os restantes edifícios e terrenos passaram para as mãos de particulares.",
+     "9": "Em 1803 foi erguido um muro a separar a igreja da casa conventual e crê-se que o claustro terá sido demolido nessa altura."
+    },
+    "ref": "Q10332627"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mosteiro de Pedroso",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10356355",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta de Baixo, também referida como Quinta dos Condes de Paço Vitorino, localiza-se na freguesia de Vilar de Andorinho, concelho de Vila Nova de Gaia, distrito do Porto, Portugal.",
+     "10": "Neste imóvel a solução utilizada foi sóbria e linear, sem deixar de procurar desenvolver em profundidade as fachadas que definem o pátio interno, alcançando, assim, uma eficaz sugestão de animação dos panos murários, articulados em profundidade.",
+     "11": "Deste modo, o piso superior é percorrido, em toda a sua extensão, por uma varanda alpendrada, que forma uma arcaria reta, suportada por colunas assentes sobre o peitoril.",
+     "12": "Correspondem-lhe, no piso inferior, três arcos a pleno centro, abertos nos corpos laterais, uma vez que, no central, se encontra a dupla escadaria de acesso ao andar nobre.",
+     "13": "Assim, concebeu-se uma estrutura que parece constituir um corpo diferenciado, adossado ao edifício habitacional desenvolvido atrás.",
+     "14": "Em todo o caso, com a sua regularidade e sobriedade, a varanda cria um interessante jogo de cheios e vazios, de grande dinamismo, que convergem na escadaria central, esta num plano mais avançado e paralelo à casa.",
+     "15": "No corpo norte, a capela integra o traçado do edifício, num plano mais recuado, de forma que o alçado lateral é, igualmente, percorrido pela varanda.",
+     "16": "A fachada principal encontra-se num dos topos do \"U\", mas o acesso é feito por uma zona exterior, e não diretamente através do pátio interno, devido à existência de um muro de separação.",
+     "17": "Neste último, inscreve-se uma fonte de espaldar com nicho.",
+     "18": "A fachada da capela é rematada por um frontão trapezoidal, onde se enquadra a torre sineira, cujo volume é equilibrado pelos pináculos laterais.",
+     "2": "Em 1654, esta propriedade era pertença de João Álvares Monteiro.",
+     "3": "Pelo menos desde 1756 apresenta configuração muito semelhante à que hoje conhecemos e onde já se articulavam a casa de habitação, a capela anexa e as demais dependências.",
+     "4": "À época era propriedade de José Pinto Monteiro e fez parte do dote de casamento entre Gonçalo Pinto Monteiro de Azevedo (herdeiro do Morgado) e D. Joana Antónia da Gama e Amorim, Fidalga da Casa do Campo das Hortas, no Porto e neta do Senhor da Casa e do Morgadio de Vilar de Mouros.",
+     "5": "Após 1794, integrou os bens da família Calheiros Lobo, condes de Vitorino das Donas, cerca de um século depois.",
+     "6": "Eram pertenças desta quinta, as áreas agrícolas até o lugar de Lijó e a grande tapada situada no Monte Grande (Monte da Virgem), na mesma Freguesia.",
+     "7": "A sua designação justifica-se como distinção da Quinta de Soeime, que era a \"Quinta de Cima\".",
+     "8": "Muito embora se paute pela sobriedade, a casa da Quinta de Baixo tira partido das soluções arquitectónicas barrocas, alcançando um resultado final de grande interesse, mas cuja cronologia poderá ser mais recuada, remontando, possivelmente, ao final do século XVII.",
+     "9": "De planta em forma de \"U\", comum à época setecentista, a casa revela uma arquitetura bastante depurada que, apesar da simetria, do ritmo e da dupla escadaria central que domina o alçado principal, tende a afastar-se dos exemplos de outras quintas do norte do país, onde predomina a influência do arquitecto Nicolau Nasoni, em composições de maior exuberância decorativa e cenográfica."
+    },
+    "ref": "Q10356355"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta de Baixo",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10356362",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta de Marques Gomes, também referida como Quinta do Montado ou Palacete da Quinta do Montado, localiza-se na freguesia de Canidelo, no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal.",
+     "10": "Para além disso, prevê-se preservar 100 mil metros quadrados de espaço verde que, cedidos à autarquia, irão permitir a criação do Parque Urbano do Vale de São Paio.",
+     "11": "Na margem esquerda do rio Douro, constitui-se numa vasta propriedade de 36 hectares.",
+     "12": "O palacete constitui uma ampla edificação, de boa traça, com 37 salas distribuídas entre o rés-do-chão e dois andares, cercado por árvores e um jardim.",
+     "13": "No interior tem tetos lavrados e paredes ornamentadas com frescos.",
+     "2": "A quinta foi propriedade do empreendedor e empresário Manuel Marques Gomes (1867-1932), benemérito de várias instituições e promotor de numerosas obras de interesse público entre finais do século XIX e a década de 1930.",
+     "3": "No centro da quinta existe um palacete de finais do século XIX.",
+     "4": "Desabitado, foi ocupado no período que se seguiu ao 25 de Abril de 1974.",
+     "5": "Entre 1975 e 1991, abrigou o Centro Popular de Canidelo e a Cooperativa para a Educação de Crianças Inadaptadas (Cercigaia).",
+     "6": "Atualmente encontra-se em precário estado de conservação.",
+     "7": "A propriedade encontra-se hoje em mãos da Espírito Santo Fundos Imobiliários (Banco Espírito Santo) que apresentou um projeto que previa a construção de 1.100 casas ocupando uma área de 148 mil metros quadrados.",
+     "8": "Este ambicioso projecto construtivo gerou muita polémica, levando a Comissão de Coordenação e Desenvolvimento Regional do Norte a chumbá-lo.",
+     "9": "Por acordo com a \"Gaia Polis\" e a Câmara Municipal de Gaia, a entidade promotora acabou por aceitar uma redução em dois terços da capacidade construtiva."
+    },
+    "ref": "Q10356362"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palacete da Quinta do Montado",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10356384",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta do Cadeado, também conhecida como Quinta do Bento e Quinta do Sebastião, é um complexo histórico junto à povoação de Arnelas, na freguesia de Sandim, Olival, Lever e Crestuma, no Município de Vila Nova de Gaia, em Portugal.",
+     "10": "Esta Maria foi casada com Manuel Pereira, natural de Ovar, com o qual se iniciou um novo ciclo na história desta propriedade.",
+     "11": "Este Manuel era filho de um rico contratador de sal, que também foi feitor do Conde da Feira.",
+     "12": "Tal como o pai, Manuel Pereira foi contratador de sal, e também de vinhos, transformando a Quinta do Cadeado num entreposto comercial desses dois produtos.",
+     "13": "O sal, proveniente de Aveiro e Ovar, era transportado por terra até Arnelas, sendo aí embarcado com destino ao Alto Douro e Trás-os-Montes.",
+     "14": "O vinho, proveniente do Douro, fazia o percurso inverso.",
+     "15": "A rentabilidade do negócio permitiu a Manuel Pereira e à mulher viveram com abastança, tratando-se com escravos, que vivam com eles nas casas da quinta.",
+     "16": "Ele faleceu nesta sua quinta, a 25 de Dezembro de 1697, e ela, no mesmo local, a 11 de Janeiro de 1714.",
+     "17": "É a esta Maria da Cunha da Rocha que se deve a construção da capela da quinta, com invocação de Nossa Senhora do Bom Sucesso.",
+     "18": "Foi ela que pediu, em 1709, autorização para a sua construção, alegando que tinha consigo \"huma netta de 13 anos muito recolhida\" (D. Antónia Lourença Chamorro de Queirós), pelo que se justificava a construção da capela, já que a quinta pertencia à freguesia de Avintes, ficando, por isso, bastante distante da igreja paroquial.",
+     "19": "Anos mais tarde a quinta era pertença do Dr. José Pedro da Fonseca e Silva Queirós Castelo Branco, bisneto de Maria da Cunha da Rocha, formado em leis pela Universidade de Coimbra e advogado da Relação do Porto.",
+     "2": "O complexo da Quinta do Cadeado ocupa uma área com 8,75 Ha, estando localizada entre as Quintas de Campinhas e do Ferraz, a Norte da povoação de Arnelas, nas margens do Rio Douro.",
+     "20": "A este sucederam, na posse da quinta, os filhos Padre Dr. José Pedro Carlos de Queirós, D. Teresa Luísa de Queirós e D. Ana Joaquina de Queirós, sendo que apenas a última casou e deixou descendência.",
+     "21": "Por morte de D. Ana Joaquina de Queirós, a quinta passou à posse da mais velha das duas filhas, D. Maria Joaquina de Queirós, casada com Bento Alves de Sousa.",
+     "22": "Falecida esta, sucedeu-lhe o marido, que viria a falecer na Quinta do Cadeado em 25 de Março de 1853, tendo sido sepultado na capela da quinta, como os seus antecessores.",
+     "23": "Anos mais tarde, a quinta foi vendida pelos herdeiros de Bento Alves de Sousa a Sebastião Alves de Freitas, comerciante do Porto.",
+     "24": "A Quinta surge num desenho de Arnelas, produzido por Cesário Augusto Pinto em 1849.",
+     "25": "A capela da quinta é mencionada na obra Memórias Paroquiais de 1758, na descrição de Avintes: Em 1986, o Gabinete de História e Arqueologia do município de Vila Nova de Gaia enviou uma proposta ao Instituto Português do Património Cultural, no sentido de classificar a povoação de Arnelas, em conjunto com vários imóveis em seu redor, como a Quinta do Cadeado, como Imóveis de Interesse Público.",
+     "26": "Em 1992, o processo foi enviado para a Direcção Regional do IPPC no Porto, mas não chegou a ter seguimento.",
+     "27": "No regulamento do Plano Director Municipal da Câmara Municipal de Gaia, publicado em Julho de 2009, a Quinta do Cadeado e a sua capela surgem como elementos com nível de protecção integral.",
+     "3": "Tem acesso pela Alameda Praia de Arnelas.",
+     "4": "Os edifícios da quinta em si situam-se numa plataforma suportada por um muro em xisto, de grandes dimensões, sendo compostos pela casa principal, de três pisos, e por uma capela, dedicada a Nossa Senhora do Bom Sucesso, ou a Nossa Senhora da Conceição.",
+     "5": "Na quinta destacam-se igualmente as árvores decorativas, que incluem japoneiras.",
+     "6": "Há referências documentais a esta propriedade, foreira aos Condes de Avintes, desde princípios do século XVII.",
+     "7": "O mais antigo senhor desta quinta de que há notícia é um Domingos do Couto, casado com Mariana de Barros e Rocha, que em Junho de 1633 aí residia.",
+     "8": "Sucedeu-lhe a mulher na posse da quinta, a qual veio a contrair novo matrimónio com Jerónimo da Cunha.",
+     "9": "A esta sucedeu a mais velha das filhas do seu segundo matrimónio, Maria da Cunha da Rocha, nascida na mesma quinta, poucos dias antes de 7 de Fevereiro de 1638, data em que foi baptizada."
+    },
+    "ref": "Q10356384"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta do Cadeado",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10370497",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Serra do Pilar ou Serra de São Nicolau ou Serra de São Nicolau de Vila Nova é uma elevação sobranceira ao Rio Douro localizada na freguesia de Santa Marinha, Vila Nova de Gaia, em posição fronteira à cidade do Porto.",
+     "2": "Aí se situa o famoso Mosteiro da Serra do Pilar (construção iniciada em 1538).",
+     "3": "Durante muitos anos transformado em quartel e atualmente classificado como Património Mundial (UNESCO), este mosteiro é hoje uma dais mais importantes atrações turísticas da região.",
+     "4": "Durante o cerco do Porto (1832-1833), foi o único reduto que os liberais conseguiram manter a Sul do Rio Douro.",
+     "5": "Ergue-se numa posição dominante proporcionando uma bela vista sobre o Rio Douro e a Ribeira e Centro Histórico do Porto.",
+     "6": "A Câmara de Gaia quer dar nova vida à escarpa da Serra do Pilar e tem um amplo projeto de requalificação em andamento, incluindo obras de consolidação, três novos hotéis, escadas rolantes e um elevador panorâmico.",
+     "7": "Visconde da Serra do Pilar"
+    },
+    "ref": "Q10370497"
+   }
+  ],
+  "legenda": null,
+  "nome": "Serra do Pilar",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10373013",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Solar Condes de Resende, também referido como Quinta da Costa, é um antigo solar localizado em Canelas, no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal, e que atualmente é a Casa Municipal da Cultura.",
+     "10": "O solar regula uma decoração bastante contida de um barroco regional, patente nas molduras das janelas e dos vãos das portas: o exterior mostra-se sóbrio enquanto que no interior se desenrolam as actividades familiares e de trabalho quotidianas.",
+     "11": "Assim deveria ser a conduta de um nobre: sóbrio no exterior e íntegro no seu interior.",
+     "12": "Este cariz atual adveio da sua remodelação no século XVIII que lhe terá conferido a sua aparência atual.",
+     "13": "Destinava-se o andar de baixo às lides domésticas e às funções do trabalho diário (que incluia armazéns onde se guardavam as rendas em géneros), enquanto que o piso superior era o andar nobre onde se desenrolava o panorama das funções de lazer e habitação.",
+     "14": "Estes dois pisos desenrolam-se em três corpos principais de planta em \"L\".",
+     "15": "O solar compreende ainda uma capela semi-privada sob a invocação de São Tomé, motivo de esta se situar extra-muros do edifício.",
+     "16": "É uma capela bastante simples e pequena, e que estava aberta a todos os que aí quisessem devocionar enquanto que os Condes assistiam aos atos litúrgicos, ou simplesmente oravam, no coro alto.",
+     "2": "Antiga propriedade senhorial, o solar encontra-se referido documentalmente pela primeira vez na \"Carta de Negrelos\" (1042), pelo que se presume a sua edificação seja do final do século X ou do início do século XI.",
+     "3": "Foi conhecida como Quinta da Costa, uma vez que pertenceu a Tomé da Costa, um fidalgo de Vila Nova de Gaia que serviu o reino durante o período da Dinastia Filipina.",
+     "4": "Da família dos Costa transitou para a dos viscondes de Beire e, finalmente, para a dos condes de Resende, por casamento do 4° conde de Resende, D. António Benedito de Castro, em 1843.",
+     "5": "O solar foi frequentado pela família Castro na época balnear, quando buscavam a praia da Granja para passeios e festividades, uma vez que a residência fixa da família durante o ano era outro solar, à Praça da República no Porto.",
+     "6": "Tiveram entretanto que se mudar definitivamente para o solar em Vila Nova de Gaia, quando foram expropriados pela abertura da rua Álvares Cabral, em 1895.",
+     "7": "A solar foi adquirido pela Câmara Municipal de Vila Nova de Gaia em 1982, a partir de quando sofreu intervenção de restauro, sendo requalificado como Casa Municipal de Cultura.",
+     "8": "Desse modo, passou a albergar uma biblioteca, um núcleo museológico de arqueologia, uma coleção de obras de Marciano Azuaga, um jardim de camélias com a estátua de Eça de Queirós e salas de exposição.",
+     "9": "Sedia, deste modo, diversos eventos culturais e educacionais como exposições temporárias (artes, aulas de pintura, inglês, colóquios, danças de salão, e outras)."
+    },
+    "ref": "Q10373013"
+   }
+  ],
+  "legenda": null,
+  "nome": "Solar Condes de Resende",
+  "tipo": "jardim"
+ }
+]

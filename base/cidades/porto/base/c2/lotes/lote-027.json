@@ -1,0 +1,404 @@
+[
+ {
+  "entidade": "wd:Q10356317",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Notável exemplar de arquitetura de casa rural setecentista, inserida numa das mais antigas propriedades senhoriais, extramuros da cidade do Porto.",
+     "10": "Em finais de trezentos existia em Bonjóia uma quinta pertencente ao Chantre Martim Viegas que, por sua morte, passa à pertença de Maria Martins e Afonso Dinis.",
+     "11": "Por doação destes, a quinta torna-se propriedade do Cabido da Sé do Porto que a afora para rendimento.",
+     "12": "Em 1758, a quinta é vendida a Dom Lourenço Amorim da Gama Lobo, Fidalgo-Cavaleiro da Casa Real, entre outros títulos e responsabilidades que detinha.",
+     "13": "Este fidalgo manda construir a atual Casa tendo, segundo Roberth Smith, encomendado o seu desenho ao arquiteto Nicolau Nasoni.",
+     "14": "Por herança, a quinta mantém-se na família acabando, em 1935, vendida ao Juíz Augusto Mendes de Carvalho.",
+     "15": "Em 1995, a quinta é adquirida pela Câmara Municipal do Porto que a restaura e tem servido, desde então, como sede a diversas instituições e fundações.",
+     "16": "No espaço construído desta quinta, o jardim formal estrutura-se e relaciona-se com a habitação em diversos níveis, dispondo de escadarias em pedra e varandins abalaustrados.",
+     "17": "Desenhado enquanto espaço de contemplação, duas áreas de mata completam o conjunto edificado.",
+     "2": "Segundo alguns autores, a traça é de Nicolau Nasoni.",
+     "3": "A obra de pedraria foi executada por Miguel dos Santos.",
+     "4": "O edifício ficou incompleto faltando-lhe a ala nascente que completaria a sua simetria.",
+     "5": "A porta principal está voltada a Norte e marcada a fidalguia com o brasão-de-armas de Dom Lourenço Amorim da Gama Lobo.",
+     "6": "A fachada a sul, de maior grandeza, apresenta uma torre no seu cunhal poente.",
+     "7": "O exterior é organizado segundo eixos e hierarquias dos elementos construídos e espaços naturais, através de eixos visuais que enfatizam toda a composição.",
+     "8": "Casa senhorial, jardins formais e mata organizados em contexto barroco.",
+     "9": "A casa é de paredes de alvenaria rebocada salientando-se os diversos elementos em cantaria lavrada, os tetos de masseira e estucados, os madeiramentos em caixilhos e outros acabamentos."
+    },
+    "ref": "porto-pdm:civ:797"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta de Bonjóia é uma quinta situada na freguesia de Campanhã, na cidade do Porto, em Portugal.",
+     "10": "O que é certo, é que este edifício nunca foi concluído, pois o prolongamento da casa para leste nunca foi terminado.",
+     "11": "A porta principal, na Rua de Bonjóia, está ornamentada com as armas de D. Lourenço (escudo esquartelado de Amorim, da Gama, Lobo e de Magalhães).",
+     "12": "A casa ficou, mesmo inacabada, conhecida pela sua fachada sul, com uma imponente torre quadrangular a um extremo, e com as suas janelas e portas decoradas com motivos ao gosto rocaille e uma pequena escadaria exterior trabalhada.",
+     "13": "Após a morte de D. Lourenço, o filho, D. António de Amorim da Gama Lobo, e a sua esposa, D. Maria do Carmo de Portugal e Meneses (Casa da Torre da Marca) herda os bens e, morrendo sem descendentes, deixa a quinta à esposa, viúva, entrando a propriedade na posse da família de Portugal e Meneses.",
+     "14": "Esta, por sua vez, deixou Bonjóia à sua sobrinha Maria da Natividade Guedes de Portugal e Meneses, filha do 1.º Visconde da Costa, e ao marido, Francisco Brandão de Melo Cogominho, que era seu primo-irmão.",
+     "15": "A Quinta de Bonjóia passou então pela descendência do seu filho mais novo, o Conselheiro José Guedes Brandão de Melo, até ser vendida a Abílio Augusto Mendes de Carvalho, em 1935.",
+     "16": "A Casa pertenceu à família Mendes de Carvalho por 60 anos.",
+     "17": "Durante esse tempo foi usada e mantida por seus filhos e netos, mediante as possibilidades da época, tendo em conta o tamanho da propriedade.",
+     "18": "Próximo da sua venda, tendo a mesma sido classificada, limitando a sua venda a órgãos privados, a Câmara Municipal do Porto avança para a sua aquisição.",
+     "19": "Em 1995, quando a Câmara Municipal do Porto comprou a propriedade, a mesma foi restaurada, e é hoje sede de fundações de cariz social, como a Fundação para o Desenvolvimento Social do Vale de Campanhã e a Fundação para o Desenvolvimento Social do Porto que actualmente ocupa o edifício.",
+     "2": "Localizada nas proximidades da Igreja de Campanhã e da Estrada da Circunvalação, na zona onde está a actual Quinta de Bonjóia existiu uma quinta que pertenceu ao chantre da Sé do Porto, Martim Viegas.",
+     "20": "Recentemente, e mais uma vez tendo em conta a sua dimensão, os jardins e a casa já demonstram falta de manutenção, mas desta vez pela entidade pública.",
+     "3": "Quando este morreu, deixou a propriedade a Maria Martins e ao seu marido, Afonso Dinís, que por sua vez a ofereceram em doação ao cabido da Sé por volta de 1402, em troca de umas missas.",
+     "4": "A quinta passou então a ser gerida pelos cónegos da Sé.",
+     "5": "Foi ainda gerida por D. Mécia Aranha e seu esposo, Manuel Gonçalves, mantendo-se na sua família.",
+     "6": "Em 1758, a Quinta foi comprada ao cabido por D. Lourenço de Amorim da Gama Lobo, fidalgo-cavaleiro da Casa Real, senhor da Casa do Campo das Hortas (actual Praça da Liberdade, tendo este edifício sido demolido para se abrir a Avenida dos Aliados).",
+     "7": "Casou com Maria Violante Guimarães, filha de João Antunes Guimarães, um comerciante do Porto cuja quinta tinha paredes meias, a poente, com a de Bonjóia.",
+     "8": "E foi este D. Lourenço quem mandou construir o palacete que hoje se pode admirar na Quinta de Bonjóia, em 1759.",
+     "9": "A autoria do projecto é atribuída a Nicolau Nasoni, mas não há certezas, pois, embora tenha traços e características de outras obras deste notável arquitecto, pode ser obra de um seu discípulo."
+    },
+    "ref": "Q10356317"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa e Quinta de Bonjóia",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10356341",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta da Revolta ou Horto do Freixo é uma quinta localizada em Campanhã, na cidade do Porto, em Portugal.",
+     "10": "Hoje funciona na propriedade o Horto do Freixo, que mantém a tradição e a memória do ilustre horticultor que comprou a propriedade.",
+     "11": "É dos melhores hortos da cidade, um nome a ter em conta para quem se interesse por jardinagem.",
+     "12": "Mas, segundo notícias vindas a público, a criação do Parque Oriental da Cidade, no vale dos rios Tinto e Torto, irá integrar a Quinta da Revolta, como estalagem privada integrada na nova zona verde.",
+     "13": "Mas tais ideias encontram-se ainda, neste momento, no papel.",
+     "2": "Sobranceira ao rio Tinto que corre através das suas terras, na zona do Freixo, a Quinta da Revolta foi construída entre os séculos XVII e XVIII e deve o seu curioso nome a uma eventual revolta ocorrida ali por perto naquela época.",
+     "3": "A Quinta, como muitas outras na zona, era a casa de veraneio de uma das grandes famílias do Porto, os Viscondes de Balsemão, donos de um magnífico palácio no centro da cidade.",
+     "4": "Em 1851, os viscondes aforaram a propriedade ao irmão, José Alvo Pinto de Sousa Coutinho de Balsemão, para mais tarde a venderem ao capitalista portuense José Duarte de Oliveira.",
+     "5": "Por sua vez, em 1918, foi comprada por Alfredo Moreira da Silva, horticultor, em cuja família permanece ainda hoje.",
+     "6": "A casa da quinta é de dois pisos, planta em \"L\", envolvida por jardins de buxo e com a capela pegada à casa.",
+     "7": "O acesso ao pátio da quinta é feito por um portão encimado pela pedra de armas dos Viscondes de Balsemão (Alvo, Brandão e Azevedo, com coroa de visconde).",
+     "8": "A casa é simples, modesta, embora de grandes dimensões.",
+     "9": "Na capela, consagrada a Nossa Senhora da Conceição, destacam-se os elementos azulejares do interior."
+    },
+    "ref": "Q10356341"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta da Revolta",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10356386",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Arquitetura datável de 1720, apresentando os vestígios construídos da antiga casa de habitação e capela de Santo António, da Quinta da Bela Vista, depois conhecida por Quinta do Covelo ou de Paranhos.",
+     "2": "O seu estado documenta os danos sofridos durante o cerco do Porto.",
+     "3": "Em setecentos tinha o nome de Quinta do Lindo Vale ou da Boavista, sendo o seu proprietário o capitão Pais de Andrade, fidalgo da casa real.",
+     "4": "Deixada de herança, foi depois vendida ao negociante Manuel José do Covelo que a melhora e a torna produtiva em cereais e vinho.",
+     "5": "Falecido e sepultado na capela anexa à casa, cerca de 1929, os terrenos foram comprados por Manuel Pereira da Rocha Paranhos, mantendo-se depois como propriedade dos seus descendentes.",
+     "6": "Durante o Cerco do Porto, a casa e a capela da quinta sofrem danos avultados, mercê da presença nos seus terrenos de parte da artilharia dos absolutistas.",
+     "7": "Irrecuperável, uma área da quinta é legada à Câmara Municipal do Porto e outra ao Ministério da Saúde.",
+     "8": "Conjunto de referência para a história da cidade e do Cerco do Porto."
+    },
+    "ref": "porto-pdm:civ:1524"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta do Covelo é um espaço verde, com cerca de 8 hectares, localizada na zona norte da cidade do Porto, localizado na freguesia de Paranhos e delimitado pelas ruas Faria Guimarães, Bolama, rua e travessa do Monte de São João e parte da rua de Álvaro de Castelões.",
+     "10": "Em 1987/88 a quinta foi recuperada a partir dum projecto do arquitecto Castro Calapes.",
+     "11": "Com o patrocínio do Dr. Virgílio Moreira, iniciaram-se na década de 90 várias actividades com recurso às ludotecas e destinadas à animação de crianças.",
+     "12": "Foi palco de inúmeros eventos, nomeadamente eventos universitários e estudantís mas, dada a agitação e vivacidade desses eventos e de, a população residente em seu redor, ser maioritariamente idosa, um pedido feito à Junta de Freguesia de Paranhos, fez com que esses eventos foram transferidos de sítio, nomeadamente para o Parque da Cidade do Porto.",
+     "13": "Em meados de 2009 estava já concluída a demolição do muro de pedra que delimita a quinta, que foi substituído por uma vedação metálica, permitindo a visibilidade de quem passa nas ruas circundantes para o interior do parque.",
+     "14": "À área das antigas estufas municipais foi também requalificada, existindo agora um parque infantil.",
+     "2": "Situa-se no meio de uma zona residencial antiga, bastante próxima de saída da VCI/IC23/A20.",
+     "3": "Também diversas carreiras de autocarros da STCP, a servem e, duas estações da Metro do Porto da Linha D (Hospital de S. João - Santo Ovídio), Marquês e Combatentes.",
+     "4": "A entrada na Quinta pela rua de Faria Guimarães, feita por uma escadaria íngreme e delapidada, dá acesso directo a um cerro coberto por vegetação autóctone de grande valor: carvalhos-alvarinhos, sobreiros, pinheiros-mansos e pinheiros-bravos.",
+     "5": "Na zona baixa da Quinta, a nascente, situa-se a antiga casa senhorial e alonga-se um caminho calcetado e rectilíneo, com bancos e passeios arborizados.",
+     "6": "De um dos lados do caminho, e fazendo um suave declive, há um extenso relvado plantado com numerosas árvores jovens que compõem um bonito conjunto; do lado oposto, estufas e viveiros pertencentes à Câmara Municipal do Porto (CMP) que preenchiam inteiramente os antigos campos agrícolas, foram requalificados, existindo agora uma área integralmente vocacionada para os mais novos (parque infantil), inaugurado em maio de 2009.",
+     "7": "A antiga Quinta de Paranhos foi doada à CMP e ao Ministério da Saúde, por testamento, com o impedimento de indivisibilidade e para edificação hospitalar de tuberculosos.",
+     "8": "Neste momento os proprietários são a CMP (55%) e o Estado Português através do Ministério da Saúde (45%) sendo que desde 1983 que a CMP procura um acordo com o Governo que permita a transferência dos 45% da quinta para o Município, sem êxito.",
+     "9": "Tendo o Ministério da Saúde prescindido de aí construir o referido equipamento hospitalar, a CMP com o consentimento da Administração Central, gere actualmente a totalidade do espaço com actividades lúdicas, de educação ambiental, uma estufa de produção/abrigo de plantas de interior/exterior e a manutenção de uma área de usufruto para descanso e recreio."
+    },
+    "ref": "Q10356386"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta do Covelo",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10356474",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Quiosque da Praça Mouzinho de Albuquerque existiu durante mais de sete décadas nesta praça, na freguesia de Cedofeita, na cidade do Porto, em Portugal.",
+     "10": "Revivalista, era de estrutura em madeira exótica talhada, pintada com esmalte de cor verde escura, com planta octogonal e com as tradicionais referências orientais.",
+     "11": "Tinha um pequeno piso em cave que lhe servia de armazém e estava assente numa plataforma também octogonal, com uma bordadura em cantaria de granito.",
+     "12": "No volume de oito faces, só duas apresentavam aberturas com caixilharia de guilhotina em madeira esmaltada a branco, com pinázios que compunham um desenho delicado, preenchido por vidros coloridos e incolores.",
+     "13": "Dois frisos de azulejos polícromos de figura avulsa contornavam o remate superior e inferior da caixilharia, em conjunto de quatro unidades em cada uma das faces.",
+     "14": "Os azulejos originais estão depositados no Banco de Materiais da Câmara Municipal do Porto.",
+     "2": "O pedido para a sua construção é apresentado a licenciamento municipal em 1925 por António Baltazar, para venda de tabacos e jornais.",
+     "3": "O quiosque foi erguido a noroeste da placa central da praça, no alinhamento da Rua de 5 de Outubro.",
+     "4": "Em 1993 ?, a prorrogação do contrato de ocupação do terreno passa para José Soares e, a partir de 1957, para os herdeiros deste.",
+     "5": "Já desativado há alguns anos, em 2001, a viúva de Agostinho Soares vende o quiosque à Câmara Municipal do Porto.",
+     "6": "Em 2005 foi desmontado para restauro, o que não chegou a acontecer.",
+     "7": "O quiosque original acabou por se deteriorar ao ponto de ficar irrecuperável.",
+     "8": "Entretanto a Câmara Municipal do Porto criou cinco cópias fiéis do quiosque original (réplicas) que estão neste momento instaladas na Avenida dos Aliados, Praça da Liberdade e Praça Almeida Garrett.",
+     "9": "O quiosque original havia sido classificado como Imóvel de Interesse Municipal, na sequência do decreto 2/96, publicado no Diário da República de 6 de Março de 1996, mas está em vias de desclassificação desde 2020, uma vez que o quiosque original havia já desaparecido."
+    },
+    "ref": "Q10356474"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quiosque na Praça de Mouzinho de Albuquerque",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10356475",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1931, José Ribeiro Gomes apresenta pedido para construção de um quiosque de planta retangular e de um nível.",
+     "2": "O volume apresenta decoração Arte Nova, em frisos e relevos nos alçados laterais e nas molduras do vão do alçado principal.",
+     "3": "Os gradeamentos são em ferro forjado, de desenho Arte nova.",
+     "4": "Um entablamento composto por frisos e uma cornija, antecede um platibanda baixa recortada.",
+     "5": "Um telhado de quatro águas, em estrutura de madeira, apresenta um respiro de ventilação ao centro."
+    },
+    "ref": "porto-pdm:civ:838"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Quiosque na Praça Marquês de Pombal é um antigo quiosque na freguesia de Santo Ildefonso, cidade do Porto, em Portugal.",
+     "2": "De planta rectangular e construção em betão no estilo Arte Nova.",
+     "3": "O quiosque está classificado como Imóvel de Interesse Municipal, na sequência do decreto 2/96, publicado no Diário da República de 6 de Março."
+    },
+    "ref": "Q10356475"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quiosque na Praça Marquês de Pombal",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10356478",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Quiosque da Ramadinha é um quiosque na antiga freguesia da Vitória, na cidade do Porto, em Portugal.",
+     "10": "Em 1996 o quiosque foi classificado como de Valor Concelhio.",
+     "11": "Em 2005 a estrutura mudou novamente de local, para a Praça Carlos Alberto, como parte de um programa de requalificação daquela área do Porto.",
+     "12": "Posteriormente encerrou, tendo sido reaberto em 2016, com uma aposta em produtos tradicionais portugueses, com destaque para a ginjinha de Alcobaça.",
+     "2": "O edifício situa-se na Praça Carlos Alberto, em frente ao Palacete dos Viscondes de Balsemão, na cidade do Porto.",
+     "3": "Consiste numa estrutura em madeira, com planta de forma hexagonal, e uma cobertura encimada por um corpo de forma de pirâmide, que lhe dá uma impressão de verticalidade.",
+     "4": "Está pintada em tons encarnados, e três das suas fachadas possem janelas de guilhotina com portadas em madeira.",
+     "5": "É um testemunho dos antigos quiosques tradicionais da cidade do Porto, que no seu auge chegou a ter setenta estruturas deste tipo.",
+     "6": "Foi construído em data desconhecida, sendo de 1930 os primeiros registos do seu funcionamento, sendo então propriedade de Manuel António Valdrez.",
+     "7": "Nessa época, estava implantado no Largo de Santo André, que foi posteriormente renomeado para Praça dos Poveiros.",
+     "8": "Em 1948, a Câmara Municipal do Porto determinou que fosse relocalizado para a Largo da Ramadinha, situado a curta distância no sentido oriental.",
+     "9": "Nos princípios da década de 1990, a estrutura original já se encontrava num avançado estado de degradação, pelo que em 1992 a autarquia ordenou que fosse substituída por uma réplica."
+    },
+    "ref": "Q10356478"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quiosque no Largo da Ramadinha",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10358034",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Recolhimento do Ferro é um antigo edifício religioso de assistência (recolhimento), localizado na freguesia da Sé, Porto, tendo em anexo a Igreja de Nossa Senhora do Patrocínio.",
+     "10": "Posteriormente, foi também conhecida por Capela de São Sebastião, por causa de uma imagem do santo protector contra a peste que foi ali guardada pela Diocese no fim do século XVIII, após a demolição da Porta de S. Sebastião, uma das quatro portas da Muralha Primitiva do Porto.",
+     "11": "Em 1854, com a epidemia de cólera-mórbus, sabe-se que os moradores da Sé invocaram a protecção de São Sebastião e escaparam \"milagrosamente\", passando a comemorar ao santo todos os anos, a 20 de Janeiro.",
+     "12": "Nos começos do século XVIII pensou-se em remodelar e melhorar as instalações.",
+     "13": "Mas a ideia não foi por diante.",
+     "14": "Em frente, na rua de S. Sebastião, do Aljube, era possível ver o que se passava no interior do recolhimento, pelo que o novo recolhimento seria construído nas Escadas do Codeçal em terrenos que uma senhora D. Josefa Maria doara por escritura de 17 de Março de 1729.",
+     "15": "A doadora impôs por condição que o recolhimento tomasse por padroeira Santa Maria Madalena, por recolher prostitutas que desejassem abandonar a \"velha profissão\", bem como mulheres casadas e de família com o avalo dos maridos.",
+     "16": "Hoje chega a dizer-se, erradamente, que aqui eram enclausuradas as adulteras pelos seus maridos.",
+     "17": "Aqui as internadas viviam modestamente, sustentando-se \"com o produto do seu trabalho\" Observavam regras muito rígidas.",
+     "18": "As regentes da instituição eram eleitas por todas as internas mas os estatutos não permitiam a realização de festas para festejar a eleição da dita regente.",
+     "19": "No século XIX o edificio foi abandonado por causa das Invasões Francesas e das Lutas Liberais.",
+     "2": "Foi fundado no século XV na zona da Sé, à entrada da Rua Escura.",
+     "20": "Extinto, ficou abandonado.",
+     "21": "Nos anos 30 do século XX, os rebentamentos de explosivos para a abertura do Túnel da Ribeira abalaram-no, tendo sido restaurado e sendo hoje propriedade da Junta de Freguesia da Sé, que lá instalou o seu centro social e cultural.",
+     "3": "Funcionava como um albergue de prostitutas e mulheres abandonadas.",
+     "4": "Tinha uma capela pegada, que ostentava na frontaria o ano de 1681 que corresponde a uma remodelação, dado que a capela era provavelmente mais antiga.",
+     "5": "Era ocupada pelos meninos do coro da Catedral, mas quando eles abandonaram o pequeno prédio, este foi ocupado por mulheres sem recursos e viúvas pobres.",
+     "6": "Em 1681, o anexo onde se recolhiam as mulheres é alvo de obras e é criado o Recolhimento do Ferro.",
+     "7": "A capela chamava-se Capela de Nossa Senhora do Ferro porque tinha um ferro atravessado de lado a lado da porta, supostamente mandado colocar devido a um privilégio concedido por um dos nossos primeiros reis: o condenado que saísse da Cadeia do Aljube e por ali passasse para ser enforcado e conseguisse chegar a tocar no ferro já não seria executado.",
+     "8": "É sabido que os condenados tinham que passar diante da capela.",
+     "9": "Não consta que algum condenado tenha evitado a morte por beneficiar do privilégio."
+    },
+    "ref": "Q10358034"
+   }
+  ],
+  "legenda": null,
+  "nome": "Recolhimento do Ferro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10359907",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Manuel Recarey Antello, mestre de cozinha, fundou um restaurante na rua Nova dos Ingleses que foi granjeando fama com o seu “Bife à Inglesa”.",
+     "10": "O entablamento é composto por diversos frisos ornamentados e a cornija decora-se com um friso de óvulos sobre o qual, na prumada dos vãos, surgem decorações em folhas.",
+     "11": "O interior espelha o ambiente de época com tetos em estuque trabalhado e paredes com lambrins Arte Nova.",
+     "12": "Ainda presenta a “boiserie” aplicada aos paramentos.",
+     "13": "Arquitetura neoclássica com devanture Arte Nova perfeitamente coordenadas, nelas se salientando as cantarias lavradas, os gradeamentos e elementos em ferro fundido, estuques, lambrins e “boiserie”, entre outros pormenores.",
+     "14": "Nasceu na então rua Nova dos Ingleses, atual rua do Infante D. Henrique.",
+     "15": "Famoso pelo seu “Bife à Inglesa” e pelo requinte dos seus ambientes, foi frequentado por muitas personalidades associadas ao mundo da política, da arte e das letras.",
+     "2": "Em 1902, pretendendo melhorar o seu estabelecimento, Manuel Recarey apresenta pedido de alteração de um armazém no prédio que habitava na mesma rua.",
+     "3": "O edifício é de feição neoclássica apresentando cinco níveis com outro em cave.",
+     "4": "Na fachada surgem três vãos por nível, de porta com varanda individual no primeiro e segundo nível, e de janelas nos restantes.",
+     "5": "Arquitetura marcada pela sua regularidade e clareza de traço, nela se salientam as cantarias lavradas dos cachorros, varandas e cornija, os ferros fundidos e caixilharias em madeira.",
+     "6": "No rés-do-chão instalalou-se o «Restaurante Comercial», salientado pela sua devanture Arte Nova antecedida por um tapete em mosaico hidráulico que acompanha toda a frente do edifício.",
+     "7": "Este elemento é formado por um centro de mosaicos lisos de tom claro, emoldurado por unidades de menor dimensão formando um padrão em grega.",
+     "8": "Perfeitamente integrada, a devanture em ferro fundido apresenta três vãos geminados sendo um de montra ao centro e dois de portas nos extremos, todos envidraçados e com aventais entalhados com relevos.",
+     "9": "As pilastras são nervuradas e decoradas a relevos com travessas ornamentadas."
+    },
+    "ref": "porto-pdm:civ:382"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Restaurante Comercial é um antigo restaurante histórico da cidade do Porto, em Portugal.",
+     "2": "Fundado em 1894 (como consta da ficha da DGPC) pelo espanhol Manuel Recarey o Restaurante Comercial era frequentado pelas grandes figuras da cidade do Porto, em parte pelo sucesso da especialidade que tornou a casa famosa o \"bife à inglesa\", nome dado em prol da rua onde estava, a Rua dos Ingleses atendendo à numerosa colónia de britânicos que residia naquela rua.",
+     "3": "Considerado em tempos um dos melhores restaurantes da cidade, foi depois transformado em casa de chá e, mais recentemente, numa instituição bancária.",
+     "4": "Foi reaberto como RC restaurante (Dezembro 2018) mantendo a traça original e recuperando o estatuto de um dos melhores restaurantes do Porto.",
+     "5": "O Restaurante está integrado no Edifício na Rua do Infante D. Henrique, n.º 77 a 79 que se encontra classificado como de Imóvel de Interesse Público desde 1984, fazendo parte do património cultural da UNESCO."
+    },
+    "ref": "Q10359907"
+   }
+  ],
+  "legenda": null,
+  "nome": "Restaurante Comercial",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q10378923",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Mantendo a sua antiga entrada pela rua de Trinta e Um de Janeiro, o Teatro-Circo adquire, em 1875, uma nova frente urbana para a rua de Sá da Bandeira, depois alterada em 1880.",
+     "10": "O primeiro nível encontra-se alterado por três vãos comerciais, e a entrada para o teatro, faz-se pela porta lateral.",
+     "11": "Com o exterior de gosto neoclássico, o interior, já alvo de alterações e melhoramentos em época mais recentes, mantém o charme inicial romântico da sala de espetáculos, de implantação circular com cobertura poligonal em ferro.",
+     "12": "Os balcões de estrutura em madeira branca, apoiam-se sobre colunas e ornamentam-se em talha dourada, ferros e estuques.",
+     "13": "Acima, o teto apresenta um rendilhado dourado com motivos florais estilizados e pinturas, e as paredes mantêm-se revestidas a papel ao gosto da época.",
+     "14": "Nesta casa de espetáculos salientam-se as decorações da sua sala principal, onde madeiramentos, pinturas, estuques, talha, vidros e outros elementos decorativos se conjugam na ambiência romântica da época.",
+     "15": "Em 1846, José Toudon Ferrer Catalon constrói um barracão para instalar a sua companhia equestre, de Teatro-Circo.",
+     "16": "Inapropriado para o efeito, no mesmo local é erigida, em 1858, uma casa de pedra e cal, com projeto do arquiteto Pedro José de Oliveira.",
+     "17": "Inaugurado em 1874 como Teatro do Príncipe Real, a sua entrada fazia-se pela rua de Santo António adquirindo, em 1875 com a abertura da rua de Sá da Bandeira, uma nova frente urbana, depois alterada em 1880.",
+     "18": "Esta casa de espetáculos foi considerada uma das melhores da cidade do Porto, pela variedade e qualidade das peças que apresentava.",
+     "19": "Em 1910, passa a designar-se por Teatro de Sá da Bandeira e, em 2017, é adquirido pelo Município do Porto.",
+     "2": "Nesse ano, Manuel Francisco Moreda apresenta pedido para construção da frente do então Teatro do Príncipe Real, na rua Nova de Sá da Bandeira.",
+     "20": "É considerada a mais antiga casa de espetáculos da cidade, mantendo contínuo o seu funcionamento, desde a sua abertura de portas.",
+     "21": "A diversidade dos eventos e peças que levou a cena transformou-a num espaço de referência cultural e social para a cidade do Porto.",
+     "3": "O “prospecto” apresentado compunha-se de dois níveis, tendo no primeiro nível sete vãos de porta, o dos extremos e o do centro mais largos.",
+     "4": "Acima, outros sete vãos, quatro de janela e três de porta, todos com resguardos em ferro forjado à exceção do vão central com varanda de pedra.",
+     "5": "A fachada é rematada por uma cornija com platibanda em pedra, tendo ao centro o nome do teatro com um escudo ornamentado.",
+     "6": "Flanqueada por pilastras em pedra de granito, os vãos envolvem-se em modinaturas de pedra, com ombreiras recortadas e ornatos singelos em volutas e folhagens.",
+     "7": "As caixilharias são em madeira, de dois batentes com bandeira e travessa em talha, nas janelas.",
+     "8": "Estas e a varanda são acompanhadas por gradeamentos em ferro forjado.",
+     "9": "Onze mísulas, inseridas em friso de pedra, precedem a cornija saliente."
+    },
+    "ref": "porto-pdm:civ:796"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Teatro Sá da Bandeira é a casa de espetáculos mais antiga da cidade do Porto, com capacidade para 786 pessoas e aberto em 1846, foi responsável pela primeira apresentação de filmes produzidos em língua portuguesa (em 12 de Novembro de 1896, por Aurélio Paz dos Reis), e converteu-se logo nos primeiros anos da sua abertura em palco dalgumas das maiores estrelas do teatro mundial do século XIX, tais como Sarah Bernhardt, Julián Gayarre e Antonio Scalvini.",
+     "10": "Um dos seus mais notáveis empresários foi Afonso Taveira, que viria a morrer de apoplexia, em plena plateia do teatro, quando dirigia o ensaio geral da revista \"O dia de Juízo\" de Eduardo Schwalbach.",
+     "11": "Porém, em 1909 surge o seu maior mentor: Arnaldo Moreira da Rocha Brito grande empresário \"livre-pensador\" que foi empresário deste teatro até à sua morte, em 1970, completando 60 anos de gerência.",
+     "12": "Destaca-se este homem do Porto por ter sido também o primeiro arrendatário do Coliseu do Porto, tendo mantido essa gestão durante 8 anos e saindo por não pactuar com o politicismo salazarista de então.",
+     "13": "Foi um dos primeiros, se não o primeiro teatro do Porto, a usar iluminação elétrica em vez da iluminação a gás.",
+     "14": "Em maio de 1899, quando ali se apresentou a Companhia de Teatro Nacional D. Maria II de Lisboa, os cartazes anunciantes continham a indicação de que \"Em todos os espetáculos desta companhia, a sala e o palco são iluminados por luz elétrica, o que proporciona aos espectadores uma temperatura agradável\".",
+     "15": "Em abril de 2009 foi posto à venda por 5,5 milhões de euros.",
+     "16": "Em 23 de junho de 2017, a Câmara Municipal do Porto comprou o teatro por 2,1 milhões de euros aos cerca de 60 proprietários do espaço, herdeiros de cinco famílias.",
+     "17": "A Câmara do Porto desencadeou junto da Direção-Geral do Património Cultural um processo de classificação, atribuindo-lhe também a distinção como Entidade de Interesse Histórico e Cultural ou Social Local.",
+     "18": "Em março de 2019, a Câmara do Porto decidiu vender em hasta pública o teatro pelo valor base de licitação de 2,190 milhões de euros, por considerar \"esgotada a utilidade de manter no património público o edifício em questão\".",
+     "19": "Foi comprado pela Livraria Lello em 30 maio 2019 por 3,5 milhões de euros.",
+     "2": "Também designado inicialmente por Teatro-Circo e depois por Teatro do Príncipe Real, está classificado como Monumento de Interesse Público desde 2020.",
+     "20": "O edifício integra, para além do teatro, três lojas, e tem um total de cinco mil metros quadrados de área coberta.",
+     "21": "Para além da sala principal, o teatro tem mais duas salas de cinema.",
+     "3": "A 4 de Agosto de 1846, é inaugurado como Teatro Circo, um barracão de madeira, mandado construir por D. José Toudon Ferrer Catalon para a sua companhia equestre.",
+     "4": "Em 1867 foi demolido para se fazer outro de pedra e cal, por sua vez substituído, dez anos depois, pelo edifício que chegou até aos nossos dias.",
+     "5": "Até à abertura da rua Sá da Bandeira, em finais da década 1870, quando foi construída a sua fachada para aquela rua, o teatro tinha acesso apenas pela então rua de Santo António, por umas escadas que ainda existem.",
+     "6": "Por essa altura passou a chamar-se Teatro-Circo do Príncipe Real.",
+     "7": "Foi, se não se considerar o Teatro São João, considerado o melhor teatro da cidade do Porto.",
+     "8": "Aí se apresentou, em novembro de 1895, Sarah Bernhardt, com várias peças entre as quais \"A Dama das Camélias\" e \"Fedora\"; foi aí a primeira apresentação, no Porto, do Animatógrafo («do electricista Sr. Rousby» em 17 Julho de 1896) e também aí, a 12 de novembro de 1896, que Aurélio da Paz dos Reis apresentou os primeiros filmes realizados por um português.",
+     "9": "Em outubro de 1910, uma semana depois da implantação da República, troca o nome de Teatro do Príncipe Real pelo de Teatro Sá da Bandeira."
+    },
+    "ref": "Q10378923"
+   }
+  ],
+  "legenda": null,
+  "nome": "Teatro de Sá da Bandeira",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q1058768",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Com desenho de Pantaleão de Seabra e Sousa, foi mandada erigir pela Câmara Municipal em 1619, no contexto do abastecimento de água à cidade.",
+     "10": "De cada lado deste registo central surgem duas volutas que assentam no primeiro nível do espaldar encostando, cada uma, a uma base almofadada com uma pirâmide rematada com uma esfera.",
+     "11": "O conjunto é rematado por uma saliente cornija retilínea onde, ao centro, nasce um tímpano curvo interrompido pela pedra de armas reais.",
+     "12": "Fonte seiscentista erigida em alvenaria de pedra de granito bem aparelhada, apresentando cantarias lavradas ao gosto barroco.",
+     "13": "Era local de ocupação judaica até ao século XVI.",
+     "14": "Em 1619, a Câmara manda construir a Fonte das Virtudes aproveitando a água proveniente de várias minas, encomendando o seu desenho ao fidalgo da Casa Real e Regedor da Cidade Pantaleão de Seabra e Sousa.",
+     "15": "Para acesso e embelezamento do sítio, em 1682, a câmara manda abrir o passeio público que, em 1787, é completado pelo paredão das Virtudes, depois reconstruído entre 1797 e 1799.",
+     "16": "Nesta época, o Passeio das Virtudes foi considerado um dos locais mais aprazíveis da Cidade para recreio de eleição da população.",
+     "2": "Tem espaldar monumental em pedra de granito dividido em três registos, sendo o do centro profusamente ornamentado.",
+     "3": "Um embasamento surge num primeiro nível onde, ao centro entre as bases almofadadas das pilastras superiores, surgem dois mascarões salientes com bicas.",
+     "4": "Acima está uma cornija onde, a eixo das suas bases inferiores, se erguem as duas pilastras jónicas, com ornato de folha de acanto ao centro do fuste, que enquadram o grande painel central.",
+     "5": "Este apresenta no primeiro nível uma cartela recortada de bordos arrepiados e ornamentados.",
+     "6": "Ao centro está uma placa em mármore rosa com uma inscrição em latim.",
+     "7": "A data é 1619.",
+     "8": "Acima corre um friso saliente onde apoiam dois castelos com um nicho ao centro para receber uma imagem, uma alusão às armas da cidade.",
+     "9": "Segue-se um entablamento composto por frisos lisos e de meandro."
+    },
+    "ref": "porto-pdm:civ:669"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Chafariz das Virtudes, Fonte do Rio Frio ou Fonte das Virtudes, localiza-se em Miragaia, na freguesia de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade e Distrito do Porto, em Portugal.",
+     "2": "Encontra-se classificado desde 1910 como Monumento Nacional, estando atualmente integrado no Jardim das Virtudes.",
+     "3": "Este fontanário foi construído em 1619 pelos moradores, no largo fronteiro ao Postigo das Virtudes das Muralhas Fernandinas.",
+     "4": "Era alimentado pelas águas do rio Frio.",
+     "5": "Nos finais do século XVIII, foi substituído pelo Chafariz da Rua das Taipas."
+    },
+    "ref": "Q1058768"
+   }
+  ],
+  "legenda": null,
+  "nome": "Chafariz das Virtudes",
+  "tipo": "monumento"
+ }
+]

@@ -1,0 +1,488 @@
+[
+ {
+  "entidade": "wd:Q19903755",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa-Museu Fernando de Castro é uma casa-museu localizada na cidade do Porto, que pertenceu a Fernando de Castro, poeta, caricaturista, comerciante e colecionador português.",
+     "10": "Localizada em Paranhos, uma freguesia da cidade do Porto, a casa é bastante modesta por fora.",
+     "11": "O interior é ricamente elaborado e decorado em estilo barroco, com um uso extensivo de talha dourada, semelhante ao que se encontra na maioria das igrejas da cidade.",
+     "12": "Contém várias estátuas de arte sacra e cerâmicas de Rafael Bordalo e Teixeira Lopes.",
+     "13": "As pinturas em exposição incluem obras de vários pintores portugueses, como José Malhoa, António Carneiro, Henrique Pousão e Silva Porto.",
+     "2": "Contém diversas pinturas do século XVII ao XX, esculturas e peças de cerâmica.",
+     "3": "O museu está sob administração do Museu Nacional Soares dos Reis, desde a sua fundação em 1952.",
+     "4": "Nascido em 1889 numa família de comerciantes abastados, Fernando de Castro herdou do pai uma sociedade numa empresa comercial, com lojas e escritórios em várias partes do Porto.",
+     "5": "No entanto, de Castro não tinha grande apreço pelos assuntos administrativos e empresariais.",
+     "6": "Dedicou-se à escrita e ao desenho, produzindo um vasto número de caricaturas e desenhos humorísticos.",
+     "7": "Publicou também algumas obras de verso e prosa.",
+     "8": "De Castro era igualmente um colecionador entusiasta e amante de arte, conseguindo reunir várias peças nacionais e internacionais, abrangendo desde o século XVII até ao século XX.",
+     "9": "Após a sua morte, em 1952, a sua irmã doou a sua coleção e casa ao Estado português."
+    },
+    "ref": "Q19903755"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa Museu Fernando de Castro",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q20059169",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De arquitetura neoclássica, a casa estrutura-se em três pisos através de uma escada central enobrecida que transporta o visitante aos diversos pisos.",
+     "10": "Em 1844, António Alves de Sousa Guimarães manda construir a sua casa ao gosto eclético da época, dotando-a de decorações realizadas e assinadas pelos melhores artistas de então.",
+     "11": "O conde promoveu neste palácio uma faustosa vida social repleta de festas, e albergou D. Maria II e a família real quando esta se deslocou ao Porto.",
+     "12": "Camilo Castelo Branco, seu protegido, descreve em crónicas esta vivência oitocentista em pormenor.",
+     "13": "Em meados do século XIX, acusado de falsificação de moeda no Brasil, o conde acaba arruinado.",
+     "14": "Por falência, a propriedade passa para o seu maior credor José Pereira Loureiro, Visconde de Fragosela.",
+     "15": "Em 1890, o palácio torna-se propriedade de Emílio Biel, um dos percursores da fotografia em Portugal, acolhendo a «Casa Biel».",
+     "16": "Emílio foi também, a par de Carlos Relvas, um introdutor da fototipia no país, fotógrafo oficial da Família Real e autor dos 8 volumes “Arte e Natureza em Portugal”.",
+     "17": "Por vicissitudes da época, aqui se instala a Caldevilla Filmes, percursora do filme publicitário no país, seguindo-se a Litografia do Bolhão.",
+     "18": "Em 2001, a Câmara Municipal do Porto adquire o palácio, cedendo-o à Academia Contemporânea do Espetáculo – Teatro do Bolhão que aqui promove a sua escola e companhia.",
+     "19": "As obras de reabilitação datam de 2006 sendo da autoria do arquiteto José Manuel dos Santos Gigante.",
+     "2": "Lateralmente, outra escadaria reservava dos olhares as atividades serviçais acedendo, também, aos quartos e capela.",
+     "3": "No piso nobre, entre outras dependências, é de notar o Salão de Baile, epicentro da intensa vida social deste palácio engrandecido por estuques, pinturas e diversos madeiramentos.",
+     "4": "No exterior apresenta-se uma linguagem neoclássica em cantaria lavrada de granito, com a verticalização do eixo de entrada da casa ao centro, encimado por um frontão triangular com a pedra de armas no tímpano.",
+     "5": "De cada lado deste eixo surgem conjuntos de dois vãos por piso, de janela de sacada coroada por frontão no segundo nível, e de janela de peito coroada por cornija no terceiro nível.",
+     "6": "Uma cornija antecede a platibanda abalaustrada em pedra, rematada por dois vasos nos extremos e com uma escultura de Mercúrio ou Hermes ao centro segurando uma bolsa de dinheiro.",
+     "7": "Nesta casa salientam-se as cantarias lavradas, a pedra de armas e a escultura de Mercúrio em pedra de granito, os ferros fundidos, os estuques, as pinturas e diversos madeiramentos interiores.",
+     "8": "António Alves de Sousa Guimarães, nascido em 1814, foi um abastado proprietário e negociante de grosso trato da Praça Comercial do Porto.",
+     "9": "D. Maria II atribui-lhe o título de Barão, em 1851, e de Conde do Bolhão em 1855."
+    },
+    "ref": "porto-pdm:civ:522"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio do Conde do Bolhão é um imóvel histórico localizado na Rua Formosa, n.º 342/346, na cidade do Porto, em Portugal.",
+     "10": "Fotógrafo da Casa Real, Emilio Biel foi autor de um levantamento fotográfico exaustivo, em 8 volumes, da arte e natureza em Portugal.",
+     "11": "Com a entrada de Portugal na Primeira Guerra Mundial, Biel devido à sua origem alemã, viu o palácio ser pilhado e os seus bens confiscados.",
+     "12": "Morreu no palácio em setembro de 1915.",
+     "13": "O palácio foi depois adquirido por Rui Oliveira, que o converteu em sede da Litografia do Bolhão.",
+     "14": "Para instalar as suas oficinas, esta conhecida litografia, (que funcionou até cerca de 1990), construiu um anexo de dimensões consideráveis acoplado à fachada traseira do palácio, cobrindo o antigo jardim.",
+     "15": "Adquirido pela Câmara Municipal do Porto, em novembro de 2001, o palácio do Conde do Bolhão foi cedido, em comodato por 50 anos, à Academia Contemporânea do Espectáculo - Escola de Artes / Teatro do Bolhão, para aí instalar a sua escola e companhia de teatro.",
+     "16": "O palácio teve obras de restauro e adaptação, cujo custo rondou os 2,5 milhões de euros, desde 2006, com o apoio do QREN, do Ministério da Educação, do Ministério da Cultura e da Câmara Municipal do Porto.",
+     "17": "A abertura do espaço, que inclui um auditório construído nas traseiras do edifício principal, foi em 27 de março de 2015, data em que se comemora o Dia Mundial do Teatro.",
+     "2": "Classificado pelo IGESPAR e considerado um dos edifícios mais notáveis da arquitectura civil do Porto oitocentista, o palácio foi mandado construir em 1844 por António de Sousa Guimarães, um dos comerciantes mais ricos do país.",
+     "3": "O palácio expressa o vigor político e financeiro da orgulhosa burguesia portuense do século XIX, sendo a sua decoração de estuques, pintura e talha assinada pelos artistas mais relevantes da época.",
+     "4": "No entanto, o palácio deve ainda a sua reputação à faustosa vida social que o Conde do Bolhão promovia e que Camilo Castelo Branco, seu protegido, descreveu detalhadamente.",
+     "5": "O Conde do Bolhão albergou por duas vezes a Família Real Portuguesa no palácio e as suas opulentas festas, com centenas de convidados, constituíam o zénite da vida social na cidade.",
+     "6": "Finalmente, e à boa maneira camiliana, a história do palácio está envolta numa teia de situações rocambolescas, onde abundam escândalos, infidelidades, traições e duelos, e onde o autor surge como um dos mais notórios protagonistas.",
+     "7": "Arruinado e acusado de falsificação de moeda no Brasil, o conde acabaria por entregar o palácio ao seu credor, o Visconde de Fragozelas.",
+     "8": "Em 1890, o palácio torna-se propriedade do famoso comerciante e editor Emílio Biel que aí instala a Casa Biel.",
+     "9": "Celebrizado por uma notável edição de Os Lusíadas, Biel foi ainda um percursor da fotografia em Portugal, sendo considerado, a par de Carlos Relvas, o introdutor da fototipia no país."
+    },
+    "ref": "Q20059169"
+   }
+  ],
+  "legenda": null,
+  "nome": "Solar do Conde de Bolhão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q2048491",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em alvenaria e cantaria lavrada de pedra de granito é de feição neoclássica, ocupando uma extensa área que limita a sul a praça da Liberdade.",
+     "10": "Construção que marca e delimita o espaço público, nela se salienta a sobriedade e cadência do seu desenho neoclássico, os gradeamentos em ferro, caixilharia em madeira, as cantarias lavradas e os diversos ornatos em pedra.",
+     "11": "Em 1490 inicia-se a construção do Convento Novo de Santa Maria da Consolação ou Convento dos Lóios, dos cónegos seculares de São João Batista, frades Lóios, fundando-se o convento e sua igreja no ano de 1491.",
+     "12": "As obras e melhoramentos foram prolongados pelo século XVII e XVIII, ultrapassando a extinção da Congregação dos frades Lóios em 1668.",
+     "13": "A abertura de uma praça em frente ao convento e depois a demolição da muralha que limitava aquela área, proporciona novo conjunto de obras salientando-se, entre elas, a alteração da fachada voltada à então praça das Hortas, que então não fica concluída.",
+     "14": "Em 1822 o edifício é ocupado por um hospital de sangue e, durante o Cerco do Porto, pela Casa da Moeda.",
+     "15": "Com a extinção das Ordens Religiosas o edifício é vendido a António Cardoso dos Santos, com a condição de terminar as obras iniciadas pelos frades Lóis.",
+     "16": "Após a morte deste, a construção é herdada pelas suas filhas e mulher.",
+     "17": "Em 2006, o edifício é novamente vendido, passando à propriedade do grupo Millenium BCP, instalando-se nele um hotel de charme.",
+     "18": "Arquitetura oitocentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico, é popularmente conhecido por Edifício das Cardosas.",
+     "19": "A sua extensa frente urbana que se servia do diverso comércio que se instalava no piso térreo do edifício, originou o popularmente conhecido “Pasmatório dos Lóios”, nome também atribuído ao “Passeio das Cardosas”, pelo número de figuras masculinas que, no contexto da boa vida boémia e cultural portuense, longas horas passavam encostadas ao edifício, conversando e admirando quem passava.",
+     "2": "A Sua fachada principal apresenta sete registos em quatro níveis, dotados de uma arquitetura sóbria e regular, no desenho e cadência da disposição dos seus vãos.",
+     "3": "Estes são limitados por modinaturas em granito, sendo de porta no primeiro nível e de porta para varanda indivíduas nos restantes níveis.",
+     "4": "Os gradeamentos são em ferro forjado com aplicações de ferro fundido e as caixilharias em madeira mantém o desenho oitocentista.",
+     "5": "Pilastras em pedra fendida, cachorros geometrizados e capitéis ornamentados completam a sua decoração.",
+     "6": "Como remate deste alçado, bem como dos laterais que mantêm a mesma estética, corre uma cornija sobre a qual descansam as platibandas, compostas por pedra almofadada que alterna com módulos abalaustrados.",
+     "7": "Urnas nervuradas e decoradas com flores acentuam os principais eixos verticalizados do alçado.",
+     "8": "No registo central interrompe-se a platibanda por um frontão triangular, com um óculo ornado por festões de folhas no tímpano.",
+     "9": "Acima no vértice ergue-se uma urna nervurada com fogaréu."
+    },
+    "ref": "porto-pdm:civ:612"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio das Cardosas, antigo Convento dos Lóios do Porto, é um palácio do século XIX, nascido da reconversão do edifício do extinto Convento dos Lóios ou de Santo Elói, da Congregação dos Cónegos Seculares de São João Evangelista fundada no Porto em 1490.",
+     "10": "No período de 1810–1822 deu-se a ocupação do edifício por tropas portuguesas que aí instalaram um hospital militar; e durante o cerco do Porto em 1832 esteve instalada no edifício a casa da moeda.",
+     "11": "Após a Extinção das Ordens Religiosas em 1834, o edifício foi vendido em hasta pública.",
+     "12": "Pela soma de 80 contos de réis comprou-o o negociante Jesus Cardoso dos Santos, com a condição de concluir as obras segundo o risco inicial.",
+     "13": "Após a morte do proprietário, o edifício passou por herança para a mulher e filhas, que motivaram a designação pela qual ficou conhecido o edifício até aos nossos dias, como o \"Palácio das Cardosas\".",
+     "14": "Em finais do séc. XIX, a ameaça de ruína de uma das torres da igreja, foi o pretexto para a sua demolição e a seguir o resto do convento, do qual apenas restou a fachada principal do chamado Palácio das Cardosas.",
+     "15": "A pedra foi aproveitada para o encanamento das águas pluviais, por ordem do rei D. Pedro IV.",
+     "16": "Mais tarde o mesmo monarca ordenou que os sinos fossem fundidos e utilizados para fazer moeda.",
+     "17": "Já no séc. XX, na década de 1980, foram empreendidas obras profundas no interior do edifício.",
+     "18": "Em Janeiro de 2006, o edifício foi adquirido pelo grupo Millennium BCP, pelo fundo imobiliário Prestige, gerido pelo Espírito Santo Activos Financeiros.",
+     "19": "Em 7 de julho de 2011 foi inaugurado o Hotel Intercontinental.",
+     "2": "Edifício classificado (CIP), incluído no Conjunto da Praça da Liberdade, Avenida dos Aliados e Praça do General Humberto Delgado, apresenta a frontaria virada para a Praça da Liberdade, no Porto.",
+     "20": "Convento dos Lóios Convento de Santo Elói Convento dos Cónegos de São João Evangelista do Porto Convento Novo de Santa Maria da Consolação Convento de Nossa Senhora da Consolação do Porto Edifício das Cardosas Palácio das Cardosas",
+     "3": "O edifício alberga actualmente um hotel da cadeia InterContinental, localizado da Praça da Liberdade, no Porto.",
+     "4": "A fundação do Convento dos Lóios, dos cónegos seculares de São João Evangelista no Porto, remonta a finais do séc. XV.",
+     "5": "Em 1490 iniciaram as obras de construção dos espaços conventuais, por ordem do Bispo D. João de Azevedo.",
+     "6": "No ano seguinte, em 1491, a 6 de Novembro dá-se o lançamento da primeira pedra para a igreja de Nossa Senhora da Consolação e a fundação do convento.",
+     "7": "Em finais do séc. XVI, dá-se a reedificação e amplificação do conjunto conventual: em 1592 a reedificação e ampliação da igreja e espaços conventuais, por ordem do Capítulo Geral; em 1593, a 6 de Novembro, o lançamento da primeira pedra da capela-mor, pelo reitor, o Padre Pedro da Assunção, estando presente o Bispo do Porto, D. Jerónimo de Menezes, sendo o projeto do arquiteto Manuel Garcez.",
+     "8": "Durante todo o séc. XVII são empreendidas várias obras de recheio da igreja: 1611, junho - contrato para a execução do retábulo-mor e um dos colaterais da igreja, com António Coelho; 1672, 17 fevereiro - contrato para a obra do forro da igreja com Domingos Lopes, por 700$000; 1677, 08 julho - contrato da obra das grades e dois púlpitos por António Coelho, por 350$000; 1684 - feitura dos arcazes, obra atribuível a António João Padilha; 1685, 22 janeiro - contrato para a feitura de um novo órgão por Miguel Hensberg, por 626$000, com caixa de cinco castelos; 1685, 02 agosto - contrato para a execução do retábulo-mor por Domingos Lopes, seguindo alguns pormenores dos retábulos de Santo António do Penedo e da Capela de Santa Apolónia da Sé do Porto, pela quantia de 140$000; 1685, 15 maio - contrato da pintura e douramento do retábulo-mor com Francisco da Rocha, por 700$000; 1689 - feitura dos púlpitos da igreja de Santo Elói, atribuível a João Carneiro de Couros; 1695, 22 março - contrato com Francisco da Rocha para o douramento dos retábulos colaterais por 560$000; No séc. XVIII, são empreendidas obras de reconversão, relacionadas com a modificação do tecido urbano circundante.",
+     "9": "Em 1744 - obras no pavimento da igreja, que apresentava muito mau estados de conservação; construção de um aqueduto para condução das águas entretanto postas a descoberto sob o pavimento; 1764, 14 julho - em despacho de João de Almada e Melo, é definida a abertura de uma praça em frente convento e a abertura de uma porta de acesso à mesma; 1790 - modificação da frontaria do convento, voltada para a Rua da Natividade, acrescentando-lhe duas pequenas torres; 1794 - aproveitando a demolição das muralhas que cercavam a cidade a cidade antiga, os frades aproveitaram para pedir autorização para alterar a fachada voltada para a antiga Praça das Hortas, atual Praça da Liberdade; 1798 - foi concedida a autorização e iniciadas as obras de alteração da fachada, não tendo as mesmas sido concluídas pelos religiosos Loios; Com as convulsões políticas vividas em Portugal no séc. XIX, nomeadamente a instauração do Liberalismo que teve como foco a cidade invicta, o Convento dos Lóios viu anulada a sua função religiosa."
+    },
+    "ref": "Q2048491"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio das Cardosas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q20986719",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palacete Pinto Leite, originalmente conhecido como Casa do Campo Pequeno, situado na rua da Maternidade (antiga rua do Campo Pequeno), em Lordelo do Ouro e Massarelos, na cidade do Porto, é uma residência burguesa do século XIX, mandada construir por Joaquim Pinto Leite, da abastada família portuense Pinto Leite, em meados do século XIX.",
+     "10": "Doou 24$000 para as obras do Hospital da Trindade, em 1853.",
+     "11": "Nesse mesmo ano, ofereceu à Câmara Municipal da cidade uma nova bomba de incêndios.",
+     "12": "Seu irmão, José Pinto Leite, doou a quantia de um conto de réis para o fundo e socorro aos afectados pela febre amarela em Lisboa, no ano de 1857.",
+     "13": "Casada com o tio Sebastião Pinto Leite, a filha de José Pinto Leite, Clementina Libânia Pinto Leite, Condessa da Penha Longa e Viscondessa da Gandarinha, também exerceu por várias vezes a caridade pública, nomeadamente nos anos de 1860 e 1861, destinando parte do solar e da propriedade da Gandarinha para a criação do Asilo da Gandarinha, actualmente Fundação Condessa de Penha Longa.",
+     "14": "Alguns dos membros desta família ocuparam um espaço central na sociedade portuense e nacional em diferentes épocas.",
+     "15": "Sebastião Pinto Leite, 1.º Conde de Penha Longa e 1.º Visconde da Gandarinha foi empresário agrícola e comercial e político; Júlio Pinto Leite, 2.º Visconde dos Olivais jure uxoris e 1.º Conde dos Olivais, empresário comercial; Licínio Pinto Leite, banqueiro e político português; José Pinto Leite, 2.º Conde dos Olivais e 2.º Conde de Penha Longa, académico e desportista; José Pedro Pinto Leite, empresário e político português, foi o dirigente da Ala Liberal, sendo substituído, após a sua morte, por Sá Carneiro.",
+     "16": "No âmbito económico, os Pinto Leite revestiram-se de uma importância fundamental para a cidade do Porto.",
+     "17": "Estavam ligados a grandes negócios e à alta finança, tendo sido das poucas famílias portuenses que se instalaram com filiais comerciais em Inglaterra.",
+     "18": "As marcas desta grande capacidade económica ainda hoje perduram no Porto, nomeadamente no palacete da família Pinto Leite, mais conhecido como Casa do Campo Pequeno e nos sumptuosos jazigos da família nos Cemitérios da Irmandade da Lapa, no Porto, e dos Prazeres, em Lisboa.",
+     "19": "O local onde se situa o Palacete foi inicialmente conhecido como Campo Pequeno, ficando paredes-meias com a Maternidade Júlio Dinis.",
+     "2": "Em 1966, o palacete foi adquirido aos herdeiros pela Câmara Municipal do Porto, para nele ser instalado o Conservatório de Música, o que só veio a acontecer em 1975.",
+     "20": "Local residencial de Ingleses, bem referidos por Júlio Dinis em Uma Família Inglesa, estando então rodeado por terrenos agrícolas e quintas, a propriedade do Campo Pequeno foi adquirida por Joaquim Pinto Leite em 1854.",
+     "21": "(Porto Fotos) A família possuiu outras residências em Lisboa, no Porto ou em Oliveira de Azeméis.",
+     "22": "Destacam-se, assim, além do palacete Pinto Leite ou Casa do Campo Pequeno, no Porto; o Palacete dos Viscondes e Condes Olivais e Penha Longa (mais conhecido como Palacete da Lapa), na Lapa, Lisboa; o Palacete dos Viscondes dos Olivais, em Lisboa; a Quinta da Gandarinha, em Oliveira de Azeméis; a Quinta do Tronco, no Porto; a Antwerp House, em Manchester e a Quinta da Penha Longa, em Sintra, que já havia sido propriedade do Marechal João Carlos de Saldanha Oliveira e Daun, 1.º Conde de Saldanha, 1.º Marquês de Saldanha e 1.º Duque de Saldanha.",
+     "23": "Desconhece-se o autor do projecto, mas pelo estilo neopalladiano presume-se que tenha tido influências inglesas, contrário ao gosto da arquitectura portuense do século XIX, mais na influência das belas-artes francesas.",
+     "24": "Os azulejos que recobrem o edifício são originários de uma fábrica inglesa, a Minton, Hollings & Company, de Stoke-on-Trent.",
+     "25": "Nesta casa apalaçada, Joaquim Pinto Leite plasmou uma ideia inovadora, em que a influência britânica é por demais evidente.",
+     "26": "Em primeiro lugar, refira-se que a escolha de um local no Campo Pequeno, junto ao cemitério inglês, não deve ter sido inocente.",
+     "27": "Presume-se que Joaquim Pinto Leite pretendesse uma casa relativamente grande, onde toda a família pudesse hospedar-se, incluindo alguns dos irmãos que não residissem habitualmente no Porto.",
+     "28": "Pretendia também uma casa que seguisse modelos ingleses, tendo encarregue os irmãos que ali se tinham estabelecido de fazer uma prospecção de alguns exemplos que pudessem servir de modelo.",
+     "29": "Segundo a tradição familiar, Joaquim Pinto Leite esteve para comprar o Palácio dos Carrancas, o que não se concretizou provavelmente devido à vontade do rei D. Pedro V em adquiri-lo para residência real na cidade, alegando posteriormente ser demasiado grande.",
+     "3": "Devoluto desde 2008 com a saída do Conservatório de Música do Porto, em 2016 o município colocou o palacete em hasta pública, pelo preço base de 1,55 milhões de euros, para fins \"exclusivamente de natureza cultural, artística ou afins\".",
+     "30": "Há notícia de que, em 1866, celebrou-se no palacete o casamento entre Orísia Pinto Leite e Arsénio Pinto Leite, primos e ambos moradores no dito palacete.",
+     "4": "Foi arrematado pela irrisória quantia de 1,643 milhões de euros a uma empresa de António Oliveira e António Moutinho Cardoso, coleccionador de arte que promete ali criar um \"ex-libris\" cultural aberto à cidade.",
+     "5": "Em 2019, António Oliveira, abandonou o projeto cultural e cedeu a sua posição (50%) ao sócio, António Moutinho Cardoso.",
+     "6": "Após as obras de adaptação, o palacete deverá acolher residências artísticas, exposições temporárias e a coleção de mais de 300 quadros de pintores contemporâneos de Moutinho Cardoso.",
+     "7": "A família Pinto Leite foi uma das mais influentes do Porto, e do país, em meados do século XIX.",
+     "8": "A sua visibilidade social era muito forte no Porto da época.",
+     "9": "Joaquim Pinto Leite era vice-presidente da Associação Civilizadora, em 1846 e pertenceu à comissão organizadora das festas de S. João no Bairro dos Clérigos, em 1849."
+    },
+    "ref": "Q20986719"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palacete Pinto Leite",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q271454",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Propriedade do Futebol Clube do Porto, este estádio foi construído para substituir o antigo Estádio das Antas de 1952.",
+     "2": "Foi projetado pelo arquiteto Manuel Salgado espelhando a sua funcionalidade numa elegante arquitetura.",
+     "3": "Construção de referência fortemente simbólica para a cidade do Porto e para a identidade da sua comunidade."
+    },
+    "ref": "porto-pdm:civ:749"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Estádio do Dragão é um estádio de futebol de Categoria 4, localizado na freguesia de Campanhã, cidade do Porto, propriedade do Futebol Clube do Porto, sendo neste recinto que a equipa de futebol joga as suas partidas em casa.",
+     "10": "\"Estádio das Antas\", \"Novo Estádio das Antas\" e \"Estádio Pinto da Costa\" foram alguns dos nomes propostos.",
+     "11": "Pinto da Costa recusou o seu próprio nome e escolheu \"Estádio do Dragão\", por referência ao dragão que figura no emblema do clube.",
+     "12": "Em 2004, foi utilizado em cinco jogos do Euro 2004, tendo sido palco inaugural deste grande evento desportivo, num jogo disputado entre Portugal e a Grécia no dia 12 de Junho, onde a equipa anfitriã foi derrotada por 2–1.",
+     "13": "Aqui também tiveram lugar alguns jogos da fase-de-grupos, o jogo dos quartas-de-final entre a República Checa e a Dinamarca, e a meia final que opôs a Grécia e a República Checa.",
+     "14": "O Estádio do Dragão, pela sua excelência e beleza, tem servido de inspiração para construções similares noutros países.",
+     "15": "Exemplos: o estádio do RasenBallsport Leipzig foi inspirado no Estádio do Dragão; um dos projetos para o novo estádio nacional da Irlanda do Norte, a construir em Maze (perto de Lisburn), tem o Dragão como modelo; no âmbito do Campeonato da Europa de 2004 uma delegação constituída por empresários, arquitetos, representantes de clubes, do sector da construção e de governos e prefeituras visitou os estádios do Euro 2004, tendo elegido o Dragão como o \"mais bonito\", \"harmonioso\" e \"interessante\" dos visitados e um caso \"a copiar\" no Brasil.",
+     "16": "Custo aproximado: 125 milhões de euros Construção: Somague Iluminação: 220 projetores de 2000 watt Som: «Bose» (70 000 watt) «Barco» (dois painéis gigantes P10 com tecnologia LED e capacidade de rotação até 180º, com 9.2 x 5.2 metros de diâmetro) e dois fixos adicionais.",
+     "17": "Grau A - O Estádio do Dragão pode ser o palco de qualquer evento futebolístico nacional ou internacional.",
+     "18": "O Estádio do Dragão é o primeiro estádio europeu a conseguir a certificação «GreenLight».",
+     "19": "Esta é uma certificação da Comissão Europeia (através da ADENE - Agência para a Energia), premiando o esforço realizado em termos da utilização racional de energia e na qualidade da iluminação.",
+     "2": "O estádio foi inaugurado a 16 de novembro de 2003, e tem capacidade para 50 033 espetadores.",
+     "20": "Camarotes Empresa: 1369 Tribuna Empresas: 1154 Camarotes Sócio: 174 Tribuna Sócios: 1036 Bancada Central: 19 536 Bancada Central 2.º nível: 12 270 Topos: 16 474 Total: 50 033 1187 lugares (47 749 m²) Venda livre: 516 \"Vip\": 272 Lugares de empresa: 240 Zona técnica: 100 Zona desportiva: 48 As seguintes partidas da Seleção Nacional foram realizadas no estádio.",
+     "21": "Construído para o torneio UEFA Euro 2004, acolheu o Jogo Inaugural entre o anfitrião Portugal e a eventual vencedora Grécia, e ainda mais 2 jogos da fase de grupos, 1 dos quartas de final e 1 da semifinal.",
+     "22": "Foi a par do Estádio D. Afonso Henriques um dos Palcos da Final-Four da Liga das Nações da UEFA de 2018–19.",
+     "23": "A final foi originalmente planejada para o Estádio Olímpico Atatürk em Istambul, mas foi adiada devido a restrições de viagem do governo da Inglaterra causadas pela pandemia de COVID-19 na Turquia.",
+     "24": "O estádio já serviu como local de concertos para cinco agendas de digressões internacionais de artistas musicais reconhecidos, juntamente com apresentações de abertura selecionadas.",
+     "3": "O recinto também tem sido palco de inúmeros eventos, tais como a sua utilização para o Euro 2004, para a Liga das Nações da UEFA de 2018–19, para a Liga dos Campeões da UEFA de 2020–21 e os muitos concertos musicais já realizados.",
+     "4": "O Estádio do Dragão foi construído para substituir o Estádio das Antas, que abriu as portas ainda antes em 1952.",
+     "5": "Foi inaugurado a 16 de novembro de 2003, num jogo particular com o Barcelona.",
+     "6": "O resultado favoreceu a equipa portista, pois ganhou por 2–0, mas a partida foi marcada sobretudo pela estreia de Lionel Messi, com 16 anos, que se viria a tornar um dos melhores jogadores da História do futebol.",
+     "7": "O estádio teve uma construção conturbada, conflitos entre o presidente do clube, Jorge Nuno Pinto da Costa e o presidente da autarquia Rui Rio, levaram a sucessivas paragens na obra e adiamentos.",
+     "8": "O estádio foi projetado pelo arquiteto Manuel Salgado e custou cerca de 98 milhões de euros.",
+     "9": "Durante a construção, houve uma viva discussão sobre o nome a dar ao estádio."
+    },
+    "ref": "Q271454"
+   }
+  ],
+  "legenda": null,
+  "nome": "Estádio do Dragão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q2781524",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "É de planta longitudinal com uma nave e capela-mor profunda, posicionando-se no cimo de uma escadaria.",
+     "10": "Em 1634 é constituída a Confraria do Santíssimo Sacramento que depois se une à Confraria do Senhor Jesus.",
+     "11": "No início de setecentos, face ao perigo de ruína da antiga igreja, o Santíssimo Sacramento e outras imagens são mudados para a Capela de Nossa Senhora da Batalha.",
+     "12": "Demolindo-se o anterior templo, as obras da nova igreja começaram entre os anos de 1717-1720.",
+     "13": "Na primeira fase da construção ergueu-se a nave e a capela-mor, depois ampliada na segunda fase, em conjunto com a construção das duas torres sineiras, do batistério e da incorporação dos enterramentos que, até então, se faziam no adro.",
+     "14": "As obras foram executadas por uma sociedade de pedreiros composta por João Moreira Boussa, António Pereira, Caetano de Sousa Teixeira, Francisco Lopes, Simão Lopes, Domingos da Costa, Baltazar Francisco, Nicolau Moreira e Manuel Moreira Boussa, e terão terminado no ano de 1739.",
+     "15": "Abençoada, as imagens são devolvidas ao seu interior.",
+     "16": "As escadas que antecedem o templo foram construídas no segundo quartel do século XVIII, datando de 1745 o desenho de Nicolau Nasoni para o seu retábulo-mor, que se finalizou em 1746.",
+     "17": "É aberta a rua de Santo António, atual rua de Trinta e Um de Janeiro, e são apresentados projetos de melhoramentos para a área da Igreja de Santo Ildefonso.",
+     "18": "Junto ao templo surge novo patamar, um escadório à boca da rua de Santa Catarina, onde se evidenciava um obelisco com desenho atribuído ao arquiteto Nicolau Nasoni.",
+     "19": "Em 1809 é relatado o saque das tropas francesas ao interior desta igreja e, em 1819, a abóbada pintada por Joaquim Rafael foi destruída por um tornado que lhe arrancou a cruz exterior em pedra.",
+     "2": "A fachada é flanqueada por duas torres sineiras que acompanham o corpo principal em dois registos laterais emoldurados por pilastras, com um vão de janela por nível.",
+     "20": "O Cerco do Porto promove destruição no adro e na fachada desta igreja, seguindo-se novo assalto e um incêndio em 1857.",
+     "21": "A capela-mor é então ampliada e decorada com pinturas de Paulo Pizzi, estuques e nova estatuária.",
+     "22": "Em 1869, por ordem da Câmara, recolhem-se nesta igreja, um conjunto de treze cruzeiros provenientes da Via Sacra na colina do Bonjardim.",
+     "23": "Em 1908 construiu-se o cartório e a residência paroquial e, em 1924, relocalizou-se o obelisco para a lateral da igreja.",
+     "24": "Em 1932, a fachada principal e as torres são revestidas a azulejo da autoria de Jorge Colaço.",
+     "3": "Ao centro está o portal, enquadrado por cantarias lavradas e encimado por um frontão triangular interrompido, com uma cartela contendo uma inscrição.",
+     "4": "Acima abre-se um janelão em modinaturas de pedra, rematado por frontão triangular com avental denteado.",
+     "5": "Após o entablamento surgem os volumes das duas torres e, ao cento, um nicho em pedra, contendo a imagem de Santo Ildefonso, nasce de um frontão interrompido, ladeado por pináculos sobre urnas.",
+     "6": "As fachadas laterais das torres sineiras e a principal são revestidas a azulejo da autoria de Jorge Colaço.",
+     "7": "Nesta última destacam-se elementos vegetalistas, fitomórficos, arquitetónicos, putti, inscrições e painéis figurativos.",
+     "8": "Neste templo salientam-se os trabalhos de cantaria lavrada em pedra de granito, os revestimentos cerâmicos das fachadas, com azulejos figurativos da autoria de Jorge Colaço, estuques, pinturas, retábulos, talha dourada e madeiramentos no seu interior, destacando-se os nomes de Nicolau Nasoni no desenho do retábulo-mor, executado pelo entalhador Miguel Francisco da Silva em 1745, dos pintores Domingos Teixeira Barreto e João António Correia, e de Isolino Vaz nos vitrais, entre outros artífices.",
+     "9": "Desconhecendo-se datas precisas, a ermida de Santo Alifon terá sido consagrada pelo Bispo D. Pedro de Pitões, no século XII, e uma Confraria do Senhor Jesus lá teria altar em tempos quinhentistas."
+    },
+    "ref": "porto-pdm:civ:228"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de Santo Ildefonso está localizada na Praça da Batalha, na freguesia atual de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, no centro da cidade do Porto, em Portugal.",
+     "10": "A igreja recebeu o nome em homenagem ao visigodo Ildefonso de Toledo, bispo de Toledo de 657 até sua morte em 667.",
+     "11": "A Igreja de Santo Ildefonso está classificada como Imóvel de Interesse Público desde 1977.",
+     "12": "Antes da construção da igreja de Santo Ildefonso, uma capela, conhecida como Santo Alifon, ficava no local.",
+     "13": "A data da sua construção é desconhecida, mas vários textos antigos mencionam a sua existência.",
+     "14": "A referência mais antiga conhecida sobre o local e da capela original está numa obra de um bispo do Porto, Vicente Mendes, datada de 1296.",
+     "15": "A antiga capela, em perigo de ruir, foi demolida em 1709 e a construção da nova igreja começou naquele ano.",
+     "16": "O edifício levou trinta anos para ser concluído, finalmente inaugurado e abençoado em 18 de julho de 1739.",
+     "17": "A primeira fase da construção foi concluída em 1730, quando o corpo principal foi concluído e o tímpano, colocado com a data M DCC XXX (1730).",
+     "18": "A segunda fase da construção, de 1730 a 1739, viu erigir as duas torres sineiras, e finalizados a fachada e o nártex.",
+     "19": "O arquitecto da Igreja de Santo Ildefonso é desconhecido, embora existam registos que dão os nomes dos carpinteiros, pedreiros e serralheiros que trabalharam na construção.",
+     "2": "A igreja foi reconstruída a partir de 1730, por se encontrar em ruínas a primeira igreja, e ficou concluída em 1739, sendo dedicada a Santo Ildefonso de Toledo.",
+     "20": "Extensivamente reparada após uma forte tempestade em 1819, a igreja também sofreu danos por fogo de artilharia em 21 de julho de 1833 durante o Cerco do Porto.",
+     "21": "Ao longo dos anos, a igreja passou por modificações e melhorias estruturais, incluindo a substituição de vitrais em 1967.",
+     "22": "Os novos foram criados pelo artista Isolino Vaz.",
+     "23": "Durante as obras de renovação do nártex, área que corresponde ao adro da capela original, em 1996, foram descobertas dezanove sepulturas.",
+     "3": "A fachada é composta por duas torres sineiras com dentilhões nas cornijas, rematadas em cada face por esferas e frontões de fantasia.",
+     "4": "Por cima do entablamento ergue-se o nicho do padroeiro.",
+     "5": "Guarnecem as paredes azulejos de Jorge Colaço (1932), com cenas da vida de Santo Ildefonso e alegorias da Eucaristia.",
+     "6": "A nave é de tipo poligonal em estilo proto-barroco, com tecto em madeira e estuques ornamentais repetidos nas paredes.",
+     "7": "Os altares laterais são obras neo-clássicas e os colaterais são de talha rococó.",
+     "8": "O retábulo em talha barroca é rococó da segunda metade do século XVIII.",
+     "9": "De estilo protobarroco, apresenta um retábulo do artista italiano Nicolau Nasoni e uma fachada de azulejos de 1932."
+    },
+    "ref": "Q2781524"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de Santo Ildefonso",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q2940773",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa de Serralves localiza-se no Parque de Serralves, na freguesia de Lordelo do Ouro, na cidade e Distrito do Porto, em Portugal.",
+     "10": "Na década de 1980 tornou-se o centro de um projeto que culminou na instalação de um dos mais importantes pólos culturais e artísticos da Península Ibérica, envolvendo a casa, os jardins, a quinta, e um Museu de Arte Contemporânea.",
+     "11": "Tinha acontecido porque em 1987 o Ministério da Cultura compra a propriedade e em 1989 é criada uma Fundação de Serralves instala um museu na casa principal.",
+     "12": "No ano seguinte é considerada zona de proteção paisagística, urbanística e arquitetónica no Plano Diretor Municipal do Porto.",
+     "13": "Mais tarde um novo edifício do museu de Serralves é construído, projetado pelo arquiteto Siza Vieira, implantando-se sobre a horta e pomar do antigo jardim e obrigou a um redesenho dos espaços exteriores desta zona da propriedade, cujo projeto foi executado pelo arquiteto paisagista João Gomes da Silva.",
+     "14": "Para obviar a perda da horta primitiva foi construído, num ponto mais baixo do terreno, um jardim de plantas aromáticas.",
+     "15": "Atualmente é pertença da Fundação de Serralves, que detém o Museu de Arte Contemporânea de Serralves.",
+     "16": "Em 1996 todo o conjunto foi classificado como imóvel de interesse público devido ao seu interesse arquitectónico.",
+     "2": "Situada na antiga quinta do conde de Vizela, na zona rural do Porto, é considerada um exemplar único da arquitectura \"Art Déco\" no país.",
+     "3": "A casa foi mandada construir pelo 2.º conde de Vizela, Carlos Alberto Cabral, aristocrata da indústria têxtil que, em 1923, tinha herdado a propriedade de seu pai.",
+     "4": "O projeto foi do arquiteto francês Charles Siclis, tendo a sua execução ficado a cargo do arquiteto português Marques da Silva.",
+     "5": "O projeto dos jardins, de autoria de Jacques Gréber, data de 1932.",
+     "6": "Os projetos da casa e dos jardins progrediram ao sabor de hesitações e alterações sucessivas introduzidas por Marques da Silva, até que as obras de ambos ficaram concluídas em 1940.",
+     "7": "Em 1944 o Conde de Vizela instala-se finalmente em Serralves, mas cerca de dez anos mais tarde vê-se obrigado a vender a propriedade a Delfim Ferreira.",
+     "8": "O negócio previa contudo uma restrição: a propriedade não podia ser objeto de qualquer transformação.",
+     "9": "Até aos anos 1980 o espaço permaneceria inacessível ao público até que, em 1986, o Estado representado por Teresa Patrício Gouveia, então Secretária de Estado da Cultura, adquire a quinta aos herdeiros de Delfim Ferreira permitindo a sua abertura à cidade."
+    },
+    "ref": "Q2940773"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa de Serralves",
+  "tipo": "museu"
+ },
+ {
+  "entidade": "wd:Q29524695",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1898, a Comissão Administrativa do Real Hospital de Crianças Maria Pia, à época instalado no n.º 80 da rua da Carvalhosa, apresenta pedido para construção do seu novo edifício, nos terrenos que lhe foram doados por Emília Cabral Pereira Cardoso.",
+     "2": "O projeto, da autoria do arquiteto Joel da Silva Pereira, propõe um edifício com um volume principal que, em tardoz, desenvolve um outro longitudinal que acompanha a profundeza do lote.",
+     "3": "De arquitetura filiada na estética neoclássica, o alçado principal, entre cunhais e com módulos definidos por pilastras, propõe simetrias cuidadosamente dispostas pelas modinaturas dos vãos, frisos, platibanda e ornatos singelos.",
+     "4": "Dez personalidades do Porto fundam, em 1881, uma instituição dedicada a recolher, medicar e acarinhar crianças pobres e doentes de tenra idade.",
+     "5": "Com Comissão Fundadora e Estatutos, obtêm a autorização real para atribuírem o nome de “Hospital Dona Maria Pia” ao seu estabelecimento, agraciando assim as ações de D. Maria Pia de Sabóia a favor dos mais necessitados.",
+     "6": "O hospital abre portas em 1883 demorando, contudo, longos anos a inaugurar o edifício da rua da Boavista."
+    },
+    "ref": "porto-pdm:civ:619"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Hospital Maria Pia foi fundado em 1882, na cidade do Porto.",
+     "2": "Um dos hospitais pediátricos mais importantes e prestigiados de Portugal.",
+     "3": "Com um Serviço de Cuidados Intensivos e acesso aos mais modernos métodos de estudo de doentes.",
+     "4": "O Hospital Maria Pia praticou as mais importantes técnicas de tratamento, fazendo anualmente mais de 4800 operações cirúrgicas.",
+     "5": "Tinha 125 camas, acolhia anualmente mais de 5200 doentes e efetuava cerca de 80.000 consultas e atendimentos.",
+     "6": "Este hospital pediátrico é uma homenagem que a cidade do Porto quis prestar à Rainha D. Maria Pia, mulher do Rei D. Luís I. E, para eternizar, também, a sua memória e o seu nome, ainda lá está a ponte do caminho-de-ferro que, durante mais de um século, fez a ligação das duas margens do Douro.",
+     "7": "Devido à falta de condições e problemas de segurança, depois de 130 anos de funcionamento, os serviços pediátricos deste hospital foram transferidos para o Hospital de Santo António.",
+     "8": "O Hospital Maria Pia fechou em Outubro 2012 após 130 anos de trabalho.",
+     "9": "Encontra-se classificado como Monumento de Interesse Municipal."
+    },
+    "ref": "Q29524695"
+   }
+  ],
+  "legenda": null,
+  "nome": "Hospital de Crianças Maria Pia",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q2982699",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1908, Luís Alberto Faria de Guimarães apresenta pedido para construção da bilheteira da sua casa de espetáculos que inauguraria nesse mesmo ano como «Salão Cynematografo».",
+     "10": "Alterações são realizadas à obra que se finaliza sob a responsabilidade do arquiteto Mário Abreu e do engenheiro Teixeira Rego.",
+     "11": "A 19 de dezembro de 1941, o Coliseu do Porto é inaugurado com um Sarau de Gala.",
+     "12": "Modernista e com fortes influências internacionais, o conjunto da sala de espetáculos e do edifício para pousada articulam-se num objeto arquitetónico completo e de forte caráter volumétrico, partindo da sua interioridade funcional que adquire um aspeto cénico de elevada qualidade, para um relacionamento urbano que se impõe através da articulação volumétrica das suas diversas formas e linhas.",
+     "13": "Materiais de revestimento, cor e decorações interiores são intimistas desta arquitetura.",
+     "14": "Para além do seu forte caráter modernista salientam-se os materiais, cores primárias e diversos elementos decorativos interiores, a maior parte da autoria de Cassiano Branco, mas também de Charles Cicles.",
+     "15": "Remetido para o modernismo internacional, demonstra a sua identidade Stijl nos conceitos dos espaços e ambiências desenhadas e reduzidas ao essencial.",
+     "16": "Símbolo portuense de afirmação e internacionalização cultural da cidade, recebeu artistas de renome mundial nos muitos e diversificados espetáculos que acolheu.",
+     "17": "Em 1995, a ameaça de venda e de mudança de uso deste imóvel despoletou um movimento com manifestações públicas na sociedade portuense.",
+     "18": "Em 1996, um incêndio reúne novamente empresas, instituições e privados, no esforço financeiro de recuperar a casa de espetáculos que mantém laços identitários com a Cidade.",
+     "2": "Esta primeira casa foi depois ampliada e remodelada com jardim-esplanada, salão de festas, teatro, restaurante, quiosque, sala de café e outras valências, transformando-se no espaço privilegiado das noites boémias da cidade do Porto.",
+     "3": "Pretendendo-se renovar este local, na época propriedade da Companhia de Seguros Garantia, em 1937 encomendam-se os primeiros anteprojetos para o novo Teatro Passos Manuel.",
+     "4": "As diversas propostas têm autorias dos arquitetos Cassiano Branco, José Luís Porto, Júlio José de Brito e Jan Wils.",
+     "5": "Em 1939, a Empresa Artística, S.A.R.L., apresenta o primeiro pedido de construção da nova casa de espetáculos, com projeto do arquiteto Júlio José de Brito.",
+     "6": "Considerando-se que a fachada proposta não caracterizava a importância do edifício, nesse mesmo ano o arquiteto Cassiano Branco é convidado a analisar os planos para o Coliseu, situação que depois se concretiza enquanto técnico projetista.",
+     "7": "O anterior projeto é por ele modificado conseguindo-se a aprovação do pedido de construção.",
+     "8": "Em 1940, Cassiano Branco vê-se afastado da conclusão da obra sendo substituído pelo arquiteto Mário Abreu.",
+     "9": "Charles Siclis, arquiteto francês, é convidado a elaborar os projetos da decoração final do edifício."
+    },
+    "ref": "porto-pdm:civ:826"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Coliseu Porto Ageas é uma sala de espetáculos localizada na cidade do Porto, em Portugal, e tem capacidade para até 4000 pessoas.",
+     "10": "Em 1937, surgem os primeiros esquissos do edifício pelo arquiteto José Porto, que rapidamente abandona o projeto.",
+     "11": "Seguem-se vários outros nomes como o Yan Wills, arquiteto holandês, fez esboços que ficaram sem efeito.",
+     "12": "E Júlio de Brito viu os seus estudos serem recusados pela Comissão de Estética da Câmara Municipal do Porto.",
+     "13": "Em 1939, Cassiano Branco assume o cargo de arquitecto dirigente e conta com a colaboração de Júlio de Brito, com quem mais tarde viria a entrar em conflito.",
+     "14": "Cassiano Branco já na frente, decide resolver o projeto, reutilizando a caixa muraria já construída que delimita a sala de espetáculos, palco e corredores, reorganiza a articulação vertical do edifício, da mesma forma que investe na sucessão dos espaços de entrada, elementos bem patentes na valorização do alçado do Coliseu.",
+     "15": "Visando a expressão permanente de um espetáculo de formas arquitetónicas, o arquiteto articula um desenho assimétrico da fachada, que joga com a torre sobrepujada e a pala sobre a entrada.",
+     "16": "Interiormente, a sala de espetáculos, desenhada em forma de ferradura, reforça a ideia conceptual de dinâmica espacial patente na conceção do edifício, conclui a portaria, assinada pelo ex-secretário de estado da Cultura, Francisco José Viegas.",
+     "17": "O design de interiores não tem uma autoria muito clara.",
+     "18": "Charles Cicles, autor de diversos teatros de Paris, terá entrado no projeto e elaborou desenhos para o Coliseu mas, aparentemente, só os candeeiros e as portas foram aproveitados e o arquiteto nunca foi remunerado.",
+     "19": "Seguiu-se Mário Abreu que projetou o interior e fez alterações na sala principal, nas escadarias, na torre da fachada, que deveria ser envidraçada, e eliminou o néon verde, vermelho e branco que acompanharia todo o edifício.",
+     "2": "O edifício foi classificado como Monumento de Interesse Público pela Portaria n.º 637/2012, de 2 de novembro de 2012, publicada em Diário da República.",
+     "20": "Após uma série de vicissitudes e de passar por diversos arquitetos, engenheiros e empreiteiros, o Coliseu do Porto acaba por ser finalizado em 1941, num estilo moderno que de imediato se tornou uma referência arquitetónica.",
+     "21": "Um edifício vanguardista que veio marcar de forma indelével a baixa do Porto e o coração de todos os portuenses.",
+     "22": "Em plena II Guerra Mundial, o Coliseu do Porto abriu as portas, com todas as honras e com todo o patriotismo inerente ao Estado Novo.",
+     "23": "O Sarau de Gala constituiu um grande acontecimento cultural e social da cidade, com a presença das personalidades da época, num ambiente sofisticado e de grande elegância.",
+     "24": "Seguiu-se um concerto pela Orquestra da Emissora Nacional, dirigida pelo Maestro Pedro de Freitas Branco.",
+     "25": "A jovem, e já consagrada pianista, Helena Moreira de Sá e Costa interpretava o 1.º Concerto para Piano e Orquestra, de Felix Mendelsshon.",
+     "26": "Antes, porém, a atriz Aura Abranches viu o seu discurso ser interrompido por uma assistência de 3500 pessoas que aplaudiam o nome de Salazar e lançavam vivas a Portugal.",
+     "27": "À uma da manhã acabou o concerto.",
+     "28": "Seguiu-se um baile de caridade e uma ceia, servida no hall.",
+     "29": "Finalmente, a cidade do Porto passou a ter à sua disposição um espaço imponente e dotado de todos os luxos modernos.",
+     "3": "A construção iniciou-se em 1937 com as propostas apresentadas por José Porto, Jan Wils e a reprovada proposta de Júlio José de Brito.",
+     "30": "Um espaço aberto à arte e à cultura que se tornou o orgulho dos portuenses.",
+     "4": "Em 1939 Cassiano Branco é convidado a resolver o projecto e, reutilizando a caixa muraria já construída que delimita a sala de espectáculos, palco e corredores, reorganiza a articulação vertical do edifício, da mesma forma que investe na sucessão dos espaços de entrada.",
+     "5": "Com projecto, em estilo Arte Deco, dos arquitectos Cassiano Branco e Júlio de Brito pertencendo à Companhia de Seguros Garantia, o coliseu foi inaugurado a 19 de dezembro de 1941, com um concerto da Sinfónica Nacional, dirigida pelo maestro Pedro de Freitas Branco.",
+     "6": "Os primeiros esboços encontrados, que sugeriam a construção de uma grande Casa de Espetáculos, datam do ano de 1911.",
+     "7": "Ao primeiro impulsionador do projeto, João José da Silva, juntaram-se outros notáveis da cidade: Raúl Marques, Adélio Vaz, Conde da Covilhã e Joaquim José de Carvalho.",
+     "8": "Inesperadamente, é numa época em que existe uma conjuntura mundial de extrema insegurança que o projeto avança.",
+     "9": "O Coliseu do Porto demorou apenas 22 meses a ser construído e custou 11 mil contos, um elevado custo para a época."
+    },
+    "ref": "Q2982699"
+   }
+  ],
+  "legenda": null,
+  "nome": "Coliseu do Porto",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q30592901",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Cemitério do Prado do Repouso é um cemitério da cidade do Porto, em Portugal.",
+     "10": "A 3 de abril de 1839, o bispo D. Manuel de Santa Inês queixou-se de que não estava em condições de se desfazer da propriedade.",
+     "11": "O local foi escolhido como cemitério nesta época, devido à sua localização fora da zona urbana, já murado e ajardinado para o efeito, para além de existirem anexos e edifícios auxiliares à sua volta.",
+     "12": "O conselho municipal autorizou obras públicas para adaptação dos terrenos, através de terraplenagem.",
+     "13": "A incompleta igreja de São Victor, foi incorporada em terrenos destinados ao cemitério e passou a chamar-se Capela do Cemitério do Prado do Repouso.",
+     "14": "As alterações foram benzidas e a primeira pedra colocada por Manuel de Santa Inês.",
+     "15": "A 1 de dezembro, o local foi inaugurado com a trasladação e sepultamento dos restos mortais de Francisco de Almada e Mendonça, provedor entre 1794 e 1804 da capela da Igreja privada da Misericórdia do Porto, onde se encontrava anteriormente sepultado.",
+     "16": "Este foi o primeiro cemitério público do Porto, sendo considerado um importante marco pela sua arquitetura neogótica, pelo uso do granito e do mármore e pelo seu significado histórico.",
+     "17": "Nos seus 10 hectares, encontram-se sepultados inúmeros políticos, atores, académicos e aristocratas portugueses ilustres, bem como um monumento às vítimas da Revolta de 31 de janeiro de 1891.",
+     "18": "O cemitério dispõe de jazigos particulares e municipais, ossários, sepulturas temporárias e perpétuas e ainda columbários e um cendrário para deposição de cinzas.",
+     "19": "Neste cemitério, coexistem ainda os cemitérios privativos da Santa Casa da Misericórdia do Porto, Ordem do Terço e Confraria do Santíssimo Sacramento de Santo Ildefonso.",
+     "2": "Os terrenos, hoje ocupados pelo cemitério, faziam parte da Quinta do Prado do Bispo no século XVI.",
+     "20": "É de relevar também o ossário das freiras e um cruzeiro, provenientes do antigo Convento de São Bento de Avé-Maria e um crucifixo em ferro, que terá estado exposto no Palácio de Cristal, aquando da Exposição Internacional do Porto, em 1865.",
+     "21": "Em 1996 é inaugurado no cemitério o Crematório do Prado.",
+     "22": "O interior da capela foi restaurado em 1998, envolvendo tratamento, conservação e restauro de suportes e estruturas ornamentais em estuque; a pintura mural da capela-mor e nave; os reparos nas pedras angulares; o douramento de madeiras e estuques policromáticos decorativos; reparação de pavimento de pedra e de elementos de ferro fundido e marcenaria artística.",
+     "23": "Abel Augusto da Costa (1824-1882), ator de teatro; Abel Salazar (1889-1946), médico, professor e artista plástico; Afonso Taveira (1850-1916), ator, encenador e empresário; Ângelo de Sousa (1938-2011), pintor, escultor e professor; António Amadeu Conceição Cruz (1907-1983), pintor e escultor; António Dias Guilhermino (1839-1893), ator de teatro; Auguste Roquemont (1804-1852), pintor; Augusto Alves da Veiga (1849-1924), advogado, jornalista, diplomata e político; Aurélia de Sousa (1866-1922), pintora; Aurélio Paz dos Reis (1862-1931), cineasta, fotógrafo, comerciante e revolucionário republicano, autor do primeiro filme português: Saída do Pessoal Operário da Fábrica Confiança; Dores Aço (1862-1893), atriz de teatro; Eduardo Santos Silva (1879-1960), médico, professor e político; Eugénio de Andrade (1923-2005), poeta; Francisco de Almada e Mendonça (1757-1804), Juiz Desembargador, corregedor e provedor da Comarca do Porto; Francisco Eduardo da Costa (1818-1855), compositor e pianista; Guilherme António Correia (1829-1890), pintor e professor; Ilse Losa (1913-2006), escritora e tradutora; Jaime Filinto (1855-1922), escritor, jornalista e tradutor; João António Correia (1822-1896), pintor e professor; João Baptista Ribeiro (1790-1868), pintor, professor e diretor da Academia Politécnica do Porto; João Grave (1872-1934), escritor e jornalista; João Semedo (1951-2018), médico e político; Joaquim Pina Moura (1952-2020), economista e político; Jorge de Abreu (1878-1932), escritor e jornalista; José da Silva Passos (1802-1863), político; José Joaquim Rodrigues de Freitas (1840-1896), professor, escritor, jornalista e político republicano; Josefa de Oliveira (1853-1909), atriz de teatro e cantora lírica; Manuel António Pina (1943-2012), escritor e jornalista; Paulo Rocha (1935-2012), cineasta; Pedro Osório (1939-2012), maestro e compositor; Reinaldo Teles (1950-2020), pugilista e gestor do FC Porto; Sampaio Bruno (1857-1915), escritor, ensaísta e filósofo; Sebastião Drago Valente de Brito Cabreira (1763-1833), militar; Sebastião Leite de Vasconcelos (1852-1923), bispo católico; Sofia Martins de Souza (1870-1960), pintora, irmã de Aurélia de Sousa; Tadeu de Almeida Furtado (1812-1901), pintor e professor; Teresa Aço (1852-1892), atriz de teatro.",
+     "3": "Sobre o rio, a quinta foi transformada por D. Frei Marcos de Lisboa, contra os interesses dos prelados portuenses, para acolher clérigos doentes ou que necessitassem de tréguas do seu trabalho.",
+     "4": "Infelizmente, a quinta nunca foi usada para esse propósito.",
+     "5": "O local possuía uma pequena capela dedicada a São Tomás, provavelmente associada ao bispo D. Tomás de Almeida, além de dois moinhos junto ao prado.",
+     "6": "Em 1804, D. António de São José e Castro, fundou nos terrenos da quinta o Seminário Diocesanal do Porto.",
+     "7": "Nesta época, ocorreu também o início da construção da igreja de invocação a São Victor (hoje capela do cemitério).",
+     "8": "Entre 1832 e 1834, durante as Guerras Liberais, por iniciativa do prelado D. João de Magalhães e Avelar, o local foi abandonado e os edifícios incendiados durante o Cerco do Porto.",
+     "9": "Em 1835, a regência passou a regulamentar e proibir os sepultamentos dentro de igrejas e cemitérios privados, sendo os sepultamentos regulamentados pelo Estado."
+    },
+    "ref": "Q30592901"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cemitério do Prado do Repouso",
+  "tipo": "monumento"
+ }
+]

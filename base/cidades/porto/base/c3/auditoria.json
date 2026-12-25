@@ -1,0 +1,307 @@
+{
+ "amostra_sha256": "6b485336835afedd162f44ee449768d139aa6fb5092d5b2da13984faa442bc13",
+ "data": "2026-12-24",
+ "auditor": "claude-opus",
+ "itens": [
+  {
+   "id": "f:004641ff91d2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0843d90d8a90",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:08d610a3f82c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:097d81735154",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0a478daca56d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0c070a506e1c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0d54d71d8a9a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0f0f0fd2286c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:0f7525f95b79",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:182c95e78985",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1e4bb5c00d60",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:24e2f4c38c53",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:260c0a4aacee",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2914b2add9f7",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:30fb8c749dd2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:3597b1189cfe",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:3d741923e49e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4146f80d3886",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:44bfa563ba48",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5488d4058360",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:57bb9a13ba94",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5d332e2518cd",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:67d982682b1b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:6c9774948b3d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:70bd1c3a505f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:724e1bacf3b4",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:787c2cc0b638",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:79c2172bb653",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:857ddbdde1c3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:89418967ccc6",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8d38247baf72",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8e0b5095283e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8ef8d627614b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:94b4f68ec5d3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:963c2ce249d1",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9770bdb71553",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9b84dc0c7f53",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9ddb075d27e8",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9faf783397bc",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a179af46bd22",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a3676d73134a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a822d6947857",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a945a8c67056",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:aa76321d465b",
+   "veredicto": "distorcido",
+   "problema": "Leve. A fonte diz «um dos raros afloramentos do Porto que reúne características únicas pela variedade de litologias, estruturas e aspetos geomorfológicos»; o texto e o gancho cortam a frase em «um dos raros afloramentos do Porto», e a raridade passa a ser dos afloramentos em si."
+  },
+  {
+   "id": "f:ada411f0fd65",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b087eeb39f7f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b18d01699d81",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b291caa0e33e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:bf32b23d7b2b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c3c971d2bf54",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c54faba7b801",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c7ab065e41ad",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:cdd7a5ef64e6",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:cf6c87c38324",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d0a7f48fbb16",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e0d2d02811cf",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:eae0f083faf8",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:eebed28e33f6",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ff4dab2db5bf",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ff766aba9413",
+   "veredicto": "ok",
+   "problema": ""
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+[
+ {
+  "concelho": "Leiria",
+  "nome": "Castelo de Leiria",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/castelo",
+  "titulo": "Câmara Municipal de Leiria: Castelo",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O Castelo de Leiria está num morro rochoso, pouco a sul do ponto onde o Lis e o Lena se juntam. Atribui-se a D. Afonso Henriques a sua construção, em 1135."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "A lenda do Milagre das Rosas conta que a rainha Santa Isabel, apanhada pelo rei D. Dinis a levar pão aos mais pobres, lhe mostrou rosas em pleno inverno."
+   }
+  ],
+  "p": [
+   39.747,
+   -8.81
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Moinho do Papel",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/moinho-do-papel",
+  "titulo": "Câmara Municipal de Leiria: Moinho do Papel",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Neste moinho funcionou a primeira fábrica de papel de que há notícia em Portugal."
+   },
+   {
+    "faceta": "economia",
+    "texto": "A indústria de papel em Portugal começou em 1411, quando D. João I concedeu a Gonçalo Lourenço de Gomilde o alvará de fabrico."
+   }
+  ],
+  "p": [
+   39.740537,
+   -8.800785
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Museu de Leiria",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/museu-de-leiria",
+  "titulo": "Câmara Municipal de Leiria: Museu de Leiria",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O Museu de Leiria tem origem num museu regional criado em 1917 por insistência de Tito Larcher."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "Desde 2015, o museu funciona no antigo Convento de Santo Agostinho, que data de 1579 e é Imóvel de Interesse Público."
+   }
+  ],
+  "p": [
+   39.741699,
+   -8.802145
+  ]
+ },
+ {
+  "tipo": "concelho",
+  "concelho": "Leiria",
+  "nome": "Leiria",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/patrimonio-imaterial",
+  "titulo": "Câmara Municipal de Leiria: Património Imaterial",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Na freguesia da Bajouca, a olaria mantém-se viva, e a louça tradicional costuma levar tons de verde e amarelo."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Vale do Lapedo",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/vale-do-lapedo",
+  "titulo": "Câmara Municipal de Leiria: Vale do Lapedo",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O Abrigo do Lagar Velho, no Vale do Lapedo, tornou-se conhecido em 1998, com a descoberta de um esqueleto de criança que marcou a paleoantropologia internacional."
+   },
+   {
+    "faceta": "historia",
+    "texto": "O Abrigo do Lagar Velho esperou quinze anos pelo estatuto de Monumento Nacional, que só chegou em 2013."
+   }
+  ],
+  "p": [
+   39.76166,
+   -8.727203
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Villa Portela",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/villa-portela",
+  "titulo": "Câmara Municipal de Leiria: Villa Portela",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "arquitectura",
+    "texto": "Com ar de chalé suíço e gosto da Inglaterra vitoriana, a Villa Portela nasceu em 1894, por vontade de Roberto Charters Henriques d'Azevedo."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "A Villa Portela tinha, entre as primeiras da cidade, uma casa de banho interior com água quente e fria."
+   }
+  ],
+  "p": [
+   39.741257,
+   -8.809142
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Teatro José Lúcio da Silva",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/teatro-jose-lucio-da-silva",
+  "titulo": "Câmara Municipal de Leiria: Teatro José Lúcio da Silva",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "gente",
+    "texto": "O Teatro José Lúcio da Silva nasceu de uma oferta feita em 1963 por José Lúcio da Silva, leiriense radicado em Lisboa, para um novo teatro."
+   },
+   {
+    "faceta": "historia",
+    "texto": "O Teatro abriu em janeiro de 1966 e contou com a visita do chefe de Estado, Américo Thomaz."
+   }
+  ],
+  "p": [
+   39.746778,
+   -8.803917
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Afonso Lopes Vieira",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/educacao/biblioteca-municipal-afonso-lopes-vieira/historia-de-afonso-lopes-vieira",
+  "titulo": "Câmara Municipal de Leiria: História de Afonso Lopes Vieira",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "gente",
+    "texto": "Nascido em Leiria em 1878, Afonso Lopes Vieira formou-se em Direito em Coimbra e iniciou a carreira literária em 1897."
+   },
+   {
+    "faceta": "literatura",
+    "texto": "Afonso Lopes Vieira tomou distância da ditadura num livro de 1935, Éclogas de Agora. Editou-o ele próprio e só o deu a ler a amigos chegados."
+   }
+  ],
+  "p": [
+   39.743971,
+   -8.808444
+  ]
+ },
+ {
+  "tipo": "concelho",
+  "concelho": "Leiria",
+  "nome": "Leiria",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/leiria-cidade-criativa-da-musica-da-unesco",
+  "titulo": "Câmara Municipal de Leiria: Leiria Cidade Criativa da Música da UNESCO",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Desde outubro de 2019, a UNESCO conta Leiria entre as suas cidades criativas, na área da música."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "O Festival Leiria Cidade Criativa da Música nasceu em 2022 e escolhe um tema para cada edição. O da primeira foi o centenário de José Saramago."
+   }
+  ]
+ }
+]

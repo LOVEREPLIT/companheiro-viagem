@@ -1,0 +1,1639 @@
+{
+ "concelho": "Porto",
+ "qid": "Q36433",
+ "recolhido": "2026-12-24",
+ "wikidata_com_artigo": 445,
+ "so_por_coordenadas": 20,
+ "contorno": "OSM/Nominatim",
+ "fora_por_tipo": [
+  "Escola Artística de Soares dos Reis [escola]",
+  "Escola Prática de Transmissões [escola,unidade militar]",
+  "Escola Secundária Carolina Michaëlis [escola,património cultural]",
+  "Escola Secundária Rodrigues de Freitas (Antigo Liceu D. Manuel II) [património cultural,edifício escolar,instituição de ensino]",
+  "Estação Aliados [estação de metropolitano,estação subterrânea]",
+  "Estação Bolhão [estação de metropolitano,estação subterrânea]",
+  "Estação Campo 24 de Agosto [estação de metropolitano,estação subterrânea]",
+  "Estação Carolina Michaëlis [estação de metropolitano]",
+  "Casa da Música [estação de metropolitano,estação subterrânea]",
+  "Estação Combatentes [estação de metropolitano,estação subterrânea]",
+  "Estação Estádio da Levada [fora do contorno]",
+  "Estação Estádio do Dragão [estação de metropolitano,terminal,estação subterrânea]",
+  "Estação Faria Guimarães [estação de metropolitano,estação subterrânea]",
+  "Estação Francos [estação de metropolitano,estação de superfície]",
+  "Estação Heroísmo [estação de metropolitano,estação subterrânea]",
+  "Estação Hospital de São João [estação de metropolitano,estação de superfície]",
+  "Estação IPO [estação de metropolitano,estação de superfície]",
+  "Estação Lapa [estação de metropolitano,estação de superfície]",
+  "Estação Marquês [estação de metropolitano,estação subterrânea]",
+  "Estação Nasoni [estação de metropolitano,estação de superfície]",
+  "Estação Nau Vitória [estação de metropolitano]",
+  "Estação Pólo Universitário [estação de metropolitano,estação subterrânea]",
+  "Estação Ramalde [estação de metropolitano,estação de superfície]",
+  "Estação Salgueiros [estação de metropolitano,estação subterrânea]",
+  "São Bento [paragem de eléctrico,estação subterrânea]",
+  "Estação Viso [estação de metropolitano,estação de superfície]",
+  "Estação de Contumil [estação de metropolitano,estação de superfície]",
+  "Faculdade de Medicina da Universidade do Porto [escola médica]",
+  "Futebol Clube da Foz [clube de futebol]",
+  "Hospital Conde de Ferreira [património cultural,hospital privado]",
+  "Campanhã [freguesia de Portugal]",
+  "Instituto Moderno [escola]",
+  "Liceu Alexandre Herculano [património cultural,edifício escolar]",
+  "Muralha Primitiva [sítio arqueológico,muralhas da cidade]",
+  "Muralhas do Porto [castelo,muralhas da cidade]",
+  "Postigo do Carvão [muralhas da cidade]",
+  "Ramaldense Futebol Clube [clube de futebol]",
+  "Sport Progresso [clube de futebol]",
+  "Tribunal da Relação do Porto [tribunal]",
+  "Cedofeita [antiga freguesia de Portugal]",
+  "Faculdade de Media Artes e Design [fora do contorno]",
+  "Campo Alegre [paragem de eléctrico]",
+  "Ponte Dona Antónia Ferreira [fora do contorno]",
+  "Estação Campanhã [estação de metropolitano,estação subterrânea]",
+  "Esquadra da PSP de Cedofeita [esquadra,sede de junta de freguesia]",
+  "Ponte de D. Luís [fora do contorno]",
+  "Foz do Douro [antiga freguesia de Portugal]",
+  "Universidade do Porto [organização,arquivo acadêmico,editor de acesso aberto,universidade pública de pesquisa]",
+  "Santo Ildefonso [antiga freguesia de Portugal]",
+  "Ponte de D. Maria Pia [fora do contorno]",
+  "Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória [freguesia de Portugal]",
+  "Aldoar, Foz do Douro e Nevogilde [freguesia de Portugal]",
+  "Lordelo do Ouro e Massarelos [freguesia de Portugal]",
+  "Estação Trindade [estação de metropolitano,estação subterrânea]",
+  "Nevogilde [antiga freguesia de Portugal]",
+  "Apeadeiro de Francos [apeadeiro]",
+  "Apeadeiro de Ramalde [estação ferroviária]",
+  "Apeadeiro de Circunvalação [estação ferroviária]",
+  "Apeadeiro de Vila Cova [estação ferroviária]",
+  "Jornal de Notícias [publicação periódica,editora]",
+  "Colégio Luso-Internacional do Porto [escola]",
+  "Sé [antiga freguesia de Portugal]",
+  "Lordelo do Ouro [antiga freguesia de Portugal]",
+  "São Mamede de Infesta e Senhora da Hora [antiga freguesia de Portugal,antiga freguesia de Portugal,freguesia de Portugal]",
+  "Clube Desportivo de Portugal [clube de futebol]",
+  "Estação Ferroviária de Porto-Trindade [estação ferroviária]",
+  "Junta de Freguesia do Bonfim [património cultural,edifício público,sede de junta de freguesia]",
+  "Apeadeiro de Avenida da França [estação ferroviária]",
+  "Massarelos [antiga freguesia de Portugal]",
+  "Vitória [antiga freguesia de Portugal]",
+  "Miragaia [antiga freguesia de Portugal]",
+  "Aldoar [antiga freguesia de Portugal]",
+  "Ramalde [freguesia de Portugal]",
+  "São Nicolau [antiga freguesia de Portugal]",
+  "Paranhos [freguesia de Portugal]",
+  "Portus Cale [fora do contorno]",
+  "Tribunal Central Administrativo Norte [tribunal de apelação]",
+  "Tribunal de Execução de Penas do Porto [tribunal]",
+  "Tribunal Administrativo e Fiscal do Porto [tribunal]",
+  "Distrito do Porto [distrito de Portugal,círculo eleitoral]",
+  "Académico Futebol Clube [clube de futebol,clube desportivo]",
+  "Livraria Lello [livraria,património cultural,editora,editora de livros]",
+  "Porto [município de Portugal,cidade grande]",
+  "Agência de Inovação [organização]",
+  "Casa dos Maias [património cultural,casa de cidade]",
+  "Instituto Português de Oncologia Francisco Gentil [fora do contorno]",
+  "Colégio dos Maristas [património cultural,mansão,edifício escolar]",
+  "Faculdade de Engenharia da Universidade do Porto [organização,editor de acesso aberto]",
+  "Galiza [paragem de eléctrico]",
+  "Hospital de Santo António [paragem de eléctrico]",
+  "Estação Ferroviária de Porto-Alfândega [estação ferroviária]",
+  "Ramal da Alfândega [linha ferroviária]",
+  "Estação Ferroviária de Porto — São Bento [estação ferroviária,estação ferroviária sem saída,património cultural,património industrial]",
+  "Estação Ferroviária de Contumil [estação ferroviária]",
+  "Instituto de Ciências Biomédicas Abel Salazar [Escola de Ciências da Vida,instituto de investigação,instituição de ensino]",
+  "Igreja de São João Novo [igreja,património cultural,tribunal]",
+  "Direção Regional de Cultura do Norte [agência governamental]",
+  "Faculdade de Belas-Artes da Universidade do Porto [escola,faculdade,património cultural,edifício universitário]",
+  "Escola Secundária Clara de Resende [escola,património cultural]",
+  "Palacete de Belomonte [património cultural,casa de cidade]",
+  "Tribunal Judicial do Porto [património cultural,tribunal]",
+  "Estação Ferroviária de Porto-Campanhã [estação ferroviária,património cultural]",
+  "Escola de Jornalismo do Porto [cooperativa,Escola de Formação Profissional]",
+  "Estação Ferroviária de Porto-Boavista [estação ferroviária,património cultural]",
+  "Bonfim [freguesia de Portugal]",
+  "Ponte Infante Dom Henrique [fora do contorno]",
+  "Ponte do Freixo [fora do contorno]",
+  "Bombeiros Voluntários do Porto [organização,associação,bombeiros voluntários]",
+  "Casa das Virtudes [património cultural,casa de cidade]",
+  "Colégio dos Órfãos do Porto [património cultural,edifício escolar]"
+ ],
+ "entidades": 341,
+ "ficaram_de_fora_pelo_tecto": 1186,
+ "lotes": 35,
+ "conflitos_nome": [
+  {
+   "a": "Bairro da Pasteleira",
+   "b": "Bairro da Pasteleira (Velha)",
+   "m": 35
+  },
+  {
+   "a": "Bairro do Cerco",
+   "b": "Bairro do Cerco do Porto",
+   "m": 29
+  },
+  {
+   "a": "Bairro da Cooperativa \"O Lar Familiar\"",
+   "b": "Bairro de Casas Económicas da Cooperativa o Lar Familiar",
+   "m": 41
+  },
+  {
+   "a": "Palacete dos Viscondes de Balsemão",
+   "b": "Casa dos Viscondes de Balsemão",
+   "m": 21
+  },
+  {
+   "a": "Fábrica de Lanifícios de Lordelo",
+   "b": "Cisterna da Fábrica de Lanifícios de Lordelo",
+   "m": 89
+  },
+  {
+   "a": "Capela de Nossa Senhora da Conceição (Foz do Douro)",
+   "b": "Capela de Nossa Senhora da Conceição",
+   "m": 6
+  },
+  {
+   "a": "Rua de Passos Manuel",
+   "b": "Garagem Passos Manuel",
+   "m": 71
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Cedofeita, 15-19",
+   "b": "Edifício de Habitação e Comércio, Rua de Sá Noronha, 82-90",
+   "m": 149
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "m": 50
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, P. de Parada Leitão, 41-47",
+   "b": "Edifício de Habitação e Comércio, Rua do Carmo, 9",
+   "m": 25
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Sá Noronha, 82-90",
+   "b": "Edifício de Habitação, Rua de Sá Noronha, 53-57",
+   "m": 122
+  },
+  {
+   "a": "Dois Edifícios de Habitação e Comércio",
+   "b": "Três Edifícios de Habitação e Comércio",
+   "m": 103
+  },
+  {
+   "a": "Edifício de Habitação, P. de D. Filipa de Lencastre, 191-195",
+   "b": "Edifício Seiscentista, P. de D. Filipa de Lencastre, 181-183",
+   "m": 10
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "m": 126
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "m": 98
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 15-17",
+   "m": 114
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 15-17",
+   "m": 84
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Outeiro, 18-22",
+   "b": "Edifício de Habitação, Rua da Fonte de Massarelos, 18",
+   "m": 56
+  },
+  {
+   "a": "Moradia Lopes da Cruz, Avenida da Boavista, 2632-2640",
+   "b": "Moradia Moreira da Silva, Avenida da Boavista, 2628",
+   "m": 23
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2547-2563",
+   "b": "Moradia Moreira da Silva, Avenida da Boavista, 2628",
+   "m": 103
+  },
+  {
+   "a": "Moradia Luís José Caetano, Rua de Domingos Sequeira, 52-72",
+   "b": "Edifício Comercial Luís José Caetano, Rua de Domingos Sequeira, 8-10",
+   "m": 61
+  },
+  {
+   "a": "Sinagoga Kadoorie",
+   "b": "Sinagoga Kadoorie Mekor Haim",
+   "m": 1
+  },
+  {
+   "a": "Igreja da Venerável Ordem Terceira de São Francisco",
+   "b": "Igreja da Ordem Terceira de São Francisco",
+   "m": 4
+  },
+  {
+   "a": "Casa do Despacho da Ordem Terceira de São Francisco",
+   "b": "Igreja da Ordem Terceira de São Francisco",
+   "m": 20
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua Ancira, 3",
+   "m": 96
+  },
+  {
+   "a": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+   "b": "Edifício de Habitação, Rua Ancira, 3",
+   "m": 126
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua Ancira, 3",
+   "m": 109
+  },
+  {
+   "a": "Edifício Santos Júnior, Rua de Alexandre Herculano, 90-102",
+   "b": "Edifício Júlio Teixeira, Rua de Alexandre Herculano, 194-198",
+   "m": 106
+  },
+  {
+   "a": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+   "b": "Edifício de Habitação, Rua de Miragaia, 149-151",
+   "m": 149
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua do Almada, 359-371",
+   "b": "Conjunto de Edifícios de Habitação e Comércio, Rua do Almada, 341-347",
+   "m": 26
+  },
+  {
+   "a": "Edifício, Rua dos Clérigos, 28-32",
+   "b": "Edifício, Rua dos Clérigos, 70-74",
+   "m": 42
+  },
+  {
+   "a": "Edifício Graça, Rua de José Falcão, 181-189",
+   "b": "Edifício Pereira de Morais, Rua de José Falcão, 113-115",
+   "m": 69
+  },
+  {
+   "a": "Rua Nossa Senhora de Fátima",
+   "b": "Igreja de Nossa Senhora de Fátima",
+   "m": 126
+  },
+  {
+   "a": "Edifício Silva Braga, Avenida da Boavista, 1017-1025",
+   "b": "Edifício José António Saraiva, Avenida da Boavista, 1032-1044",
+   "m": 53
+  },
+  {
+   "a": "Edifício de Habitação, Rua da Bandeirinha, 62",
+   "b": "Conjunto de Dois Edifícios de Habitação, Rua da Bandeirinha, 40-46",
+   "m": 36
+  },
+  {
+   "a": "Edifícios Alberto de Sousa, Avenida da Boavista, 665-667",
+   "b": "Edifícios Silva Barbosa, Avenida da Boavista, 741",
+   "m": 76
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua Arménia, 86-88",
+   "m": 8
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua Arménia, 86-88",
+   "m": 116
+  },
+  {
+   "a": "Edifício de Habitação, P. de Carlos Alberto, 66-68",
+   "b": "Edifício de Habitação, P. de Carlos Alberto, 102-104",
+   "m": 125
+  },
+  {
+   "a": "Moradia Lopes da Cruz, Avenida da Boavista, 2632-2640",
+   "b": "Moradia Domingos Barreira, Avenida da Boavista, 2652-2672",
+   "m": 18
+  },
+  {
+   "a": "Moradia Moreira da Silva, Avenida da Boavista, 2628",
+   "b": "Moradia Domingos Barreira, Avenida da Boavista, 2652-2672",
+   "m": 39
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua do Carmo, 9",
+   "b": "Dois Edifícios de Habitação e Comércio",
+   "m": 139
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "m": 137
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "m": 71
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "m": 70
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "m": 44
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "m": 78
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua de Tomás Gonzaga",
+   "b": "Conjunto de Três Edifícios de Habitação, Rua de Miragaia",
+   "m": 77
+  },
+  {
+   "a": "Conjunto de Dois Edificios, Rua de Miragaia",
+   "b": "Conjunto de Três Edifícios de Habitação, Rua de Miragaia",
+   "m": 41
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "b": "Conjunto de Três Edifícios de Habitação, Rua de Miragaia",
+   "m": 39
+  },
+  {
+   "a": "Rés-do-chão de Edifício de Habitação",
+   "b": "Dois Edifícios de Habitação",
+   "m": 106
+  },
+  {
+   "a": "Edifício Bernardo da Silva Dâmaso e Companhia, Rua de Cândido dos Reis, 63-67",
+   "b": "Edifício Bernardo da Silva Dâmaso e Companhia, Rua da Galeria de Paris, 36-40",
+   "m": 19
+  },
+  {
+   "a": "Edifício Graça, Rua de José Falcão, 181-189",
+   "b": "Edifício Santos e Gomes, Rua de José Falcão, 178-182",
+   "m": 42
+  },
+  {
+   "a": "Edifício de Habitação, P. de Carlos Alberto, 66-68",
+   "b": "Edifício de Gonçalves Jorge, P. de Carlos Alberto, 88-89",
+   "m": 81
+  },
+  {
+   "a": "Edifício Silva Braga, P. de Carlos Alberto, 95",
+   "b": "Edifício de Gonçalves Jorge, P. de Carlos Alberto, 88-89",
+   "m": 20
+  },
+  {
+   "a": "Edifício Júlio Teixeira, Rua de Alexandre Herculano, 194-198",
+   "b": "Edifício Augusto de Almeida, Rua de Alexandre Herculano, 66-88",
+   "m": 119
+  },
+  {
+   "a": "Edifício de Joaquim Ferreira da Costa, Rua dos Mártires da Liberdade, 182",
+   "b": "Edifício de Habitação, Rua dos Mártires da Liberdade, 116-120",
+   "m": 103
+  },
+  {
+   "a": "Edifício de António Moutinho Assunção, Rua dos Mártires da Liberdade, 87",
+   "b": "Edifício de Habitação, Rua dos Mártires da Liberdade, 116-120",
+   "m": 36
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua de Tomás Gonzaga",
+   "b": "Edifícios de Habitação, Rua de Tomás Gonzaga, 9-19",
+   "m": 56
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifícios de Habitação, Rua de Tomás Gonzaga, 9-19",
+   "m": 44
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "b": "Edifícios de Habitação, Rua de Tomás Gonzaga, 9-19",
+   "m": 56
+  },
+  {
+   "a": "Edifício Júlio Eugénio, Rua do Paraíso, 347-353",
+   "b": "Moradia Júlio Eugénio, Rua do Paraíso, 359",
+   "m": 43
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 30-31",
+   "m": 21
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 30-31",
+   "m": 120
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 30-31",
+   "m": 104
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 30-31",
+   "m": 27
+  },
+  {
+   "a": "Edifício de Habitação, Rua da Bandeirinha, 62",
+   "b": "Edifício Alberto Aguiar, Rua da Bandeirinha, 29-45",
+   "m": 87
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2547-2563",
+   "b": "Moradia Celestino da Silva, Avenida da Boavista, 2671",
+   "m": 127
+  },
+  {
+   "a": "Moradia Moreira da Silva, Avenida da Boavista, 2628",
+   "b": "Moradia Celestino da Silva, Avenida da Boavista, 2671",
+   "m": 97
+  },
+  {
+   "a": "Edifício de Habitação, Rua Alegre, 16",
+   "b": "Edifício de Habitação, Rua das Laranjeiras, 102-104",
+   "m": 119
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 121-122",
+   "m": 30
+  },
+  {
+   "a": "Igreja de Santa Clara",
+   "b": "Convento e Igreja de Santa Clara",
+   "m": 19
+  },
+  {
+   "a": "Edifício de Habitação, Rua das Oliveiras, 61-63",
+   "b": "Edifício de Alberto Pereira, Rua das Oliveiras, 40-44",
+   "m": 74
+  },
+  {
+   "a": "Edifício Santos Júnior, Rua de Alexandre Herculano, 90-102",
+   "b": "Edifícios Paiva, Rua de Alexandre Herculano, 44-60",
+   "m": 38
+  },
+  {
+   "a": "Edifício Júlio Teixeira, Rua de Alexandre Herculano, 194-198",
+   "b": "Edifícios Paiva, Rua de Alexandre Herculano, 44-60",
+   "m": 143
+  },
+  {
+   "a": "Edifício Augusto de Almeida, Rua de Alexandre Herculano, 66-88",
+   "b": "Edifícios Paiva, Rua de Alexandre Herculano, 44-60",
+   "m": 24
+  },
+  {
+   "a": "Edifício Júlio Teixeira, Rua de Alexandre Herculano, 194-198",
+   "b": "Edifícios Dias Tavares, Rua de Alexandre Herculano, 138-148-150",
+   "m": 55
+  },
+  {
+   "a": "Edifícios Paiva, Rua de Alexandre Herculano, 44-60",
+   "b": "Edifícios Dias Tavares, Rua de Alexandre Herculano, 138-148-150",
+   "m": 88
+  },
+  {
+   "a": "Edifício, Rua dos Clérigos, 28-32",
+   "b": "Edifício, Rua dos Clérigos, 76-82",
+   "m": 50
+  },
+  {
+   "a": "Edifício de Habitação, Rua da Bandeirinha, 62",
+   "b": "Edifício Vaz Cerquinho, Rua da Bandeirinha, 26",
+   "m": 92
+  },
+  {
+   "a": "Edifício Tomás Ferreira, Rua da Bandeirinha, 56-60A",
+   "b": "Edifício Vaz Cerquinho, Rua da Bandeirinha, 26",
+   "m": 82
+  },
+  {
+   "a": "Edifício Alberto Aguiar, Rua da Bandeirinha, 29-45",
+   "b": "Edifício Vaz Cerquinho, Rua da Bandeirinha, 26",
+   "m": 33
+  },
+  {
+   "a": "Moradia Gomes de Almeida, Avenida da Boavista, 2427-2449",
+   "b": "Moradia Soares Vieira, Avenida da Boavista, 2453",
+   "m": 40
+  },
+  {
+   "a": "Capela da Senhora da Boa Hora",
+   "b": "Capela de Nossa Senhora da Boa Hora de Fradelos",
+   "m": 50
+  },
+  {
+   "a": "Edifício do Hotel Peninsular, Rua de Sá da Bandeira, 19-29",
+   "b": "Edifício de Fortuna Pimenta, Rua de Sá da Bandeira, 1-3-5",
+   "m": 34
+  },
+  {
+   "a": "Edifício António da Silva, Rua da Galeria de Paris, 25-29",
+   "b": "Edifício Fernandes, Mattos & C.ª, Rua da Galeria de Paris, 2-24",
+   "m": 26
+  },
+  {
+   "a": "Moradias Alfredo dos Reis, Rua do Campo Alegre, 924",
+   "b": "Moradias Lopes das Neves, Rua do Campo Alegre, 934",
+   "m": 13
+  },
+  {
+   "a": "Rua de São Bento da Vitória",
+   "b": "Igreja de Nossa Senhora da Vitória",
+   "m": 70
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Outeiro, 18-22",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 10",
+   "m": 77
+  },
+  {
+   "a": "Edifício de Habitação, Travessa do Campo do Rou, 8",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 10",
+   "m": 47
+  },
+  {
+   "a": "Igreja do Corpo Santo de Massarelos",
+   "b": "Igreja da Confraria das Almas do Corpo Santo de Massarelos",
+   "m": 10
+  },
+  {
+   "a": "Fundação Eng. António de Almeida",
+   "b": "Casa da Fundação Eng.º António de Almeida",
+   "m": 49
+  },
+  {
+   "a": "Palacete Pinto Leite",
+   "b": "Bloco Pinto Leite",
+   "m": 95
+  },
+  {
+   "a": "Moradias Menezes Guimarães, Rua de Domingos Sequeira, 43",
+   "b": "Moradia Manuel Guimarães Ferreira, Rua de Domingos Sequeira, 27-29",
+   "m": 34
+  },
+  {
+   "a": "Edifício Faria e Cardoso, Rua da Restauração, 443-481",
+   "b": "Edifício de Habitação, Rua da Restauração, 432",
+   "m": 37
+  },
+  {
+   "a": "Edifício de Habitação, Rua da Bandeirinha, 62",
+   "b": "Edifício de Habitação, Rua da Restauração, 432",
+   "m": 51
+  },
+  {
+   "a": "Moradia Carvalho Barcelos, Rua de António Cândido, 278",
+   "b": "Moradia e Jardim Marques de Sá, Rua de António Cândido, 287",
+   "m": 44
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, P. de Parada Leitão, 41-47",
+   "b": "Edifício de Habitação e Loja, P. de Parada Leitão, 21-23",
+   "m": 19
+  },
+  {
+   "a": "Edifícios Silva Barbosa, Avenida da Boavista, 741",
+   "b": "Edifício Mendes de Abreu, Avenida da Boavista, 719",
+   "m": 20
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 138
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 95
+  },
+  {
+   "a": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 128
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 112
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 52
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 17
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 75-77",
+   "m": 119
+  },
+  {
+   "a": "Edifício Pinto, Moura e Barbosa, Rua de Sá da Bandeira, 502-512",
+   "b": "Edifício Peneda e Santos, Rua de Sá da Bandeira, 520-526",
+   "m": 14
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2547-2563",
+   "b": "Moradia de Júlio da Costa, Avenida da Boavista, 2483-2521",
+   "m": 57
+  },
+  {
+   "a": "Edifício de Habitação, Campo dos Mártires da Pátria, 60-61",
+   "b": "Conjunto de Dois Edifícios de Habitação, Campo dos Mártires da Pátria, 46-47-48",
+   "m": 39
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Cedofeita, 15-19",
+   "b": "Edifício de Habitação e Comércio, Rua de Cedofeita",
+   "m": 127
+  },
+  {
+   "a": "Edifícios Gomes Lima, Rua de Miguel Bombarda, 457-469",
+   "b": "Edifício Conde de Vizela, Rua de Miguel Bombarda, 347-351",
+   "m": 116
+  },
+  {
+   "a": "Edifício Faria e Cardoso, Rua da Restauração, 443-481",
+   "b": "Edifício de Habitação, Rua da Restauração, 407-411",
+   "m": 77
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Outeiro, 18-22",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 2",
+   "m": 61
+  },
+  {
+   "a": "Edifício de Habitação, Travessa do Campo do Rou, 8",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 2",
+   "m": 64
+  },
+  {
+   "a": "Moradia Soares Estêvão, Avenida dos Combatentes da Grande Guerra, 475-485",
+   "b": "Moradia Oliveira e Silva, Avenida dos Combatentes da Grande Guerra, 495-507",
+   "m": 16
+  },
+  {
+   "a": "Edifício de Habitação, Rua de D. Manuel II, 224-226",
+   "b": "Edifício Oliveira Barbosa, Rua de D. Manuel II, 240",
+   "m": 19
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de Miragaia, 58-59",
+   "m": 133
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 58-59",
+   "m": 75
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 58-59",
+   "m": 68
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 58-59",
+   "m": 41
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 58-59",
+   "m": 82
+  },
+  {
+   "a": "Palacete dos Pestanas e Capela do Divino Coração de Jesus, também denominada «Capela dos Pestanas»",
+   "b": "Capela do Divino Coração de Jesus, também denominada «Capela dos Pestanas»",
+   "m": 18
+  },
+  {
+   "a": "Edifício de Habitação da Fonte da Colher, Rua de Miragaia, 137-137A",
+   "b": "Edifício de Habitação, Rua de Miragaia, 139",
+   "m": 87
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 139",
+   "m": 128
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de Miragaia, 139",
+   "m": 147
+  },
+  {
+   "a": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+   "b": "Edifício de Habitação, Rua de Miragaia, 139",
+   "m": 126
+  },
+  {
+   "a": "Edifício Pereira de Morais, Rua de José Falcão, 113-115",
+   "b": "Edifício Ferreira dos Santos, Rua de José Falcão, 70",
+   "m": 59
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 44
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 150
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 40
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 56-57",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 108
+  },
+  {
+   "a": "Conjunto de Três Edifícios de Habitação, Rua de Miragaia",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 69
+  },
+  {
+   "a": "Edifícios de Habitação, Rua de Tomás Gonzaga, 9-19",
+   "b": "Edifício de Habitação, Rua de Miragaia, 7-10",
+   "m": 88
+  },
+  {
+   "a": "Quinta da Revolta",
+   "b": "Casa e Quinta da Revolta",
+   "m": 25
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 118-120",
+   "m": 34
+  },
+  {
+   "a": "Paço Episcopal do Porto",
+   "b": "Paço episcopal",
+   "m": 12
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Outeiro, 18-22",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 16",
+   "m": 96
+  },
+  {
+   "a": "Edifício de Habitação, Travessa do Campo do Rou, 8",
+   "b": "Edifício de Habitação, Rua do Casal do Pedro, 16",
+   "m": 28
+  },
+  {
+   "a": "Edifício Graça, Rua de José Falcão, 181-189",
+   "b": "Edifícios de Habitação, Rua de José Falcão, 100-110",
+   "m": 90
+  },
+  {
+   "a": "Moradia Domingos Barreira, Avenida da Boavista, 2652-2672",
+   "b": "Moradias Bizarro Soares, Avenida da Boavista, 2692-2706",
+   "m": 41
+  },
+  {
+   "a": "Edifício Manuel de Oliveira, Rua de Sá da Bandeira, 373-377",
+   "b": "Edifício Fernandes de Oliveira, Rua de Sá da Bandeira, 361-365",
+   "m": 13
+  },
+  {
+   "a": "Edifício Marques Sampaio, Rua da Galeria de Paris, 115-117",
+   "b": "Edifício Henrique Castanheira, Rua da Galeria de Paris, 102-112",
+   "m": 33
+  },
+  {
+   "a": "Edifício dos Armazéns do Castelo, P. de Gomes Teixeira, 35-40",
+   "b": "Edifício dos Armazéns Cunha, P. de Gomes Teixeira, 14-16",
+   "m": 64
+  },
+  {
+   "a": "Moradia Costa Veiga, Rua de António Cândido, 215",
+   "b": "Moradia Duarte Veloso, Rua de António Cândido, 176-194",
+   "m": 46
+  },
+  {
+   "a": "Moradia Carvalho Barcelos, Rua de António Cândido, 278",
+   "b": "Moradia Duarte Veloso, Rua de António Cândido, 176-194",
+   "m": 90
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Cedofeita, 15-19",
+   "b": "Edifício de Habitação e Comércio (Solar), Rua de Cedofeita, 41-67",
+   "m": 40
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Cedofeita, 178-192",
+   "b": "Edifício de Habitação e Comércio (Solar), Rua de Cedofeita, 41-67",
+   "m": 112
+  },
+  {
+   "a": "Edificio de habitação, Avenida Gustavo Eiffel, 172-174",
+   "b": "Conjunto de Edifícios de habitação, Avenida Gustavo Eiffel, 27268-276",
+   "m": 110
+  },
+  {
+   "a": "Edifício Costa Guimarães, Rua da Fábrica, 15-43",
+   "b": "Edifício Costa Machado, Rua da Fábrica, 34-40",
+   "m": 29
+  },
+  {
+   "a": "Moradia Costa Veiga, Rua de António Cândido, 215",
+   "b": "Moradias Soares de Pinho, Rua de António Cândido, 136",
+   "m": 103
+  },
+  {
+   "a": "Cemitério do Prado do Repouso",
+   "b": "Capela do Prado do Repouso",
+   "m": 48
+  },
+  {
+   "a": "Moradia Rodrigues Nogueira, Avenida da Boavista, 919",
+   "b": "Moradia Marques, Avenida da Boavista, 881",
+   "m": 46
+  },
+  {
+   "a": "Edifício de Habitação, Cais das Pedras, 37-39",
+   "b": "Edifício de Habitação, Campo do Rou, 31",
+   "m": 116
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Outeiro, 18-22",
+   "b": "Edifício de Habitação, Campo do Rou, 31",
+   "m": 30
+  },
+  {
+   "a": "Edifício de Habitação, Travessa do Campo do Rou, 8",
+   "b": "Edifício de Habitação, Campo do Rou, 31",
+   "m": 101
+  },
+  {
+   "a": "Moradia Soares Estêvão, Avenida dos Combatentes da Grande Guerra, 475-485",
+   "b": "Moradia Ferreira, Avenida dos Combatentes da Grande Guerra, 514-524",
+   "m": 55
+  },
+  {
+   "a": "Moradia Oliveira e Silva, Avenida dos Combatentes da Grande Guerra, 495-507",
+   "b": "Moradia Ferreira, Avenida dos Combatentes da Grande Guerra, 514-524",
+   "m": 48
+  },
+  {
+   "a": "Centro Histórico do Porto",
+   "b": "Zona histórica do Porto",
+   "m": 50
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, P. de Parada Leitão, 41-47",
+   "b": "Edifício de Habitação, P. de Parada Leitão, 55-57",
+   "m": 13
+  },
+  {
+   "a": "Edifício de Habitação e Loja, P. de Parada Leitão, 21-23",
+   "b": "Edifício de Habitação, P. de Parada Leitão, 55-57",
+   "m": 32
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2547-2563",
+   "b": "Moradia Silva Rios, Avenida da Boavista, 2533-2541",
+   "m": 42
+  },
+  {
+   "a": "Moradia de Júlio da Costa, Avenida da Boavista, 2483-2521",
+   "b": "Moradia Silva Rios, Avenida da Boavista, 2533-2541",
+   "m": 33
+  },
+  {
+   "a": "Edifício de Habitação, Campo dos Mártires da Pátria, 60-61",
+   "b": "Edifício de Habitação e Comércio, Campo dos Mártires da Pátria, 49-50",
+   "m": 32
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua Arménia, 46-48",
+   "m": 61
+  },
+  {
+   "a": "Edifício de Habitação, P. de D. Filipa de Lencastre, 191-195",
+   "b": "Edifício Seiscentista, P. de D. Filipa de Lencastre, 208-210",
+   "m": 17
+  },
+  {
+   "a": "Edifício Seiscentista, P. de D. Filipa de Lencastre, 181-183",
+   "b": "Edifício Seiscentista, P. de D. Filipa de Lencastre, 208-210",
+   "m": 27
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 200-202",
+   "b": "Edifício de Habitação, Rua do Ouro, 231-232",
+   "m": 102
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua dos Armazéns, 16-18",
+   "m": 26
+  },
+  {
+   "a": "Moradia Costa Veiga, Rua de António Cândido, 215",
+   "b": "Moradia Oliveira Costa, Rua de António Cândido, 154-162",
+   "m": 77
+  },
+  {
+   "a": "Edifícios Alberto de Sousa, Avenida da Boavista, 665-667",
+   "b": "Edifício António da Silva, Avenida da Boavista, 645-647",
+   "m": 20
+  },
+  {
+   "a": "Edifício de Habitação e Jardim, Rua da Rainha D. Estefânia, 49-63",
+   "b": "Edifício de Habitação, Rua da Rainha D. Estefânia, 142",
+   "m": 99
+  },
+  {
+   "a": "Edifícios Borges e Almeida, Rua de Sá da Bandeira, 7-11",
+   "b": "Edifício da Brasileira, Rua de Sá da Bandeira, 69-101",
+   "m": 124
+  },
+  {
+   "a": "Edifício Azevedo Spratley, Rua de Sá da Bandeira, 48-52",
+   "b": "Edifício da Brasileira, Rua de Sá da Bandeira, 69-101",
+   "m": 69
+  },
+  {
+   "a": "Edifício da Barbearia Tinoco, Rua de Sá da Bandeira, 13-15",
+   "b": "Edifício da Brasileira, Rua de Sá da Bandeira, 69-101",
+   "m": 113
+  },
+  {
+   "a": "Edifício Moreira Enes, Avenida dos Combatentes da Grande Guerra, 297-315",
+   "b": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "m": 87
+  },
+  {
+   "a": "Moradia Soares Estêvão, Avenida dos Combatentes da Grande Guerra, 475-485",
+   "b": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "m": 108
+  },
+  {
+   "a": "Moradia Oliveira e Silva, Avenida dos Combatentes da Grande Guerra, 495-507",
+   "b": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "m": 120
+  },
+  {
+   "a": "Moradia Ribeiro Cepêda, Avenida dos Combatentes da Grande Guerra, 243-253",
+   "b": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "m": 123
+  },
+  {
+   "a": "Moradia Ferreira, Avenida dos Combatentes da Grande Guerra, 514-524",
+   "b": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "m": 114
+  },
+  {
+   "a": "Casa-Oficina António Carneiro",
+   "b": "Casa-Museu António Carneiro",
+   "m": 5
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 14-16",
+   "m": 122
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 14-16",
+   "m": 95
+  },
+  {
+   "a": "Edifício de Rebelo de Lima, Rua de Miguel Bombarda, 129-133",
+   "b": "Edifício de Correia da Silva, Rua de Miguel Bombarda, 181",
+   "m": 55
+  },
+  {
+   "a": "Prédio de Avelina de Sousa Victor, Rua de Diogo Brandão, 26-28",
+   "b": "Prédio de Aureliano Santos, Rua de Diogo Brandão, 46",
+   "m": 18
+  },
+  {
+   "a": "Conjunto de Três Edifícios Setecentistas, Rua do Bonjardim, 516-530",
+   "b": "Edifícios Seiscentistas, Rua do Bonjardim, 560-582",
+   "m": 52
+  },
+  {
+   "a": "Edifício de Habitação, Rua da Fábrica, 45-55",
+   "b": "Edifício Cyrne e Sampaio, Rua da Fábrica, 57-65",
+   "m": 14
+  },
+  {
+   "a": "Moradia Soares Vieira, Avenida da Boavista, 2453",
+   "b": "Moradia Esteves e Sarmanha, Avenida da Boavista, 2405",
+   "m": 75
+  },
+  {
+   "a": "Edifício Pereira Neto, Rua de Adolfo Casais Monteiro, 82-92",
+   "b": "Edifício Perry Sampaio, Rua de Adolfo Casais Monteiro, 94-100",
+   "m": 18
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 200-202",
+   "b": "Edifício de Habitação, Rua do Aleixo, 7",
+   "m": 86
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 231-232",
+   "b": "Edifício de Habitação, Rua do Aleixo, 7",
+   "m": 89
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 51-52",
+   "m": 58
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 51-52",
+   "m": 80
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 51-52",
+   "m": 57
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 51-52",
+   "m": 66
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Padre Luís Cabral, 889",
+   "b": "Edifício de Habitação, Rua das Motas, 85",
+   "m": 102
+  },
+  {
+   "a": "Edifício de Habitação, Rua Bela, 12",
+   "b": "Edifício de Habitação, Rua das Motas, 85",
+   "m": 64
+  },
+  {
+   "a": "Edifício de Habitação, Rua das Laranjeiras, 102-104",
+   "b": "Edifício de Habitação, Rua das Motas, 85",
+   "m": 109
+  },
+  {
+   "a": "Edifício Júlio Teixeira, Rua de Alexandre Herculano, 194-198",
+   "b": "Edifício Joaquim Novais, Rua de Alexandre Herculano, 172-180-184",
+   "m": 21
+  },
+  {
+   "a": "Edifícios Dias Tavares, Rua de Alexandre Herculano, 138-148-150",
+   "b": "Edifício Joaquim Novais, Rua de Alexandre Herculano, 172-180-184",
+   "m": 34
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Conjunto de Três Edifícios de Habitação, Rua do Cidral de Baixo, 25-29",
+   "m": 27
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2547-2563",
+   "b": "Moradia José Maria da Silva, Avenida da Boavista, 2653",
+   "m": 105
+  },
+  {
+   "a": "Moradia Moreira da Silva, Avenida da Boavista, 2628",
+   "b": "Moradia José Maria da Silva, Avenida da Boavista, 2653",
+   "m": 126
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2671",
+   "b": "Moradia José Maria da Silva, Avenida da Boavista, 2653",
+   "m": 57
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua de Cedofeita, 15-19",
+   "b": "Edifício de Habitação, Rua de Cedofeita, 2-6",
+   "m": 34
+  },
+  {
+   "a": "Edifício de Habitação, Rua das Oliveiras, 61-63",
+   "b": "Edifício de Habitação, Rua de Cedofeita, 2-6",
+   "m": 119
+  },
+  {
+   "a": "Edifício de Habitação e Comércio (Solar), Rua de Cedofeita, 41-67",
+   "b": "Edifício de Habitação, Rua de Cedofeita, 2-6",
+   "m": 68
+  },
+  {
+   "a": "Edifício Marques Sampaio, Rua da Galeria de Paris, 115-117",
+   "b": "Edifícios Henrique Castanheira, Rua da Galeria de Paris, 95-105",
+   "m": 12
+  },
+  {
+   "a": "Edifício Conde de Vizela, Rua de Miguel Bombarda, 347-351",
+   "b": "Edifício José de Barros, Rua de Miguel Bombarda, 441-451",
+   "m": 104
+  },
+  {
+   "a": "Edifício Mendes Guimarães, Rua de Clemente Menéres, 11-13",
+   "b": "Edifício de Habitação, Rua de Clemente Menéres, 19-20",
+   "m": 21
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua de Clemente Menéres, 21-24",
+   "b": "Edifício de Habitação, Rua de Clemente Menéres, 19-20",
+   "m": 8
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 200-202",
+   "b": "Edifício de Habitação, Rua do Aleixo",
+   "m": 93
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 231-232",
+   "b": "Edifício de Habitação, Rua do Aleixo",
+   "m": 80
+  },
+  {
+   "a": "Edifício Marques Pereira, Rua do Duque de Loulé, 148",
+   "b": "Edifício Domingues de Almeida, Rua do Duque de Loulé, 84-108",
+   "m": 47
+  },
+  {
+   "a": "Rua da Galeria de Paris",
+   "b": "Prédio na Rua da Galeria de Paris, 28",
+   "m": 33
+  },
+  {
+   "a": "Edifício Ramos Meira, Rua de Azevedo de Albuquerque, 58",
+   "b": "Edifício Setecentista, Rua de Azevedo de Albuquerque, 74-76",
+   "m": 24
+  },
+  {
+   "a": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+   "b": "Edifício de Habitação, Rua do Monte dos Judeus, 38-44",
+   "m": 60
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Conjunto de Dois Edifícios de Habitação, Rua do Cidral de Baixo, 31-35",
+   "m": 39
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua da Bandeirinha, 40-46",
+   "b": "Conjunto de Dois Edifícios de Habitação, Rua do Cidral de Baixo, 31-35",
+   "m": 129
+  },
+  {
+   "a": "Conjunto de Três Edifícios de Habitação, Rua do Cidral de Baixo, 25-29",
+   "b": "Conjunto de Dois Edifícios de Habitação, Rua do Cidral de Baixo, 31-35",
+   "m": 12
+  },
+  {
+   "a": "Dois Edifícios de Habitação e Comércio",
+   "b": "Dois Edificios de Habitação",
+   "m": 112
+  },
+  {
+   "a": "Jardim do Passeio Alegre",
+   "b": "Zona do Passeio Alegre",
+   "m": 52
+  },
+  {
+   "a": "Chafariz do Passeio Alegre",
+   "b": "Zona do Passeio Alegre",
+   "m": 149
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Miragaia, 110-111",
+   "b": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 22-24",
+   "m": 94
+  },
+  {
+   "a": "Moradia de Soares Moreira, Rua de D. João IV, 340",
+   "b": "Moradia de Joaquim Soares da Silva Moreira, Rua de D. João IV, 320",
+   "m": 27
+  },
+  {
+   "a": "Edifício de Habitação, Rua Alegre, 16",
+   "b": "Edifício de Habitação, Rua das Laranjeiras, 86",
+   "m": 114
+  },
+  {
+   "a": "Edifício «Paulo», Rua de Augusto Rosa, 172-174",
+   "b": "Edifício Alberto de Sousa, Rua de Augusto Rosa, 192-194",
+   "m": 20
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Campo dos Mártires da Pátria, 46-47-48",
+   "b": "Conjunto de Quatro Edifícios, Campo dos Mártires da Pátria, 19-30",
+   "m": 100
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Passeio das Fontainhas, 18-21",
+   "b": "Edificio de habitação, Passeio das Fontainhas, 45-48",
+   "m": 51
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Monte dos Judeus, 26-32",
+   "b": "Edifício de Habitação, Escadas do Monte dos Judeus, 4",
+   "m": 61
+  },
+  {
+   "a": "Edifício de Habitação, P. de Carlos Alberto, 66-68",
+   "b": "Edifício de Habitação, P. de Carlos Alberto, 111-112-113",
+   "m": 141
+  },
+  {
+   "a": "Edifício de Habitação, Rua das Oliveiras, 61-63",
+   "b": "Edifício de Habitação, Rua da Conceição, 31-37",
+   "m": 118
+  },
+  {
+   "a": "Moradia Silva Adrião, Rua de Soares de Passos, 46-48",
+   "b": "Moradia Madalena Luizelo, Rua de Soares de Passos, 55-61",
+   "m": 39
+  },
+  {
+   "a": "Edifício Graça, Rua de José Falcão, 181-189",
+   "b": "Edifício Barros Costa, Rua de José Falcão, 184-188",
+   "m": 41
+  },
+  {
+   "a": "Edifício Santos e Gomes, Rua de José Falcão, 178-182",
+   "b": "Edifício Barros Costa, Rua de José Falcão, 184-188",
+   "m": 7
+  },
+  {
+   "a": "Edifício Rodrigues Forbes, Rua de José Falcão, 152-156",
+   "b": "Edifício Barros Costa, Rua de José Falcão, 184-188",
+   "m": 33
+  },
+  {
+   "a": "Jardim das Virtudes",
+   "b": "Chafariz das Virtudes",
+   "m": 39
+  },
+  {
+   "a": "Edifício de António Faria, Rua de Joaquim António de Aguiar, 114",
+   "b": "Edifício de António Joaquim Moreira de Sousa, Rua de Joaquim António de Aguiar, 140",
+   "m": 26
+  },
+  {
+   "a": "Edifício Pinto Queirós, Rua de Santa Catarina, 122-130",
+   "b": "Edifício de Avelino Correia, Rua de Santa Catarina, 209-213",
+   "m": 96
+  },
+  {
+   "a": "Edifício Alberto de Sousa, Rua de Augusto Rosa, 192-194",
+   "b": "Edifício Gonçalves da Silva, Rua de Augusto Rosa, 176-190",
+   "m": 10
+  },
+  {
+   "a": "Edificio \"Quatro Estações\", Rua das Carmelitas, 96-100",
+   "b": "Edifício Lopes Coelho, Rua das Carmelitas, 150-162",
+   "m": 55
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 90-92",
+   "b": "Edifício de Habitação, Rua de Miragaia, 47-48",
+   "m": 48
+  },
+  {
+   "a": "Edifício de Habitação, Rua de S. Pedro de Miragaia, 10-12",
+   "b": "Edifício de Habitação, Rua de Miragaia, 47-48",
+   "m": 89
+  },
+  {
+   "a": "Edifício de Habitação, Rua Ancira, 3",
+   "b": "Edifício de Habitação, Rua de Miragaia, 47-48",
+   "m": 68
+  },
+  {
+   "a": "Edifício de Habitação, Rua Arménia, 86-88",
+   "b": "Edifício de Habitação, Rua de Miragaia, 47-48",
+   "m": 56
+  },
+  {
+   "a": "Edifício Monteiro Madeira, Rua da Fábrica, 74-76",
+   "b": "Edifício Ferreira Leite, Rua da Fábrica, 46-56",
+   "m": 40
+  },
+  {
+   "a": "Moradia e Jardim Leão Ramos, Rua do Campo Lindo, 137",
+   "b": "Moradia Perdigão, Rua do Campo Lindo, 234",
+   "m": 136
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 81-82",
+   "m": 125
+  },
+  {
+   "a": "Palácio dos Terenas",
+   "b": "Torre do Palácio dos Terenas",
+   "m": 23
+  },
+  {
+   "a": "Edifício de Habitação, P. de Carlos Alberto, 66-68",
+   "b": "Edifício de Habitação, P. de Carlos Alberto, 114-115",
+   "m": 146
+  },
+  {
+   "a": "Cine-Teatro Batalha",
+   "b": "Cinema Batalha",
+   "m": 13
+  },
+  {
+   "a": "Casa e Capela da Quinta do Bom Sucesso",
+   "b": "Casa e Capela do Bom Sucesso",
+   "m": 4
+  },
+  {
+   "a": "Igreja da Misericórdia do Porto",
+   "b": "Igreja da Misericórdia",
+   "m": 4
+  },
+  {
+   "a": "Forte de São João Baptista da Foz",
+   "b": "Forte de S. João Batista",
+   "m": 4
+  },
+  {
+   "a": "Moradia Soares Estêvão, Avenida dos Combatentes da Grande Guerra, 475-485",
+   "b": "Moradias Matos Almeida, Avenida dos Combatentes da Grande Guerra, 418-444",
+   "m": 68
+  },
+  {
+   "a": "Moradia Oliveira e Silva, Avenida dos Combatentes da Grande Guerra, 495-507",
+   "b": "Moradias Matos Almeida, Avenida dos Combatentes da Grande Guerra, 418-444",
+   "m": 77
+  },
+  {
+   "a": "Moradia Ferreira, Avenida dos Combatentes da Grande Guerra, 514-524",
+   "b": "Moradias Matos Almeida, Avenida dos Combatentes da Grande Guerra, 418-444",
+   "m": 65
+  },
+  {
+   "a": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "b": "Moradias Matos Almeida, Avenida dos Combatentes da Grande Guerra, 418-444",
+   "m": 50
+  },
+  {
+   "a": "Igreja de São Nicolau",
+   "b": "Igreja de S. Francisco",
+   "m": 54
+  },
+  {
+   "a": "Moradia Lopes da Cruz, Avenida da Boavista, 2632-2640",
+   "b": "Moradia Alves Soares, Avenida da Boavista, 2609",
+   "m": 94
+  },
+  {
+   "a": "Moradia Celestino da Silva, Avenida da Boavista, 2671",
+   "b": "Moradia Alves Soares, Avenida da Boavista, 2609",
+   "m": 66
+  },
+  {
+   "a": "Moradias Bizarro Soares, Avenida da Boavista, 2692-2706",
+   "b": "Moradia Alves Soares, Avenida da Boavista, 2609",
+   "m": 116
+  },
+  {
+   "a": "Moradia Silva Rios, Avenida da Boavista, 2533-2541",
+   "b": "Moradia Alves Soares, Avenida da Boavista, 2609",
+   "m": 89
+  },
+  {
+   "a": "Edifício Alves Barbosa, Rua de Alexandre Braga, 24-40",
+   "b": "Edifício Marques da Silva, Rua de Alexandre Braga, 92-94",
+   "m": 75
+  },
+  {
+   "a": "Edifício António da Silva, Rua da Galeria de Paris, 25-29",
+   "b": "Edifício de Joaquim da Silva, Rua da Galeria de Paris, 66-80",
+   "m": 60
+  },
+  {
+   "a": "Moradia Soares Estêvão, Avenida dos Combatentes da Grande Guerra, 475-485",
+   "b": "Moradia Sousa Costa, Avenida dos Combatentes da Grande Guerra, 510-512",
+   "m": 51
+  },
+  {
+   "a": "Moradia Oliveira e Silva, Avenida dos Combatentes da Grande Guerra, 495-507",
+   "b": "Moradia Sousa Costa, Avenida dos Combatentes da Grande Guerra, 510-512",
+   "m": 48
+  },
+  {
+   "a": "Moradia Ferreira, Avenida dos Combatentes da Grande Guerra, 514-524",
+   "b": "Moradia Sousa Costa, Avenida dos Combatentes da Grande Guerra, 510-512",
+   "m": 14
+  },
+  {
+   "a": "Moradia Filgueiras, Avenida dos Combatentes da Grande Guerra, 386",
+   "b": "Moradia Sousa Costa, Avenida dos Combatentes da Grande Guerra, 510-512",
+   "m": 100
+  },
+  {
+   "a": "Moradias Matos Almeida, Avenida dos Combatentes da Grande Guerra, 418-444",
+   "b": "Moradia Sousa Costa, Avenida dos Combatentes da Grande Guerra, 510-512",
+   "m": 50
+  },
+  {
+   "a": "Edifício Carvallo e Conde, Rua da Galeria de Paris, 1-23",
+   "b": "Edifício Amaro Ramos, Rua da Galeria de Paris, 94-96",
+   "m": 87
+  },
+  {
+   "a": "Edifício Marques Sampaio, Rua da Galeria de Paris, 115-117",
+   "b": "Edifício Amaro Ramos, Rua da Galeria de Paris, 94-96",
+   "m": 33
+  },
+  {
+   "a": "Edifício António da Silva, Rua da Galeria de Paris, 25-29",
+   "b": "Edifício Amaro Ramos, Rua da Galeria de Paris, 94-96",
+   "m": 83
+  },
+  {
+   "a": "Edifício Fernandes, Mattos & C.ª, Rua da Galeria de Paris, 2-24",
+   "b": "Edifício Amaro Ramos, Rua da Galeria de Paris, 94-96",
+   "m": 85
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cristelo, 20-26",
+   "b": "Conjunto de dois Edifícios de Habitação, Rua do Cristelo",
+   "m": 38
+  },
+  {
+   "a": "Conjunto de dois Edifícios de Habitação, Largo do Prof. Abel Salazar",
+   "b": "Edifício de Habitação, Largo do Prof. Abel Salazar, 24",
+   "m": 16
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua de Clemente Menéres, 21-24",
+   "b": "Edifício de Habitação, Rua de Clemente Menéres, 87",
+   "m": 141
+  },
+  {
+   "a": "Edifício de Habitação, Rua de Clemente Menéres, 19-20",
+   "b": "Edifício de Habitação, Rua de Clemente Menéres, 87",
+   "m": 149
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Rua do Carmo, 9",
+   "b": "Edifício de Habitação, Rua do Carmo, 17-18",
+   "m": 19
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 140-141",
+   "m": 132
+  },
+  {
+   "a": "Edifício Vicente, Rua da Conceição, 21-29",
+   "b": "Edifício Manuel Vicente, Rua da Conceição, 39-45",
+   "m": 30
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 200-202",
+   "b": "Edifício de Habitação, Calç. do Ouro, 60-70",
+   "m": 61
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Ouro, 231-232",
+   "b": "Edifício de Habitação, Calç. do Ouro, 60-70",
+   "m": 109
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Aleixo, 7",
+   "b": "Edifício de Habitação, Calç. do Ouro, 60-70",
+   "m": 40
+  },
+  {
+   "a": "Conjunto de Dois Edifícios de Habitação, Rua de Tomás Gonzaga",
+   "b": "Conjunto de Quatro Edifícios de Habitação, Rua de Miragaia",
+   "m": 60
+  },
+  {
+   "a": "Conjunto de Dois Edificios, Rua de Miragaia",
+   "b": "Conjunto de Quatro Edifícios de Habitação, Rua de Miragaia",
+   "m": 11
+  },
+  {
+   "a": "Edifício Borges e Irmão, Rua de Santo Ildefonso, 253-261",
+   "b": "Edifício de Habitação e Comércio, Rua de Santo Ildefonso, 213-215",
+   "m": 46
+  },
+  {
+   "a": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+   "b": "Edifício de Habitação, Rua de Miragaia, 146",
+   "m": 143
+  },
+  {
+   "a": "Edifício de Habitação, Campo dos Mártires da Pátria, 60-61",
+   "b": "Conjunto de Dois Edifícios de Habitação, Campo dos Mártires da Pátria, 56-57-58",
+   "m": 10
+  },
+  {
+   "a": "Moradia Duarte Veloso, Rua de António Cândido, 176-194",
+   "b": "Moradia Gonçalves Meireles, Rua de António Cândido, 167-187",
+   "m": 39
+  },
+  {
+   "a": "Moradias Soares de Pinho, Rua de António Cândido, 136",
+   "b": "Moradia Gonçalves Meireles, Rua de António Cândido, 167-187",
+   "m": 82
+  },
+  {
+   "a": "Moradia Oliveira Costa, Rua de António Cândido, 154-162",
+   "b": "Moradia Gonçalves Meireles, Rua de António Cândido, 167-187",
+   "m": 54
+  },
+  {
+   "a": "Edifício de Habitação, P. de D. Filipa de Lencastre, 191-195",
+   "b": "Edifício de Habitação e Comércio, P. de D. Filipa de Lencastre, 162-178",
+   "m": 25
+  },
+  {
+   "a": "Edifício de Habitação e Comércio, Passeio das Fontainhas, 18-21",
+   "b": "Edificio de habitação, Passeio das Fontainhas, 40-42",
+   "m": 40
+  },
+  {
+   "a": "Edifício Santos Júnior, Rua de Alexandre Herculano, 90-102",
+   "b": "Edifício Rodrigues dos Santos, Rua de Alexandre Herculano, 106-108",
+   "m": 16
+  },
+  {
+   "a": "Edifícios Dias Tavares, Rua de Alexandre Herculano, 138-148-150",
+   "b": "Edifício Rodrigues dos Santos, Rua de Alexandre Herculano, 106-108",
+   "m": 35
+  },
+  {
+   "a": "Edifício Graça, Rua de José Falcão, 181-189",
+   "b": "Edifício Óscar Moreno, Rua de José Falcão, 133-145",
+   "m": 47
+  },
+  {
+   "a": "Edifício Pereira de Morais, Rua de José Falcão, 113-115",
+   "b": "Edifício Óscar Moreno, Rua de José Falcão, 133-145",
+   "m": 22
+  },
+  {
+   "a": "Edifício Santos e Gomes, Rua de José Falcão, 178-182",
+   "b": "Edifício Óscar Moreno, Rua de José Falcão, 133-145",
+   "m": 61
+  },
+  {
+   "a": "Edifício Rodrigues Forbes, Rua de José Falcão, 152-156",
+   "b": "Edifício Óscar Moreno, Rua de José Falcão, 133-145",
+   "m": 42
+  },
+  {
+   "a": "Edifício Barros Costa, Rua de José Falcão, 184-188",
+   "b": "Edifício Óscar Moreno, Rua de José Falcão, 133-145",
+   "m": 66
+  },
+  {
+   "a": "Quinta de Sacais",
+   "b": "Antiga Quinta de Sacais",
+   "m": 36
+  },
+  {
+   "a": "Igreja de São Pedro de Azevedo",
+   "b": "São Pedro de Azevedo",
+   "m": 99
+  }
+ ],
+ "por_fonte": {
+  "porto-pdm": 371,
+  "wikipedia": 120
+ }
+}

@@ -135,6 +135,7 @@ def aloca(pop, n):
 def main():
     ap = argparse.ArgumentParser(description="T8: amostra de auditoria e manifesto")
     ap.add_argument("--raiz", default=RAIZ_PADRAO)
+    ap.add_argument("--n", type=int, default=N_MAX, help="tamanho máximo da amostra")
     a = ap.parse_args()
     raiz = a.raiz
     c3 = os.path.join(raiz, "base", "c3")
@@ -145,7 +146,7 @@ def main():
     excl = carrega_excluir(raiz)
 
     universo = [f for f in facts if fonte_tipo(f["fonte"]["url"]) != "cml-pat" and f["id"] not in excl]
-    n = min(N_MAX, len(universo))
+    n = min(a.n, len(universo))
 
     estratos = defaultdict(list)
     for f in universo:

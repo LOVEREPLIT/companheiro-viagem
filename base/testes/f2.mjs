@@ -48,6 +48,12 @@ async function pagina(browser, {osrm = 'ok'} = {}) {
   page.on('pageerror', e => conta.erros.push(e.message));
   await page.route('**/*', async route => {
     const url = route.request().url();
+    // Estas provas medem o percurso sem fichas de concelho (as fichas têm prova própria, F3).
+    if (url.startsWith(BASE + 'base/indice.json')) {
+      const r = await route.fetch(), i = await r.json();
+      delete i.concelhos;
+      return json(route, i);
+    }
     if (url.startsWith(BASE)) return route.continue();
     const u = new URL(url);
     conta.todos++;

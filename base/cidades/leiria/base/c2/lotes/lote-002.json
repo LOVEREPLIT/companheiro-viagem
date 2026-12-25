@@ -1,0 +1,391 @@
+[
+ {
+  "entidade": "wd:Q10368323",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Santuário do Senhor Jesus dos Milagres ou, simplesmente, Santuário dos Milagres, também referido como Igreja Paroquial de Milagres e Igreja do Senhor Jesus dos Milagres, é um santuário situado no centro da freguesia de Milagres, a 6 km da cidade de Leiria e sob jurisdição religiosa da Diocese de Leiria-Fátima.",
+     "10": "O Santuário dos Milagres recebeu obras de restauração recentes, devido ao alto estado de degradação a que esteve sujeito em finais do século XX.",
+     "2": "Na vila de Milagres, apesar de pequena, ergue-se uma imponente igreja numa pequena colina.",
+     "3": "A igreja foi fundada no século XVIII, em honra de um milagre atribuído a Jesus Cristo que lá ocorreu: um paralítico chamado Manuel Francisco Maio vivia naquele lugar e usava uma placa de cortiça para se deslocar; certo dia, ao ver o seu meio de transporte partido, começou a invocar a ajuda do Senhor Jesus de Aveiro, tendo acabado por adormecer no local.",
+     "4": "Quando o mendigo acordou, já estava curado e conseguia andar.",
+     "5": "Desde então outros milagres se sucederam no local, e com o dinheiro das esmolas de devotos que aí se deslocavam foi possível construir a igreja, a qual começou a ser edificada no ano de 1732.",
+     "6": "Em 1750 o interior estava concluído, mas apenas no fim do século XIX o exterior (galilés e torres) estariam concluídos com o traço do arquiteto Ernesto Korrodi.",
+     "7": "O santuário tornou-se um dos principais destinos de peregrinação do país, onde acudiam milhares de peregrinos todos os anos.",
+     "8": "No século XX, o culto desta igreja seria apenas suplantado pelo culto do Santuário de Fátima.",
+     "9": "Ainda persiste a celebração pública da devoção ao Senhor Jesus dos Milagres, que ocorre anualmente a 14 de setembro (caso este dia caía à Segunda-feira ou na imediatamente a seguir, caso este dia não caía à Segunda-feira) e é muito famosa pela sua procissão de andores, atraindo a este santuário centenas de pessoas vindas de todo o País."
+    },
+    "ref": "Q10368323"
+   }
+  ],
+  "legenda": null,
+  "nome": "Santuário do Senhor Jesus dos Milagres",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10383715",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A torre sineira de Leiria é uma torre sineira setecentista em estilo barroco localizada na referida cidade, em Portugal.",
+     "10": "A data de 1770 figura na edificação, assinalando a intervenção deste prelado, cujo brasão marca visualmente a obra, funcionando como um testemunho do poder eclesiástico na paisagem setecentista.",
+     "11": "O equipamento foi sendo actualizado ao longo dos tempos.",
+     "12": "Em 1772, André de Aregos fundiu um dos sinos, mas foi no início do século XIX, sob a égide do Bispo D. Manuel de Aguiar, que o conjunto ganhou a sua configuração sonora definitiva com a execução de sete sinos por João Craveiro, em 1801.",
+     "13": "Durante muito tempo o maior foi ainda usado para anunciar incêndios e outros acontecimentos de vulto, através do deciframento das badaladas.",
+     "14": "A Torre e a contígua Casa do Sineiro desempenharam um papel fulcral no quotidiano da cidade até ao final do século XX.",
+     "15": "O espaço foi habitado por gerações de sineiros, sendo o último residente o sacristão António Caetano de Lima.",
+     "16": "A função dos toques ia além do uso litúrgico, servindo como sistema de aviso para incêndios — com códigos sonoros específicos que indicavam se o fogo ocorria na malha urbana ou nos arredores — e até como veículo de manifestação política, havendo registos da execução de melodias republicanas como A Portuguesa após a mudança de regime em 1910.",
+     "17": "Numa fase posterior, o cónego José de Oliveira Rosa, organista, notabilizou-se pela execução de modinhas populares no carrilhão.",
+     "18": "A torre sineira serviu de inspiração a Eça de Queirós para o romance O Crime do Padre Amaro, cuja acção decorre sobretudo na cidade de Leiria.",
+     "19": "Embora na ficção o autor descreva a torre e a residência como estando anexas à Sé, na realidade estas encontram-se separadas.",
+     "2": "Sita no Largo D. Manuel de Arriaga, na cidade portuguesa de Leiria, tem a particularidade de estar separada da Sé dessa cidade.",
+     "20": "A Casa do Sineiro é retratada na obra como o local dos encontros clandestinos entre as personagens Amaro e Amélia, sob o pretexto de visitas de caridade.",
+     "21": "Aqui se apresenta o excerto: Encontravam-se todas as semanas, ora uma ora duas vezes, de modo que as suas visitas caridosas à paralítica perfizessem ao fim do mês o número simbólico de sete (…).",
+     "22": "Na véspera, o padre Amaro tinha prevenido o tio Esguelhas, que deixava a porta da rua apenas cerrada, depois de ter varrido toda a casa e preparado o quarto para a prática do senhor pároco.",
+     "23": "Mas se ao entrar em casa do sineiro, o não encontrava, ia logo, sem se deter ao pé da cama da Totó, postar-se à janela da cozinha, vigiando a porta maciça da sacristia de que ela conhecia uma por uma as chapas negras de ferro.A casa e o terreno anexo foram devolvidos à posse do Estado em 1951.",
+     "24": "Décadas mais tarde, em 2010, o Cabido da Sé propôs a classificação formal do conjunto, o que culminou no decreto de 2014.",
+     "25": "Mais recentemente, em 2016, estabeleceram-se acordos para a musealização do espaço, visando a recuperação da memória sonora de Leiria.",
+     "26": "O piso térreo da torre já foi usado como prisão; no edifício anexo situa-se actualmente a esquadra da PSP.",
+     "27": "O imóvel, caracterizado pelo seu estilo barroco, apresenta uma planta quadrangular e caracteriza-se por uma vincada verticalidade, desenvolvendo-se em dois registos distintos.",
+     "28": "A estrutura assenta sobre o local de um antigo baluarte defensivo, do qual já não restam vestígios visíveis, tendo a porta da muralha anexa sido alargada para permitir a construção da habitação do sineiro.",
+     "29": "Arquitectonicamente, a torre exibe fachadas rebocadas e pintadas de branco, delimitadas por cunhais de cantaria que reforçam a solidez do edifício.",
+     "3": "Em 23 de Outubro de 2014, o conjunto constituído pela Sé de Leiria, incluindo o claustro, adro envolvente, a torre sineira e a casa do sineiro, foi classificado como monumento nacional.",
+     "30": "O primeiro registo possui porta e janela de traçado rectilíneo, enquanto o registo superior, separado por frisos e cornijas, é integralmente executado em cantaria.",
+     "4": "A torre remonta ao projecto original da Sé de Leiria, iniciado cerca de 1550, o qual previa a edificação de uma torre no flanco esquerdo da fachada.",
+     "5": "Embora a obra tenha sido principiada, foi posteriormente abandonada em favor de uma localização distinta.",
+     "6": "A decisão de erguer o campanário afastado do templo principal, num local de cota superior, prendeu-se fundamentalmente com a necessidade de garantir a audibilidade dos toques nas zonas mais distantes da cidade, nomeadamente no Arrabalde da Ponte, no bairro de Santiago e na zona do convento e igreja de São Francisco, onde começava a haver crescimento urbano.",
+     "7": "O local escolhido para a implantação definitiva correspondia a uma das antigas entradas da muralha medieval, a Porta do Sol, que dava acesso ao castelo.",
+     "8": "Existem indícios de que uma estrutura anterior, possivelmente uma torre provisória ou mais modesta, terá sido afectada pelo terramoto de 1755.",
+     "9": "A configuração monumental que hoje se observa deve-se à iniciativa de D. Frei Miguel de Bulhões e Sousa, Bispo de Leiria, que ordenou a sua construção."
+    },
+    "ref": "Q10383715"
+   }
+  ],
+  "legenda": null,
+  "nome": "Torre Sineira (Leiria)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q1056864",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Estádio Municipal de Leiria — Dr. Magalhães Pessoa foi remodelado e ampliado em 2003 para o Euro 2004, com projeto do arquiteto Tomás Taveira.",
+     "10": "O estádio original tinha sido construído na década de 60 por iniciativa do então Presidente da Câmara Municipal de Leiria, Manuel Magalhães Pessoa.",
+     "11": "Foi o primeiro passo para a constituição, nesta zona da cidade, de um parque desportivo.",
+     "12": "Em reconhecimento do seu contributo para o desporto no concelho, o município atribuiu, no início dos anos 70, o seu nome ao estádio que fez nascer.",
+     "13": "A designação do Estádio Dr. Magalhães Pessoa presta homenagem a Manuel de Magalhães Pessoa, natural de Pocariça, concelho de Cantanhede, funcionário judicial, que foi vice-presidente da Câmara Municipal de Leiria, entre outras funções que desempenhou, como as de governador civil de Beja e Portalegre, e deputado na Assembleia Nacional.",
+     "14": "Aproveitando de uma forma racional o que já existia — um estádio localizado praticamente no centro da cidade, conhecido e valorizado pelos Leirienses –, criou-se uma infraestrutura dotada de condições de excelência não só para o desporto, mas também para o lazer e os serviços.",
+     "15": "A inauguração desta profunda intervenção ocorreu a 19 de Novembro de 2003, com o jogo Portugal versus Kuwait, que Portugal venceu por memoráveis 8–0, seguido por um espetáculo multimédia.",
+     "16": "A intervenção inaugurada em 2003 recuperou um espaço com o qual, ao longo de várias décadas, os leirienses desenvolveram uma identificação afetiva, por ter sido o palco da dinâmica desportiva de toda uma região.",
+     "17": "A tradição não pôs, no entanto, em causa a inovação, na medida em que o Estádio Municipal é uma infraestrutura de características até aqui inexistentes, embora desde há muito ambicionadas pelos responsáveis municipais e, sobretudo, pela população.",
+     "18": "As soluções técnicas e estéticas adotadas concretizam o arrojo das intenções subjacentes à intervenção.",
+     "19": "A remodelação do Estádio Municipal de Leiria teve o propósito não só de dotar a cidade de uma importante infraestrutura desportiva, mas sobretudo de acolher o Euro 2004, no qual jogaram as seleções da Croácia, França e Suíça.",
+     "2": "Classificado como estádio de Categoria 4 da UEFA, o nível máximo atribuído pelo organismo europeu, tem capacidade para 23 888 espectadores e é a casa habitual da UD Leiria.",
+     "20": "O estádio possui uma capacidade de 23 888 lugares, totalmente cobertos, tendo sido criada uma bancada provisória no topo norte, para o Euro 2004, com mais 5 478 lugares o que totalizava 29 366 lugares sentados.",
+     "21": "Capacidade (lugares sentados): 23.888 lugares Auditório de conferências de imprensa: 155 lugares Pista de Atletismo Zonas VIP Poente Camarote Presidencial (330 lugares) 10 Camarotes Empresa (138 lugares) Zona VIP Nascente 27 Camarotes Empresa (114 lugares) Auditório (150 lugares) Health Club (em instalação) Espaços Administrativos Sede da Associação Distrital de Atletismo Sede da União Desportiva de Leiria Espaços Multiusos para eventos diversos Pista de Atletismo homologada pela IAAF - International Association of Athletics Federations O estádio está equipado com 145 câmaras CCTV, 17 lavabos, dois balneários de 200 m² cada, dois painéis eletrônicos e pista de atletismo.",
+     "22": "Este equipamento conta ainda com 6.542 estacionamentos e um edifício para fins administrativos.",
+     "23": "O primeiro jogo oficial realizou-se a 11 de Janeiro de 2004, quando a União Desportiva de Leiria recebeu o Benfica em jogo da Liga.",
+     "24": "O Estádio foi o palco da UEFA Euro 2004 e acolheu 2 jogos do Grupo B. Ainda no plano desportivo, a pista de atletismo — considerada uma das melhores da Europa — permitiu que no Estádio Municipal de Leiria se realizasse, a 18 e 19 de Junho de 2005, a Taça da Europa da modalidade (1ª Liga — Grupo B), após ter recebido já os Campeonatos Nacionais de Atletismo e os Campeonatos Nacionais de Desporto Escolar.",
+     "25": "No âmbito cultural, o Estádio acolheu já quatro exposições de pintura e escultura.",
+     "26": "Na vertente dos concertos musicais, realizou-se, a 14 de Junho de 2006, um espetáculo com a cantora baiana Daniela Mercury, a que assistiram cerca de 8 mil pessoas.",
+     "27": "Seguiu-se lhe, no dia 15 de Julho do mesmo ano, um concerto do brasileiro Martinho da Vila, no qual estiveram presentes cerca de 3 mil espectadores.",
+     "28": "Em 2007, a 20 de Outubro, realizou-se no Estádio Municipal de Leiria o concerto de encerramento da Campanha “Todos Diferentes, Todos Iguais”, com os Fingertips, David Fonseca, os The Gift e os UHF.",
+     "29": "Segundo números da organização, terão estado presentes aproximadamente 7 mil espectadores.",
+     "3": "O recinto destacou-se, a par do Estádio Cidade de Coimbra, por terem sido os únicos recintos a incorporar uma pista de atletismo.",
+     "30": "Já em 2008, a 5 de Julho, o Estádio acolheu um concerto com o popular cantor Tony Carreira, responsável por uma audiência na ordem dos 8 mil pessoas.",
+     "4": "Considerada uma das melhores e mais completas da Europa, a infraestrutura já serviu de palco a grandes competições nacionais e internacionais, tendo acolhido logo em 2004 atletas mundiais de topo, como Francis Obikwelu.",
+     "5": "Concebido e gerido numa perspetiva de polivalência, o estádio assume uma forte componente de centro de negócios e de entretenimento em larga escala.",
+     "6": "Para além da utilização regular de espaços como auditório, salas de formação e áreas VIP, o recinto já acolheu grandes espetáculos e concertos internacionais, com destaque para a atuação de Andrea Bocelli que reuniu cerca de 25 000 espectadores, registando a maior assistência de sempre num concerto de música clássica em Portugal, o fenómeno global Rockin’1000, entre vários outros artistas.",
+     "7": "No plano desportivo, a União de Leiria tem sido o principal dinamizador do recinto desde a sua inauguração, alcançando assinaláveis molduras humanas nas competições nacionais, com particular realce para a época de 2022/23, na qual o clube assegurou a subida à Segunda Liga perante 22 197 adeptos nas bancadas.",
+     "8": "No futebol, o recinto afirmou-se como um dos palcos neutros de maior relevo no país.",
+     "9": "Para além de ter recebido jogos do Euro 2004, da Seleção Nacional A e da Supertaça Cândido de Oliveira, consolidou-se como a casa da Final Four da Taça da Liga, onde se sagraram campeões clubes como SL Benfica, Sporting CP, FC Porto, SC Braga e Vitória SC."
+    },
+    "ref": "Q1056864"
+   }
+  ],
+  "legenda": null,
+  "nome": "Estádio Dr. Magalhães Pessoa",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q109442047",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O antigo Paço Episcopal de Leiria é um edifício oitocentista situado em Leiria, Portugal.",
+     "10": "Funciona hoje em parte desse edifício a Loja do Cidadão.",
+     "11": "A edificação apresenta uma planimetria rectangular e uma volumetria paralelepipédica, desenvolvendo-se em dois andares distintos.",
+     "12": "A sua frontaria principal, voltada para o espaço público, exibe uma composição rigorosamente simétrica, marcada por um revestimento integral de azulejaria com motivos geométricos em tom salmão.",
+     "13": "O desenho da fachada é ritmado por elementos estruturais e decorativos em cantaria de pedra à vista, nomeadamente nos cunhais, cornijas, molduras dos vãos e no soco que percorre a base do imóvel.",
+     "14": "A fenestração organiza-se através de sete eixos verticais.",
+     "15": "No piso térreo, observam-se aberturas de verga recta e formato rectangular, sendo o eixo central nobremente destacado por um portal em arco contracurvado.",
+     "16": "O registo superior mantém o alinhamento do piso inferior, apresentando janelas de sacada.",
+     "17": "A zona central da fachada distingue-se pela projecção de um corpo saliente que engloba os três vãos intermédios, os quais são servidos por uma varanda corrida protegida por guarda em ferro forjado; por contraste, os vãos laterais possuem sacadas individuais.",
+     "18": "O remate superior do alçado é definido por uma platibanda em balaustrada de pedra, ritmada pela intercalação de urnas decorativas.",
+     "19": "O coroamento do edifício é enfatizado nos cunhais laterais pela presença de estatuária, enquanto o corpo central é suplantado por um frontão triangular.",
+     "2": "Localiza-se no Largo 5 de Outubro, vulgarmente conhecido como Rossio, defronte do edifício do Banco de Portugal.",
+     "20": "O tímpano deste frontão é vazado por uma única abertura, sendo o acrotério rematado por uma estátua.",
+     "3": "A ocupação do local remonta, pelo menos, à Idade Média, facto corroborado pela descoberta, no ano de 2002, de vestígios de um moinho medieval nas fundações da antiga casa diocesana.",
+     "4": "O edifício actual foi erigido durante o século XIX, mantendo o seu carácter de arquitectura civil até ao início do século XX.",
+     "5": "Em 1918, na sequência da restauração do bispado, o imóvel assumiu a função de paço episcopal.",
+     "6": "Esta utilização religiosa perdurou até aos finais da década de 1970, momento em que a residência do Bispo foi transferida para as imediações do seminário.",
+     "7": "Após a desocupação eclesiástica, o antigo paço passou a ter uma utilização comercial, tendo as suas traseiras albergado as instalações da Gráfica de Leiria.",
+     "8": "Já no século XXI, o imóvel foi alvo de uma profunda intervenção de requalificação e adaptação, segundo o projecto do arquitecto Carrilho da Graça.",
+     "9": "As obras visaram transformar o espaço para acolher salas de espectáculo, estabelecimentos comerciais e apartamentos."
+    },
+    "ref": "Q109442047"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paço Episcopal de Leiria",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q109448521",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa Athayde ou Casa do Terreiro é um edifício residencial de traça barroca e neoclássica situado em Leiria, Portugal.",
+     "10": "A propriedade encontra-se integralmente delimitada por muros e engloba, para além do corpo habitacional principal, diversas dependências de serviço como adega, lagar e celeiros.",
+     "11": "A planta do edifício apresenta uma geometria poligonal irregular, desenhando uma forma em 'T' através da articulação do corpo principal rectangular com as dependências de serviço dispostas longitudinalmente ao centro.",
+     "12": "A volumetria caracteriza-se por uma acentuada horizontalidade e pela articulação de massas, com coberturas diferenciadas em telhados de duas águas.",
+     "13": "As fachadas, rematadas por beiral e cornija, apresentam-se rebocadas e pintadas de amarelo, exibindo cunhais apilastrados e embasamento em pedra à vista.",
+     "14": "A fachada principal, orientada a Sudeste e voltada para o Largo Cândido dos Reis, é composta por um pano único dividido em dois pisos por um friso.",
+     "15": "O piso térreo é rasgado por onze janelas de vãos rectangulares com moldura em cantaria lisa e gradeamento de ferro forjado.",
+     "16": "Neste nível, evidenciam-se dois portões em arco de asa de cesto, assentes em pilastras de cantaria e padieiras, cujas chaves se encontram ornamentadas com pares de volutas.",
+     "17": "Estas aberturas, destinadas originalmente ao acesso de carruagens, desempenham funções distintas: uma corresponde à entrada nobre, encimada pelo brasão de armas da família, enquanto a outra permite o acesso à Capela de Nossa Senhora da Conceição.",
+     "18": "O acesso ao templo religioso efectua-se através de três degraus, sendo o portal coroado por um frontão volutado com uma cruz no topo.",
+     "19": "O piso superior exibe um ritmo regular, rasgado por doze janelas de sacada com vergas salientes, molduras de cantaria e varandas em ferro forjado.",
+     "2": "Situado no centro histórico, o imóvel inclui ainda uma capela e um jardim anexo.",
+     "20": "As restantes fachadas acompanham a topografia e a malha viária.",
+     "21": "A fachada lateral esquerda, na Travessa Barão de Salgueiro, revela o desnivelamento do telhado na junção dos edifícios e apresenta, no primeiro piso, quatro portas de dimensões desiguais, sendo três de acesso aos edifícios e uma de serventia ao jardim interior.",
+     "22": "O segundo piso deste alçado é rasgado por duas janelas de vãos quadrangulares.",
+     "23": "Na continuidade da fachada segue um muro alto que acompanha a inclinação da rua, rematado nos extremos por duas urnas decorativas.",
+     "24": "O alçado voltado para a Travessa da Paz apresenta uma composição heterogénea devido à contiguidade de vários corpos; é rasgado ao nível do segundo piso por duas janelas, sendo uma de vão rectangular com moldura em cantaria lisa e outra de menores dimensões e vão quadrangular.",
+     "25": "No primeiro piso da mesma fachada existem ainda três janelas de dimensões distintas, duas das quais de vãos rectangulares e moldura em cantaria lisa que se encontram bloqueadas, existindo ainda dois portões e quatro portas de características diversificadas.",
+     "26": "A fachada posterior, na Rua Alfredo Keil, é definida por um muro alto rasgado por três portas, acima do qual sobressai a empena da fonte do jardim.",
+     "27": "O espaço exterior privativo compreende um jardim onde se destaca uma fonte de alvenaria.",
+     "28": "Esta estrutura hidráulica exibe uma empena recortada com frontão interrompido e decoração azulejar.",
+     "29": "O escudo de armas, presente tanto na fachada principal como na fonte, refere-se às famílias proprietárias.",
+     "3": "O imóvel tem origens no século XIII, período ao qual pertencem alguns elementos estruturais que integram o conjunto edificado.",
+     "30": "Na fachada, o brasão assenta sobre cartela ornamental, esquartelado, apresentando nos primeiro e quarto quartéis as armas dos \"Silva\" (leão rompante) e nos segundo e terceiro um motivo \"contrabandado\".",
+     "4": "No entanto, a configuração arquitectónica predominante, que definiu a fisionomia actual do solar, resulta de intervenções profundas realizadas na transição do século XVII para o século XVIII.",
+     "5": "Datam desta campanha de obras a estruturação dos jardins e a aplicação dos painéis de azulejaria.",
+     "6": "Um marco temporal relevante encontra-se inscrito sobre o portal da capela, apontando o ano de 1711 como data de referência para aquele espaço de culto.",
+     "7": "Posteriormente, durante o século XIX, o edifício sofreu danos significativos provocados por um incêndio, o que obrigou à reconstrução de metade da estrutura.",
+     "8": "O conjunto edificado implanta-se num terreno com desníveis acentuados, constituindo um quarteirão isolado e destacado na malha urbana.",
+     "9": "O solar confronta com um vasto terreiro e encontra-se na proximidade de outras residências nobres, designadamente o antigo solar da família Charters de Azevedo, situado em frente, e o solar do Barão do Salgueiro, localizado no flanco esquerdo."
+    },
+    "ref": "Q109448521"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa Athayde",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q109457635",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa do Dr. João Carlos Verde de Oliveira é um palacete seiscentista de arquitectura residencial barroca, situado em Leiria, Portugal.",
+     "10": "As coberturas são diferenciadas, apresentando telhados de duas, três e quatro águas, além de um terraço, sendo o sistema de drenagem assegurado por caleiras e tubos de queda em zinco.",
+     "11": "Os materiais construtivos predominantes incluem a alvenaria de pedra calcária e mármore, madeiras pintadas, ferro forjado, e elementos cerâmicos como a telha e o azulejo tradicional.",
+     "12": "A fachada principal, orientada a Norte, exibe um embasamento em silhares de pedra e organiza-se em dois pisos, à excepção da torre que se eleva a três alturas.",
+     "13": "Na secção à direita da torre, o primeiro piso, cujas paredes ostentam reboco pintado a verde, albergou outrora lagares e cavalariças.",
+     "14": "Estes espaços funcionais deram lugar, na contemporaneidade, a estabelecimentos comerciais, mantendo-se apenas um portão de comunicação com o pátio interior.",
+     "15": "O piso superior desta ala caracteriza-se por uma fenestração rítmica de oito janelas de sacada, dotadas de guardas em ferro forjado e molduras em cantaria lisa rematadas por cornija.",
+     "16": "A ala situada à esquerda da torre encontra-se num plano mais elevado, acompanhando o nível do arruamento, sendo o acesso efectuado por uma escada simples.",
+     "17": "O primeiro andar desta secção apresenta reboco bege e integra uma porta de madeira com moldura lítica, ladeada por um pequeno óculo e uma janela de vidro simples.",
+     "18": "O segundo piso, de cor branca, repete o modelo das janelas da ala oposta.",
+     "19": "Ao nível da rua, o acesso ao corpo principal faz-se através de um portão de madeira com bandeira cega, emoldurado por cantaria trabalhada com silhares almofadados e lintel em arco de asa de cesto.",
+     "2": "Construído na margem esquerda do Rio Lis, define-se sobretudo pela sua torre.",
+     "20": "O remate desta fachada é constituído por uma balaustrada que delimita o terraço sobre o átrio de entrada.",
+     "21": "O elemento central, a torre, organiza-se em três registos.",
+     "22": "O primeiro possui um janelo rectangular gradeado, delimitado por molduras verticais que se estendem até ao friso separador dos pisos.",
+     "23": "O segundo piso exibe uma janela de sacada ladeada por pilastras, enquanto o terceiro piso se destaca pela maior erudição decorativa: uma janela de sacada com guarda em pedra esculpida, arco em asa de cesto e remate com volutas.",
+     "24": "A estrutura é coroada por uma balaustrada encimada por duas urnas.",
+     "25": "O acesso ao interior faz-se por um átrio com escadaria que conduz ao piso nobre.",
+     "26": "A organização espacial inclui diversas salas com funções e decorações distintas.",
+     "27": "Destaca-se uma pequena sala, actualmente utilizada como escritório, que se crê ter sido uma capela de invocação a Santa Ana, apresentando tecto abobadado com vestígios de pintura e paredes revestidas a azulejos.",
+     "28": "Contígua a esta, existe uma sala com paredes em estuque rosa e azul e silhares de azulejos com motivos florais.",
+     "29": "O espaço de maior relevo é o Salão Nobre.",
+     "3": "A edificação deste palacete seiscentista, cuja construção original data do século XVII, sofreu diversas campanhas de obras e alterações ao longo dos séculos XVIII e XIX.",
+     "30": "As suas paredes são percorridas até meia altura por silhares de \"azulejos policromos a cor de vinho, amarelo e dois tons de azul com marmoreados e figuras de anjos\", complementados por reboco amarelo e vãos de porta em mármore.",
+     "4": "Embora a estrutura mantenha o seu prospecto barroco fundamental, elementos decorativos específicos permitem datar intervenções pontuais, nomeadamente no século XVIII.",
+     "5": "É o caso do trabalho de estuque presente no tecto do salão nobre, onde se encontra uma inscrição que atribui a autoria da obra a Joaquim Puxe, datada de 1781.",
+     "6": "Do ponto de vista do enquadramento urbano, o edifício encontra-se adossado e insere-se numa malha consolidada, situando-se nas proximidades de outros marcos arquitectónicos e locais de relevo de Leiria, tais como a Fonte das Três Bicas, o Hotel Liz, a Igreja do Espírito Santo, a Residência do Dr. Oliveira Dias e o antigo edifício do Liceu Rodrigues Lobo.",
+     "7": "A importância patrimonial do conjunto foi reconhecida no final do século XX, tendo o edifício sido proposto como Valor Concelhio no âmbito do Plano Director Municipal de Leiria, publicado em Diário da República a 4 de Setembro de 1995.",
+     "8": "O edificado desenvolve-se numa planta longitudinal simples, composta por três corpos distintos.",
+     "9": "A volumetria é predominantemente horizontal, interrompida apenas pela verticalidade acentuada do corpo central que assume a feição de uma torre."
+    },
+    "ref": "Q109457635"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa do Dr. João Carlos Verde de Oliveira",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q120492085",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Os Celeiros da Mitra, igualmente conhecidos como Antigo Quartel de Cavalaria e actual edifício sede do Museu de Imagem em Movimento (m|i|mo), constituem um complexo de origem medieval situado na cidade de Leiria, em Portugal.",
+     "10": "Durante as invasões francesas, em 1804, os espaços foram ocupados por tropas, e em 1832 instalar-se-ia o batalhão de cavalaria.",
+     "11": "A documentação refere que, em Março de 1896, se solicitou autorização para alojar uma coluna volante da Guarda Fiscal, destinada à fiscalização de impostos nos concelhos limítrofes, tendo a entrega formal de uma cavalariça ocorrido em Novembro desse ano.",
+     "12": "Contudo, em 1902, a Guarda Fiscal dispensou as instalações, que passaram a ser geridas pela 10.ª Brigada de Infantaria.",
+     "13": "A Implantação da República em 1911 marcou a transferência dos Paços Episcopais e das casernas anexas para a Câmara Municipal, visando a instalação do Grupo de Metralhadoras, do Regimento de Infantaria de reserva n.º 7 e da Guarda Nacional Republicana.",
+     "14": "Em 1921, o Regimento de Artilharia Ligeira n.º 4 (RAL 4) estabeleceu-se no imóvel, utilizando-o para serviços de apoio até meados do século XX.",
+     "15": "O processo de desmilitarização iniciou-se em 1958 com a demolição de edifícios no lado Norte, embora o corpo das antigas cavalariças tenha servido de alojamento a famílias retornadas das ex-colónias em 1976.",
+     "16": "O imóvel foi devolvido ao Ministério das Finanças em 1982.",
+     "17": "Devido ao avançado estado de degradação e à falta de infra-estruturas, reportados em 1985 pelos serviços técnicos municipais, o espaço permaneceu sem uso até à aprovação do projecto de recuperação em 1987.",
+     "18": "A adaptação definitiva a museu, sob o traço dos arquitectos José Charters Monteiro, Rosário Beja Neves, Filipe Guedes Cruz e Marco Charters Monteiro, concretizou-se entre 2007 e 2009.",
+     "19": "O conjunto edificado implanta-se num terreno de declive acentuado a Poente, no interior da antiga cidadela, nas imediações da Sé de Leiria, do Edifício do Governo Civil e do antigo Paço Episcopal.",
+     "2": "Campanhas arqueológicas realizadas entre 2004 e 2008 permitiram aos historiadores concluir que o sítio onde se implanta o conjunto edificado albergou unidades agrícolas romanas, sucedidas por edificações medievais coevas da fundação da cidade e por um vasto cemitério datado do século XII, contemporâneo da fundação da Igreja de São Pedro.",
+     "20": "A Norte, as fachadas posteriores confinam com a antiga muralha da cidade, enquanto a Sul se desenvolve um pátio, outrora cemitério, para o qual se volta a fachada principal.",
+     "21": "O complexo é constituído por três corpos de planta rectangular irregular, articulados entre si mas sem coincidência de cotas entre o exterior e o interior, variando entre dois e três pisos.",
+     "22": "O corpo a Poente preserva a sua matriz medieval (séculos XIII/XIV), correspondente às antigas cavalariças.",
+     "23": "No piso térreo, o espaço é dividido em três naves e sete tramos de arcadas, sustentados por colunas de fuste circular com capitéis cúbicos providos de anel, alguns dos quais exibem vestígios de policromia.",
+     "24": "O piso superior possui uma galeria interna e cobertura de uma água.",
+     "25": "O corpo a Nascente, adossado à Capela de São Pedro através de um passadiço transparente, corresponde aos antigos celeiros da Idade Moderna.",
+     "26": "A sua estrutura interna no primeiro piso é definida por pilares toscanos de ângulos chanfrados (séculos XVI/XVII) e divisórias em vidro para gabinetes.",
+     "27": "Destaca-se, na zona do antigo átrio, um silhar de azulejos policromos com padrões de entrelaçados fitomórficos, delimitado por friso, bem como um rodapé em pedra e um registo em cantaria com sigla de canteiro.",
+     "28": "A cobertura deste corpo é feita por telhados de quatro águas, formando óculos triangulares nos vértices.",
+     "29": "No edifício encontra-se ainda uma inscrição funerária (\"SEPULTURA DE DOM JORGE\") em calcário, gravada numa tampa de sepultura reaproveitada como parapeito de janela.",
+     "3": "Presume-se que um destes edifícios primitivos, possivelmente ligado ao templo religioso, servisse de residência ao vigário e de sede da fábrica paroquial, entidade responsável pela administração dos bens e manutenção da igreja.",
+     "30": "O corpo central resulta de uma intervenção contemporânea que substituiu a estrutura original arruinada.",
+     "4": "A estrutura edificada evoluiu para funções de maior relevo na administração régia e eclesiástica.",
+     "5": "O edifício localizado a Poente foi identificado historicamente como Cavalariça da Rainha D. Isabel e, posteriormente, como \"celeiro d'el-Rei\".",
+     "6": "Por sua vez, a criação da Diocese de Leiria em 1545 levou a que os bens detidos pelo Mosteiro de Santa Cruz de Coimbra no Priorado de Santa Isabel da Pena transitaram para a posse da Mitra e do Cabido da Sé.",
+     "7": "Neste contexto, o bispo D. Dinis de Melo ordenou a edificação de um celeiro episcopal, designado por Celeiro da Mitra, no corpo Nascente.",
+     "8": "Esta construção, erguida sobre o que se crê ter sido a antiga adega e celeiro do mosteiro coimbricense, datará dos séculos XVI ou XVII.",
+     "9": "No século XIX, o complexo assumiu funções militares."
+    },
+    "ref": "Q120492085"
+   }
+  ],
+  "legenda": null,
+  "nome": "Celeiros da Mitra",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q120493508",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O antigo Paço Episcopal de Leiria é um solar de feição maneirista e barroca situado na referida cidade, em Portugal.",
+     "10": "Após a Implantação da República, o Estado transferiu em 1911 a posse do paço, da sua cerca e das casernas anexas para a Câmara Municipal.",
+     "11": "Logo nesse ano, o conjunto foi destinado à Guarda Nacional Republicana, ao Grupo de Metralhadoras e ao Regimento de Infantaria de Reserva n.º 7, tendo este último concretizado a sua instalação na zona dos quartéis em 1912.",
+     "12": "No ano seguinte, a autarquia validou a acomodação da Repartição Agronómica e das Escolas Centrais em várias salas, cedendo ainda parcela da cerca para recreio escolar.",
+     "13": "O ano de 1914 trouxe novas valências: o edifício albergou o Distrito de Recrutamento e Reserva, serviu de asilo a espólio da Comissão de Melhoramentos, foi arrendado para acolher o Museu Distrital e passou a integrar a Escola Normal, instituição para a qual o arquitecto Ernesto Korrodi assinou, a 8 de Outubro desse mesmo ano, um projecto de adaptação de parte do andar nobre.",
+     "14": "Ainda nesta década, a Delegação Agrícola ocupou dependências em 1915 para exibir produtos e maquinaria, e a Guarda Nacional Republicana alocou ali a segunda companhia do seu Batalhão n.º 9 em 1919.",
+     "15": "Definiu-se em 1920 a partilha do conjunto edificado entre o Ministério da Guerra, do Interior e da Instrução, que distribuía os espaços pelo Museu, Biblioteca, Arquivo Distrital e pelo Grupo de Artilharia n.º 2.",
+     "16": "No entanto, em 1921, o Regimento de Artilharia Ligeira número 4 estabeleceu-se no edifício.",
+     "17": "Com a saída do arquivo e da biblioteca em 1922 e a posterior transferência da Guarda Nacional Republicana para outras instalações municipais em 1927, o regimento passou a usufruir de exclusividade na ocupação do complexo.",
+     "18": "Em Novembro de 1952, uma deliberação ministerial cedeu o complexo a título precário e gratuito ao Ministério do Exército.",
+     "19": "Contudo, em Fevereiro de 1954, formalizou-se a devolução de uma casa anexa à torre sineira para o Ministério das Finanças.",
+     "2": "Erigido no morro do castelo da respectiva cidade, o complexo serve actualmente como Comando Distrital da Polícia de Segurança Pública.",
+     "20": "Por volta de 1960, com obras embargadas na ala Norte, principiaram os diálogos interministeriais visando a substituição da estrutura militar pela Polícia de Segurança Pública.",
+     "21": "O abandono do regimento de artilharia deu-se em 1975, ano em que a edilidade acolheu transitoriamente nos velhos paços famílias de retornados oriundas das ex-colónias.",
+     "22": "À medida que os ocupantes foram sendo progressivamente realojados noutros locais, a Polícia de Segurança Pública começou em 1981 a funcionar nos aposentos devolutos.",
+     "23": "A transferência formal do edifício para a alçada do Ministério das Finanças ocorreu em 1982.",
+     "24": "Três anos depois, em 1985, a Direcção-Geral dos Edifícios e Monumentos Nacionais encetou profundas obras de beneficiação, formalizando a função actual do monumento, a de Comando Distrital da Polícia de Segurança Pública.",
+     "25": "Em Setembro de 1995, a relevância do conjunto motivou a sua proposta a Monumento Nacional no contexto do Plano Director Municipal de Leiria.",
+     "26": "O antigo paço implanta-se isoladamente, numa cota que domina visualmente a cidade.",
+     "27": "Situa-se a leste do Largo de São Pedro e da Torre Sineira, e a sul da Igreja de São Pedro.",
+     "28": "A sul do paço, numa cota inferior, localiza-se a Sé.",
+     "29": "O imóvel tem uma volumetria longitudinal e compósita, constituída por múltiplos corpos justapostos que se articulam em torno de um duplo sistema de pátios, concebidos originariamente para segregar as áreas nobres das zonas utilitárias de serviço.",
+     "3": "O monumento tem origens no ano de 1640, data em que se iniciou a edificação dos Paços Episcopais sob a égide do bispo D. Diogo de Sousa.",
+     "30": "O paço episcopal é ladeado por um troço da muralha basilar que sustém as terras do morro e na qual sobrevivem vestígios de antigas torres defensivas.",
+     "4": "A obra tomou o lugar do anterior Paço Real de São Simão, uma estrutura trecentista que albergara a câmara municipal até ao século XVI.",
+     "5": "O edifício serviu o seu propósito inicial até começo do século XIX, na altura das Invasões Francesas.",
+     "6": "Em 1807, as instalações acolheram o Corpo Militar Académico, responsável por libertar Leiria das hostes de Junot, que haviam saqueado o paço.",
+     "7": "Poucos anos depois, em 1810, o imóvel foi convertido em caserna militar, culminando no seu trágico incêndio e novo saque levado a cabo pelas tropas do General Drouet durante a terceira incursão francesa.",
+     "8": "O ressurgimento do paço ocorreu mediante empreitadas de restauro promovidas pelos prelados locais, primeiramente impulsionadas por D. Manuel de Aguiar por volta de 1811, e continuadas sob a alçada de D. João Inácio da Fonseca Manso em 1818.",
+     "9": "Instalou-se no imóvel, em Março de 1896, uma coluna volante de cavalaria pertencente à Guarda Fiscal, incumbida de cobrar o imposto real de água nos concelhos de Leiria, Pombal, Ansião e Figueiró."
+    },
+    "ref": "Q120493508"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paço Episcopal de Leiria",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q124751501",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Hospital Santo André é um hospital público do Serviço Nacional de Saúde na cidade de Leiria, em Portugal.",
+     "2": "Faz parte da Unidade Local de Saúde da Região de Leiria.",
+     "3": "O atual edifício foi inaugurado em 1995 e tam capacidade de 527 camas.",
+     "4": "O primeiro hospital de que há registo em Leiria remonta ao século XIII e denominava-se Albergaria de Nossa Senhora de Todos os Santos.",
+     "5": "Em 1544 surgiu o primeiro hospital da Misericórdia junto à Igreja da Misericórdia.",
+     "6": "Em 1800, foi inaugurado um novo hospital da Misericórdia, de iniciativa do bispo Dom Manuel de Aguiar.",
+     "7": "Após a Implantação da República, o hospital passou a ser denominado Hospital Dom Manuel de Aguiar.",
+     "8": "Em 1974, o hospital passou para a posse do Estado e recebeu a denominação de Hospital Distrital de Leira.",
+     "9": "Em 1995 foi inaugurado o atual edifício, batizado de Hospital de Santo André, tendo o anterior voltado para a posse da Misericórdia."
+    },
+    "ref": "Q124751501"
+   }
+  ],
+  "legenda": null,
+  "nome": "Hospital de Santo André",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q138547088",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O edifício da Caixa Geral de Depósitos sito em Leiria, Portugal, é um exemplar de arquitectura financeira do século XX projectado pelo arquitecto Raul Chorão Ramalho.",
+     "10": "Em resposta, o autor do projecto defendeu que a nova edificação permitiria a revitalização do sector e um ordenamento urbanístico mais eficaz.",
+     "11": "O imóvel foi finalmente inaugurado a 5 de Dezembro de 1984.",
+     "12": "O edifício apresenta uma configuração paralelepipédica de planta rectangular, assumindo-se como um elemento de transição entre duas realidades urbanas distintas.",
+     "13": "A sul, confronta-se com uma área de construção recente e incaracterística, composta por prédios de três e quatro pisos, enquanto a norte se articula com o casario antigo da zona histórica, de apenas dois pisos.",
+     "14": "A sua implantação reordenou o espaço público, estabelecendo uma ligação com os jardins e o parque que marginam o Rio Lis.",
+     "15": "A arquitectura baseia-se num entendimento organicista, onde o espaço deve possuir a maleabilidade necessária para crescer e ser alterado em função das necessidades dos serviços, limitando as estruturas fixas ao estritamente essencial.",
+     "16": "Exteriormente, a composição formal é definida pelo contraste entre quatro volumes opacos, revestidos a cantaria, e amplas superfícies envidraçadas.",
+     "17": "Os volumes fechados albergam os elementos de carácter fixo, como as caixas de escadas, os ascensores, as condutas e as instalações sanitárias.",
+     "18": "Em contrapartida, as áreas destinadas ao trabalho e ao atendimento ao público são envolvidas por caixilharia metálica em bronze ou de tonalidade aproximada.",
+     "19": "Estas fachadas transparentes encontram-se dotadas de um sistema de protecção solar composto por lâminas pivotantes, que, além da sua função técnica, conferem dinamismo plástico ao conjunto através da criação de jogos de luz e sombra.",
+     "2": "A génese do actual edifício remonta à necessidade de renovação das infra-estruturas bancárias na cidade de Leiria, tendo este projecto sido fundamental para a definição das directrizes programáticas das filiais da Caixa Geral de Depósitos.",
+     "20": "O equilíbrio entre a opacidade da pedra e a transparência do vidro reflecte a preocupação do arquitecto em harmonizar a eficácia dos serviços bancários com a singularidade do contexto urbano onde o imóvel se insere.",
+     "3": "Ocupando o lote onde outrora se situava o antigo Mercado Municipal, a sua construção implicou uma reestruturação profunda do quarteirão e da cidade envolvente.",
+     "4": "Anteriormente, entre os anos de 1940 e 1941, havia sido edificado no local um imóvel da autoria do arquitecto Luís Cristino da Silva.",
+     "5": "Contudo, em 1980, procedeu-se à sua demolição total, devido às limitações da sua organização interna, caracterizada por uma compartimentação rígida e pela presença de paredes estruturais.",
+     "6": "Embora Raul Chorão Ramalho tenha equacionado inicialmente a manutenção da estrutura preexistente, a necessidade de derrubar elementos fundamentais da edificação ditou a opção por uma construção integralmente nova.",
+     "7": "O processo de planeamento iniciou-se com um anteprojecto em 1978, sujeito a revisões sucessivas entre 1979 e 1980, levando a um projecto final executado entre 1980 e 1982.",
+     "8": "Durante este período, a equipa técnica contou com a colaboração dos arquitectos Diogo Forte Vaz, Jorge Vieira e Pedro Chorão.",
+     "9": "Em 1983, o Instituto Português do Património Cultural emitiu um parecer que alertava para o carácter impositivo do volume projectado face à baixa cércea e reduzida monumentalidade da zona histórica circundante."
+    },
+    "ref": "Q138547088"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício da Caixa Geral de Depósitos",
+  "tipo": "monumento"
+ }
+]

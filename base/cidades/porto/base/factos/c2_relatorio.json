@@ -1,0 +1,71 @@
+{
+  "avisos_total": 29,
+  "entidades_com_factos": 340,
+  "entidades_sem_factos": [
+    "porto-pdm:civ:1776"
+  ],
+  "factos_entrada": 930,
+  "factos_ok": 907,
+  "lotes_acima_20pc": [],
+  "lotes_sem_lote": [],
+  "lotes_sem_saida": [],
+  "por_faceta": {
+    "antes": 26,
+    "arquitectura": 283,
+    "curiosidade": 157,
+    "economia": 19,
+    "gente": 84,
+    "historia": 313,
+    "nome": 25
+  },
+  "por_fonte": {
+    "porto-pdm": 666,
+    "wikipedia": 241
+  },
+  "por_metodo": {
+    "llm:haiku-5.5": 907
+  },
+  "rejeitados_por_motivo": {
+    "ano_futuro": 3,
+    "nome": 61,
+    "numero_sem_ano": 1
+  },
+  "saida_invalida": [],
+  "taxa_por_lote": {
+    "lote-001": 0.0345,
+    "lote-002": 0.0,
+    "lote-003": 0.0,
+    "lote-004": 0.0,
+    "lote-005": 0.0,
+    "lote-006": 0.0,
+    "lote-007": 0.0,
+    "lote-008": 0.0,
+    "lote-009": 0.0,
+    "lote-010": 0.0,
+    "lote-011": 0.0,
+    "lote-012": 0.0,
+    "lote-013": 0.0,
+    "lote-014": 0.0333,
+    "lote-015": 0.0,
+    "lote-016": 0.0345,
+    "lote-017": 0.0,
+    "lote-018": 0.0,
+    "lote-019": 0.0,
+    "lote-020": 0.0333,
+    "lote-021": 0.0,
+    "lote-022": 0.0,
+    "lote-023": 0.0,
+    "lote-024": 0.1333,
+    "lote-025": 0.069,
+    "lote-026": 0.1333,
+    "lote-027": 0.0,
+    "lote-028": 0.0345,
+    "lote-029": 0.0,
+    "lote-030": 0.0,
+    "lote-031": 0.0,
+    "lote-032": 0.1071,
+    "lote-033": 0.0345,
+    "lote-034": 0.1379,
+    "lote-035": 0.0
+  }
+}

@@ -1,0 +1,363 @@
+[
+ {
+  "entidade": "wd:Q10300305",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja da Venerável Ordem Terceira de São Francisco, ou Igreja dos Terceiros de São Francisco, é uma igreja situada entre a Igreja de São Francisco e a Casa do Despacho da Ordem Terceira de São Francisco, na freguesia atual de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, na cidade do Porto, em Portugal.",
+     "2": "A Igreja da Venerável Ordem Terceira de São Francisco foi construída em virtude do desejo da irmandade em erguer uma igreja com maiores dimensões, correspondendo assim ao número de devotos que afluíam ao templo anterior.",
+     "3": "Esta Igreja é herdeira de dois espaços sacros anteriores, a Capela de Santa Isabel, cuja pertença à VOTSF do Porto datará de 25 de novembro de 1638, e a primeira Igreja da Rainha Santa Isabel, cuja construção decorreu entre 1677 e 1690.",
+     "4": "A nova Igreja começou a ser construída no final do Século XVIII e representa o início de uma nova arquitetura classicista religiosa no Porto.",
+     "5": "Igreja de estilo neoclássico, a primeira deste estilo na cidade do Porto, iniciou-se a sua construção no ano de 1792 sob a direcção do italiano Luigi Chiari, o que explica a influência do estilo clássico italiano.",
+     "6": "A Igreja está adossada à Casa do Despacho, cuja planta foi desenhada por Nasoni e foi construída antes da igreja, no lugar onde existia um albergue para irmãos pobres e o primeiro da cidade para assistência a mulheres.",
+     "7": "Foi destruída por um incêndio em 1746, tendo sida recuperada ainda no mesmo ano.",
+     "8": "Actualmente está nela instalado o Museu da Venerável Ordem Terceira de S. Francisco, de cujo percurso museológico faz parte a Igreja, onde podemos ver, no seu subsolo, o cemitério, ou catacumbas, usado pelos franciscanos para enterrar os membros da irmandade até novembro de 1845, data da Lei de Saúde que proibiu os enterramentos em igrejas.",
+     "9": "A Igreja da Venerável Ordem Terceira de São Francisco encontra-se incluída na Zona Histórica da Cidade do Porto e no Centro Histórico da Cidade do Porto, e incluída na Zona Especial de Protecção da Igreja de São Francisco e da Casa do Infante."
+    },
+    "ref": "Q10300305"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja da Venerável Ordem Terceira de São Francisco",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300788",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Igreja composta por nave, capelas laterais e capela-mor, com dois corpos laterais acrescentados para uso da Confraria do Santíssimo Sacramento e sacristia.",
+     "10": "De 1888 datam os azulejos da Fábrica de Massarelos, existentes na frontaria e nas torres desta igreja.",
+     "11": "De 1942, os painéis cerâmicos.",
+     "12": "No interior o teto da nave é abobadado de caixotões e o da capela-mor estucado e pintado.",
+     "13": "Tem capelas laterais com figuração destacando-se, no conjunto, as talhas, as pinturas, as esculturas e o altar-mor onde está uma tela de grandes dimensões com o tema do Santíssimo Sacramento e a morte de São Martinho.",
+     "14": "Em documentos medievais consta a referência a um templo em Lordelo do Ouro, dedicado a São Martinho.",
+     "15": "Em 1764, o Capitão da Marinha Mercante António Peixoto Guimarães, em terreno que se diz ser o mesmo do anterior templo, financia a edificação da atual igreja.",
+     "16": "Ficando a sua construção incompleta, em 1867 Francisco Ferreira da Silva financia as obras em falta.",
+     "17": "O Santíssimo Sacramento, então residente na Capela de Santa Catarina, é para aqui transladado no ano de 1764.",
+     "18": "Igreja que constitui uma referência para a identidade da freguesia de Lordelo do Ouro.",
+     "2": "A sua fachada apresenta duas torres sineiras e cinco registos entre grossas pilastras de granito.",
+     "3": "Partindo de um embasamento, no registo central, o conjunto decorativo em cantaria da porta de entrada é sobrepujado, no segundo nível, por um nicho de arco de volta perfeita encimado a frontão.",
+     "4": "No nicho está uma figura de São Martinho ladeada à esquerda por um registo com Maria da Assunção e à direita por outro com José e Jesus.",
+     "5": "Neste nível, quatro janelas acompanham o conjunto central, duas de cada lado, engradadas e emolduradas por modinaturas recortadas.",
+     "6": "Lateralmente, nas fachadas das torres surgem dois outros registos, um de São João Batista e outro de São Martinho.",
+     "7": "Na frente segue um entablamento composto por frisos e uma forte cornija que unificam a largura da fachada, dando lugar a uma alta empena de cunhais curvos onde, entre duas pilastras, se abre um grande óculo.",
+     "8": "O conjunto é rematado por cornija recortada com dois fogaréus laterais e cruz sobre acrotério ao centro.",
+     "9": "Esta empena é emoldurada pelas duas torres sineiras com relógios nas faces principais e laterais onde, após a cornija, se abrem vãos com os sinos em todas as faces."
+    },
+    "ref": "porto-pdm:civ:759"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São Martinho de Lordelo ou Igreja de Lordelo do Ouro, localiza-se na freguesia de Lordelo do Ouro, na cidade do Porto, em Portugal.",
+     "2": "Situada na Rua das Condominhas, a construção da igreja foi iniciada em 1764, sobre uma capela mais pequena.",
+     "3": "A igreja, que esteve integrada no Padroado Real, só ficou completa em 1867, com a construção da torre sineira.",
+     "4": "As obras foram atrasadas compreensivelmente, quer pelas Invasões Francesas, quer pelo drama do Cerco do Porto.",
+     "5": "O orago, São Martinho, está presente num nicho por cima da porta principal.",
+     "6": "Em 1888, a frontaria e as torres sineiras foram cobertas de azulejos, obra da já desaparecida Fábrica de Cerâmica de Massarelos.",
+     "7": "O corpo da igreja só viria a ser igualmente revestido em 1949, tendo sido ainda remodelado em 1982."
+    },
+    "ref": "Q10300788"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Martinho de Lordelo",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300804",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São Nicolau é uma Igreja, localizada na freguesia do mesmo nome, na cidade do Porto, em Portugal.",
+     "10": "Na sacristia, encontram-se várias obras de arte e valiosas peças de ourivesaria.",
+     "11": "Os arcazes, que vieram de Hamburgo, em 1817, têm os puxadores em bronze.",
+     "12": "Das peças de ourivesaria destacam-se um cálice do século XVI, com tintinábulos, uma píxide rococó, de prata, com legenda na base, um cálice em prata dourada, também rococó, e dois gomis com as respectivas salvas, do século XVIII, da autoria do ourives portuense Domingos Sousa Coelho.",
+     "13": "Em 1832 foi acrescentado um adro gradeado para a protecção das sepulturas e em 1861 cobriu se a frontaria com azulejos.",
+     "2": "Com a necessidade de melhorar a administração da cidade do Porto, em finais do século XVI, a única freguesia então existente, a de Santa Maria da Sé, foi dividida em quatro pelo bispo do Porto, Marcos de Lisboa: Sé, Vitória, São Nicolau e São João Baptista de Belomonte, sendo esta última extinta e repartida entre Vitória e São Nicolau.",
+     "3": "Inicialmente efectuados numa pequena ermida do século XIII os serviços religiosos da freguesia de São Nicolau tinham necessidade de um espaço maior tendo sido para isso demolida a ermida para dar lugar à Igreja de São Nicolau em 1671.",
+     "4": "A Igreja de São Nicolau sofreu um incêndio em 1758.",
+     "5": "A sua reconstrução, concluída em 1762, em estilo misto neoclássico e barroco, é da autoria de Frei Manuel de Jesus Maria e foi executada durante o bispado de D. Frei António de Sousa.",
+     "6": "No alto da fachada, encontra-se um frontão cortado por um nicho, com a imagem calcária do padroeiro.",
+     "7": "O interior do templo, de uma só nave, é coberto com abóbada em tijolo.",
+     "8": "O retábulo, em talha dourada rococó, é da autoria de Frei Manuel de Jesus Monteiro.",
+     "9": "O painel é do pintor João Glama."
+    },
+    "ref": "Q10300804"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Nicolau",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300835",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Barroca, tem planta em cruz latina de uma só nave, e torre sineira adossada à esquerda.",
+     "10": "Neste templo, além das cantarias lavradas e outras decorações, exteriores e interiores, salientam-se os azulejos da Fábrica de Santo António do Vale da Piedade, a talha dourada dos entalhadores António Gomes e Caetano da Silva Pinto, douramentos de Francisco Barbosa Monteiro, e o tríptico da capela do Espírito Santo, atribuído ao pintor flamengo Van Orley.",
+     "11": "Refere a lenda que esta igreja terá sido fundada por S. Basílio, o primeiro Bispo do Porto.",
+     "12": "O templo inicial datará, eventualmente, do século XIII, tendo sido reformado no ano de 1672 pelo bispo D. Nicolau Monteiro.",
+     "13": "Em 1740, o templo então existente terá sido demolido e reedificada a atual igreja, restando da anterior a capela-mor e os extremos do transepto.",
+     "14": "Dedicada a S. Pedro, é de arquitetura barroca, lembrando as igrejas de Nossa Senhora da Vitória ou de S. Nicolau.",
+     "2": "Com capela-mor orientada a nascente, a fachada principal, revestida a azulejo de padrão.",
+     "3": "Nesta, altas pilastras limitam os extremos dos volumes.",
+     "4": "No primeiro nível, abre-se a porta ao centro, entre pilastras que acompanham em altura as anteriores, de verga reta e encimada por um frontão triangular interrompido.",
+     "5": "De cada lado, dois grandes ornatos barrocos.",
+     "6": "Ao centro, sobrepuja o frontão um janelão engradado, em modinaturas de pedra recortadas, coroado por um emblema papal, composto por tiara, cruz e as chaves de S. Pedro.",
+     "7": "Remata os três registos da fachada, um entablamento composto por frisos e cornija inserida num frontão triangular onde, ao centro, está inscrito “DIVO PEDTRO DICATA”.",
+     "8": "Acima, quatro grandes vasos surgem na verticalidade das pilastras e, ao centro, uma cruz em pedra.",
+     "9": "No interior, revestido a azulejo de padrão, a seiscentista capela-mor está integralmente revestida a talha dourada, em estilo nacional."
+    },
+    "ref": "porto-pdm:civ:479"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São Pedro de Miragaia localiza-se na freguesia de Miragaia, na cidade e Distrito do Porto, em Portugal.",
+     "10": "Os arménios que trouxeram a relíquia ficaram por cá a residir, em Miragaia, na depois chamada rua dos Arménios ou Rua da Arménia.[carece de fontes]?",
+     "11": "Em 1672, o bispo Nicolau Monteiro reformou a igreja.",
+     "12": "Em 1740, foi parcialmente demolida, aproveitando-se na actual construção só a capela-mor e o transepto.",
+     "13": "A fachada tem um portal com frontão e um grande janelão gradeado e é rematada por um frontão triangular com a legenda «Divo Petro Dicata» (Dedicada a S. Pedro) e encimado por uma cruz.",
+     "14": "As paredes foram revestidas de azulejos entre 1863 e 1876.",
+     "15": "A nave única da igreja é enriquecida apenas pelo altar de talha dourada dedicado a Nossa Senhora do Carmo e que pertenceu à igreja do extinto e arruinado Convento de Monchique e pelo altar de Santa Rita, do século XVII.",
+     "16": "A capela-mor é revestida de talha reforçada com elementos vindos de Monchique.",
+     "2": "Em sua origem Miragaia foi uma terra de pescadores, e o seu orago é o santo pescador, São Pedro.",
+     "3": "A igreja de São Pedro de Miragaia atual é a mais recente de várias outras naquele mesmo local desde a Idade Média.",
+     "4": "Em 1453, Constantinopla, cidade governada por cristãos, cai às mãos dos turcos.",
+     "5": "Então, alguns cristãos de origem arménia embarcaram e fugiram da cidade, atravessando todo o Mar Mediterrâneo e aportando no Douro.",
+     "6": "Então, desembarcando com uma carga muito valiosa, foram à Igreja de Miragaia e entregaram o que traziam, o que haviam salvo aos turcos: as relíquias de São Pantaleão, uma carga muito valiosa, numa época de fé como foi aquele século XV.",
+     "7": "As relíquias do santo foram depositadas na igreja e alvo da devoção popular, até que o bispo Diogo de Sousa, décadas depois, as transladou para a Sé.",
+     "8": "Foi feito padroeiro da cidade, a par com Nossa Senhora de Vandoma.",
+     "9": "Ainda lá está, num cofre de prata, tendo apenas ficado em Miragaia um braço."
+    },
+    "ref": "Q10300835"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Pedro de Miragaia",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300891",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja do Carmo ou Igreja da Venerável Ordem Terceira de Nossa Senhora do Carmo, localiza-se no cruzamento entre a Praça de Carlos Alberto e a Rua do Carmo, nas proximidades da Igreja e Torre dos Clérigos, na freguesia portuguesa da Vitória cidade do Porto.",
+     "10": "Por uma pequena quantia (3,5 euros) realiza-se através da Casa Escondida uma visita à Casa, Igreja, Catacumbas (de pequenas dimensões), Salão Nobre, Sala dos Paramentos e Sacristia, permitindo um vislumbre ao rico património móvel e imóvel da Ordem, que inclui pinturas, esculturas, vestes litúrgicas e relíquias.",
+     "11": "Parte do bilhete apoia o restauro de bens patrimoniais da Ordem.",
+     "12": "Esta visita é possível de Terça a Domingo entre as 10 e as 18 horas; às segundas inicia-se às 12 e termina às 18.",
+     "13": "Não é possível a realização do circuito completo sempre que há missa (todos os dias às 9:30 e 15 horas), rosário (todos os dias às 14:30) ou casamento (esporadicamente e sob marcação), mantendo-se nessas alturas a possibilidade de visitar a Casa Escondida pelo preço de 2 euros por pessoa.",
+     "14": "Realizam também visitas guiadas mediante marcação.",
+     "15": "A fachada apresenta, em lugar de relevo, Santa Ana, a quem a Ordem Carmelitana professava grande devoção, porque, segundo as crónicas, apareceu a um grupo de Carmelitas dos primeiros tempos.",
+     "16": "É também a patrona desta igreja.",
+     "17": "Dois nichos que ladeiam a porta de entrada albergam as imagens dos profetas Elias e Eliseu, os dois modelos mais representativos da Ordem.",
+     "18": "No corpo superior da frontaria, coruchéus e esculturas das figuras dos quatro Evangelistas, revelando influências do estilo “barroco Italiano” criado por Nicolau Nasoni.",
+     "19": "A fachada lateral da Igreja do Carmo está revestida por um grandioso painel de azulejos, representando cenas alusivas à fundação da Ordem Carmelita e ao Monte Carmelo.",
+     "2": "De estilo barroco/rococó, foi construída na segunda metade do século XVIII, entre 1756 e 1768, pela Ordem Terceira do Carmo, sendo o projecto do arquitecto José Figueiredo Seixas.",
+     "20": "A composição foi desenhada por Silvestre Silvestri, pintada por Carlos Branco e executada nas fábricas do Senhor do Além e da Torrinha, em Vila Nova de Gaia, e datados de 1912.",
+     "21": "No interior da Igreja do Carmo, destaca-se a excelente talha dourada nas capelas laterais e no altar-mor, a estatuária e diversas pinturas a óleo.",
+     "22": "O seu programa iconográfico relaciona-se com a Paixão, um dos temas característicos dos Carmelitas.",
+     "23": "Neste caso, as imagens esta dispostas segundo um percurso descendente, a partir do lado da Epístola: Agonia no Horto, Prisão do Senhor, Flagelação, Senhor da Cana Verde, Ecce Homo, Senhor a Caminho do Calvário.",
+     "24": "Conclui na Crucificação: cruz do altar-mor e com a pintura da Ressurreição de Cristo, no tecto.",
+     "3": "A construção do hospital começou mais tarde, ficando concluído em 1801.",
+     "4": "Esta igreja foi edificada num terreno contíguo à Igreja dos Carmelitas, do lado oeste, cedido à Ordem em 1752.",
+     "5": "Por não ser então permitida a construção de duas Igrejas juntas, foi edificada entre ambas a chamada Casa Escondida do Porto que separa as duas igrejas e tem pouco mais de 1 metro e meio de largura.",
+     "6": "Foi classificada como Monumento Nacional a 3 de Maio de 2013, em conjunto com a Igreja dos Carmelitas adjacente.",
+     "7": "Em anos recentes a Ordem do Carmo procurou abrir o seu vasto património à visita do público.",
+     "8": "Inicialmente abriu a \"Casa Escondida\", considerada por guias locais como a \"Casa mais estreita da cidade do Porto\", e uma das mais estreitas do país.",
+     "9": "Foi abrindo pouco a pouco novos espaços do seu recheio, estando hoje em dia disponível a visita ao Circuito Turístico da Ordem do Carmo."
+    },
+    "ref": "Q10300891"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja do Carmo",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300937",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1924, a Confraria do Santíssimo Sacramento apresenta um primeiro pedido para construção da sua igreja que depois abandona.",
+     "2": "Mais tarde, em 1931, com projeto dos arquitetos Korrodi, a construção é retomada.",
+     "3": "Composta por nave, capela-mor, sacristias e edifício anexo, este templo apresenta uma arquitetura de gosto Déco com vitrais de Ricardo Leone nas janelas das paredes laterais.",
+     "4": "Sede da Paróquia do Santíssimo Sacramento, criada em 1927 para acolher o cada vez maior número de fiéis desta área da Boavista."
+    },
+    "ref": "porto-pdm:civ:1235"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A igreja do Santíssimo Sacramento de Massarelos (Porto, Portugal) data da primeira metade do século XX e é a sede da paróquia do Santíssimo Sacramento, freguesia de Massarelos, na cidade do Porto.",
+     "2": "Teve um primeiro projecto, mas este foi abandonado por falta de verbas, tendo sido apenas construída a capela-mor.",
+     "3": "Em 1931, os arquitectos Korrodi retomaram o projecto, observando-o com olhos diferentes, mais de acordo com as novas modas arquitectonicas dos anos 30.",
+     "4": "O corpo da igreja foi inaugurado em 15 de Maio de 1938, sendo que a grande novidade estava no tratamento das paredes laterais, rasgadas com enormes janelas guarnecidas de vitrais de Ricardo Leone.",
+     "5": "A capela-mor da igreja foi ainda enriquecida com um retábulo de madeira, inaugurado em 13 de Agosto de 1939.",
+     "6": "«Paróquia do Santíssimo Sacramento»"
+    },
+    "ref": "Q10300937"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja do Santíssimo Sacramento",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300948",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja dos Carmelitas ou Igreja dos Carmelitas Descalços localiza-se na freguesia da Vitória, na cidade do Porto, em Portugal.",
+     "10": "O corpo superior contém três janelões, sendo o central de forma retangular e os dois laterais com a forma de trapézio retangular.",
+     "11": "A rematar a fachada um frontão triangular encimado por balaústres.",
+     "12": "Possui uma torre sineira do lado esquerdo, revestida a azulejos monocromáticos da cor azul, rematada por uma cúpula em forma de bolbo.",
+     "13": "O interior da Igreja dos Carmelitas é de planta de cruz latina, com uma única nave, com seis capelas laterais e um nártex na entrada.",
+     "14": "Destaca-se a talha dourada, de estilo barroco e rococó, nas capelas laterais e no altar-mor.",
+     "15": "O desenho do retábulo principal é da autoria de Joaquim Teixeira de Guimarães e a execução de José Teixeira Guimarães.",
+     "2": "Começou a ser construída em 1616 e ficou concluída em 1628.",
+     "3": "A decoração do interior só viria a ficar pronta em 1650.",
+     "4": "Foi classificada como Monumento Nacional a 3 de Maio de 2013, em conjunto com a Igreja do Carmo edificada posteriormente a partir de 1752 estando ambas as Igrejas unidas pela chamada Casa Escondida do Porto com pouco mais de um metro de largura.",
+     "5": "A igreja pertencia ao extinto convento, hoje ocupado pela Guarda Nacional Republicana.",
+     "6": "Com a autorização de D. Filipe II de Portugal, os religiosos da Ordem Terceira dos Carmelitas iniciam em 1616 a construção do convento.",
+     "7": "A primeira fase fica concluída em 1622, ano em que os Carmelitas se instalam no local.",
+     "8": "Entre 1632 e 1633 são assentes o retábulo-mor e o sacrário.",
+     "9": "A fachada de cantaria granítica, possui três entradas com arcos de volta perfeita, encimadas por igual número de nichos, com as imagens de São José, Santa Teresa de Jesus e de Nossa Senhora do Carmo ao centro."
+    },
+    "ref": "Q10300948"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja dos Carmelitas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10300949",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De traço atribuído a Domingos Nunes, é de nave única com capela-mor retangular.",
+     "10": "A fachada, no segundo e terceiro nível, encontra-se revestida a azulejos pintados, da autoria de Jorge Colaço, com cenas alusivas à vida de Santo António e simbólica religiosa.",
+     "11": "Em cantaria lavrada, destaca-se na frontaria os azulejos pintados da autoria de Jorge Colaço, os vitrais dos janelões, com representações de Nossa Senhora da Conceição, da Sagrada Família e de Nossa Senhora da Soledade, da Fábrica Antunes, da autoria de Robert Léone e executados por F. Mendes de Oliveira.",
+     "12": "No interior salienta-se as pinturas murais da capela-mor, de Acácio Lino, guarda-vento, porta principal e janelas laterais de Rogério de Azevedo, um painel de Joaquim Rafael e outro de Marques de Oliveira, entre outros pormenores decorativos e de culto.",
+     "13": "Em terreno no Campo das Hortas, comprado e depois doado, em 1657, à Câmara do Porto pela Confraria de Santo António de Lisboa, é iniciada a construção de uma capela com o objetivo de servir de sede à referida confraria que nunca lá se instalou.",
+     "14": "Em 1680, a Câmara doa-a aos padres da Congregação de S. Filipe Nery dos Clérigos Reformados do Oratório, em conjunto com o terreno necessário para a construção de um convento.",
+     "15": "A edificação da nova igreja é iniciada em 1693 e terminada em 1703.",
+     "16": "A igreja foi ocupada durante o Cerco do Porto e, em 1834, é vendido a um particular o convento, a sacristia e a torre.",
+     "17": "A igreja é então cedida à Confraria de Santo António de Lisboa que a reabre ao público.",
+     "2": "Barroca, apresenta na fachada um primeiro nível em cantaria de pedra de granito, com portal ao centro flanqueado por duas janelas inseridas num arranjo composto por pilastras nas ombreiras, cornija e frontão cimbrado interrompido, decorado por rolos e volutas.",
+     "3": "O portal abre-se em volta perfeita, entre pilastras almofadadas que terminam em cornija.",
+     "4": "Expressivos gradeamentos compostos por dois metais completam estes três vãos.",
+     "5": "Acima corre um entablamento com cornija, tendo ao centro outro frontão cimbrado interrompido por uma pedra de armas.",
+     "6": "Neste segundo nível, entre altas pilastras de pedra, definem-se três janelões enquadrados por molduras de granito, preenchidas por azulejo de padrão amarelo, com cartelas e frontões cimbrados.",
+     "7": "Corre novo entablamento com cornija saliente dando lugar, no terceiro nível, a um frontão triangular, rematado por pirâmides.",
+     "8": "No tímpano deste, está um nicho com a imagem de Santo António de Lisboa, flanqueado por pilastras encimadas por frontão cimbrado, com uma janela e uma urna de cada lado.",
+     "9": "Encima a igreja uma cruz em pedra."
+    },
+    "ref": "porto-pdm:civ:1539"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja dos Congregados situa-se na Praça de Almeida Garrett, na cidade do Porto, em Portugal.",
+     "2": "A igreja foi construída em 1703 num local onde existia uma capela dedicada a Santo António, datada de 1662, que foi destruída alguns anos antes para a construção da igreja.",
+     "3": "Estava anexa ao Convento da Congregação do Oratório.",
+     "4": "Na capela da Sagrada Família encontra-se o túmulo do corpo mumificado, ricamente vestido do Papa São Clemente, mártir.",
+     "5": "O único Papa que repousa longe do Vaticano.",
+     "6": "Foi identificado pelo professor Paulo de Souza Pinto, historiador e licenciado pela Universidade do Porto.",
+     "7": "A capela-mor foi reconstruída no século XIX e recebeu as pinturas murais de Acácio Lino, já os azulejos de sua fachada são de autoria de Jorge Colaço e os vitrais de Robert Léone e datam de 1920."
+    },
+    "ref": "Q10300949"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja dos Congregados",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q10305543",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Jardim Botânico do Porto situa-se nos jardins da Quinta do Campo Alegre ou Casa dos Andresen, na freguesia de Lordelo do Ouro, na cidade do Porto, Portugal.",
+     "10": "Com a criação da Via de Cintura Interna e dos acessos ao Centro Desportivo Universitário do Porto, a quinta perde 8 dos seus 12 hectares.",
+     "11": "Em compensação, junta-se a este jardim a Quinta dos Burmester, com 1,8 hectares.",
+     "12": "Sophia de Mello Breyner viveu nesta casa uma parte significativa da sua infância e juventude.",
+     "13": "O seu primo e escritor Ruben A. cresceu também nesta casa.",
+     "14": "Na obra Histórias da Terra e do Mar, de Sophia de Mello Breyner, há um conto dedicado à história da vida da família de Sophia (Saga), onde se descreve a casa e a quinta: Tudo na casa era desmedidamente grande (…) até ao enorme átrio (…) no qual se podia armar o esqueleto da baleia que há anos repousava empacotado em numerosos volumes, nas caves da Faculdade de Ciências.",
+     "15": "Até 2010 o edifício foi parte da Faculdade de Ciências da Universidade do Porto.",
+     "16": "Em 2017, na Casa Andresen abriu a Galeria da Biodiversidade do Museu de História Natural e da Ciência da Universidade do Porto, um museu da rede ciência viva, sobre a vida na terra, a evolução e biodiversidade.",
+     "17": "A exposição apresenta um conjunto de 49 módulos expositivos e instalações, muitos dos quais desenvolvidos ou adaptados especificamente para a sua exposição permanente, que se organizam em 15 temas principais através dos quais se abordam os mais variados aspectos da diversidade biológica e cultural existente.",
+     "18": "O Jardim Botânico actualmente inclui: Um jardim histórico composto por três partes distintas (Roseiral, Jardim dos Jotas e Jardim do Peixe), separadas por Camélias, Dois lagos, um dos quais com nenúfares, Estufas, incluindo uma de cactos e outra de plantas tropicais, Um jardim de cactos e outras plantas suculentas, Espaços de árvores centenárias e variadas espécies vegetais raras e/ou exóticas.",
+     "2": "Em 1895, João Henrique Andresen adquire a Quinta do Campo Alegre.",
+     "3": "Será este comerciante de vinho do Porto que recupera os jardins, impondo o estilo romântico dominante na época.",
+     "4": "Dois membros desta ilustre família da burguesia portuense tornaram-se escritores famosos: Sophia de Mello Breyner e Ruben A. Este último viveu mesmo na Quinta do Campo Alegre, sendo as suas memórias um importante registo histórico da época.",
+     "5": "Com a morte da matriarca da família, o jardim ficou ao abandono.",
+     "6": "O Estado tomará posse da quinta em 1949, convertendo-a em 1951 no Jardim Botânico do Porto.",
+     "7": "A sua gestão é desde então assegurada pela Faculdade de Ciências do Porto e pelo Instituto de Botânica Gonçalo Sampaio (entretanto já extinto).",
+     "8": "O atual responsável pelo Jardim é o Professor Paulo Farinha Marques, sucedendo a uma descendente dos Andresen, a Arquitecta Paisagista Teresa Andresen.",
+     "9": "Entre os anteriores diretores contam-se os Professores Barreto Caldas da Costa, Roberto Salema e Arnaldo Rozeira."
+    },
+    "ref": "Q10305543"
+   }
+  ],
+  "legenda": null,
+  "nome": "Jardim Botânico do Porto",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q10306385",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Os Jardins do Palácio de Cristal são um aprazível espaço verde localizado na freguesia de Massarelos, na cidade do Porto, Portugal, a partir do qual se desfrutam deslumbrantes panorâmicas do rio Douro e do mar.",
+     "10": "Nas proximidades surgem sete magníficos exemplares de palmeiras da Califórnia.",
+     "11": "Contíguos aos Jardins do Palácio de Cristal estão o Museu Romântico e o Solar do Vinho do Porto, ambos na Quinta da Macieirinha.",
+     "12": "Muito próximo encontra-se, também, a Quinta Tait, com jardins recheados de colecções de rosas, camélias, brincos-de-princesa e um majestoso Liriodendrum tulipifera que circundam a Casa Tait.",
+     "13": "A 23 de Junho de 2009, foi aprovado um plano de reconversão do Pavilhão Rosa Mota que previa a construção de um novo edifício para congressos empresariais na zona onde se situa o lago.",
+     "14": "Esta obra foi alvo de contestação, tendo-se formado um Movimento de Defesa dos Jardins do Palácio.",
+     "15": "Em 2013 o plano foi abandonado.",
+     "2": "Estes jardins românticos foram projectados na década de 1860 pelo paisagista alemão Émile David, para envolver o então Palácio de Cristal, substituído pelo Pavilhão Rosa Mota na década de 1950.",
+     "3": "Os Jardins do Palácio de Cristal incluem o chamado Jardim Emílio David que possui belos exemplares de rododendros, camélias, araucárias, ginkgos e faias, para além de fontes e estátuas alegóricas às estações do ano.",
+     "4": "A Avenida das Tílias constitui o eixo mais marcante deste parque e está ladeada pela Biblioteca Municipal Almeida Garrett (onde se situa a Galeria do Palácio), pela Concha Acústica e pela Capela de Carlos Alberto da Sardenha (edificada em 1849 pela princesa de Montléart).",
+     "5": "Perto situam-se um restaurante e uma esplanada com vista para o lago.",
+     "6": "Nesta avenida e noutros locais encontram-se estratégicos miradouros que proporcionam vistas panorâmicas do rio Douro e da cidade.",
+     "7": "É ao fundo desta avenida que encontramos a capela que a princesa de Montléart mandou erguer em homenagem ao seu irmão, o Rei Carlos Alberto.",
+     "8": "Os jardins temáticos estão também representados, nomeadamente pelo Jardim das Plantas Aromáticas, o Jardim das Medicinais, o Jardim das Cidades Geminadas (inaugurado em 2009) e ainda o Jardim dos Sentimentos (inaugurado em 2007), onde se encontra a estátua Dor de Teixeira Lopes.",
+     "9": "Outros espaços aprazíveis são o Bosque, a Avenida dos Castanheiros-da-Índia e o Jardim do Roseiral que está enriquecido com significativos elementos do património artístico da cidade."
+    },
+    "ref": "Q10306385"
+   }
+  ],
+  "legenda": null,
+  "nome": "Jardins do Palácio de Cristal",
+  "tipo": "jardim"
+ }
+]

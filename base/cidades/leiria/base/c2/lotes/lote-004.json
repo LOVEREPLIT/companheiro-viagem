@@ -1,0 +1,128 @@
+[
+ {
+  "entidade": "wd:Q76956778",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja do Espírito Santo é um templo religioso em estilo barroco situado na cidade de Leiria, Portugal.",
+     "10": "Adossada à estrutura, é visível uma cimalha que poderá corresponder a uma antiga entrada para a cerca conventual ou da igreja.",
+     "11": "O templo apresenta uma planta rectangular e uma fachada de feição barroquista, caracterizada pela sobriedade e organização simétrica.",
+     "12": "O frontispício encontra-se dividido em três corpos delimitados verticalmente por pilastras.",
+     "13": "O corpo central é rasgado por um portal, encimado por um frontão triangular truncado, e ladeado por janelões de vergas curvas e tabelas emolduradas, elementos decorativos que se repetem nos corpos laterais.",
+     "14": "O alçado é rematado superiormente por um frontão ondulado, vazado por um óculo central, conferindo dinamismo ao conjunto.",
+     "15": "Sobre os corpos laterais, erguem-se as torres sineiras.",
+     "16": "O interior da igreja desenvolve-se numa nave única, ampla e bem iluminada, coberta por um tecto de esteira que ostenta um escudo na sua zona central.",
+     "17": "O espaço é antecedido por duas pias de água benta que ladeiam a entrada principal e dispõe de um coro alto e um púlpito.",
+     "18": "A capela-mor, profunda e abobadada, encontra-se separada do corpo da igreja por uma balaustrada e o acesso à mesma efectua-se através de um arco triunfal de volta perfeita, o qual arranca de pilastras marmóreos.",
+     "19": "No transepto, encontram-se dispostos dois altares laterais.",
+     "2": "Trata-se da reconstrução setecentista de uma antiga estrutura medieval, entre a Fonte das Três Bicas e o Mercado Santana.",
+     "20": "Ao nível do património móvel e integrado, o templo guarda um espólio significativo, onde sobressaem os trabalhos de talha dourada nos altares e a imaginária do século XVI, com especial destaque para uma escultura em pedra representando a Santíssima Trindade.",
+     "21": "Nas paredes laterais, junto ao portal principal, figuram os já mencionados painéis de azulejos quinhentistas recuperados do subsolo.",
+     "3": "O monumento tem origens no período medieval, tendo sido fundado no ano de 1268.",
+     "4": "A primitiva ermida, sob a mesma invocação, integrava um complexo assistencial que incluía uma albergaria e um hospital, erigidos nas imediações dos muros da cerca do antigo Convento de Santa Ana.",
+     "5": "A estrutura que hoje se observa não corresponde, contudo, à edificação original do século XIV, mas sim ao resultado de uma profunda campanha de reconstrução levada a cabo no século XVIII, que lhe conferiu a actual traça de estilo barroco.",
+     "6": "No decurso da sua história material, destaca-se a intervenção de José Amaro Dias de Campos, identificado como o autor de um dos sinos.",
+     "7": "Arqueologicamente, é relevante notar que, sob o pavimento actual, foram encontrados dois registos de azulejos datados do século XVI, os quais foram preservados e integrados na estrutura visível.",
+     "8": "A igreja encontra-se implantada num largo onde coabita com outros elementos patrimoniais, nomeadamente a Fonte das Três Bicas e o edifício do Hotel Liz.",
+     "9": "Na sua proximidade situa-se o Mercado de Sant’Ana e subsiste ainda um antigo paço."
+    },
+    "ref": "Q76956778"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja do Espírito Santo",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q8342841",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Sé de Leiria ou Igreja de Nossa Senhora da Assunção é um templo quinhentista de estilo maneirista localizado no centro da cidade de Leiria, distrito de Leiria, Portugal.",
+     "10": "Contudo, os trabalhos de construção da catedral iniciaram-se efectivamente em Agosto de 1559, já sob a prelatura do Bispo D. Frei Gaspar do Casal e a administração do deão Luís de Araújo de Barros.",
+     "11": "A obra foi dirigida por Afonso Álvares (a traça poderá, no entanto, ser de Miguel de Arruda, sogro de Afonso Álvares).",
+     "12": "Para o financiamento da obra, Frei Gaspar do Casal obteve, em 1557, a quantia de 140 ducados.",
+     "13": "A construção avançou a bom ritmo e por fases: em 1560 realizava-se o primeiro sepultamento; a capela-mor, cuja cobertura esteve a cargo de Baltasar Álvares, provável sobrinho de Afonso Álvares, estava terminada em 1569.",
+     "14": "No ano seguinte, iniciava-se a construção do corpo da igreja, que se finalizava em 1572 com a edificação da fachada.",
+     "15": "A cobertura da igreja foi concluída em Agosto de 1573.",
+     "16": "Assim, em 1574, dava-se por terminado o edifício na sua generalidade, reunindo as condições para a sagração da nova Catedral e a transferência do Cabido.",
+     "17": "Não obstante a sagração, o complexo estava longe de estar concluído, faltando executar dependências fundamentais como a sacristia, o claustro, a casa do cabido e o adro, bem como todo o programa decorativo.",
+     "18": "Para apoiar estas fases subsequentes, D. Sebastião doou ao bispo, em 1576, a barbacã da cerca e respectivas torres, e em 1587 foi emitido um Alvará de D. Filipe I para facilitar a aquisição de materiais.",
+     "19": "Em 1597, o bispo D. Pedro de Castilho obteve os Paços de São Simão e uma azinhaga para financiar as obras do claustro e da sacristia.",
+     "2": "Caracteriza-se pelo facto de a sua torre sineira estar separada do corpo principal.",
+     "20": "Ao longo dos séculos seguintes, a Sé de Leiria foi objecto de contínuas campanhas de enriquecimento artístico e estrutural, nas quais intervieram nomes cimeiros da arquitectura e arte portuguesas, bem como artífices estrangeiros.",
+     "21": "Em 1598, o engenheiro-mor do reino, Leonardo Turriano, trabalhou nas obras da capela-mor.",
+     "22": "Já no século XVII, registou-se a intervenção do arquitecto castelhano Juan Moreno.",
+     "23": "Entre 1605 e 1615, o bispo D. Martim Afonso Mexia encomendou ao reputado mestre lisboeta Simão Rodrigues as telas do retábulo principal — parcialmente destruídas séculos mais tarde — e a Gonçalo Rodrigues as esculturas, enquanto Amaro do Vale dourava a Capela do Santíssimo.",
+     "24": "No mesmo período (1603), foram adquiridas as pias baptismais e de água benta.",
+     "25": "O adro foi concluído em 1618, em terrenos adquiridos pela Diocese, conforme atesta uma inscrição num dos muros.",
+     "26": "Ainda no século XVII, o pedreiro Manuel de Castro trabalhou na catedral (1625) e o Bispo D. Dinis de Melo e Castro (1627-1636) isolou a capela-mor com grades.",
+     "27": "Entre 1640 e 1645, a cobertura da capela-mor sofreu nova intervenção dirigida por Frei João Turriano.",
+     "28": "O terramoto de 1 de Novembro de 1755 provocou danos consideráveis na fachada principal e no tramo adjacente à entrada.",
+     "29": "As obras de restauro subsequentes, iniciadas por D. Frei João de Nossa Senhora da Porta e continuadas por D. Frei Miguel de Bulhões e Sousa, conferiram à fachada o aspecto actual, que denuncia a campanha de reconstrução executada depois do terramoto, numa estrutura simétrica e despojada de grandes elementos decorativos, nunca tendo recebido o aparato originalmente previsto.",
+     "3": "O edifício foi classificado Monumento Nacional em Novembro de 2014 (Decreto n.º 30/2014, DR, 2.ª série, n.º 224 de 19 de Novembro de 2014).",
+     "30": "Segundo as Memórias Paroquiais de 1758, a igreja, cujo orago é Nossa Senhora da Assunção, possuía então uma renda de 120$000 réis e o Cabido era composto por 37 pessoas, incluindo cinco dignidades e diversos cónegos.",
+     "4": "A génese deste monumento remonta a meados do século XVI, num período de reorganização administrativa e religiosa do reino de Portugal.",
+     "5": "A 22 de Maio de 1545, através da Bula Pro excellenti do Papa Paulo III, foi criada a Diocese de Leiria, separando-a da jurisdição de Coimbra e do priorado de Santa Cruz conimbricense.",
+     "6": "No mesmo ano, a 13 de Junho, D. João III elevava a povoação à categoria de cidade.",
+     "7": "Inicialmente, a cátedra episcopal foi instalada na Igreja de Nossa Senhora da Pena e, subsequentemente, na Igreja de São Pedro.",
+     "8": "Todavia, a pequenez destes templos revelou-se incompatível com a dignidade da nova sede diocesana, levando o primeiro bispo, Frei Brás de Barros, a solicitar ao monarca, em 1546, a edificação de um novo edifício que fosse \"conueniente em lugar homde commodamente e com menos opresam\" os fiéis pudessem assistir aos ofícios litúrgicos.",
+     "9": "Após a colocação da primeira pedra em 1550, registou-se a chegada do arquitecto Afonso Álvares à cidade em Julho de 1551, trazendo consigo a planta da nova sé."
+    },
+    "ref": "Q8342841"
+   }
+  ],
+  "legenda": null,
+  "nome": "Sé de Leiria",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q9645433",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O antigo Edifício do Banco de Portugal em Leiria, situado no centro da referida cidade, em Portugal, é um exemplar de arquitectura financeira de pendor neobarroco da autoria do arquitecto Ernesto Korrodi.",
+     "10": "Inicialmente, a instituição funcionou em dependências provisórias anexas ao Governo Civil, onde também se encontrava a Repartição da Fazenda, contando com um quadro de pessoal de seis funcionários.",
+     "11": "Os saldos iniciais transitados para a agência totalizavam 6.286$969 Reis em numerário, 300$000 réis em papéis de crédito e 1.037$749 réis em objectos preciosos pertencentes à Caixa Geral de Depósitos.",
+     "12": "As competências da agência incluíam operações com o Tesouro, desconto de letras, câmbios, empréstimos sobre penhores, transferência de fundos, depósitos e aluguer de cofres.",
+     "13": "O estabelecimento enfrentou o desafio de alterar as mentalidades locais, substituindo o hábito de crédito baseado na confiança interpessoal pela utilização formal de instrumentos financeiros, auxiliando sectores como a economia rural (fruta, vinho e legumes), a pesca, a indústria (vidro na Marinha Grande, conservas, têxteis e cerâmica) e a extracção de minerais.",
+     "14": "A agência coordenava uma rede de correspondentes em localidades como Alcobaça, Marinha Grande, Peniche, Pombal e Porto de Mós, destacando-se as Caldas da Rainha pelo elevado volume de negócios.",
+     "15": "Esta última foi elevada a agência em 1932, mas os seus serviços regressaram a Leiria após o seu encerramento em 1989.",
+     "16": "A necessidade de instalações próprias e condignas tornou-se premente devido ao aumento da actividade, à concorrência e à pressão do Governador Civil, que reclamava o espaço ocupado para acomodar um Corpo de Segurança Pública.",
+     "17": "Assim, em 1921, foi adquirido por 24.000$00 um prédio no Largo 5 de Outubro, posteriormente demolido.",
+     "18": "O projecto do novo edifício foi confiado ao arquitecto suíço Ernesto Korrodi em 1923, tendo a aprovação ocorrido em Maio de 1924.",
+     "19": "As obras estenderam-se por vários anos até à inauguração solene em 17 de Janeiro de 1929.",
+     "2": "Inaugurado na primeira metade do século XX, hoje em dia o edifício \"é habitualmente utilizado [pela Câmara Municipal] para albergar as exposições de pintura de maior projecção\".",
+     "20": "Com a nacionalização da actividade bancária em 1974 e a reestruturação de 1976, a rede de correspondentes foi extinta e o desconto directo cessou, esvaziando as competências da agência.",
+     "21": "O edifício encerrou definitivamente as suas funções bancárias a 31 de Julho de 1994.",
+     "22": "Em 1999, o espaço foi reutilizado temporariamente como posto de turismo e Centro de Exposições Temporárias.",
+     "23": "Em 2001, iniciou-se um processo de remodelação para a sua conversão em museu municipal, sob um projecto arquitectónico de Rui Ribeiro e museológico de Jorge Estrela Pinho de Almeida, que visou a amplitude dos espaços interiores outrora compartimentados.",
+     "24": "O imóvel apresenta uma planta quadrangular e uma volumetria articulada na horizontalidade, composta por três corpos principais e um volume lateral recuado.",
+     "25": "A sua linguagem arquitectónica é marcadamente classicizante, adoptando um estilo neobarroco de influência francesa com traços de Arte Nova, e de forte inspiração na arquitectura civil setecentista.",
+     "26": "A fachada principal, orientada a sudeste, assenta num embasamento duplo de pedra de lioz e alvenaria de silhares almofadados.",
+     "27": "A simetria axial é definida pelo portal central e por faixas de silhares de alvenaria.",
+     "28": "O portal de entrada, em arco de volta perfeita, é ladeado por colunas de capitéis jónicos e decorado com elementos vegetalistas e rosáceas de bronze.",
+     "29": "O entablamento superior é interrompido por volutas e coroado por um frontão triangular que alberga um escudo no seu tímpano.",
+     "3": "O início da presença do Banco de Portugal em Leiria remonta ao contrato firmado em 10 de Dezembro de 1887 entre o Governo e a direcção da instituição bancária.",
+     "30": "No piso superior, um janelão central com sobreverga contracurvada é encimado pelo brasão nacional.",
+     "4": "Por força deste acordo, e em contrapartida do monopólio da emissão de notas, o Banco obrigou-se a estabelecer Caixas Filiais e Agências em todas as capitais de distrito.",
+     "5": "Segundo a carta de lei de 29 de Julho de 1887, os serviços de tesouraria do Estado ficaram sob a égide desta instituição, tendo sido organizados provisoriamente a partir de 1 de Janeiro de 1888.",
+     "6": "Durante este período de transição, as funções de agente provisório foram desempenhadas pelo tesoureiro-pagador do distrito, conforme estipulado pelo Decreto n.º 1 de 15 de Dezembro de 1887.",
+     "7": "A agência definitiva de Leiria foi formalmente inaugurada a 1 de Agosto de 1893, integrando o grupo das últimas unidades continentais a serem instaladas, conjuntamente com as de Viseu, Vila Real e Bragança.",
+     "8": "Tratou-se do primeiro estabelecimento de crédito a operar no distrito.",
+     "9": "Na cerimónia de posse, a administração central delegou em Virgílio José Rolland a tarefa de empossar os primeiros agentes, Manuel Joaquim Henrique e António Ferreira Custódio."
+    },
+    "ref": "Q9645433"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício do Banco de Portugal em Leiria",
+  "tipo": "monumento"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "entidade": "concelho:porto",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Tem origem num povoado pré-romano situado no morro da Sé ou da Penaventosa.",
+     "10": "A torre e a porta principal foram obra de D. Nónego, que, em memória da pátria, a nomeou porta de Vandoma, e que na frontaria da torre fez erguer o santuário, onde colocou a imagem de Nossa Senhora do Porto, que já trouxera consigo de França.",
+     "11": "A participação de Múnio Viegas nesta expedição e a origem francesa da devoção a Nossa Senhora da Vandoma são, porém, incertas.",
+     "12": "Em 1120, Teresa de Leão, mãe do futuro primeiro rei de Portugal, concedeu ao bispo D. Hugo o couto do Porto.",
+     "13": "Em 1123, o bispo D. Hugo concedeu à cidade a sua primeira carta de foral.",
+     "14": "Das armas da cidade faz parte a imagem de Nossa Senhora.",
+     "15": "Daí o facto de o Porto ser também conhecido por \"cidade da Virgem\", epítetos a que se devem juntar os de \"Antiga, Mui Nobre, Sempre Leal e Invicta\", que lhe foram sendo atribuídos ao longo dos séculos e na sequência de feitos valorosos dos seus habitantes, e que foram ratificados por decreto de D. Maria II de Portugal.",
+     "16": "A cidade foi apelidada de \"Paraíso\" por D. Fernando que, durante a sua infância, visitou várias vezes a cidade acompanhado dos maiores e mais poderosos descendentes das grandes famílias nobiliárquicas portugueses tais como D. Dinis de Aveiro, grande amigo dele.",
+     "17": "Durante a crise dinástica de 1383–1385 a cidade manteve-se leal ao Mestre de Avis, filho ilegítimo de D. Pedro I e meio-irmão de D. Fernando I. Em 1384, o Porto foi cercado por forças partidárias de João I de Castela, entre as quais se encontravam capitães galegos.",
+     "18": "Nesse mesmo ano, uma frota foi armada no Porto para socorrer Lisboa, então sitiada pelas tropas castelhanas.",
+     "19": "A cidade desempenhou um papel fundamental na defesa dos ideais do liberalismo mais concretamente nas batalhas do século XIX.",
+     "2": "Na época romana designava-se Cale ou Portus Cale, sendo a origem do nome de Portugal.",
+     "20": "Aliás, a coragem com que suportou o cerco das tropas miguelistas durante a guerra civil de 1832–34 e os feitos valorosos empreendidos pelos seus habitantes — o famoso Cerco do Porto — valeram-lhe mesmo a atribuição, pela rainha D. Maria II, do título de Invicta Cidade do Porto (ainda hoje presente no listel das suas armas), donde o epíteto com que é frequentemente mencionada por antonomásia — a «Invicta».",
+     "21": "Alberga numa das suas muitas igrejas — a da Lapa — o coração de D. Pedro IV de Portugal, que o ofereceu à população da cidade em homenagem ao contributo dado pelos seus habitantes à causa liberal.",
+     "22": "Cidade agraciada com a Ordem Militar da Torre e Espada, do Valor, Lealdade e Mérito a 26 de abril de 1919.",
+     "3": "Na primavera de 711, dá-se o início da invasão muçulmana da Península Ibérica, com a travessia do estreito de Gibraltar por um exército maioritariamente berbere, liderado por Tárique.",
+     "4": "Em 716, as forças islâmicas tinham submetido praticamente todos os principais centros populacionais e estratégicos da antiga Hispânia visigótica ao domínio do Califado Omíada.",
+     "5": "Passado um século e meio, em 868, Vímara Peres, ao serviço de Afonso III, ocupou Portucale, de que se tornou conde.",
+     "6": "Uma tradição local situa em 999 a chegada de fidalgos gascões, entre os quais D. Nónego, bispo de Vendôme em França e mais tarde bispo do Porto, que teriam entrado com uma grande armada pela foz do Rio Douro para expulsarem os mouros.",
+     "7": "Esta armada, que ficou conhecida como a Armada dos Gascões, associada a D. Munio Viegas, terá conquistado a cidade do Porto aos mouros para dedicá-la à Virgem Mãe de Deus.",
+     "8": "Na mesma tradição, depois desta batalha, D. Munio e os \"franceses\" trataram de reedificar o Porto.",
+     "9": "Ergueram as antigas e fortes muralhas, e na parte mais elevada da cidade, fundaram um alcácer acastelado e bem fortalecido que, depois do conde Henrique, serviu de habitação dos bispos, aos quais foi doado."
+    },
+    "ref": "concelho-historia"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Em 2023, a Região Norte concentrava cerca de 35% das exportações nacionais e 41% das empresas exportadoras portuguesas.",
+     "10": "Em 2024, das 52 355 empresas do concelho do Porto, 50 028 eram microempresas, 1 913 pequenas empresas e 340 médias empresas.",
+     "11": "Em 2025, o mercado imobiliário do Porto atraiu o interesse de investidores estrangeiros.",
+     "12": "Em 2024, as empresas ocuparam 76 600 m² de escritórios no mercado do Grande Porto, mais 53% do que em 2023.",
+     "13": "Em 2025, foram concluídos 1 306 fogos em construções novas no Porto.",
+     "14": "Parte desta dinâmica tem incidido em áreas com disponibilidade para edificação e em operações de reabilitação e reconversão de espaços anteriormente destinados a usos industriais ou logísticos, integrando habitação, serviços e atividades económicas.",
+     "15": "Em zonas como Requesende (freguesia de Ramalde), através do UOPG 6, têm sido referidas intervenções públicas e privadas na requalificação do espaço público e das infraestruturas, incluindo reorganização de arruamentos e soluções de mobilidade suave, como percursos pedonais e ciclovias e novos parques como o Parque de Requesende e Parque da Prelada.",
+     "16": "Em 2012 e 2014, a cidade do Porto foi eleita \"Melhor Destino Europeu\", distinção atribuída por votação em linha no concurso \"European Best Destination\".",
+     "17": "Em 2013, o Porto e o Vale do Douro ficaram em primeiro lugar na lista dos dez destinos europeus recomendados pela Lonely Planet.",
+     "18": "Também, no ano de 2014, a revista Business Destinations, que organiza anualmente os Business Destinations Travel Awards, considerou que a Alfândega do Porto é o melhor espaço para \"reuniões e conferências\" da Europa, elegendo este centro de congressos pela sua qualidade e inserção urbana e, nesse mesmo ano, a edição europeia do Wall Street Journal dedicou duas páginas à cidade do Porto, que sugeriu como a cidade \"fascinante e charmosa ... perfeita para um fim de semana prolongado\".",
+     "19": "No ano de 2015, a cidade do Porto volta a ser escolhida como um dos principais destinos turísticos da Europa, fazendo parte de uma lista de 10 polos turísticos feita pelo jornal britânico The Guardian.",
+     "2": "Em 2024, o produto interno bruto da região cresceu 2,3% em termos reais, contra 2,1% no conjunto do país.",
+     "20": "Em Fevereiro de 2017, o Porto foi novamente eleito \"Melhor Destino Europeu\" do ano.",
+     "3": "A taxa de cobertura das importações de bens pelas exportações foi de 109,9% nesse ano.",
+     "4": "Esta região é servida por duas importantes infra-estruturas: o Porto de Leixões, que movimentou cerca de 14 milhões de toneladas de mercadorias em 2025, e o Aeroporto Francisco Sá Carneiro, o segundo aeroporto português em número de passageiros em 2025.",
+     "5": "O Porto sempre rivalizou com Lisboa ao nível económico.",
+     "6": "A abastada classe de industriais da região criou, logo em meados do século XIX, a poderosa Associação Industrial Portuense, fundada em 1849 e hoje denominada Associação Empresarial de Portugal.",
+     "7": "A antiga Bolsa do Porto, instituída em 1891, passou em 1996 a dedicar-se exclusivamente à negociação de derivados, tendo-se fundido em 2000 com a Bolsa de Lisboa, criando a Bolsa de Valores de Lisboa e Porto.",
+     "8": "Em 2002, a BVLP integrou-se na Euronext.",
+     "9": "O edifício que albergou durante muito tempo a bolsa, o Palácio da Bolsa, sede da Associação Comercial do Porto, é hoje uma das principais atrações turísticas da cidade."
+    },
+    "ref": "concelho-economia"
+   }
+  ],
+  "legenda": null,
+  "nome": "Porto",
+  "tipo": "concelho"
+ }
+]

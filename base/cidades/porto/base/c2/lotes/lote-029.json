@@ -1,0 +1,455 @@
+[
+ {
+  "entidade": "wd:Q1438936",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Forte de São Francisco Xavier situa-se na freguesia de Nevogilde, no concelho e distrito do Porto, em Portugal.",
+     "10": "Entregue à guarda da Companhia de Veteranos (1839), durante a revolta da Maria da Fonte (1846), tendo sido ocupado pelas tropas da Junta do Porto, foi alvejado pela fragata Íris, fiel ao governo de Maria II de Portugal (1826–1828, 1834–1853).",
+     "11": "Em 1890, ficou entregue à Guarda Fiscal que a conservou até 1910.",
+     "12": "Foi classificado como Imóvel de Interesse Público pelo Decreto n.º 23.684, de 20 de março de 1934.",
+     "13": "Em 1949 foi cedido ao Núcleo da Brigada Naval da Legião Portuguesa do Porto que ali esteve instalado até ao 25 de Abril de 1974.",
+     "14": "A sua Zona Especial de Protecção (ZEP) foi definida pela Portaria DG n.º 99, de 26 de abril de 1961.",
+     "15": "Actualmente restaurado e em perfeitas condições, encontra-se sob a guarda da Associação de Comandos (Delegação do Norte) que ali mantém um museu histórico-militar e uma programação de eventos culturais e de animação, aberta ao grande público.",
+     "16": "O forte apresenta planta no formato de um polígono triangular com sólidas muralhas de cantaria de pedra, arrematadas por guaritas pentagonais nos vértices cobertas por cúpulas.",
+     "17": "No terrapleno, amplas plataformas de tiro, ornamentadas com canhões históricos, e os edifícios de serviço (Casa do Comando, quartéis da tropa, paiol e cisterna).",
+     "18": "As defesas são completadas por fossos, ponte levadiça e portão monumental de acesso em plano reentrante, pelo lado de terra (Norte), com formato de arco, encimado por um escudo com as armas de Portugal.",
+     "19": "Um oratório, sob a invocação de São Francisco Xavier, encontrava-se primitivamente colocado na sala da Casa do Comando do forte.",
+     "2": "Em posição dominante sobre o oceano Atlântico e a pouca distância da foz do rio Douro, é também conhecido como Castelo do Queijo por, segundo a tradição, ter sido edificado sobre uma rocha de granito arredondada, e com um formato similar ao de um queijo (penedo do Queijo).",
+     "3": "Em ruínas em meados do século XVII, serviu como alicerce para esta pequena fortificação marítima, erguida às custas da Câmara Municipal da cidade do Porto durante a Guerra da Restauração da independência portuguesa (1640–1668), com traça do engenheiro militar francês Miguel de l'Ècole, tendo a obra sido dirigida por Fernando César de Carvalhais Negreiros (capitão da Armada Real).",
+     "4": "Sobre a sua periodização e as razões para a sua construção, aponta-se: Não se sabe ao certo o ano em que foi fundado este Castelo de S. Francisco Xavier; é de presumir o tenha sido pelos anos de 1661 ou 1662, estando as nossas costas ameaçadas pela armada da Galiza (Henrique Duarte de Sousa e Reis.",
+     "5": "Apontamentos para a História do Governo Militar do Porto até ao séc. XIX.) Essas datas constam, a primeira, de um auto onde se define o local escolhido para a construção do forte, e, a segunda, de um ofício cujo texto permite depreender que, por essa altura, já as suas obras iam adiantadas.",
+     "6": "No início do século XVIII, entretanto, em 1717, a Câmara do Porto requereu a sua desactivação a D. João V (1706–1750), justificando que o castelo chamado do Queijo era inútil e supérfluo e que apenas servia para fazer uma grande despesa ao Cofre desta Cidade, no pagamento dos oficiais que se criaram para a assistência do dito Castelo, onde nunca residem, aproveitando-se da conveniência do soldo.",
+     "7": "O parecer do Conselho de Guerra do soberano, entretanto, indeferiu este requerimento em 1720.",
+     "8": "No contexto das Guerras Liberais, durante o cerco do Porto esteve ocupado pelas forças conservadoras de D. Miguel (1828–1834), apesar do bombardeio combinado da artilharia das baterias da Luz e dos navios da esquadra liberal de D. Pedro (1826), que bastante castigaram a sua estrutura.",
+     "9": "Depois da jornada do Lordelo foi abandonado e saqueado pela população."
+    },
+    "ref": "Q1438936"
+   }
+  ],
+  "legenda": null,
+  "nome": "Forte de São Francisco Xavier do Queijo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q1441255",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Entre 572 e 589 é criada a diocese do Porto e construída a Sé, uma ermida no cimo do morro da Pena Ventosa.",
+     "10": "Obra impulsionada pelo Bispo D. Hugo é depois continuada pelo Bispo D. Fernando Martins que, entre outros, contrata o arquiteto Soeiro Anes.",
+     "11": "Construída em alvenaria de pedra de granito em estilo românico-gótico, diversas obras de melhoramentos e ampliação acrescentam-lhe a feição maneirista e barroca.",
+     "12": "De relembrar também, as obras que lhe foram executadas no século XX, pela DGEMN.",
+     "13": "Templo católico que representa valores imateriais e materiais para a população do Porto.",
+     "2": "Já em tempos de paz e desenvolvimento, entre a primeira metade do século XII e o início do século XIII, é iniciada a construção da nova igreja em estilo românico-gótico.",
+     "3": "Melhorada e ampliada em diversas campanhas de obras, o edifício adquire o gosto maneirista e barroco.",
+     "4": "O conjunto é composto pela igreja com duas torres, claustro inicial, claustro adicionado no século XIV e Casa do Cabido construída entre 1717 e 1726.",
+     "5": "No seu interior salienta-se a riqueza das decorações dos altares em talha dourada, das alvenarias que ainda ostentam pinturas “trompe-l’oeil”, a capela-mor maneirista dentro do espírito cenográfico do barroco, a Capela de S. Vicente com o seu Altar de Prata, a Sacristia do Cabido, entre muitas outras dependências que documentam os seus séculos de existência.",
+     "6": "Em dezembro de 1927, após algumas intervenções, inicia-se a restauração da Sé, dirigida pela Direção Geral dos Edifícios e Monumentos Nacionais, que terminará em meados da década de 40.",
+     "7": "Arquitetura religiosa românica, gótica, maneirista e barroca com intervenções atribuídas a Nicolau Nasoni segundo alguns autores.",
+     "8": "No imponente conjunto salientam-se as cantarias lavradas de granito, estatuária, as decorações interiores em frescos, pinturas, altares em talha dourada, altar de prata, mármores, painéis de azulejo pintados, tetos de caixotões, entre muitos pormenores artísticos.",
+     "9": "Entre a primeira metade do século XII e inícios do século XIII é construída a Sé do Porto substituindo um anterior templo, no cimo do morro da Pena Ventosa."
+    },
+    "ref": "porto-pdm:civ:794"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Sé do Porto, situada no coração do centro histórico da cidade do Porto, é um dos principais e mais antigos monumentos de Portugal.",
+     "10": "Cerc de 1772 construiu-se um novo portal em substituição ao românico original.",
+     "11": "As balaustradas e cúpulas das torres também são barrocas.",
+     "12": "À esquerda da capela-mor, encontra-se um magnífico altar de prata, construído na segunda metade do século XVII por vários artistas portugueses.",
+     "13": "Este foi salvo das tropas francesas em 1807 por meio de uma parede de gesso construída apressadamente.",
+     "14": "Ainda nesta área esquerda é especialmente notável a imagem medieval de Nossa Senhora de Vandoma, (padroeira da cidade).",
+     "15": "No século XVII a capela-mor original românica (que era dotada de um deambulatório) foi substituída por uma maior em estilo barroco.",
+     "16": "O altar-mor, construído entre 1727-1729, é uma importante obra do barroco joanino, projectado por Santos Pacheco e esculpido por Miguel Francisco da Silva.",
+     "17": "As pinturas murais da capela-mor são de Nasoni.",
+     "18": "O transepto sul dá acesso aos claustros do século XIV e à Capela de São Vicente.",
+     "19": "Uma graciosa escadaria do século XVIII de Nasoni conduz aos pisos superiores.",
+     "2": "O início da sua construção data da primeira metade do século XII, e prolongou-se até ao princípio do século XIII.",
+     "20": "A Sé integra três belos órgãos.",
+     "21": "Um deles, no coro-alto, marca em Portugal um período que dá início ao desenvolvimento organístico.",
+     "22": "Trata-se de um instrumento do construtor Jann, o mesmo do órgão da igreja da Lapa (Porto), ambos promovidos pelo esforço e iniciativa do Cónego Ferreira dos Santos.",
+     "23": "Em 2022, registou 509.702 entradas, sendo o monumento mais visitado na zona norte do país.",
+     "3": "Esse primeiro edifício, em estilo românico, sofreu muitas alterações ao longo dos séculos.",
+     "4": "Da época românica datam o carácter geral da fachada com as torres e a bela rosácea, além do corpo da igreja de três naves coberto por abóbada de canhão.",
+     "5": "A abóbada da nave central é sustentada por arcobotantes, sendo a Sé do Porto um dos primeiros edifícios portugueses em que se utilizou esse elemento arquitectónico.",
+     "6": "Na época gótica, cerca do ano de 1333, construiu-se a capela funerária de João Gordo, cavaleiro da Ordem dos Hospitalários e colaborador de D. Dinis, sepultado em um túmulo com jacente.",
+     "7": "Também da época gótica data o claustro (séc XIV-XV), construído no reinado de D. João I. Este rei casou-se com D. Filipa de Lencastre na Sé do Porto em 1387.",
+     "8": "O exterior da Sé foi muito modificado na época barroca.",
+     "9": "Cerca de 1736, o arquitecto italiano Nicolau Nasoni adicionou uma bela galilé barroca à fachada lateral da Sé."
+    },
+    "ref": "Q1441255"
+   }
+  ],
+  "legenda": null,
+  "nome": "Sé do Porto",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q1542957",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1877, Daniel Martins de Moura Guimarães apresenta pedido para construção de um edifício no gaveto da rua de Santa Catarina com a então rua das Pombas, onde instala o Grande Hotel do Porto.",
+     "2": "Este prestigiado estabelecimento foi dotado das maiores comodidades da época, com ambientes cuidadosamente confortáveis e luxuosamente decorados.",
+     "3": "Ao conjunto de quartos, suites e suite real juntavam-se as salas de música, de leitura, de jogos, de senhoras e os balneários com água quente e fria, abertos ao público, um raro “Estabelecimento Balnear com duches terapêuticos”.",
+     "4": "Após a morte de Martins de Moura, em 1917, José de Oliveira Bastos promove obras de modernização e renovação do Hotel, mantendo os seus ambientes luxuosos, decorados com mármores, espelhos, ferros, pinturas, estuques e vitrais entre outros pormenores.",
+     "5": "No exterior, do conjunto de alçados de época, salienta-se a fachada principal de feição vitoriana, da autoria do arquiteto José Geraldo da Silva Sardinha, com cantarias em pedra de granito lavrada, ferros forjados e fundidos, azulejos, caixilharias em madeira, marquise em ferro e vidro e lettering de época na entrada, e mansarda revestida por soletos de ardósia, entre outros pormenores.",
+     "6": "Os interiores salientam-se pela manutenção dos ambientes de época e os exteriores pelas cuidadas cantarias de granito, ferros forjados e fundidos, marquise, lettering e desenho das caixilharias de época, entre outros pormenores.",
+     "7": "Casa prestigiada, de ambientes cuidados e luxuosamente decorados, banquetes e bailes eram frequentados por figuras notáveis da sociedade portuguesa.",
+     "8": "Nela se instalaram os exilados D. Pedro II e D. Teresa Cristina, tendo esta aqui falecido em 1889."
+    },
+    "ref": "porto-pdm:civ:279"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Grande Hotel do Porto é um hotel localizado na Rua de Santa Catarina, na cidade do Porto, em Portugal.",
+     "2": "Mandado construir por Daniel Martins de Moura Guimarães (1827-1893), brasileiro de torna-viagem, foi concebido pelo arquiteto Silva Sardinha, e abriu portas a 27 de março de 1880, sendo um dos hotéis de maior prestígio da cidade.",
+     "3": "Eça de Queirós era hóspede frequente deste hotel e nele estão palavras de Fernando Pessoa e outros escritores portugueses célebres.",
+     "4": "Exilados após a proclamação da república, aqui estiveram hospedados os ex-imperadores do Brasil D. Pedro II e D. Teresa Cristina, onde a ex-imperatriz viria a falecer em 1889.",
+     "5": "Nele esteve também preso o primeiro-ministro Afonso Costa, em dezembro de 1917, aquando do golpe de estado de Sidónio Pais.",
+     "6": "Outro ilustre hóspede foi o ex-presidente da república Óscar Carmona.",
+     "7": "A última remodelação total do hotel ocorreu em 2002 e respeitou a traça clássica do modelo original.",
+     "8": "Encontra-se classificado como Monumento de Interesse Municipal desde 2022."
+    },
+    "ref": "Q1542957"
+   }
+  ],
+  "legenda": null,
+  "nome": "Grande Hotel do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q1549939",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "A igreja de S. Francisco teve a sua primeira pedra benzida no ano de 1383 terminando em 1410 a sua construção.",
+     "10": "Remata este nível um frontão cimbrado interrompido pelo símbolo da Irmandade, coroado por uma cruz sobre uma esfera em pedra.",
+     "11": "No terceiro nível da fachada apresenta-se a rosácea de grande diâmetro, com janela rendilhada de colunelos, trevos e arcos, preenchida por vitrais.",
+     "12": "Acima, a empena é triangular e rematada por uma singela cornija que ainda tem a base em pedra de uma cruz.",
+     "13": "À direita do registo do portal surge outro mais baixo, onde se abre um vão de janela chanfrado em ressaltos de arco quebrado.",
+     "14": "A fachada voltada a sul apresenta três níveis, tendo um portal de arco quebrado de várias arquivoltas inserido em gablete.",
+     "15": "Ao seu lado direito está o volume de uma capela, de cunhais em pedra e paramentos rebocados.",
+     "16": "No segundo nível do alçado surgem dois vãos de janelas de mainel.",
+     "17": "No nível superior abrem-se cinco vãos de janela gradeados.",
+     "18": "Um grande conjunto de pequenos cachorros recortados acompanha os beirais em pedra dos volumes, sobrepujado depois pelos telhados.",
+     "19": "O transepto e a capela-mor destacam-se pelos seus contrafortes e altos vãos de janelas maineladas que acompanham a última.",
+     "2": "Templo referenciado ao gótico mendicante pelo arranjo dos seus contrafortes, altas janelas na cabeceira mais lacrimal, e ao barroco, é composto por três naves escalonadas, transepto saliente e cabeceira poligonal tripla, de abóbada de nervuras escalonada, reforçada por contrafortes que flanqueiam altas janelas geminadas de arco quebrado.",
+     "20": "No seu interior, a igreja é toda revestida a talha dourada joanina rocaille, salientando-se a excelência dos trabalhos de alguns dos seus retábulos e a estrutura da sua arcaria.",
+     "21": "A igreja de S. Francisco é um dos raros edifícios medievais do Porto, considerada a sua única igreja gótica.",
+     "22": "Em conjunto com a Igreja de Santa Clara, é considerada um dos melhores exemplares com o interior forrado a ouro.",
+     "23": "Para além da sua arquitetura exterior e interior, destaca-se a excelência dos trabalhos de talha dourada dos retábulos, tetos e arcaria, a figuração, as diversas cantarias lavradas entre muitos outros elementos artísticos de excelência.",
+     "24": "Em 1241 os franciscanos instalam-se no Porto, após um consenso entre a Santa Sé, o bispo e o cabido da cidade.",
+     "25": "Em 1244, a publicação da Bula do Papa Inocêncio IV permite a construção do convento franciscano, em terrenos doados fora de muralhas no exterior da urbe, num local chamado de Redondela.",
+     "26": "As cronologias aceites para a construção do convento e da sua igreja variam consoante os autores, pelo que aqui se deixam datas enquanto referências.",
+     "27": "Segundo Pedro Dias, terá sido iniciada uma construção em 1223 com forte oposição por parte do bispo portuense.",
+     "28": "Em 1244 ter-se-á construído a primitiva igreja, sendo a mesma um templo modesto eventualmente de uma só nave, que terá sido destruído durante o reinado de D. Fernando.",
+     "29": "A construção da nova igreja ter-se-á dado no ano de 1383 com o patrocínio deste rei e terminado em 1410.",
+     "3": "Voltado a sul tem uma capela adossada ao transepto e outra à nave.",
+     "30": "Seguem-se outros acrescentos e melhoramentos como a fundação da Capela dos Carneiros no braço sul do transepto, em 1534, e diversas encomendas de retábulos, douramentos e pinturas, entre os anos de 1595 e 1765.",
+     "4": "A fachada apresenta dois registos visíveis, correspondentes a duas do conjunto de três naves escalonadas no seu interior.",
+     "5": "O registo do portal estrutura-se com dois contrafortes, um deles escondido por outra construção à esquerda.",
+     "6": "Ao centro abre-se uma porta larga de verga reta, antecedida por duas colunas torsas geminadas sobre um plinto almofadado e coroadas por capitéis coríntios.",
+     "7": "Sustentando uma saliente cornija, acima desta surge um segundo nível composto por uma base recortada almofadada, nos extremos, rematada por vasos com pináculos torsos.",
+     "8": "Para o interior desta composição seguem-se colunelos torsos e pilaretes recortados, todos com capitel coríntio.",
+     "9": "Dois paramentos com relevos em losango enquadram-se nos extremos e surge ao centro um nicho com a figura de S. Francisco de Assis com o braço direito levantado onde seguraria uma cruz."
+    },
+    "ref": "porto-pdm:civ:862"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São Francisco é uma igreja gótica da cidade do Porto, situada na freguesia de São Nicolau em pleno Centro histórico do Porto.",
+     "10": "A construção foi concluída em 1410.",
+     "11": "A nova igreja representou uma ampliação significativa do espaço anterior, agora com três naves em cinco tramos, transepto saliente e cabeceira tripartida cintada por contrafortes.",
+     "12": "O modelo planimétrico adoptado é similar ao já ensaiado em inúmeros templos portugueses a partir do Gótico mendicante do século XII.",
+     "13": "Uma característica regional importante é a presença de motivos lacrimais decorados com esferas na parte superior da capela-mor, de influência galega.",
+     "14": "A estrutura da igreja não sofreu alterações significativas, sendo o melhor exemplo de arquitectura gótica no Porto.",
+     "15": "Durante o reinado de D. João I foi realizada uma pintura mural referente à Senhora da Rosa, atribuída a António Florentim, uma das mais antigas pinturas murais intactas no país.",
+     "16": "Durante os séculos XV e XVI várias famílias proeminentes do Porto tornam-se patronos dos Franciscanos, financiando várias das capelas laterais.",
+     "17": "Um dos exemplos notáveis é a capela de São João Baptista, construída na década de 1530 para a família Carneiro, e desenhada por João de Castilho com motivos manuelinos.",
+     "18": "A principal campanha artística foi levada a cabo na primeira metade do século XVIII, quando a maior parte das superfícies interiores, incluindo paredes, colunas, capelas laterais e telhado, foram revestidas com talha dourada barroca.",
+     "19": "Em 1833, as instalações conventuais anexas à igreja são destruídas por um incêndio.",
+     "2": "A construção iniciou-se no século XIV como parte de um convento Franciscano.",
+     "20": "O fogo teve origem num tiroteio das tropas Miguelistas no final do cerco do Porto.",
+     "21": "Após o incêndio, o claustro em ruínas foi arrasado para a construção da Bolsa Comercial do Porto, um exemplo notável da arquitectura neoclássica do século XIX.",
+     "22": "Com a extinção das ordens religiosas em 1834, a Igreja serviu de armazém da Alfândega até 1839.",
+     "23": "Em 1910 é classificada como Monumento Nacional.",
+     "24": "A fachada principal da igreja contém uma rosácea gótica, ricamente elaborada e decorada.",
+     "25": "É a única decoração original sobrevivente, sendo o portal um trabalho barroco organizado em dois níveis, onde uma estátua de São Francisco de Assis é suportada por colunas salomónicas.",
+     "26": "O portal Sul, orientado para o rio, é uma peça gótica.",
+     "27": "É proeminente em relação à fachada e possui uma gablete decorada com um pentagrama.",
+     "28": "A abertura é composta por uma série de arquivoltas decoradas com altos-relevos de influência mudéjar.",
+     "29": "A igreja possui três naves com cinco tramos, sendo a nave principal maior em relação às laterais.",
+     "3": "É notável pelo seu conjunto de talha dourada barroca do século XVIII.",
+     "30": "O lado nascente possui um transepto e uma ábside com três capelas.",
+     "4": "Anexa à sua entrada frontal, situa-se a Igreja da Venerável Ordem Terceira de São Francisco.",
+     "5": "Os frades Franciscanos estabeleceram-se no Porto no início do século XIII, tendo-lhes sido atribuído em 1233 um terreno para a construção da sua Igreja.",
+     "6": "Querelas com o bispo do Porto a respeito dos limites do couto e resistência das autoridades religiosas instaladas fizeram com que durante o século XIV as obras fossem sendo sucessivamente adiadas.",
+     "7": "A divergência obrigou à intervenção em 1244 do Papa Inocêncio V, que através da Bulla Doelentis accepimus confirma a posse do terreno à ordem Franciscana.",
+     "8": "Iniciou-se então a edificação das fundações do convento anexo e de uma igreja primitiva, mais modesta e de nave única.",
+     "9": "Em 1383 iniciam-se as obras da igreja actual, impulsionadas por decreto de D. Fernando, especial protector dos Franciscanos."
+    },
+    "ref": "Q1549939"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São Francisco",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q1630437",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Neoclássico e de gosto neopalladiano, o projeto inicial apresentava quatro alas monumentais, um pátio central e uma capela de cruz grega com zimbório.",
+     "10": "Em 1962, este hospital é remodelado e na década seguinte ampliado com um novo bloco hospitalar.",
+     "2": "Substituído o tijolo do projeto por pedra, a construção do edifício é onerada e dificultada modificando o desenho inicial.",
+     "3": "A ala poente não chega a ser construída e as alas norte e sul são encurtadas.",
+     "4": "De planta em “U”, os corpos apresentam dois e três pisos acima da cota das vias e a ala nascente foi tratada para fachada principal, faltando-lhe as previstas estátuas.",
+     "5": "Construção imponente, apresenta cinco pisos tendo no seu registo central uma galeria aberta com seis altas colunas dóricas sobrepujadas pelo entablamento e tímpano.",
+     "6": "Em 1766, sendo necessária a construção de um novo e maior hospital para substituição do Hospital de D. Lopo, a Santa Casa da Misericórdia do Porto encomenda o seu projeto ao arquiteto inglês John Carr.",
+     "7": "Em 1770 é lançada a primeira pedra do Hospital Real de Santo António cujo projeto, por motivos económicos, não chega a ser concluído na totalidade e sofre diversas alterações durante a sua execução.",
+     "8": "Em 1799, o corpo sul fica concluído recebendo os primeiros doentes provenientes do Hospital de D. Lopo.",
+     "9": "As obras são suspensas durante as invasões francesas e terminadas no ano de 1824."
+    },
+    "ref": "porto-pdm:civ:764"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Hospital Geral de Santo António (HGSA) MHM, antigamente Hospital Real de Santo António, localiza-se na antiga freguesia de Miragaia, na cidade e distrito do Porto, em Portugal, que integra o Centro Hospitalar e Universitário do Porto.",
+     "10": "O edifício do Hospital de Santo António está classificado desde 1910 como Monumento Nacional.",
+     "11": "A 19 de abril de 1986, o Hospital Geral de Santo António foi feito Membro-Honorário da Ordem do Mérito.",
+     "12": "A Liga dos Amigos do Hospital de Santo António foi igualmente feita Membro-Honorário da Ordem do Mérito a 2 de outubro de 1998.",
+     "2": "Hospital geral, central e universitário, é responsável pelo ensino do Mestrado Integrado em Medicina do Instituto de Ciências Biomédicas Abel Salazar (ICBAS) da Universidade do Porto.",
+     "3": "Apesar de instalado em um edifício de grande valor histórico e arquitetónico, é um hospital moderno e bem equipado do país, sendo uma referência de qualidade na prestação de cuidados de saúde.",
+     "4": "Começado a construir em 15 de julho de 1770 em terrenos vagos, na época, nos arrabaldes da cidade, o Hospital de Santo António é o mais palladiano dos edifícios portugueses, projeto do arquiteto inglês John Carr.",
+     "5": "Desenvolve-se em vários andares, de modo sóbrio, simples e simétrico, mas com volumes bem definidos animando a superfície.",
+     "6": "Possui arcada e aparelho no piso térreo, formando um embasamento.",
+     "7": "Corpo central com colunas, simulando um templo clássico, ladeado por vários corpos que avançam e recuam até aos torreões nas esquinas.",
+     "8": "O primeiro piso é recuado, possuindo varanda e balaustrada, lateralmente ao corpo central, com várias portas coroadas por frontões triangulares e curvos.",
+     "9": "A decoração é muito resumida, limitando-se a algumas (poucas) esculturas, urnas e elementos arquitetónicos clássicos."
+    },
+    "ref": "Q1630437"
+   }
+  ],
+  "legenda": null,
+  "nome": "Hospital de Santo António",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q17125269",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Pequeno templo católico de implantação retangular e de nave única.",
+     "10": "Mais tarde, em 1782, João Pacheco Pereira cede terreno para construção da capela com a mesma invocação.",
+     "11": "Esmolas são reunidas e ergue-se o templo ficando a Confraria do Senhor Jesus da Boa Nova a gerir a sua fábrica.",
+     "12": "Pequeno templo católico referência da comunidade de proximidade.",
+     "2": "A fachada principal apresenta a porta centrada com duas janelas de cada lado.",
+     "3": "Acima desta surge um friso simples que emoldura a empena formada pelo telhado de duas águas, onde se abre um óculo.",
+     "4": "Uma cornija, dois pináculos laterais e uma cruz nervurada sobre acrotério ao centro rematam o conjunto.",
+     "5": "Do lado direito ergue-se do telhado uma sineira e a fachada está revestida com azulejo azul e branco.",
+     "6": "A base do cunhal esquerdo da capela tem a inscrição «ESTE PADRAM MANDOU FAZER PANTA GAIA EM LOUVOR DO BOM J.H.S.",
+     "7": "DE BOUÇAS 1628».",
+     "8": "Azulejos exteriores e interiores, altares de talha pintados de branco com decorações em dourado, figuração e outros pequenos ornatos.",
+     "9": "Em 1628, no então largo da Torre da Marca, Pantaleão Gomes, piloto-mor da Índia e grande devoto do Senhor Jesus de Bouças, manda erguer um padrão com a imagem de Cristo crucificado invocando o Senhor Jesus da Boa Nova."
+    },
+    "ref": "porto-pdm:civ:719"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela do Senhor da Boa Nova.",
+     "2": "Em 1628, Pantaleão Gomes, piloto-mor da Índia residente em Miragaia e devoto do Senhor Bom Jesus de Bouças (o actualmente conhecido como Senhor de Matosinhos), mandou erguer no Largo da Torre da Marca, um padrão com uma imagem de Cristo crucificado, em honra do seu santo devoto.",
+     "3": "A imagem, com o tempo, ficou conhecida pelo Senhor Jesus da Boa Nova.",
+     "4": "Em 1782, os moradores do local recolheram esmolas para fazer uma capela para acolher a imagem de pedra, que recolhia já alguma devoção popular.",
+     "5": "Ficou concluída no ano seguinte, instituindo-se a Irmandade do Senhor Jesus da Boa Nova.",
+     "6": "Hoje, a capela está ainda aberta ao público, e fica mesmo em frente à porta principal do Palácio de Cristal no Porto.",
+     "7": "Por trás do altar-mor existe uma imagem de Cristo em granito deveras interessante.",
+     "8": "E na parte inferior do cunhal da fachada do templo, do lado da Rua da Boa Nova, há uma pedra onde são visíveis os restos de uma inscrição que foi a do padrão mandado erguer por Pantaleão Gomes.",
+     "9": "«Paróquia do Santíssimo Sacramento»"
+    },
+    "ref": "Q17125269"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela do Senhor da Boa Nova",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q17125271",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "É na realidade a Capela de Nossa Senhora das Verdades pois alberga a imagem da Virgem que encimava a Porta das Verdades, uma das portas da Muralha Primitiva do Porto, derrubada no século XIX.",
+     "10": "É um modesto templo rectangular, sóbrio, cujo valor assenta na sua antiguidade e na história a que está ligado.",
+     "11": "Pouco depois da demolição da Porta das Verdades, o cónego Domingos Gonçalves Prada, que residia na Rua de D. Hugo (e que então se chamava Rua de Trás da Sé), construiu à sua custa uma capela, no século XIV, para a imagem da Virgem.",
+     "12": "O pequeno templo degradou-se e foi reconstruído em 1697.",
+     "13": "Durante o Cerco do Porto (1832-34), a capela foi danificada pela artilharia.",
+     "14": "Acabada a guerra, a capela voltou a ser restaurada, em 1834, por D. Ângela do Lago Moscoso.",
+     "15": "A ruína toma de novo conta da capela, até que a Câmara a comprou em 1950, em total ruína, aos seus proprietários, e a mandou restaurar.",
+     "16": "O altar desta capela foi feito com o aproveitamento de talhas do século XVII possuindo ainda algumas pinturas.",
+     "17": "No nicho principal abriga-se a imagem de Nossa Senhora das Verdades, anterior ao século XIV.",
+     "18": "Horário: Terça a domingo - 10h00-17h30 Encerrado às segundas e feriados Contacto geral: T. (+351) 936780415 E-mail: [[1]] Rua de D. Hugo, Porto. http://www.caminhoportuguesdacosta.com/pt/o-caminho/municipio/porto/pontos-de-interesse/capela-de-nossa-senhora-das-verdades Entrada gratuita",
+     "2": "Está situada na Rua de D. Hugo, Centro Histórico do Porto Património Mundial, nas traseiras do Paço Episcopal.",
+     "3": "Por iniciativa da Confraria de Nossa Senhora do Postigo das Verdades, estava a ser construída em 1697.",
+     "4": "Arquitetonicamente inscreve-se no estilo maneirista (transição entre o renascimento e o barroco).",
+     "5": "O seu altar-mor aponta para uma decoração estilo nacional, em particular as colunas torsas e os símbolos eucarísticos – folhas de videira, cachos de uvas, fénixes e meninos nus.",
+     "6": "Realçando-se a imagem de Nossa Senhora das Verdades, de pedra de Ançã, provavelmente do século XIV e atribuída às oficinas coimbrãs.",
+     "7": "Originalmente estaria no arco do postigo da antiga muralha, lateral à capela, o Postigo das Mentiras.",
+     "8": "No âmbito do projeto \"Valorização dos Caminhos de Santiago - Caminho Português da Costa\", cofinanciado pelos fundos comunitários NORTE 2020, o edifício foi reabilitado pelo Município do Porto, reabrindo ao público em março de 2018, como ponto de passagem e apoio ao peregrino e caminhante, um centro de apoio.",
+     "9": "Depois de longo período em degradação e fechada ao público, a capela que entretanto foi dessacralizada, sofreu obras de trabalhos de recuperação, conservação e restauro promovidas pela Câmara Municipal do Porto e hoje tem a função de Centro de Acolhimento para peregrinos do Caminho Português da Costa para Santiago de Compostela."
+    },
+    "ref": "Q17125271"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Nossa Senhora das Verdades",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q17390033",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O conjunto da Casa e Capela da Quinta do Bom Sucesso é um dos poucos exemplares de casas agrícolas do século XVIII ainda existentes no Porto, classificado como Imóvel de Interesse Público em 2011 pelo IGESPAR, localizando-se na proximidade da Rotunda da Boavista, na cidade do Porto.",
+     "10": "E baptizou a quinta como Quinta do Bom Sucesso.",
+     "11": "A capela ganhou fiéis, e segundo as \"Memórias Paroquiais de 1758\", a capela já tinha alguns devotos que vinham desde a cidade do Porto até à capela para orar e dirigir preces à imagem de Nossa Senhora do Bom Sucesso.",
+     "12": "A propriedade passou por casamento para a posse do desembargador António de Sá Lopes.",
+     "13": "Mas o avançar da cidade não poupou a propriedade.",
+     "14": "Os tempos ditaram a sua venda e urbanização.",
+     "15": "Hoje, as terras ocupadas pela quinta, outrora cultivadas, estão sob o alcatrão e o cimento das ruas e edifícios do Porto urbano do nosso tempo, e da antiga propriedade restou a casa da quinta, e a capela pegada.",
+     "16": "Estas foram por sua vez incorporadas no arranha-céus de vidro do Shopping Cidade do Porto.",
+     "17": "Estão restauradas, mantiveram a sua traça original no exterior.",
+     "18": "A casa é hoje um restaurante-bar; a Capela foi reaberta ao culto, ao cuidado dos Missionários da Fraternidade Missionária Verbum Dei.",
+     "2": "A Quinta de Bom Sucesso era uma antiga propriedade rural dos arredores do Porto.",
+     "3": "No século XVIII e XIX, a cidade invicta era ainda uma cidade relativamente pequena (em comparação ao seu tamanho actual), e estava rodeada por propriedades rurais, pertencentes às grandes famílias do Porto.",
+     "4": "Sim, porque a maioria dos seus donos vivia em permanência em grandes mansões e palacetes na cidade.",
+     "5": "Eram fidalgos, burgueses e mercadores abastados que compravam essas quintas para veraneio e recreio.",
+     "6": "Por outro lado, era de muitas destas quintas que vinham os mantimentos da cidade, as frutas e hortaliças vendidas nos mercados da cidade.",
+     "7": "Esta quinta foi construída no fim do século XVIII por António de Almeida Saraiva.",
+     "8": "Este era um dos muitos comerciantes e burgueses abastados da cidade, que utilizava a propriedade campestre para lazer.",
+     "9": "Construiu uma boa casa, de desenho e linhas simples e levemente rurais, e ao lado, formando um L com a habitação, uma capela barroca, de desenho mais elaborado, que dedicou a Nossa Senhora do Bom Sucesso."
+    },
+    "ref": "Q17390033"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa e Capela da Quinta do Bom Sucesso",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q1785740",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Da autoria do engenheiro Edgar Cardoso, a sua construção iniciou-se no ano de 1957 e terminou em 1963.",
+     "10": "Do lado do Porto estão duas esculturas da autoria dos escultores Barata Feyo e Gustavo Bastos, simbolizando o “O Génio Acolhedor da Cidade do Porto” e “O Génio da Faina Fluvial e do Aproveitamento Hidroelétrico”.",
+     "11": "Do lado de Vila Nova de Gaia apresentam-se duas peças da autoria do escultor Gustavo Bastos, representando “O Domínio das Águas pelo Homem” e “O Homem na sua Possibilidade de Transpor os Cursos de Água”.",
+     "12": "Reconhecida a nível internacional, é tida como uma obra-prima da engenharia de pontes, totalmente projetada e construída por técnicos e empresas nacionais.",
+     "13": "O seu tabuleiro a 70 metros de altura é suportado pelo que foi considerado à época, o maior arco suspenso do mundo, em betão armado.",
+     "2": "Foi realizada em betão armado com o tabuleiro assente sobre o que foi considerado à época, o arco suspenso de maior vão do mundo.",
+     "3": "A sua edificação exigiu soluções inovadoras que atuaram como padrões construtivos para outras obras semelhantes.",
+     "4": "A sua estética é de grande e equilibrada plasticidade.",
+     "5": "O largo tabuleiro é ladeado de passeios, aos quais se acede, à cota baixa, através de elevadores instalados em quatro dos pilares laterais.",
+     "6": "As caixas exteriores dos elevadores ostentam esculturas em bronze de cerca de cinco metros de altura.",
+     "7": "Do lado do Porto são da autoria do escultor Barata Feyo e Gustavo Bastos, simbolizando “O Génio Acolhedor da Cidade do Porto” e “O Génio da Faina Fluvial e do Aproveitamento Hidroelétrico”.",
+     "8": "Do lado de Vila Nova de Gaia são da autoria de Gustavo Bastos e representam “O Domínio das Águas pelo Homem” e “O Homem na sua possibilidade de Transpor os Cursos de Água”.",
+     "9": "Modernista e de grande qualidade estética, no tabuleiro superior as torres dos elevadores têm quatro esculturas monumentais em bronze."
+    },
+    "ref": "porto-pdm:civ:462"
+   },
+   {
+    "fid": "S2",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Ponte da Arrábida é uma ponte em arco sobre o Rio Douro que liga o Porto (pela zona da Arrábida) a Vila Nova de Gaia (pelo nó do Candal), em Portugal.",
+     "10": "A Ponte da Arrábida foi a segunda ponte entre o Porto e V. N. Gaia a ser construída para a circulação rodoviária, sendo uma das seis pontes ainda existentes na cidade do Porto, sendo estas por ordem de construção a Ponte de D. Maria Pia, a Ponte Luiz I, a própria Ponte da Arrábida, a Ponte de São João, a Ponte do Freixo e a Ponte do Infante.",
+     "11": "Por volta da década de quarenta constatou-se que a circulação na Ponte D. Luís, entre o Porto e Vila Nova de Gaia, se fazia com muita dificuldade, motivado sobretudo pela expansão demográfica do distrito do Porto e do Concelho de Vila Nova de Gaia, e reconheceu-se a necessidade de uma travessia alternativa.",
+     "12": "Em março de 1952, a Junta Autónoma das Estradas (J.A.E.), adjudicou a elaboração dos anteprojectos a um Engenheiro de Pontes de renome mundial - o Professor Edgar Cardoso.",
+     "13": "O projeto viria a ser aprovado em 1955.",
+     "14": "A obra foi adjudicada à empresa \"Eng.º José Pereira Zagalo\", sediada em Aveiro, que montou um escritório exclusivo para a obra na beira rio (hoje um restaurante).",
+     "15": "A empresa veio a falir em princípios da década de 80 do século XX.",
+     "16": "Com um custo de cerca de 240 mil contos, cerca de 1.200.000€, em março de 1957, foram iniciadas as obras.",
+     "17": "Na sua construção foram gastos 20 mil toneladas de cimento, 58.700 m³ de betão armado, 2.250 toneladas de aço nos varões e 2.200 toneladas de aço laminado, no cimbre utilizado.",
+     "18": "A 22 de Junho de 1963, é finalmente inaugurada a Ponte da Arrábida, no mandato de Nuno Pinheiro Torres, dispondo de quatro elevadores para que os peões pudessem vencer a distância de setenta metros do rio ao tabuleiro, facilitando, em muito, a travessia pedonal.",
+     "19": "Nas torres dos elevadores, parte integrante da estrutura daquela obra de arte, podem observar-se quatro esculturas ornamentais com cinco metros de altura, fundidas em bronze.",
+     "2": "Desde a década de 1930 que era necessário criar ligações alternativas às antigas pontes (pontes D. Maria Pia e D. Luís) de modo a responder ao crescente fluxo da circulação viária.",
+     "20": "Duas do lado do Porto, do escultor Barata Feyo conjuntamente com o escultor Gustavo Bastos, simbolizando \"O Génio Acolhedor da Cidade do Porto\" e \"O Génio da Faina Fluvial e do Aproveitamento Hidroeléctrico\"; e duas do lado de Gaia, do escultor Gustavo Bastos, representando \"O Domínio das Águas pelo Homem\" e \"O Homem na sua Possibilidade de Transpor os Cursos de Água\".",
+     "21": "Já em relação ao tabuleiro era composto por duas vias de trânsito com 8 m cada, separadas por uma via sobrelevada de 2 m de largura, duas pistas para ciclistas com 1,70 m cada, dois passeios sobrelevados de 1,50 m de largura.",
+     "22": "Em meados dos anos 90, os elevadores deixaram de funcionar, Em 23 de maio de 2013, foi classificada como monumento nacional.",
+     "23": "Em 2011 passaram pela ponte, em média, 136 mil carros por dia.",
+     "3": "No tempo da sua construção em 1963, a ponte tinha o maior arco em betão armado de qualquer ponte no mundo.",
+     "4": "O comprimento total da plataforma é de 614,6 m, tendo uma largura de 26,5 m.",
+     "5": "O seu vão de 270 m, e 52 m de flecha, arco esse constituído por duas costelas ocas paralelas, de 8 m de largura ligadas entre si por contraventamento longitudinal e transversal.",
+     "6": "Tinha duas faixas de rodagem e duas faixas laterais para peões e ciclistas.",
+     "7": "Na década de 90 foi alterado o número de faixas rodoviárias.",
+     "8": "O engenheiro responsável pelo seu projecto foi Edgar António de Mesquita Cardoso que teve a colaboração do arquiteto Inácio Peres Fernandes e dos engenheiros José Francisco de Azevedo e Silva, responsável pelo estudo da iluminação e José do Canto Moniz, responsável pelo estudo do pavimento da faixa de rodagem.",
+     "9": "A construção foi delegada ao engenheiro José Pereira Zagallo."
+    },
+    "ref": "Q1785740"
+   }
+  ],
+  "legenda": null,
+  "nome": "Ponte da Arrábida",
+  "tipo": "ponte"
+ },
+ {
+  "entidade": "wd:Q18480513",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Palácio de São Bento da Vitória, situa-se na cidade do Porto, Rua São Bento da Vitória 12.",
+     "10": "Conjunto bastante formal e estrutural.",
+     "11": "Notável embasamento, onde se evidência o pórtico principal em arco de volta perfeita, ladeado por pilastras; de discreta elegância.",
+     "12": "No interior uma tradicional e formal organização geométrica dos espaços.",
+     "13": "Planta quadrada, com saguão central onde se encontrava a escadaria monumental (demolida), em granito lavrado e adornado e sobre o conjunto o caracteristico zimbório que ilumina toda a escadaria.",
+     "14": "Destaca-se no edifício, o vestíbulo de entrada do palácio, a menos adulterada das salas, com excelentes painéis de azulejos a decorar o conjunto e o monumental pórtico que dá acesso à escadaria.",
+     "15": "Todo o vestíbulo é flanqueado por varandas e janelas que se abrem do mezanino.",
+     "2": "Foi de 1950 até 2000 a sede da Policia Judiciária, no Porto e até 2014 o Tribunal de Instrução Criminal do Porto.",
+     "3": "Em 2015 foi vendido pelo estado português à promotora imobiliária Próximo Quadrado, Lda.",
+     "4": "Mandado construir por volta de 1830 por José Monteiro de Almeida, comerciante abastado casado com D.ª Isabel Allen, Baronesa da Regaleira, filha de Eduardo W. Allen, Cônsul Britânico.",
+     "5": "Foi vendido em 1857, por 10 contos de Réis, a José Gaspar da Graça, também comerciante, passando para posse de sua filha Dª Maria Lopes da Graça e seu marido Conselheiro António de Oliveira Monteiro, por herança em 1888 e vendido pelos descendentes destes em 1928, ao Estado Português.",
+     "6": "Conhecido por Palácio de São Bento da Vitória ou pela Casa da Baronesa da Regaleira, teve diversas funções: Colégio Podestá (1853); Correio Central (1857), sendo transferido para o Palacete da Batalha em 1880; Teatro Vitória e Liceu Central do Porto, a partir de 1887.",
+     "7": "Palácio do primeiro quartel do séc. XIX.",
+     "8": "Edifício profundamente marcado pelo estilo neoclássico, na sua fachada podemos verificar a existência de frontões triangulares nas fachadas embora na fachada posterior tenha sido retirado após obras de recuperação (1950).",
+     "9": "Fachada organizada segundo os cânones métricos do primeiro quartel do sec. XIX, entablamentos direitos, frisos lisos."
+    },
+    "ref": "Q18480513"
+   }
+  ],
+  "legenda": null,
+  "nome": "Palácio de São Bento da Vitória",
+  "tipo": "monumento"
+ }
+]

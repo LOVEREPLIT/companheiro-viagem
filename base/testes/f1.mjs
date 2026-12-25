@@ -439,8 +439,8 @@ const F1j = async () => {
     return document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === q('#bFechaFontes'); };
   await abre(links.find(l => l.closest('#arranque')));
   const n1 = li(), t = q('#fontes').textContent, hrefs = q('#listaFontes').querySelectorAll('a[href^="https://"]').length;
-  const ok1 = visivel() && noTopo() && n1 === 6 && /património/.test(t) && /OpenStreetMap/.test(t) &&
-    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 6;
+  const ok1 = visivel() && noTopo() && n1 === 13 && /património/.test(t) && /OpenStreetMap/.test(t) &&
+    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 13;
   q('#bFechaFontes').click(); const fechou = !visivel();
   await abre(links.find(l => l.closest('nav'))); const ok2 = visivel(); q('#bFechaFontes').click();
   const ogF = window.fetch; window.fetch = () => Promise.reject(new Error('sem rede'));
@@ -449,25 +449,25 @@ const F1j = async () => {
     const x = d.result.transaction('meta', 'readwrite'); x.objectStore('meta').clear(); x.oncomplete = () => { d.result.close(); r(); }; }; });
   await abre(links[0]); const n3 = li(); window.fetch = ogF;
   const mIgual = antes === JSON.stringify(M);
-  const ok = links.length === 2 && ok1 && fechou && ok2 && n3 === 6 && mIgual;
+  const ok = links.length === 2 && ok1 && fechou && ok2 && n3 === 9 && mIgual;
   return {estado: ok ? 'PASSOU' : 'FALHOU',
     ev: `links=${links.length}; itens=${n1}, com ligação=${hrefs}; arranque ok=${ok1}; fecha=${fechou}; rodapé ok=${ok2}; sem rede itens=${n3}; M igual=${mIgual}`};
 };
 
-// F1-k: linha «Base: N de M zonas prontas» na pré-viagem (uma no Lumiar/Benfica, nenhuma no Porto)
+// F1-k: linha «Base: N de M zonas prontas» na pré-viagem (uma no Lumiar/Benfica, nenhuma em Faro, que não tem base)
 const F1k = async () => {
   const antes = JSON.stringify(M), linhas = [], og = window.regista;
   window.regista = (tag, texto) => { if (/zonas prontas/.test(texto)) linhas.push(texto); };
-  let lx = [], porto = 0;
+  let lx = [], faro = 0;
   try {
     await basePreCarrega([[38.7481712, -9.1994775], [38.7751509, -9.1648109]], 1.4);
     lx = linhas.splice(0);
-    await basePreCarrega([[41.1496, -8.6110], [41.1579, -8.6291]], 1.4);
-    porto = linhas.length;
+    await basePreCarrega([[37.0176, -7.9308], [37.0194, -7.9304]], 1.4);
+    faro = linhas.length;
   } finally { window.regista = og; }
   const m = /^Base: (\d+) de (\d+) zonas prontas\.$/.exec(lx[0] || '');
-  const ok = lx.length === 1 && !!m && m[1] === m[2] && +m[2] > 0 && porto === 0 && antes === JSON.stringify(M);
-  return {estado: ok ? 'PASSOU' : 'FALHOU', ev: `Lisboa: ${lx.length} linha(s) «${lx[0] || ''}»; Porto: ${porto}; M igual=${antes === JSON.stringify(M)}`};
+  const ok = lx.length === 1 && !!m && m[1] === m[2] && +m[2] > 0 && faro === 0 && antes === JSON.stringify(M);
+  return {estado: ok ? 'PASSOU' : 'FALHOU', ev: `Lisboa: ${lx.length} linha(s) «${lx[0] || ''}»; Faro: ${faro}; M igual=${antes === JSON.stringify(M)}`};
 };
 
 // F1-l: nos tiles há só o património conferido (todo CC0); o distorcido fica de fora

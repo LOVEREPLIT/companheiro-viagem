@@ -1452,6 +1452,8 @@ async function baseIndice(){
 // ecrã «Fontes e licenças»; a reserva vale sem rede e sem cache
 const _FONTES_RESERVA=[
   ["Câmara Municipal de Lisboa, Toponímia","CC0"],["Câmara Municipal de Lisboa, Património","CC0"],
+  ["Câmara Municipal do Porto, Carta de Património","CC0"],["INE, Instituto Nacional de Estatística","CC BY 4.0"],
+  ["Câmaras de Leiria, Aveiro e Gaia; porto.pt; Jornal de Notícias","factos citados por palavras nossas"],
   ["Colaboradores do OpenStreetMap","ODbL"],["Wikipédia","CC BY-SA 4.0"],["Wikidata","CC0"],
   ["OSRM e FOSSGIS, trajectos pela estrada","ODbL"]
 ].map(([fonte,licenca])=>({fonte,licenca}));
@@ -1561,8 +1563,9 @@ async function _juntaBase(f,fora){
     for(const e of b.entidades){
       if(e.tipo==="via") continue;
       const nomes=[e.nome,...(e.outros||[])], alvo=new Set(nomes.map(norm));
+      const conta=e.chaves||nomes;                 // homónimos noutras terras têm chave própria
       const jaBase=S.ditos.has(`base-ent:${e.id}`);
-      if(!jaBase&&[...alvo].some(n=>ditos.has(n))) continue;     // uma fonte viva já a contou
+      if(!jaBase&&conta.some(n=>ditos.has(norm(n)))) continue;   // uma fonte viva já a contou
       const facto=_proxFacto(b.factos,e.id);
       if(!facto&&!jaBase) continue;
       let onde=-1;
@@ -1571,11 +1574,34 @@ async function _juntaBase(f,fora){
       if(!facto) continue;
       const item={chave:facto.chave_dito, texto:`${e.nome}. ${facto.texto}`, nome:e.nome,
                   qid:e.id.startsWith("wd:")?e.id.slice(3):undefined, fonte:"base",
-                  marca:[`base-ent:${e.id}`,_chaveTexto(facto),...nomes]};
+                  marca:[`base-ent:${e.id}`,_chaveTexto(facto),...conta]};
       if(onde>=0){ fora.splice(onde,0,item); if(onde<=pos) pos++; }
       else fora.splice(pos++,0,item);
     }
   }catch(e){ console.warn("base:",e); }
+}
+// ficha do concelho (história, economia, indicadores e sítios em destaque); só lê, nunca toca em M
+async function baseConcelho(nome){
+  try{
+    const idx=await baseIndice(); if(!idx||!idx.concelhos||!nome) return null;
+    const slug=Object.keys(idx.concelhos).find(k=>norm(idx.concelhos[k].nome)===norm(nome));
+    if(!slug) return null;
+    const hash=idx.concelhos[slug].hash;
+    const disco=await _baseIdb("meta","c:"+slug);
+    if(disco&&disco.hash===hash) return disco.ficha;
+    try{
+      const ficha=await _baseJson(`base/c/${slug}.json?h=${hash}`);
+      if(ficha.esquema!==2) return null;
+      _baseIdb("meta","c:"+slug,{hash,ficha});
+      return ficha;
+    }catch(e){ return disco?disco.ficha:null; }          // sem rede: a cópia antiga serve
+  }catch(e){ console.warn("base:",e); return null; }
+}
+// um facto do concelho ainda não dito, da faceta pedida
+async function factoConcelho(nome,faceta){
+  const ficha=await comPrazo(baseConcelho(nome),1500);
+  const f=ficha&&ficha.factos.find(x=>x.faceta===faceta&&!S.ditos.has(x.chave_dito));
+  return f?{chave:f.chave_dito, texto:`Sobre ${ficha.concelho}: ${f.texto}`, fonte:"base", marca:[f.chave_dito]}:null;
 }
 // pré-viagem: deixa os tiles do percurso em cache (não toca em M)
 async function basePreCarrega(pontos,v){
@@ -1674,6 +1700,8 @@ async function canalHistoria(f){
     }catch(e){ console.warn("SIPA:",e); }
   }
   await _juntaBase(f,fora);
+  const hc=await factoConcelho(f.local&&f.local.concelho,"historia");
+  if(hc&&!fora.some(x=>x.chave===hc.chave)) fora.push(hc);
   return fora;
 }
 const RE_SEC_SABOR=/^(gastronomia|culin[aá]ria|do[çc]aria|festas|festividades|festas e romarias|romarias|tradi[çc][õo]es|artesanato|folclore|cultura popular)/;
@@ -1892,6 +1920,8 @@ async function canalEconomia(f){
       }
     }catch(e){ console.warn("ganho médio:",e); }
   }
+  const ec=await factoConcelho(concelhoIne,"economia");
+  if(ec) fora.push(ec);
   return fora;
 }
 async function canalActualidade(f){
@@ -2943,19 +2973,42 @@ async function resumoDoConcelho(g,viagem,vistos,cozinhas){
     String(texto||"").replace(titulo,"").trim().length>=60;
   const semMarcas=t=>String(t).replace(/={2,}/g," ").replace(/\s+/g," ").trim();   // restos de subtítulos
   const junta=(rot,titulo,texto,url)=>{ if(util(titulo,texto,url)) itens.push({rot,titulo,texto:semMarcas(texto),url}); };
+  const ficha=await comPrazo(baseConcelho(g.nome),2500);
+  const daBase=(rot,titulo,texto,f,onde)=>itens.push({rot,titulo,onde,texto,url:f.url,fonte:f.titulo.split(/[:,]/)[0]});
+  if(ficha){
+    const hist=ficha.factos.filter(f=>f.faceta==="historia").slice(0,3);
+    if(hist.length) daBase("História",g.nome,hist.map(f=>f.texto).join(" "),hist[0].fonte);
+    const nums=["populacao","ganho_medio"].map(k=>ficha.indicadores.find(i=>i.chave===k)).filter(Boolean)
+      .map(i=>i.chave==="populacao"?`${Math.round(i.valor).toLocaleString("pt-PT")} residentes (${i.ano})`
+                                   :`ganho médio mensal de ${Math.round(i.valor)} euros (${i.ano})`);
+    const eco=ficha.factos.find(f=>f.faceta==="economia");
+    const i0=ficha.indicadores[0];
+    if(nums.length) daBase("Números",g.nome,nums.join("; ")+".",{url:i0.url,titulo:"INE"});
+    if(eco) daBase("Economia",g.nome,eco.texto,eco.fonte);
+  }
   const arts=await artigosLocalidade({concelho:g.nome},p0.lat,p0.lon,"pt");
   const art=arts.find(a=>norm(a.titulo).startsWith(norm(g.nome)))||arts[0];
-  let comeu=false;
+  let comeu=false, temHist=itens.some(i=>i.rot==="História");
   if(art&&!vistos.has(norm(art.titulo))){
     vistos.add(norm(art.titulo));
     const pag=(await wikiPaginas([art.pageid],"pt",false))[art.pageid]||{};
     const secs=seccoes(pag.extract||""), chaves=Object.keys(secs);
     const hist=chaves.find(k=>/^hist[óo]ria/.test(k)&&secs[k].trim().length>80);
-    junta("História",art.titulo,`${frases(secs[""],2)} ${hist?frases(secs[hist],2):""}`.trim(),art.fonte);
+    if(!temHist) junta("História",art.titulo,`${frases(secs[""],2)} ${hist?frases(secs[hist],2):""}`.trim(),art.fonte);
     const comer=chaves.find(k=>RE_SEC_COMER.test(k)&&secs[k].trim().length>80);
     if(comer){ junta("Comer",art.titulo,frases(secs[comer],2),art.fonte); comeu=true; }
   }
   let ver=0;
+  if(ficha){          // sítios em destaque da base, só os que ficam perto do percurso
+    for(const d of ficha.destaques){
+      if(ver>=3) break;
+      if(vistos.has(norm(d.nome))) continue;
+      const m=_distPartes(d.p[0],d.p[1],[viagem.real?viagem.p:g.pontos.map(x=>[x.lat,x.lon])]);
+      if(m>(viagem.real?3000:1500)) continue;
+      vistos.add(norm(d.nome)); ver++;
+      daBase("Ver",d.nome,d.texto,d.fonte,viagem.real?(m<700?"junto à estrada":`a cerca de ${Math.round(m/1000)||1} km da estrada`):"");
+    }
+  }
   for(const pt of g.pontos){
     if(ver>=3) break;
     const {escolhidos,todos}=await pt.arredor;
@@ -2989,7 +3042,7 @@ async function resumoDoConcelho(g,viagem,vistos,cozinhas){
       }
     }
   }
-  const ordem={"História":0,"Ver":1,"Comer":2};
+  const ordem={"História":0,"Números":1,"Economia":2,"Ver":3,"Comer":4};
   return itens.sort((a,b)=>ordem[a.rot]-ordem[b.rot]);
 }
 async function preparaResumo(viagem,aoAvancar,sinal){
@@ -3039,9 +3092,9 @@ function pintaResumo(r){
     corpo.push(el("h3",`${g.km0===g.km1?`km ${g.km0}`:`km ${g.km0}–${g.km1}`} · ${g.nome}`));
     for(const i of g.itens){
       const p=el("p");
-      p.append(el("b",i.rot+": "), i.rot==="História"||(i.rot==="Comer"&&i.titulo===g.nome)?"":`${i.titulo}${i.onde?`, ${i.onde}`:""}. `, i.texto+" ");
+      p.append(el("b",i.rot+": "), ["História","Números","Economia"].includes(i.rot)||(i.rot==="Comer"&&i.titulo===g.nome)?"":`${i.titulo}${i.onde?`, ${i.onde}`:""}. `, i.texto+" ");
       if(String(i.url).startsWith("https://")){
-        const a=el("a","Wikipédia"); a.href=i.url; a.target="_blank"; a.rel="noopener"; p.append(a);
+        const a=el("a",i.fonte||"Wikipédia"); a.href=i.url; a.target="_blank"; a.rel="noopener"; p.append(a);
       }
       corpo.push(p);
     }
@@ -3049,7 +3102,11 @@ function pintaResumo(r){
   if(r.vazios&&r.vazios.length) corpo.push(el("h3","Sem informação"),el("p",r.vazios.join(", ")));
   if(r.porLer&&r.porLer.length) corpo.push(el("h3","Não consegui ler"),el("p",r.porLer.join(", ")));
   if(r.incompleto) corpo.push(el("p",`Resumo incompleto (${r.incompleto}).`,"nota"));
-  if((r.grupos||[]).length) corpo.push(el("p","Textos: Wikipédia, CC BY-SA 4.0","nota"));
+  if((r.grupos||[]).length){
+    const usadas=new Set((r.grupos||[]).flatMap(g=>g.itens.map(i=>i.fonte||"Wikipédia")));
+    const lic={"Wikipédia":"Wikipédia, CC BY-SA 4.0","INE":"INE, CC BY 4.0","Câmara Municipal do Porto":"Câmara Municipal do Porto, CC0"};
+    corpo.push(el("p","Fontes: "+[...usadas].map(u=>lic[u]||u).join("; "),"nota"));
+  }
   $("#resumoCorpo").replaceChildren(...corpo);
 }
 let _resumo=null, _sinalResumo={parar:false};

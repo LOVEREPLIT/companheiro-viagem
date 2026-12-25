@@ -1,0 +1,315 @@
+[
+ {
+  "entidade": "wd:Q17390263",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta do Casalinho é uma quinta histórica situada junto à povoação de Arnelas, na antiga freguesia de Olival, na freguesia de Sandim, Olival, Lever e Crestuma, no Município de Vila Nova de Gaia, no Norte de Portugal.",
+     "10": "A capela foi construída de forma isolada em relação à casa, tendo ficado voltada para Sul.",
+     "11": "Nos inícios do século XVIII, a Quinta do Casalinho era propriedade dos Condes da Feira.",
+     "12": "Mais tarde, foi seu proprietário Eduardo Freire, capitalista, agraciado em 1901 por El-Rei D. Carlos I, com o título de Barão do Casalinho.",
+     "13": "Em 1986, o Gabinete de História e Arqueologia do município de Vila Nova de Gaia fez uma proposta ao Instituto Português do Património Cultural, no sentido de classificar a localidade em si de Arnelas, em conjunto com vários imóveis em seu redor, como a Quinta do Casalinho, como Imóveis de Interesse Público.",
+     "14": "O processo foi enviado para a Direcção Regional do Porto do IPPC em 1992, mas não chegou a ter seguimento.",
+     "15": "No regulamento do Plano Director Municipal da Câmara Municipal de Gaia, emitido em Julho de 2009, a Quinta do Casalinho surge como elementos com nível de protecção integral.",
+     "16": "Nesse ano, a propriedade parecia estar ao abandono, enquanto que os prédios estavam arruinados, tendo quase todos perdido as suas coberturas.",
+     "2": "Consiste numa propriedade com 23,6 Ha, situada perto da antiga Estrada Nacional 222, fazendo fronteira com o acesso principal à localidade de Arnelas.",
+     "3": "Dista cerca de 16,7 Km em relação à foz do Rio Douro.",
+     "4": "Confronta a Sul com a Quinta do Ferraz, formando estas duas quintas, em conjunto com a do Cadeado, uma extensa linha florestal, sendo uma parte relativamente imutável na zona, que tem sofrido grandes alterações, com a introdução de indústrias e lotes residenciais.",
+     "5": "A zona florestal tem uma grande relevância do ponto de vista ecológico, não devido às suas espécies vegetais, por ser composta principalmente por pinheiros e eucaliptos, mas por representar uma grande mancha verde, e por combater a erosão nas encostas.",
+     "6": "Cerca de metade da área da quinta está classificada no âmbito da Estrutura Ecológica Fundamental, enquanto que uma grande porção é considerada como Reserva Ecológica Nacional.",
+     "7": "Além da zona florestal, a quinta também tinha uma eira e áreas de cultivo.",
+     "8": "Em termos de construções, destaca-se a sua capela, o muro que delimita a quinta, e o portal junto à estrada para Arnelas, a Rua Dr. António de Magalhães.",
+     "9": "Este portal, com um brasão, tem a data de 1898 e as letras E e F. O núcleo da quinta era composto pela capela e por uma casa, organizados em redor de um pátio de forma rectangular, e assentes numa plataforma."
+    },
+    "ref": "Q17390263"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta do Casalinho",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q17390266",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Capela de São Mateus de Arnelas é um edifício religioso situado na aldeia de Arnelas, na freguesia de Sandim, Olival, Lever e Crestuma, do Município de Vila Nova de Gaia, no Norte de Portugal.",
+     "10": "Tem um nobilissimo retábulo com a sua tribuna, obra moderna, que se fez no ano de 1732 por particular esmola a devoção de um morador do lugar.",
+     "11": "Nele está colocado o sagrado apóstolo e evangelista S. Mateus, ao qual é dedicada, em correspondência dele Santo Tomás de Aquino; e na tribuna uma perfeita imagem de Cristo crucificado com o titulo de Bom Jesus do Triunfo.",
+     "12": "A capela é de uma só nave e dous altares colaterais estão destinados, o do parte do evangelho para Santa Ana e o da parte da Epístola para Santo António.».",
+     "13": "A capela pode ser considerada como um exemplo de como a riqueza económica do país, durante o século XVIII, foi aplicada em obras da igreja, tendo a sua decoração e recheio seguido os ideais introduzidos pelo Concílio de Trento, que reforçou a importância das imagens para o culto.",
+     "14": "Desta forma, o retábulo, a azulejaria e a escultura na capela surgem como manifestações dessa riqueza e do poder do estado e da igreja, de forma a influenciar a permanência dos fiéis além da cerimónia da eucaristia.",
+     "15": "Os elementos do altar, do retábulo e do sacrário foram dispostos de forma a estabelecer o espaço sagrado dentro do edifício.",
+     "16": "O interior do edifício também foi descrito por José Afonso Ferrão na sua dissertação Arnelas: uma villa contra a cidade?, publicada na obra Actas I Congresso Internacional de Vinho Verde, História, Economia, Sociedade e Património, de 2007: «estamos em presença de um belo exemplar de retábulo joanino com duas colunas de cada lado, mais reintrantes as interiores, e uma imagem em cada intercolúnio.",
+     "17": "As colunas são suportadas por anjos; a zona do sacrário é bem tratada; na parte superior, ao centro, cobrindo o trono, implanta-se o dossel saliente com cortinados que anjos apanham e seguram.",
+     "18": "O trono é encimado por um belo Crucifixo (Senhor do Triunfo) ladeado por dois anjos.",
+     "19": "Diga-se, desde já, que as imagens do retábulo (São Mateus e São Tomás de Aquino) são duas belas esculturas.",
+     "2": "A capela situa-se num local proeminente em Arnelas, de forma a dominar tanto a povoação como a paisagem.",
+     "20": "As colunas são retorcidas, com o terço inferior marcado, e as silvas, flores e folhas sobem nas reintrâncias ou cavado em espiral ou caracol, trabalhadas com perfeição.",
+     "21": "As imagens laterais são suportadas por anjos-misulas, sobre elas, cúpulas de denso cortinado fingido.",
+     "22": "O frontal é uma linda peça elegantíssima. [...] dizem os apontamentos do contrato que o mestre que ajustasse o retábulo-mor devia fazer «também duas credencias que serão de boa talha com miudeza e relevo e os pés com galantaria que (a)o mestre parecer com beneplácito do dono de obra».",
+     "23": "Sobrevivem essas duas credências.",
+     "24": "São dois os retábulos colaterais: o do lado do evangelho dedicado a Santa Ana; o do lado da epístola, dedicado a Santo António.",
+     "25": "Ambos com diversas imagens: o de Santa Ana, com o grupo triplice S.ta Ana, Nossa Senhora e o Menino, e, em plano inferior, S. José e S. João.",
+     "26": "O conjunto forma a chamada sacra Parentela.",
+     "27": "O de Santo António contém mais as imagens de S. Sebastião e Santo Ildefonso.",
+     "28": "Estes dois retábulos são um pouco posteriores ao retábulo-mor [...] Cobre-os a toda a largura o dossel sobrepujado por dois anjos.",
+     "29": "Pilastras com cariátides substituem as colunas.",
+     "3": "No interior do templo destacam-se os altares, decorados com talha dourada no estilos Joanino e Barroco, e os retábulos do altar-mor e colaterais, com imagens de grande valor.",
+     "30": "Os frontais dos altares são de talha fina, elegantíssima.",
+     "4": "As obras iniciaram-se em 1723, financiadas pelas receitas do imposto sobre o sal, que era comercializado nas proximidades, e sobre o Vinho do Douro que era desembarcado em Arnelas.",
+     "5": "A construção da capela foi descrita pelo padre Luis Cardoso no seu dicionário de 1747, relato que foi copiado por D. Domingos de Pinho no artigo A Talha dourada da Capela de Arnelas, Freguesia do Olival – Vila Nova de Gaia, publicado na Revista do Gabinete de História e Arqueologia de Vila Nova de Gaia, em 1987.",
+     "6": "Neste relato, é de realçar a presença de um edifício anterior, que foi substituído pela capela: «Fica este lugar distante da freguesia espaço de uma grande légua, e por isso tem capela para o povo, a qual foi fundada haverá cem anos pela mesma freguesia para dela se administrar o Sagrado Viático aos enfermos, e, sendo esta pequena, se deliberaram zelosos os moradores deste lugar a pedir a Sua Majestade o Senhor Rei D. João V, que Deus guarde, provisão para se lançar um real em cada quartilho de vinho e cada rasa de sal que se vendesse em todo o Couto (de Crestuma) para reedificação ou ampliação da dita capela, que com efeito lhes concedeu; e correndo alguns anos, de seis que lhe foram concedidos, se lançou a primeira pedra no novo edifício em 20 de Outubro de 1723, desobrigando-se o mais corpo da freguesia da fábrica dela; e continuando com incansável zelo de alguns moradores se concluiu de paredes e tecto a capela-mor, em que se celebrou a primeira Missa em dia da Ascensão de Cristo no ano 1727.",
+     "7": "Porém, por se acabarem os anos da provisão, parou a obra, e ainda que já se lhe concedeu outra de novo, até agora se não continuou com o corpo da ermida, que ainda falta.",
+     "8": "É esta capela, para a pequenez do lugar, obra certamente sumptuosa e depois de acabada não haverá nas freguesias vizinhas melhor templo.",
+     "9": "Acha se já bastante provida de ornamentos e tem um grande cálice dourado e outro mais pequeno para uso comum."
+    },
+    "ref": "Q17390266"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de São Mateus de Arnelas",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q17390274",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Quinta do Paço de Arnelas é um complexo rural histórico situado a Sul da povoação de Arnelas, na freguesia de Sandim, Olival, Lever e Crestuma, no Município de Vila Nova de Gaia, em Portugal.",
+     "10": "A Quinta é visível numa gravura de Arnelas, elaborada por Cesário Augusto Pinto em 1849.",
+     "11": "Nos finais do século, a Quinta do Paço estava na posse da Viscondessa de Balsemão e do seu esposo, Roberto Guilherme Woodhouse.",
+     "12": "Existem alguns problemas com a identificação dos edifícios primitivos na Quinta, embora o conjunto seja considerado como de grande valor patrimonial, surgindo como elemento com nível de protecção integral no regulamento do Plano Director Municipal da Câmara Municipal de Gaia, publicado em Julho de 2009.",
+     "13": "Em 1986, o Gabinete de História e Arqueologia do município de Vila Nova de Gaia fez uma proposta ao Instituto Português do Património Cultural, no sentido de classificar a localidade em si de Arnelas, em conjunto com várias propriedades em redor, incluindo a Quinta do Paço, como Imóveis de Interesse Público.",
+     "14": "O processo foi enviado para a Direcção Regional do Porto do IPPC em 1992, mas não chegou a ter seguimento.",
+     "15": "No regulamento do Plano Director Municipal da Câmara Municipal de Gaia, publicado em Julho de 2009, a Quinta do Paço surge como elementos com nível de protecção integral.",
+     "2": "A Quinta do Paço de Arnelas está situada a Sul da povoação de Arnelas, a cerca de 16,7 Km de distância da foz do Rio Douro.",
+     "3": "A propriedade tem cerca de 10,8 Ha, ocupando uma faixa de 445 m na margem do Rio Douro.",
+     "4": "Os terrenos são, em grande parte, compostos por declives acentuados, sendo ocupados por uma extensa mancha florestal, que é de grande importância do ponto de vista ecológico, para evitar a erosão.",
+     "5": "Com efeito, grande parte do território não construído da quinta foi classificado como Estrutura Ecológica Fundamental, sendo igualmente considerada como como Reserva Ecológica Nacional.",
+     "6": "A propriedade foi descrita no Plano Estratégico para o Desenvolvimento das Encostas do Douro como sendo formada por «áreas agro-florestais, possuindo terrenos férteis (sedimentares) e, em grande parte, planos, onde se produz milho.».",
+     "7": "Entre a flora presente na quinta ainda se podem encontrar árvores de fruto como castanheiros, figueiras e nespereiras, e alguns antigos suportes para vinha, como vigas, que revelam a antiga utilização da propriedade como complexo de produção agrícola.",
+     "8": "Em meados do século XVIII, a Quinta do Paço de Arnelas era propriedade dos Condes da Feira.",
+     "9": "A Quinta do Paço também fez parte da Casa do Infantado."
+    },
+    "ref": "Q17390274"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quinta do Paço de Arnelas",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q18472492",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Zoo Santo Inácio é o maior jardim zoológico do norte de Portugal, situado em Avintes, Vila Nova de Gaia.",
+     "2": "Inaugurado em 2000, alberga atualmente mais de 700 animais, de 250 espécies.",
+     "3": "Situado em Avintes, Vila Nova de Gaia, o Zoo Santo Inácio foi fundado por uma família amante da natureza, pertencente ao grupo Aveleda.",
+     "4": "Em 2000, abriu portas, visando \"aproximar a comunidade da Natureza e da Vida Selvagem, alertando para a crescente importância da Conservação das Espécies da Fauna e da Flora de todo o Mundo\".",
+     "5": "No ano de 2014, o Zoo Santo Inácio passou a integrar o Grupo Thoiry, fortalecendo o movimento a favor da Conservação da Natureza, juntando-se a parques zoológicos como: Parc Zoologique et Château de Thoiry, Parc et Château du Colombier e Safari Parc de Peaugres O Zoo manifesta \"a sensibilização para a proteção da vida selvagem e o bem-estar dos animais\" como principal preocupação, garantindo que \"todos os animais acolhidos pelo Zoo, vivem em ambientes de acordo com a sua origem, proporcionando-lhes as melhores condições, para que vivam saudáveis e manifestem comportamentos genuínos\".",
+     "6": "Em parceira com a Associação Europeia de Zoológicos e Aquários (EAZA), o Zoo Santo Inácio participa em mais de 40 Programas Europeus de Conservação de Espécies Ameaçadas de Extinção, tais como os leões-asiáticos, as panteras das neves, os pinguins-de-humboldt, as chitas, os camelos-asiáticos, os hipopótamos-pigmeu, entre outros.",
+     "7": "No total, tem 23 espécies ao abrigo do Programa Europeu de Reprodução de Espécies Ameaçadas (EEP) e 21 espécies ao abrigo do Programa Europeu de Estudo de Espécies Ameaçadas (ESB)."
+    },
+    "ref": "Q18472492"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zoo Santo Inácio",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "wd:Q1949504",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Mosteiro de São Salvador de Grijó, popularmente referido apenas como Mosteiro de Grijó, localiza-se em Grijó, na atual freguesia de Grijó e Sermonde, município de Vila Nova de Gaia, distrito do Porto, em Portugal.",
+     "10": "Dois anos depois, a 28 de junho de 1574, era lançada a primeira pedra do dormitório.",
+     "11": "Até 1600 estavam concluídas duas alas do claustro, o refeitório e a sala do capítulo.",
+     "12": "No entanto a construção da igreja arrastou-se por mais cerca de trinta anos, uma vez que a capela-mor só foi fechada em 1629.",
+     "13": "No ano de 1770 o convento foi extinto, passando os seus bens para o Convento de Mafra.",
+     "14": "O complexo conventual é constituído pela igreja, de planta longitudinal de nave única, e pelas dependências conventuais, situadas à direita, com claustro de planta quadrada.",
+     "15": "A fachada principal da igreja divide-se em três registos, possuindo no primeiro galilé, à qual se tem acesso por arcada.",
+     "16": "Sobre esta, um entablamento divide este espaço do segundo registo, que possui ao centro janelão rasgado a toda a altura, ladeado por dois nichos com as imagens de São Pedro e São Paulo, encimados por janelas quadradas.",
+     "17": "As pilastras que ladeiam os nichos são estriadas, com terço inferior decorado por motivos florais.",
+     "18": "O registo é rematado por entablamento.",
+     "19": "A fachada é coroada por frontão triangular interrompido, antecedido por varandim, com duplos pináculos sobre acrotério e relógio ao centro, emoldurado e encimado por pináculos e cruz.",
+     "2": "Encontra-se classificado como Imóvel de Interesse Público desde 1938.",
+     "20": "A fachada de São Salvador de Grijó apresenta um modelo retabular, que destaca a verticalidade e a sobreposição de ordens arquitectónicas, numa ambiguidade tipicamente maneirista.",
+     "21": "São evidentes as semelhanças entre esta fachada e a do templo do Mosteiro de São Salvador de Moreira da Maia, para a qual Grijó deve ter servido de modelo).",
+     "22": "Interiormente, o templo possui nave única coberta por abóbada de caixotões, possuindo seis capelas colaterais comunicantes com retábulos de talha maneiristas.",
+     "23": "O arco triunfal é ladeado por pilastras coríntias e rematado por entablamento decorado.",
+     "24": "A capela-mor, coberta por abóbada de caixotões decorada por motivos geométricos, possui painéis de azulejos enxaquetados, tendo um cadeiral de madeira e retábulo-mor de talha, elaborado em 1737 pelo mestre António Vidal, com painel representando a Transfiguração de Cristo pintado em 1795 por Pedro Alexandrino.",
+     "25": "No espaço adjacente à igreja foi construído o claustro, de planta quadrada, com dois registos, tendo no primeiro a ordem jónica e no segundo a ordem coríntia.",
+     "26": "O registo superior é coberto por tecto de madeira.",
+     "27": "No espaço do claustro existem diversos painéis de azulejos policromos com figurações de apóstolos e doutores da igreja.",
+     "28": "Ao centro do espaço claustral foi edificado um chafariz de modelo flamengo, decorado por carrancas.",
+     "29": "Na ala norte do claustro foi colocado o túmulo de D. Rodrigo Sanches, filho ilegítimo de D. Sancho I. Classificada como Monumento Nacional desde 1910, esta notável obra escultórica do século XIII foi executada nas oficinas de Coimbra e é talvez \"o mais antigo exemplar dos monumentos funerários portugueses a possuir estátua jacente, se exceptuarmos o túmulo dito de D. Urraca, presente na Igreja do Mosteiro de Alcobaça, sobre o qual existem dúvidas de identificação e cronologia\".",
+     "3": "O Túmulo de D. Rodrigo Sanches que se encontra no seu interior está classificado como Monumento Nacional desde 1910.",
+     "30": "Em 2013, o túmulo foi deslocado do arcossólio claustral – onde permaneceu em parte escondido durante 387 anos – para a antiga Sala do Capítulo, podendo de novo ser apreciado na sua totalidade.",
+     "4": "De acordo com a tradição, o primitivo mosteiro foi fundado em 922, no lugar de Murraceses por dois clérigos, Guterre e Ausindo Soares, vindo a adotar a regra e o hábito da Ordem de Santo Agostinho em 938.",
+     "5": "No ano de 1112 foi transferido para a atual localização.",
+     "6": "A igreja do novo mosteiro foi sagrada em 1235 pelo então bispo da Diocese do Porto, D. Pedro (IV) Salvadores (1235-1247).",
+     "7": "No início do século XVI o convento encontrava-se em ruínas e, em 1535, João III de Portugal autorizou sua transferência para a serra de São Nicolau, em Gaia (Mosteiro da Serra do Pilar).",
+     "8": "No entanto, nem todos os clérigos concordaram com a transferência e, desse modo, em 1566 o Papa Pio V separou os dois mosteiros.",
+     "9": "Com o retorno dos monges a Grijó, diante da necessidade de reformas no edifício, a comunidade contratou, em 1572, o arquiteto Francisco Velasquez, então mestre de obras da Sé de Miranda do Douro, para desenhar o novo projeto."
+    },
+    "ref": "Q1949504"
+   }
+  ],
+  "legenda": null,
+  "nome": "Mosteiro de Grijó",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q4694520",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Aguda é uma estância balnear e uma praia situada na freguesia portuguesa de Arcozelo, concelho de Vila Nova de Gaia, distrito do Porto.",
+     "2": "É uma praia onde os moradores vivem essencialmente da pesca.",
+     "3": "Possui uma grande extensão com uma bela paisagem, rica em dunas e uma bela vegetação natural .",
+     "4": "Pode-se deslocar para a Aguda de comboio que vai para Ovar ou Aveiro, de bicicleta no passadiço (o passadiço vai desde da Praia de Lavadores até a Praia de Espinho), ou então de carro.",
+     "5": "Os turistas encontram à disposição vários itens de apoio como bares, banheiros e aluguer de tendas.",
+     "6": "É uma praia piscatória, em que as suas actividades têm como base a pesca tradicional e os pescadores fazem as suas próprias redes.",
+     "7": "Em 2002 foi construído um quebra-mar que fez com que o mar não viesse mais a inundar as ruas (antes inundava duas ou três ruas), mas criou-se um \"gigante\" areal junto ao paredão.",
+     "8": "O maior problema é que esse areal cresceu à frente dos barcos dos pescadores.",
+     "9": "Assim, eles têm que esperar que a maré fique cheia para irem pescar ."
+    },
+    "ref": "Q4694520"
+   }
+  ],
+  "legenda": null,
+  "nome": "Praia da Aguda",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q49323940",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A praia de Miramar localiza-se na freguesia de Arcozelo, concelho de Vila Nova de Gaia, distrito do Porto, em Portugal.",
+     "2": "Apresenta um clima de tipo \"temperado marítimo\" ou \"oceânico\" cujos ventos, vindos do oeste, são húmidos e frios.",
+     "3": "Próximo de um dos campos de golfe mais antigos de Portugal, envolvida por habitações de caráter luxuoso, a concorrida Praia de Miramar encontra-se inserida numa vasta extensão de areia, pontuada por formações rochosas e provida de infraestruturas completas de apoio.",
+     "4": "Caracteriza-se por ser uma praia urbana, com um extenso areal, e condições privilegiadas para os banhistas e praticantes de desportos náuticos.",
+     "5": "Entre os seus equipamentos, conta com toldos, sanitários, bar de praia, e outros.",
+     "6": "No extremo sul deste extenso areal, a Praia Mar e Sol é menos frequentada do que a sua vizinha e encontra-se rodeada por dunas que a separam da estrada marginal, possibilitando a preservação de um ambiente de tranquilidade propício ao repouso à beira-mar.",
+     "7": "Capela do Senhor da Pedra O cineasta Manoel de Oliveira filmou um documentário chamado Miramar, praia das rosas em 1938, com narração de Fernando Pessa.",
+     "8": "Sport Club Alberto de Sousa - também conhecido como Parque da Gândara, fundado em 1930.",
+     "9": "Clube de Golfe de Miramar - fundado em 1931 por Frank Gordon, Cláudio e Mário Martins."
+    },
+    "ref": "Q49323940"
+   }
+  ],
+  "legenda": null,
+  "nome": "Praia de Miramar",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5014565",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Centro de Treinos e Formação Desportiva Jorge Costa é um complexo desportivo que foi construído pela Câmara Municipal de Gaia e que foi cedido, através de um contrato programa ao Futebol Clube do Porto por um período de 50 anos.",
+     "2": "Originalmente designada como Centro de Treinos e Formação Desportiva PortoGaia, a infrasestrutura mudou de nome a partir de 14 de outubro de 2025, a data do aniversário de Jorge Costa, e passou a chamar-se Centro de Treinos e Formação Desportiva Jorge Costa em homenagem ao antigo capitão do FC Porto que ali faleceu, já enquanto diretor do futebol profissional, a 5 de agosto de 2025.",
+     "3": "O FC Porto alimentava a ideia de construir um centro de treinos e formação desportiva desde meados dos anos noventa.",
+     "4": "Várias autarquias do Grande Porto e arredores dispuseram-se a acolhê-lo, mas a escolha de VN Gaia deveu-se a diversos fatores, entre os quais o financiamento total por parte da autarquia, o enquadramento geográfico (num espaço verde junto ao Douro), a proximidade em relação ao estádio e os acessos.",
+     "5": "Para a construção do CTFD a Câmara Municipal de Gaia foi a única responsável pelo financiamento da obra.",
+     "6": "Iniciada em 2000, a construção terminou em 2002, tendo a inauguração tido lugar no dia 5 de Agosto.",
+     "7": "O Centro de Treinos e Formação Desportiva Jorge Costa inclui 6 zonas de espaços de treino, dispostos da seguinte forma: Um campo de relva natural com bancada para 3 800 pessoas, que cumpre todos os requisitos exigidos pela FIFA, incluindo iluminação noturna; Um campo de relva sintética, mas de última geração aprovada pela FIFA o que permite todo o tipo de jogos de futebol, incluindo iluminação noturna; Um mini campo de relva sintética para trabalho intensivo e treino de guarda redes com as medidas de 40 metros de comprimento por 30 metros de largura; 3 campos com as medidas regulamentares para a prática do futebol, em relva natural.",
+     "8": "Existem ainda 3 edifícios de apoio administrativo, que contemplam infraestruturas de apoio à prática desportiva: Edifício portaria, que contempla instalações para conferências de imprensa, um auditório e uma sala de trabalho; Edifício de apoio ao futebol juvenil, que contém 3 balneários para equipas, 1 balneário para árbitros, 1 balneário para treinadores, departamento médico e sala de hidroterapia; Edifício de apoio ao futebol sénior, sendo constituído por 2 balneários para equipas, 2 balneários para treinadores, 2 salas de apoio médico, 1 sala de hidroterapia e massagens e um ginásio.",
+     "9": "Está ainda prevista a construção de um edifício residencial de cinco pisos que incluirá uma piscina, um auditório, zonas de lazer e gabinetes."
+    },
+    "ref": "Q5014565"
+   }
+  ],
+  "legenda": null,
+  "nome": "Centro de Treinos e Formação Desportiva Jorge Costa",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q5120619",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "Cine-Teatro Eduardo Brazão é uma sala de espectáculos de Valadares (Vila Nova de Gaia), Portugal, inaugurada a 12 de Fevereiro de 1928.",
+     "2": "A construção ficou a dever-se a Alexandre Marta da Cruz, seu fundador, grande impulsionador do desenvolvimento local, chegado a Valadares (Vila Nova de Gaia) em 1921, oriundo de África.",
+     "3": "Em Setembro de 1992 foi adquirido pela Câmara Municipal de Vila Nova de Gaia, e requalificado pelo arquitecto Joaquim Massena.",
+     "4": "Foi reaberto ao público a 19 de Maio de 2007.",
+     "5": "A sala de espectáculos é composta por plateia e balcão, com 241 e 61 lugares respectivamente.",
+     "6": "O palco possui uma área de 70 metros quadrados, dos quais 16 metros quadrados à frente da boca de cena, onde existe um fosso de orquestra com cerca de 13,5 metros quadrados.",
+     "7": "O projecto de arquitectura integra as artes plásticas, através de inúmeras pinturas e esculturas alegóricas ao teatro, nos tectos e paredes, da autoria do mestre José Rodrigues (escultor) e José Emídio.",
+     "8": "O Cine-Teatro Eduardo Brazão é propriedade da Câmara Municipal de Vila Nova de Gaia e tem programação regular de Teatro, Dança, Música e Cinema."
+    },
+    "ref": "Q5120619"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cine-teatro Eduardo Brazão",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q66814837",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Edifício Heliântia, também referido no passado como Sanatório e Clínica Heliântia, Clínica Dr. Ferreira Alves, localiza-se em Valadares, na atual freguesia de Gulpilhares e Valadares, na cidade e no Município de Vila Nova de Gaia, Distrito do Porto, em Portugal.",
+     "10": "Concebida em função da luz solar, as fachadas Nascente e Poente apresentam balcões sobrepostos verticalmente e os amplos degraus da fachada Sul recebem directamente a luz solar.",
+     "11": "Ainda na fachada exterior, as varandas que circundam o edifício são ornadas com girassóis (\"Esta planta, do género Heliathus - do grego: helios sol anthos flor, está na origem do nome deste edifício: Heliântia/Sanatório/Clínica do Dr. Ferreira Alves/Edifício Heliântia.",
+     "12": "No interior do edifício resiste ainda a escadaria principal e as grades de um antigo elevador, em que o principal elemento decorativo é também o girassol, presente ainda em outros pormenores do edifício, tais como nas molduras da porta da entrada, nos candeeiros de tecto e nos mosaicos do pavimento.",
+     "13": "Os mosaicos das varandas possuem a letra H no canto inferior e foram fabricadas na Bélgica expressamente para esta Clínica.",
+     "14": "Após alguns anos de abandono, perdida a sua função hospitalar, o imóvel foi parar às mãos do Banco Português do Atlântico, e após 9 meses de intenso trabalho de restauro e de adaptação do edifício para o domínio da formação, da responsabilidade do Arquitecto Manuel Magalhães, sendo requalificado nos anos 90 como espaço cultural (Espaço Atlântico) e instituição de ensino superior, Instituto de Estudos Superiores Financeiros e Fiscais - IESF), reabrindo a 14 de Outubro de 1991.",
+     "15": "Cinquenta anos passados sobre a sua inauguração, recuperou então toda a sua dignidade, tornando-se num local de elevada beleza, onde a tranquilidade e o silêncio eram factores essenciais para a promoção de um ensino de elevada qualidade, em contacto com a natureza.",
+     "16": "Citando um depoimento do Arquitecto Manuel Magalhães responsável pelo restauro do Edifício Heliântia: \" Ainda bem que a Heliântia continuará a ser a Heliântia.",
+     "17": "Refiro-me ao edifício na sua utilização para um público diverso.",
+     "18": "Ontem clínica de prestígio, hoje escola prestigiada.",
+     "19": "Na história recente deste “monumento” pensou-se na adaptação a habitações de luxo a hotel de luxo.",
+     "2": "Constituindo obra de referência da arquitectura modernista no país, está classificado como Imóvel de Interesse Público desde 2013.",
+     "20": "Venceu a Escola!",
+     "21": "E todas beneficiam da opção.",
+     "22": "O “monumento” é mesmo monumento.",
+     "23": "É no norte do País peça ímpar pela coincidência epocal e pela qualidade do projecto”.",
+     "24": "Este edifício foi considerado como MIP- Monumento de Interesse Público de acordo com a Portaria nº 210/2013, DR 2ª Série nº 71, de 11 de Abril de 2013. e mantém com o território circundante e com a orla marítima uma relação peculiar e privilegiada.",
+     "25": "De acordo com a Portaria n.º 210/2013 de 11 de abril, a sua classificação “reflete os critérios … relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica”.",
+     "26": "O Edifício Heliântia é conhecido e reconhecido por uma vasta maioria da sua população de Concelho de Gaia.",
+     "27": "Em 2014, foi considerado uma das 7 MARAVILHAS ARQUITETÓNICAS DE GAIA.",
+     "28": "Em 2016 e 2019, o Edifício Heliântia foi um dos locais abertos ao público no âmbito do Open House Porto, tendo recebido mais de uma centena de visitantes em cada uma das edições.",
+     "29": "O Open House Porto é uma coprodução anual da Casa da Arquitetura e da Trienal de Arquitetura de Lisboa, com a parceria das Câmaras do Porto, Gaia e Matosinhos, para dar a conhecer à comunidade projetos de arquitetura de elevado interesse público.",
+     "3": "Mandado construir pelo Dr. Joaquim Gomes Ferreira Alves, esta edificação magnífica foi projectada pelo Arquitecto Francisco de Oliveira Ferreira.",
+     "30": "Actualmente, o Edifício Heliântia mantem-se na propriedade da Espaço Atlântico e acolhe a Atlântico Business School (ensino superior, MBA, pós-graduações e formação executiva) e o Colégio Heliântia (ensino básico).",
+     "4": "Antes do início do projeto, o Dr. Ferreira Alves e o arquitecto deslocaram-se, em 1916, à Suíça para visitar as clínicas do Dr. Rollier, em Leysin.",
+     "5": "Estas clínicas eram consideradas na altura as mais aperfeiçoadas e destacavam-se pelas famosas e modernas técnicas no uso do tratamento pela helioterapia.",
+     "6": "Em 1926, o Arquitecto Francisco de Oliveira Ferreira começou a efectuar os primeiros estudos do projecto e em 1930 foi inaugurada a Clínica Heliântia.",
+     "7": "Voltado para o mar, no extremo do antigo pinhal de Francelos, foi originalmente concebida para ser uma clínica helioterápica.",
+     "8": "O edifício de planta rectangular possui quatro pisos com pé direito duplo e uma cobertura plana revestida por lajes de betão.",
+     "9": "Em todo o edifício existem varandas abertas e separadas por pilares redondos e estriados."
+    },
+    "ref": "Q66814837"
+   }
+  ],
+  "legenda": null,
+  "nome": "Clínica Heliântia",
+  "tipo": "monumento"
+ }
+]

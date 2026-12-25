@@ -1,0 +1,225 @@
+[
+ {
+  "entidade": "porto-pdm:areas:19",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana; de malha regular.",
+     "2": "Conjunto arquitetónico residencial unifamiliar.",
+     "3": "Habitação económica de promoção pública municipal.",
+     "4": "Conjunto operário de média dimensão, composto por casas geminadas térreas, agrupadas em quatro, com logradouro junto à fachada principal, formando quarteirões.",
+     "5": "Em 1914 , a Câmara Municipal do Porto introduz uma nova rubrica no seu orçamento, intitulada \"construção de habitação operária\", primeira iniciativa de promoção pública municipal para a edificação de habitação económica; início da construção das colónias Antero de Quental, com 28 casas, e Estêvão Vasconcelos, com 90 casas; Destinados única e exclusivamente à classe operária, preferencialmente trabalhadora por conta de outrem, sendo proibidos de qualquer prática profissional dentro das habitações.",
+     "6": "Estas habitações podiam ser arrendadas mas também adquiridas pelos inquilinos."
+    },
+    "ref": "porto-pdm:areas:19"
+   }
+  ],
+  "legenda": null,
+  "nome": "Colónia Estêvão de Vasconcelos (1914)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:2",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Bairro Sidónio Pais erguido por iniciativa Estatal (1919-29).",
+     "3": "Bairro Sidónio Pais (1919/29).",
+     "4": "O bairro localiza-se na freguesia de Lordelo do Ouro junto e a norte da Colónia Viterbo de Campos.",
+     "5": "O Bairro, é constituído por 100 habitações, podendo ser ocupada por aproximadamente 300 habitantes.",
+     "6": "Os lotes com uma frente variando entre os 4 e os 8 metros, dispõe-se formando três quarteirões, sendo o acesso às habitações feito através das vias principais e secundárias.",
+     "7": "A Colónia Viterbo de Campos (1916/17) promovida pela CMP localiza-se na freguesia de Lordelo do Ouro, à saída da Ponte da Arrábida.",
+     "8": "Nesta Colónia é reafirmada a preferência pela casa quadripartida, no sentido de ser uma solução adequada de rentabilização do empreendimento, elevando ao máximo o número de casas unifamiliares agrupadas ."
+    },
+    "ref": "porto-pdm:areas:2"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro Sidónio Pais/Bairro da Arrábida",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:20",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edificado constituído por habitação unifamiliar na Av. Antunes Guimarães; Casas Económicas do Estado Novo; Bairro das Campinas e Fonte da Moura do Plano de Melhoramentos 1955-56; Grupo Residencial do Grémio dos Armazenistas de Mercearia na Rua Aarão de Lacerda e Unidade Residencial de Ramalde da autoria do arqtº Fernando Távora.",
+     "2": "A avenida Antunes Guimarães foi rasgada em 1922 e começou por se chamar Avenida Epitácio Pessoa (presidente da República do Brasil entre 1919 e 1922), desde a Avenida da Boavista até ao chamado Largo de Pereiró, hoje a Praça Afrânio Peixoto.",
+     "3": "Esse arruamento foi rasgado através da Quinta do Raimundo.",
+     "4": "Na sua generalidade é caraterizada por habitação unifamiliar com lotes de alguma dimensão.",
+     "5": "Acabou a avenida por receber o nome do médico João Antunes Guimarães (1877 - S. Salvador de Briteiros / Guimarães; 1951) uma personagem que foi ministro do Estado Novo tendo ficado até aos nossos dias a ser conhecida por Avenida Dr. Antunes Guimarães.",
+     "6": "Importante eixo viário que faz a ligação para a zona Industrial de Ramalde.",
+     "7": "De salientar o inovador projeto de Fernando Távora para a Unidade Residencial de Ramalde (1952-60) inspirado no Bairro de Alvalade em Lisboa e na Villa Stein-De Monzie, de Le Corbusier, construída nos anos 20 nos arredores de Paris."
+    },
+    "ref": "porto-pdm:areas:20"
+   }
+  ],
+  "legenda": null,
+  "nome": "Eixo viário Antunes Guimarães/Fonte da Moura /Ramalde/Campinas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:21",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto de habitação económica de promoção pública estatal; construído no âmbito do programa de \"habitação económica\" desenvolvido pelo governo.",
+     "2": "O bairro de Casas Económicas de Paranhos apresenta afinidades formais; tanto à escala do urbanismo como à dos objetos arquitetónicos; com o Bairro de Casas Económicas do Ilhéu; da Azenha; de Ramalde (das Condominhas e do Amial.",
+     "3": "Bairro de planta retangular, de traçado retilíneo, rasgado por duas ruas principais longitudinais, a Rua do Guadiana e a Rua do Dr. Manuel Laranjeira, por catorze ruas secundárias, transversais e longitudinais, a rua do Baça, do Mondego, do Vez, do Neiva, do Zêzere, do Tejo, do Sado, do Lis, do Vouga, do Tâmega, do Corgo, do Tua, do Côa e do Águeda, e por uma praça, a Praça do Cávado.",
+     "4": "É definido por um agrupamento de moradias económicas de unidade tipológica, da Classe A e B, do tipo um, dois e três, de um e dois pisos, em banda e geminadas duas a duas, com logradouro junto do alçado posterior, jardim fronteiro e alpendre a anteceder a porta principal."
+    },
+    "ref": "porto-pdm:areas:21"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro de Casas Económicas de Paranhos /Bairro de Paranhos/Bairro do Outeiro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:22",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixo viário da Rua Manuel Pinto de Azevedo; zona Industrial decorrente do Zonamento do Plano Regulador do Porto do Engº Almeida Garrett; 1952.",
+     "2": "O Plano da Zona industrial de Ramalde é da autoria do Arquiteto Arménio Losa.",
+     "3": "O Plano Regulador da Cidade do Porto, aprovado em 1954 constituiu o primeiro exercício exaustivo de planeamento da cidade.",
+     "4": "Os principais objetivos deste plano eram a resolução das ligações oriental-ocidental - deixando de fora o centro comercial da cidade e o tecido medieval -, e a divisão da cidade em cinco tipos de área: a residencial, a rural particular, a verde e o espaço público e industrial."
+    },
+    "ref": "porto-pdm:areas:22"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Industrial de Ramalde",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:23",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Frente d’água fluvial com edificado do século XIX e XX.",
+     "3": "A sua posição privilegiada face ao exterior proporcionou trocas comerciais com os outros portos europeus, colocando o Porto numa posição de excelência face aos restantes portos do norte de Portugal.",
+     "4": "Este desenvolvimento da atividade comercial conduziu à progressiva urbanização da zona ribeirinha, surgindo construções ao longo dos caminhos e ao adensamento urbano do interior do casco antigo.",
+     "5": "Edificado de habitação, atividade industrial (fábricas de cerâmica, fundições), armazéns de vinho, frigoríficos do bacalhau, lota do pescado, centrais de produção de eletricidade, entre outras implantações tomaram aqui o seu lugar.",
+     "6": "Em 1998, no âmbito da Cimeira Ibero-Americana realizada na cidade e por iniciativa municipal foi esta zona fluvial requalificada pelo Plano de Urbanização entre a Alfândega e o Passeio Alegre da autoria do Arqtº Manuel Fernandes de Sá.",
+     "7": "Atualmente o panorama urbanístico e arquitetónico preconizado é a requalificação de armazéns ou imóveis abandonados em habitação (condomínios) ou serviços ."
+    },
+    "ref": "porto-pdm:areas:23"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Fluvial/Árrabida",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:24",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Frente ribeirinha e edificado dos séculos XVIII; XIX e XX.",
+     "2": "Esta área abrange as freguesias de Bonfim e Campanhã.",
+     "3": "O Freixo foi uma zona agrícola de abastecimento da cidade durante séculos e fazia a ligação entre o Porto e o concelho vizinho de Gondomar.",
+     "4": "A Frente Ribeirinha abarca edificado dos séculos XIX e XX.",
+     "5": "A antiga rua dos Guindais nos anos 60 do século XX, deu origem à Avenida Gustavo Eiffel que vai até à Quinta da China onde se destaca na sua proximidade a presença dos antigos Fornos da Fábrica de Cerâmica de Massarelos .",
+     "6": "Desta zona até à rotunda passa a adquirir o topónimo da avenida Paiva Couceiro.",
+     "7": "Esta última é caraterizada pelas ruínas da Antiga Central Elétrica do Freixo."
+    },
+    "ref": "porto-pdm:areas:24"
+   }
+  ],
+  "legenda": null,
+  "nome": "Frente d’Água Freixo",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:25",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Eixos viários resultantes da política de expansão urbana de finais do século XIX; início de século XX decorrentes do dinamismo inerente à construção da 5ª Secção da Linha de Caminho de Ferro (Estação de Campanhã) Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "A freguesia de Campanhã insere-se no concelho do Porto possuindo cerca de 8, 13 Km 2 de área.",
+     "3": "Foi vila e sede de Concelho até 1836 sendo constituída por uma freguesia e apresentando em 1801, 3.967 habitantes.",
+     "4": "Situado na parte mais oriental da cidade do Porto o Vale de Campanhã ocupa uma área total de 374 ha, sendo limitado a sul pelo rio Douro e a nascente pelo concelho vizinho de Gondomar.",
+     "5": "A linha do caminho de ferro (Douro e Minho) acompanha a norte e a ocidente os seus limites.",
+     "6": "A formação do seu território foi resultante da ação de diversos agentes erosivos, pelos seus cursos de água mais importantes os Rios Tinto e Torto.",
+     "7": "A Rua de Pinto Bessa, de todas as projetadas no Plano de Melhoramentos da Cidade do Porto de 1881, foi a primeira a ser concluída dada a sua proximidade à estação.",
+     "8": "A descrição da época diz nos que era ocupada “..por elegantes habitações, algumas levantadas com tal rapidez e febril ansiedade que, não estando por vezes, feitos os aterros da calçada, os moradores tiveram que subir durante algum tempo, por altas escadas de mão para entrar para a porta, que parecia só por si, janela de segundo andar, tal era a altura a que ficava do solo.. “.",
+     "9": "Foi projetada em perspetiva pela estação de caminho de ferro, secundarizando a Igreja do Bonfim."
+    },
+    "ref": "porto-pdm:areas:25"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de Campanhã",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:26",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Perímetro de intra muralha fernandina de malhar urbana orgânica com parcelas de tecido urbano que revelam ainda uma estrutura viária de raiz medieva; acompanhada de áreas de expansão Almadina e oitocentista planeadas; que correspondem a épocas marcantes do desenvolvimento da cidade fora de muros; séc. XVIII e 1ª metade séc. XX.",
+     "10": "Em virtude desta alteração de conceitos, importantes trabalhos de requalificação urbana em zona intramuros são levado a cabo.",
+     "11": "Na centúria de oitocentos assiste-se à demolição de grande parte do pano das muralhas.",
+     "12": "Com o eclodir do Liberalismo novas teorias de urbanismo surgem com toda a força.",
+     "13": "A burguesia mercantil com o seu poder e dinamismo vai ter um papel preponderante com o advento da Revolução Industrial na segunda metade do século.",
+     "14": "Este progresso e desenvolvimento provoca um adensamento da malha urbana e a génese da especulação fundiária.",
+     "15": "Esta especulação galopante conduziu os responsáveis pelos destinos da cidade à elaboração de planos coerentes de desenvolvimento do Porto.",
+     "16": "Da típica cidade medieval que crescia organicamente consoante as necessidades da população, passa-se a uma cidade planeada meticulosamente, de que o século XX é palco com os vários Planos Urbanísticos tendo em vista a requalificação da urbe.",
+     "2": "O Centro Histórico do Porto é constituído por uma malha urbana de grande valor histórico, cultural, artístico e arquitetónico, que está confinado à linha da muralha Fernandina do século XIV, mais alguns arrabaldes próximos tais como Miragaia a Poente, e os Guindais e Fontaínhas a Nascente.",
+     "3": "A necessidade de defesa militar e protecção contra o inimigo, aliados a motivos de culto, levaram a que um pólo humano se desenvolvesse no Morro da Sé ou da Penaventosa, ponto geográfico mais elevado.",
+     "4": "A presença do rio Douro foi fundamental para a implantação do povo Romano.Segundo alguns autores o nome de Portugal provém da junção dos topónimos Portus e Cale.",
+     "5": "No morro da Penaventosa seria o povoado de Cale, cujo porto, o portus de Cale daria origem a Portucale.",
+     "6": "Deste modo, surgiriam dois pólos urbanos que se desenvolveram e caraterizaram o nascimento do burgo portuense : a zona ribeirinha, junto ao rio, cais de embarque e desembarque de mercadorias e ponto de passagem para a outra margem, onde os burgueses, dominavam apoiados pelo Rei, e o Morro da Penaventosa no qual o Bispo era Senhor, através da doação de D. Teresa do Couto do Porto ao bispo francês D. Hugo, dando plenos poderes ao Clero.",
+     "7": "Neste morro em torno da Catedral ou Sé, um primeiro perímetro de muralha é erguido, denominada por cerca românica (século XII), mas com o aumento de população uma nova cintura de muralha é edificada no século XIV, abrangendo mais território, ficando esta conhecida como Fernandina.",
+     "8": "Foi durante a segunda metade do século XVIII que os ideais iluministas se vieram a concretizar com mais força e alento mediante a ação de João de Almada e Melo e seu filho Francisco de Almada e Mendonça.",
+     "9": "Assim sendo, e após o Terramoto de 1755 em Lisboa, fazendo-se uso de nova legislação iniciam-se novos arranjos urbanísticos tendo em conta os interesses públicos."
+    },
+    "ref": "porto-pdm:areas:26"
+   }
+  ],
+  "legenda": null,
+  "nome": "Centro Histórico do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:27",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com unidade arquitetónica, tipo-morfológica, volumétrica, construtiva ou outra.",
+     "2": "Predominante a habitação unifamiliar com lotes de alguma dimensão intercalada com edificado de finais do século XX.",
+     "3": "O topónimo antigo de Pedro Hispano era \"Rua da Carcereira\".",
+     "4": "A avenida de França foi rasgada em 1877, sendo uma das radiais da Rotunda da Boavista que conduzia à Quinta da Prelada.",
+     "5": "Inicialmente teve a designação de Rua das Pirâmides em referência aos obeliscos, da autoria de Nicolau Nasoni, que assinalavam a entrada para a referida quinta e que estavam no seu extremo."
+    },
+    "ref": "porto-pdm:areas:27"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de Pedro Hispano e Avenida de França",
+  "tipo": "monumento"
+ }
+]

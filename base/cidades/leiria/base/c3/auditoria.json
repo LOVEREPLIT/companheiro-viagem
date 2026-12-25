@@ -1,0 +1,307 @@
+{
+ "amostra_sha256": "dd913dd8f2b5fe61be7f336fb74cd2831a00ab4bc7d788213cdee163e9202979",
+ "data": "2026-12-24",
+ "auditor": "claude-opus",
+ "itens": [
+  {
+   "id": "f:0291ac27f32a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:09de806b0191",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1060fb358ba6",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1252b199865d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:168521e565fa",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1803bb4d26f3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:19544ef0535d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1b87d5f4612c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:1e68d007314f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:249d30a9065b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2806ea1d2d47",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2839b809ba7f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:29de33b010c2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:2e7c58e6c18d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:34264d46f37f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:349f26df5d3e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4185ebf67a98",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:4acc6a5e270b",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:547c7ba7eecc",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:5956506ffd4c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:600b7ad07608",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:68d311a85c4d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:6f2bacc0cf2c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:71793993a861",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:747fab6237a6",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:75e16608ec05",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:78527d6b0151",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:81a128875662",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:82add3d25b7e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:85d38670917d",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8d01bf214d07",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8e19cc2369fc",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:8e781db55d6a",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:90889a5e46cd",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:950d1dc2cdbf",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:95b6977314dd",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:9c659b210b41",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a26ccaaf6e6c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:a7e29879464f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:acab4c6c5fb8",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:ae01ecc48ffa",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b1a8450a4ae2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b2ba2366320e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:b7f7efd4c663",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c17a40d3d6af",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:c31199dcdfe3",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:cb39a9b5062e",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:cf1c5d958b54",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d107a2915dd2",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d6119d5a00c5",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d6a201ad88ca",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d713e823c8bd",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d73d242977e0",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:d89ba7e89bf1",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:db8e134db493",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e008227bd29c",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e2e7a2c3eccb",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e335ecd0951f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:e3ec0519e06f",
+   "veredicto": "ok",
+   "problema": ""
+  },
+  {
+   "id": "f:fefa255be401",
+   "veredicto": "ok",
+   "problema": ""
+  }
+ ]
+}

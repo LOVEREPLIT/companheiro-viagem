@@ -1,0 +1,289 @@
+[
+ {
+  "entidade": "wd:Q124784563",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Hospital Infante D. Pedro é um hospital público do Serviço Nacional de Saúde situado na cidade de Aveiro, em Portugal.",
+     "2": "Faz parte da Unidade Local de Saúde da Região de Aveiro.",
+     "3": "O edifício original do hospital era denominado Hospital da Misericórdia de Aveiro e foi construído por iniciativa da Misericórdia de Aveiro.",
+     "4": "As obras dos blocos 1, 2, 3, 4 e 5 decorreram entre 1901 e 1915, embora em 1914 o hospital estivesse já a admitir pacientes.",
+     "5": "Em maio de 1957 tiveram início as obras para a construção de um novo bloco, denominado bloco 6, com capacidade para mais 106 camas.",
+     "6": "Em maio de 1976 o hospital passou para a posse do Estado e passou a ser denominado Hospital Distrital de Aveiro.",
+     "7": "No mesmo ano foi inaugurado o bloco 7, atualmente o bloco central do hospital.",
+     "8": "Em 1988 foi inaugurado o bloco 8, aumentando a capacidade do hospital para 408 camas.",
+     "9": "Em 2002 passou a ser denominado Hospital Infante D. Pedro e em 2011 foi integrado com o Hospital Visconde de Salreu e Hospital Distrital de Águeda para formar o Centro Hospitalar do Baixo Vouga."
+    },
+    "ref": "Q124784563"
+   }
+  ],
+  "legenda": null,
+  "nome": "Hospital Infante D. Pedro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q15653",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O rio Vouga é um rio do centro de Portugal, que nasce a 930 metros de altitude, na serra da Lapa, mais concretamente no chamado Chafariz da Lapa, situado na freguesia de Quintela, concelho de Sernancelhe, Distrito de Viseu.",
+     "10": "É represado pela Barragem de Ribafeita e pelo complexo de Barragens Hidroelétricas Ribeiradio - Ermida.",
+     "11": "Na margem esquerda: Ribeira de Brazela Ribeira de Nelas Ribeira de Sanguinhedo Rio Troço Ribeira de Ribamá Rio Zela Ribeira do Preguinho Rio Frio Ribeira de Pias Ribeira da Gaia Ribeira da Alombada Ribeira do Soutelo Rio Marnel Rio Águeda Na margem direita: Ribeiro de Vila Boa Ribeira do Rebentão Ribeira do Coito Ribeira da Várzea Rio de Mel Ribeira de Dolmeu ou de Searas Ribeira de Sobral Ribeira de Pinho Rio Sul Rio Varoso Ribeira de Fervença Rio Almoinha Ribeira de Vilarinho Rio Teixeira Rio Gresso ou Branco Rio Lordelo Ribeira de Pessegueiro Rio Mau Rio Caima",
+     "2": "No seu percurso banha diversas localidades, algumas das quais têm o seu nome intimamente ligado ao rio, como se verifica nos topónimos, Pessegueiro do Vouga, Sernada do Vouga, Sever do Vouga, Macinhata do Vouga, Mourisca do Vouga,Castanheira do Vouga, Valongo do Vouga,Arrancada do Vouga, Trofa do Vouga, Lamas do Vouga, Vouguinha e Vouga.",
+     "3": "Para além destas povoações, e no sentido nascente-foz, o rio Vouga é fonte de riqueza e desenvolvimento de outras localidades, de que destacam Pinheiro, Vila Boa, Afonsim, Sátão, São Pedro do Sul, Vouzela, Oliveira de Frades, Pinheiro de Lafões, Paradela, Segadães, Eirol, São João de Loure e Angeja.",
+     "4": "Pouco depois de passar a vila de Cacia, situada no concelho e distrito de Aveiro e a 7 quilómetros da sede de concelho e de distrito, as suas águas separam-se em inúmeros canais de terreno baixo e pantanoso, dando-se início à formação da Ria de Aveiro.",
+     "5": "O seu percurso é, predominantemente, feito de leste para oeste tendo um total de 148 quilómetros de extensão.",
+     "6": "Tem como afluentes principais os rios Caima e Sul, na margem direita, e Águeda, na margem esquerda.",
+     "7": "A sua bacia hidrográfica, contando com as pequenas bacias hidrográficas afluentes directas da Ria de Aveiro, cobre uma extensão de 3 635 km² e é confinada a Sul pela Serra do Buçaco e a Norte serras de Leomil, Montemuro, Lapa e Freita.",
+     "8": "À sua bacia hidrográfica pertence também a Pateira de Fermentelos.",
+     "9": "Os principais rios da Bacia Hidrográfica são o próprio Vouga, o Águeda, o Cértima, o Cáster e o Antuã, na parte Norte, e o Boco e a Ribeira da Corujeira, a Sul."
+    },
+    "ref": "Q15653"
+   }
+  ],
+  "legenda": null,
+  "nome": "Rio Vouga",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q18481424",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Casa do Seixal e Capela da Madre de Deus, também referida como Primitiva casa e capela de Nicolau Ribeiro Picado, é um conjunto arquitetónico histórico localizado na freguesia da Glória e Vera Cruz, município de Aveiro, distrito de Aveiro, em Portugal.",
+     "2": "Encontra-se classificada como Imóvel de Interesse Público desde 1997.",
+     "3": "Trata-se de uma antiga casa senhorial, erguida no século XVII pela família Picado.",
+     "4": "A capela anexa à casa foi fundada por Nicolau Ribeiro Picado e dedicada à Madre de Deus."
+    },
+    "ref": "Q18481424"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa do Seixal",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q20978132",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Igreja de São João Evangelista, ou Igreja das Carmelitas, é uma igreja edificada no século XVIII e localizada na Praça Marquês de Pombal, Aveiro, Portugal.",
+     "10": "A igreja tem planta retangular, com sacristia no eixo da capela-mor, apresentando uma fachada de grande sobriedade.",
+     "11": "No interior, talha dourada de três fases da talha nacional (protobarroco; barroco joanino; rococó), reveste paredes e teto, enquadrando um numeroso conjunto de pinturas: na capela-mor, com imagens da vida da Virgem e, no teto, cenas da vida de Cristo.",
+     "12": "Na nave da igreja, o teto é em tudo idêntico ao da capela-mor, com a talha dourada a enquadrar pinturas (alusivas à vida de Santa Teresa).",
+     "13": "O revestimento das paredes é composto, até à altura das vergas as portas, por painéis de azulejo azul e branco – atribuídos à órbita oficinal de António Vital Rifarto, Coimbra, séc. XVIII –, e por talhas douradas daí até ao teto.",
+     "2": "Está classificada como Monumento Nacional desde 1910.",
+     "3": "O mosteiro de São João Evangelista, onde se integrava a igreja, pertencia à Ordem das Carmelitas Descalças.",
+     "4": "A sua edificação remonta ao início do século XVII, quando D. Brites de Lara, viúva de Pedro de Médicis (filho de Cosme I de Médicis), aí construiu um palácio para sua residência pessoal e pediu a D. João IV autorização para a fundação do convento.",
+     "5": "Essa autorização só foi concedida postumamente e o seu herdeiro, D. Raimundo de Lencastre, 4º Duque de Aveiro, deu início à adaptação do Paço a convento.",
+     "6": "As primeiras freiras carmelitas chegaram a Aveiro, oriundas de dois conventos de Lisboa, em 1658.",
+     "7": "A primeira fase de construção decorreu durante o reinado de D. Pedro II e prolongou-se no tempo.",
+     "8": "A igreja foi iniciada em 1704 (até então a capela do palácio funcionou como templo do convento).",
+     "9": "Campanhas subsequentes, ao longo do século XVIII, acrescentaram elementos decorativos de talha dourada, azulejaria, pintura e escultura, completando a profusa ornamentação do interior do templo."
+    },
+    "ref": "Q20978132"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de São João Evangelista (Aveiro)",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q29671",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Universidade de Aveiro (UA) é um estabelecimento de ensino superior público em Portugal, sedeado na cidade de Aveiro.",
+     "10": "A Universidade de Aveiro foi campeã mundial de futebol robótico em 2008.",
+     "11": "A Universidade de Aveiro envia e recebe alunos de diversos países do mundo.",
+     "12": "Um exemplo é a Miss Japão 2010, Maiko Itai, que estudou português durante um ano na Universidade de Aveiro.",
+     "13": "A área do campus da Universidade de Aveiro é equivalente a 92 campos de futebol.",
+     "14": "A Universidade de Aveiro concentra-se quase integralmente em Aveiro, no Campus Universitário de Santiago, uma vasta área situada entre a zona lagunar das salinas e o centro da cidade.",
+     "15": "As exceções são a Escola Superior de Tecnologia e Gestão de Águeda, a Escola Superior de Design, Gestão e Tecnologias da Produção Aveiro Norte, com sede em Oliveira de Azeméis, e algumas residências dispersas pelo distrito.",
+     "16": "O Campus de Santiago dispõe de espaços naturais e é composto por cerca de 40 edifícios: edifícios de ensino, de investigação, de apoio administrativo e técnico, residências, cantinas, bares, farmácia, bibliotecas, livraria, papelaria, centro de saúde universitário, agência bancária (Caixa Geral de Depósitos), correios (CTT), reprografia, loja da Universidade, complexo desportivo (com pista de atletismo), salas para espetáculos e conferências, galerias para exposições, jardim infantil e creche.",
+     "17": "Além disso, o hospital fica logo ao lado da universidade.",
+     "18": "Ao contrário do que sucede com outras universidades, aqui encontram-se reunidas num único espaço todas as infraestruturas de estudo, de investigação, de apoio, culturais, desportivas e de lazer, oferecendo praticamente todas as condições necessárias aos que fazem parte da comunidade académica da UA.",
+     "19": "Com edifícios projetados pelos melhores arquitetos portugueses, de entre os quais Álvaro Siza Vieira (Biblioteca Universitária), Eduardo Souto de Moura (Departamento de Geociências), Adalberto Dias (Departamento de Engenharia Mecânica), Alcino Soutinho (departamentos de Química e de Engenharia Cerâmica e do Vidro), Vítor Figueiredo (Complexo Pedagógico, Científico e Tecnológico), Aires Mateus (Cantina do Polo II), etc., o Campus Universitário de Santiago é uma sala de exposições da moderna arquitetura portuguesa, visitada todos os anos por milhares de arquitetos e estudantes de arquitetura de todo o mundo.",
+     "2": "Criada em 1973, num contexto de expansão e renovação do ensino superior em Portugal, a UA logo se transformou numa universidade de referência devido à alta qualidade da sua investigação, do seu corpo docente e das suas infraestruturas.",
+     "20": "A UA encontra-se dividida em 16 departamentos e 4 escolas politécnicas : Departamento de Ambiente e Ordenamento (DAO) Departamento de Biologia (DBio) Departamento de Ciências Médicas (DCM) Departamento de Ciências Sociais, Políticas e do Território (DCSPT) Departamento de Comunicação e Arte (DeCA), contíguo ao mais recente edifício da UA, o Complexo das Ciências de Comunicação e Imagem (CCCI) Departamento de Economia, Gestão, Engenharia Industrial e Turismo (DEGEIT) Departamento de Educação e Psicologia (DEP) Departamento de Eletrónica, Telecomunicações e Informática (DETI) Departamento de Engenharia de Materiais e Cerâmica (DEMaC) Departamento de Engenharia Civil (DECivil) Departamento de Engenharia Mecânica (DEM) Departamento de Física (DFis) Departamento de Geociências (DGeo) Departamento de Línguas e Culturas (DLC) Departamento de Matemática (DMat) Departamento de Química (DQ) Escola Superior de Design, Gestão e Tecnologias da Produção Aveiro Norte (ESAN) Escola Superior de Saúde da Universidade de Aveiro (ESSUA) Escola Superior de Tecnologia e Gestão de Águeda (ESTGA) Instituto Superior de Contabilidade e Administração da Universidade de Aveiro (ISCA-UA) A Universidade de Aveiro (UA) é uma instituição de referência na área da investigação,[carece de fontes]? onde se desenvolvem produtos e soluções inovadoras que contribuem para o avanço da ciência e tecnologia.",
+     "21": "É um parceiro privilegiado de empresas e organizações nacionais e internacionais com as quais colabora em inúmeros projetos e para as quais fornece serviços significativos.",
+     "22": "Os projetos de investigação na UA desenvolvem-se no âmbito de 19 unidades de investigação, das mais variadas áreas científicas.",
+     "23": "52% dessas unidades de investigação obtiveram classificação de Muito Bom, Excelente ou Excecional na última avaliação promovida pela Fundação para a Ciência e Tecnologia[carece de fontes]? e integram 64% do total de investigadores da UA.",
+     "24": "A UA alcançou uma posição significativa entre as instituições de Ensino Superior em Portugal, sendo uma das melhores universidades em relação à qualidade das infra-estruturas, capacidade de investigação e a excelência dos seus recursos humanos.[carece de fontes]?",
+     "25": "Desde 1998, integra o Consórcio Europeu de Universidades Inovadoras (ECIU) [1], um cluster internacional de universidades de investigação, com uma ênfase coletiva sobre a inovação, criatividade e impacto na sociedade, que visam impulsionar o desenvolvimento de uma economia baseada no conhecimento.",
+     "26": "Cada membro compartilha uma série de características distintivas com um forte compromisso com a inovação e investigação aplicada, com laços estreitos com parceiros da indústria.",
+     "27": "Sendo a investigação da UA uma forte vertente, durante 2015 decorreram 316 projetos de investigação e de transferência de tecnologia.[carece de fontes]?",
+     "28": "80 destes projetos são/foram financiados por programas europeus e/ou internacionais, dos quais 27 pelo 7º Programa-Quadro, 13 pelo Horizonte 2020 e 17 pelo ERASMUS+.",
+     "29": "Em termos de rankings universitários, a UA tem constantemente sido reconhecida como uma universidade de excelência e ocupa posições elevadas nos rankings da área, figurando entre as melhores universidades,[carece de fontes]? especialmente nos rankings baseados na investigação, como, por exemplo, o NTU, onde a Universidade atingiu a posição 145 para a área de engenharia química; 147 para as ciências dos materiais; 151 para engenharia; 178 para o ambiente / ecologia e 189 para a química.[carece de fontes]?",
+     "3": "Para além dos seus cursos de licenciatura, a UA possui um vasto leque de cursos de formação especializada (CFEs), cursos de especialização tecnológica (CETs), de mestrado e de doutoramento.",
+     "30": "Outro exemplo da excelência da UA é a sua posição como primeira universidade portuguesa e a 83ª no mundo, de acordo com o Times Higher Education 150 Under 50 Rankings 2016.[carece de fontes]?",
+     "4": "A 15 de dezembro de 2023, foi agraciada com o grau de Membro-Honorário da Ordem da Instrução Pública.",
+     "5": "Em 2011, a Universidade de Aveiro foi considerada uma das melhores universidades da Europa e a melhor de Portugal, segundo o ranking da revista britânica Times Higher Education (THE).",
+     "6": "Em 2011, a ex-reitora da UA, Maria Helena Nazaré, foi nomeada presidente da Associação das Universidades Europeias.",
+     "7": "A Universidade de Aveiro está na vanguarda da investigação universitária em Portugal, de acordo com um estudo do ex-reitor da Universidade Nova de Lisboa, Luís Sousa Lobo, que mostra que cada docente da UA publica, em média, 1,5 artigos científicos por ano.",
+     "8": "O conhecido motor de busca português SAPO foi criado na Universidade de Aveiro, em 1995.",
+     "9": "Em 2009, a Universidade de Aveiro ficou em 137.º lugar na área das engenharias, no ranking internacional «Higher Education Evaluation and Accreditation Council of Taiwan», seguida da Universidade Técnica de Lisboa (189.º) e da Universidade do Porto (257.º)."
+    },
+    "ref": "Q29671"
+   }
+  ],
+  "legenda": null,
+  "nome": "Universidade de Aveiro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q335963",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Rio Águeda é um dos afluentes do rio Vouga.",
+     "2": "Nasce na Serra do Caramulo, próximo do lugar de Monteteso (freguesia de Varzielas) no concelho de Oliveira de Frades.",
+     "3": "Atravessa a vila de São João do Monte, onde no seu leito e margens foi construída a Praia Fluvial do Paraíso, situada entre duas pontes: Ponte Nova e Ponte Velha (estilo românico).",
+     "4": "Tem cerca de 40 km de extensão, banha a cidade de Águeda e desagua no Vouga em Eirol, concelho de Aveiro.",
+     "5": "Os vales dos rios Águeda e Cértima, em conjunto com a Pateira de Fermentelos, foram inserida na lista de sítios Ramsar.",
+     "6": "Rio Cértima Corga do Plame Corga do Gavanho Corga do Rossio Ribeiro de Dornas Rio Agadão Rio Alfusqueiro"
+    },
+    "ref": "Q335963"
+   }
+  ],
+  "legenda": null,
+  "nome": "Rio Águeda",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q3663664",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Sé de Aveiro, também referida como Catedral de Aveiro, Sé Catedral de Aveiro, Igreja de São Domingos de Aveiro, Convento de São Domingos, Igreja Paroquial de Nossa Senhora da Glória e Igreja de Nossa Senhora da Glória, localiza-se na freguesia da Glória e Vera Cruz, na cidade e município de Aveiro, distrito de Aveiro, em Portugal.",
+     "2": "Encontra-se classificada como Imóvel de Interesse Público desde 1996."
+    },
+    "ref": "Q3663664"
+   }
+  ],
+  "legenda": null,
+  "nome": "Sé de Aveiro",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "wd:Q379557",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "A Ria de Aveiro, também conhecida como Foz do Vouga, é um haff-delta que existe na região de Aveiro, entre Ovar e Mira.",
+     "10": "O rio Antuã nasce a uma altitude aproximada de 400 metros, no Monte Alto, localidade de Romariz, concelho de Santa Maria da Feira, e estende-se por cerca de 38 quilómetros até desaguar na Ria de Aveiro, na zona do Largo do Laranjo, concelho de Estarreja.",
+     "11": "Em alguns lugares, como São João da Madeira e Vila de Cucujães, é conhecido como rio Ul, mas em Ul designa-se por rio Antuã aquele que, efetivamente, banha S. João da Madeira, Cucujães, S. Tiago de Riba Ul, Oliveira de Azeméis e Estarreja.",
+     "12": "O rio Boco nasce na freguesia de Febres, na localidade de Balsas, concelho de Cantanhede.",
+     "13": "Banha os concelhos de Vagos e de Ílhavo, desaguando na Ria de Aveiro.",
+     "14": "Este curso de água pode tomar o nome de Ribeira ou Rio Boco, sendo conhecido, em tempos idos, por Rio Salgado.",
+     "15": "É conhecido na localidade de Bustos por Vala do Sardão.",
+     "16": "O rio Cáster tem a sua nascente na freguesia de Sanfins, do concelho de Santa Maria da Feira, atravessando diversas freguesias desse concelho e outras do vizinho concelho de Ovar, até desaguar na Ria de Aveiro, que tem o seu limite norte no Carregal.",
+     "17": "Associados a este rio, nomeadamente pela pesca e pela agricultura, estão desde longa data os moradores da Ribeira de Ovar que dependeram do seus cais — desde meados do século XVIII — para procederem ao transporte de mercadorias entre Aveiro, o Porto e outras terras mais no interior.",
+     "18": "A ria de Aveiro é bastante utilizada para fins turísticos, nomeadamente através dos seus barcos característicos, os moliceiros.",
+     "19": "Os passeios de barco moliceiro acontecem nos canais urbanos da Ria de Aveiro: Canal Central; Canal do Cojo; Canal das Pirâmides; Canal de São Roque; Canal dos Botirões.",
+     "2": "Trata-se de uma laguna costeira de baixa profundidade e extensas zonas entre marés, estendendo-se no interior do território português, paralelamente ao Oceano Atlântico, ao longo de 45 quilómetros de comprimento e com uma largura máxima de 11 quilómetros.",
+     "20": "Estes passeios têm a duração estimada de 45 minutos e permitem conhecer as principais atracções e monumentos da cidade.",
+     "3": "A sua área percorre dois distritos (Aveiro e Coimbra) e as localidades de Aveiro, Estarreja, Ílhavo, Mira, Murtosa, Ovar e Vagos.",
+     "4": "A ria divide-se em três canais/zonas: o Canal de Ovar, o Canal de Ílhavo e o Canal de Mira.",
+     "5": "A ria é o resultado do recuo do mar, com a formação de cordões litorais que, a partir do século XVI, formaram um haff-delta que constitui um dos mais importantes e belos acidentes geográficos da costa portuguesa.",
+     "6": "No total, toda a foz abarca onze mil hectares, dos quais seis mil estão permanentemente alagados, desdobra-se em quatro importantes canais ramificados em esteiros que circundam inúmeras ilhas e ilhotas.",
+     "7": "Nela desaguam os rios Vouga, Antuã, Boco e Fontão, tendo como única comunicação com o mar um canal que corta o cordão litoral entre a Barra e São Jacinto, permitindo o acesso ao porto de Aveiro de embarcações de grande calado.",
+     "8": "Rica em peixes e aves aquáticas, apresenta grandes planos de água, locais de eleição para a prática de todos os desportos náuticos.",
+     "9": "Para além disso, ainda que tenha vindo a perder, de ano para ano, a importância que já teve na economia aveirense, a produção de sal, utilizando técnicas milenares, é ainda uma das actividades tradicionais mais características da cidade de Aveiro."
+    },
+    "ref": "Q379557"
+   }
+  ],
+  "legenda": null,
+  "nome": "Ria de Aveiro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "wd:Q50402682",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Cine-Teatro Avenida, atualmente Edifício Avenida, foi um cine-teatro situado na cidade de Aveiro, em Portugal.",
+     "10": "A Avenida é assim, nesta época, um lugar privilegiado da cidade.",
+     "11": "A vida social, até aí maioritariamente no Rossio, vai transferindo-se também para a Avenida.",
+     "12": "Para a construção e exploração deste edifício foi constituída uma empresa, \"nos vulgares modos de uma sociedade comercial por cotas\" (nas palavras de Augusto Bagão, um dos principais sócios) , designada por Empresa Cinematográfica Aveirense, Lda, a qual foi também responsável pela construção do Cine-Teatro de Estarreja, com um capital social inicial de 1.500 contos.",
+     "13": "As obras demoraram cerca de 4 anos, de 1944 a 1949 e foram bastante atribuladas.",
+     "14": "No discurso de inauguração, Augusto Bagão referiu: \"Não quero fazer valer o empreendimento expondo todas as dificuldades que foi preciso vencer.",
+     "15": "Seria indelicadeza convidar V. Excelências para lhes ler o elogio do nosso esforço ou pintar todo o quadro de aborrecimentos que uma grande construção como está dá sempre a quem lhe mete os ombros. [...] Mas os louvores da realização material da obra cabem ao sr. arquiteto Rodrigues de Lima e ao sr. engenheiro Angelo Ramalheira porque penso eu e pensa a Empresa, deram neste edifício mais uma prova do seu alto valimento como tecnicos consagrados e artistas de mérito invulgar.\" Efetivamente, todo o capital social de 1500 contos foi gasto nas complicadas fundações e teve que ser aumentado várias vezes.",
+     "16": "Devido ao subsolo alagadiço, a Empresa foi obrigada a proceder à extração de lamas e a injeções de areia até a uma profundidade de cerca de 20 metros.",
+     "17": "O engenheiro responsável pela obra foi Ângelo Ramalheira.",
+     "18": "Escrevia o Jornal Democrata: \"... as fundações que tiveram que profundar no terreno roto perto de 30 metros foram entregues à reconhecida competência do sr. engenheiro Angelo Ramalheira, que ali empregou um sistema de poços que, cheios de beton, constituiram o suporte da formidável massa do edifício erguido sobre terreno muito ingrato e perigoso.\" [...] no dizer dos entendidos, foi produzida uma obra que muito honra a técnica nacional de construção civil.\" À data da inauguração escrevia o Jornal Democrata: \"Constituiu um verdadeiro acontecimento a inauguração do Cine Teatro Avenida que a Empresa Cinematográfica Aveirense mandou construir na Avenida D. Lourenço Peixinho.",
+     "19": "O Cine-Teatro é um edifício grandioso que honraria qualquer grande capital e que veio enriquecer o centro da cidade, causando admiração a quantos o visitam.",
+     "2": "Com projeto da autoria do arquiteto Raul Rodrigues Lima, a sala de espetáculos foi inaugurada em 29 de janeiro de 1949 com a exibição do filme Não Há Rapazes Maus.",
+     "20": "Os aveirences podem sentir-se orgulhosos com esta nova casa de espetáculos.",
+     "21": "É um verdadeiro palácio que custou milhares de contos e satisfaz inteiramente todos os requintes modernos.\" Nessa mesma notícia é descrito o interior do Cine-Teatro, sendo evidente o luxo e a imponência com que o mesmo foi construido.",
+     "22": "\"A sala de espetáculos comporta 1400 pessoas que podem distribuir-se pela plateia, 1º e 2º balcão e quatro camarotes.",
+     "23": "É toda em linhas modernas de avantajado pé direito, luz indirecta, havendo vários salóes entre os quais se distingue o salão de festas no 1º andar, primorosamente decorado, sobressaindo no meio uma escultura de Teixeira Lopes (sobrinho) e um lustre e portão monumental onde se pode admirar a feliz combinação de arte de ferro forjado com motivos cerâmicos das Fábricas Aleluia.",
+     "24": "É uma verdadeira novidade na arte decorativa que tem sido muito admirado.",
+     "25": "Há vários bars e numerosos lustros em cristal de fabrico de Alcobaça.",
+     "26": "As passadeirars e as carpetes são riquíssimas.",
+     "27": "O mobiliário estufado inexcedível de comododidade.",
+     "28": "Na sala de espectáculos há trabalhos artísticos do distinto escultor ilhavense Euclides Vaz, que na Escola de Belas Artes de Lisboa fez o seu curso com 20 valores.",
+     "29": "Dentre estas obras de arte sobressai a grande composição superior que simboliza neptuno, o deus do mar, levando no seu carro, sobre as águas, a cidade de Aveiro, representada pela deusa Vénus, de grande beleza plástica.",
+     "3": "Atualmente é uma galeria comercial e um Café-Concerto.",
+     "30": "Noutros pontos do edifício há composições do escultor espanhol Ruano.\" Já em relação ao exterior é referido: \"No exterior nota-se uma composição de arquictetura moderna, mas sem nenhum exagero de cimento armado.",
+     "4": "A abertura da Avenida do Doutor Lourenço Peixinho inicia-se em 1918.",
+     "5": "Nos anos 20 e 30, os edifícios têm, em geral, dois pisos, com estabelecimento comercial no piso térreo e habitação no andar superior.",
+     "6": "Os primeiros edifícios são de inspiração Beaux-Arts, dos quais é exemplo a ainda existente Pensão Avenida.",
+     "7": "Ainda nos anos 30 começam a ser introduzidos elementos novos, através do gosto Art Déco, fazendo-se a transição para uma arquitectura mais geométrica e depurada.",
+     "8": "Nas décadas de 30 e 40, os anos modernistas da Avenida, a escala dos edifícios cresce para três e quatro pisos, com um desenho cuidado e uma maior exploração volumétrica.",
+     "9": "Nos anos 40 em Aveiro nota-se uma maior preocupação com a qualidade e tratamento do espaço urbano e da arquitectura."
+    },
+    "ref": "Q50402682"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cine-Teatro Avenida",
+  "tipo": "cultura"
+ },
+ {
+  "entidade": "wd:Q5402126",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "wikipedia",
+    "frases": {
+     "1": "O Estádio Mário Duarte foi um estádio de futebol que existiu em Aveiro, Portugal, utilizado principalmente pelo Sport Clube Beira-Mar.",
+     "10": "Inicialmente chamado de Estádio Municipal (não confundir com o atual Estádio Municipal de Aveiro), foi renomeado para Estádio Mário Duarte na sequência da morte deste, em dezembro de 1939.",
+     "11": "A 21 de Setembro de 1940 escreve o semanário da cidade, \"O Democrata\":\"Pensa-se numa nova homenagem a prestar à memória do saudoso sportsman, que consistirá na colocação de uma figura alegórica no Campo de Jogos que já tem o seu nome. encimada por um medalhão com o seu retrato em relevo.",
+     "12": "A ideia pertence ao Sport Clube Beira-Mar, de que Mário Duarte foi presidente honorário, devendo a sua inauguração ter lugar, possivelmente, em Dezembro, aquando do primeiro aniversário da sua morte.(...)\"==Referências==",
+     "2": "A capacidade do estádio rondava as 12 000 pessoas.",
+     "3": "A demolição desta infraestrutura foi planeada em 2019 e iniciada a 18 de junho de 2020, de forma a libertar a área por ela ocupada para a ampliação do Hospital de Aveiro.",
+     "4": "As atividades desportivas transitaram para o mais recente Estádio Municipal de Aveiro.",
+     "5": "O nome do estádio vem de um futebolista Português de Anadia chamado Mário Ferreira Duarte.",
+     "6": "Depois da abertura do estádio, decidiu-se que o estádio teria o seu nome, pela sua importância social e desportiva.",
+     "7": "A alcunha \"O Velhinho\" refere-se não só à idade do estádio, mas também ao facto de ele ter estado ao abandono durante doze anos.",
+     "8": "A maioria dos Beiramarenses nunca chegou a aceitar a mudança do clube para o Estádio Municipal de Aveiro, visto que tanto o clube como o Estádio Mário Duarte têm uma ligação emocional muito forte aos adeptos.",
+     "9": "Foi o primeiro estádio permanente na cidade de Aveiro, cuja construção se inicia e termina em 1935 por ordem do edil Dr. Lourenço Peixinho."
+    },
+    "ref": "Q5402126"
+   }
+  ],
+  "legenda": null,
+  "nome": "Estádio Mário Duarte",
+  "tipo": "monumento"
+ }
+]

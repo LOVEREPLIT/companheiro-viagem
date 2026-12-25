@@ -1,0 +1,303 @@
+[
+ {
+  "entidade": "porto-pdm:civ:289",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1907, Francisco Henrique Castanheira apresenta pedido para construção de um edifício, com responsabilidade do mestre-de-obras Francisco Henriques Castanheira.",
+     "10": "No quarto nível, os gradeamentos em resguardos de peito das janelas apresentam desenho Arte Nova e, entre as ombreiras destas, surgem os painéis de azulejo pintado com folhagem a azul e branco.",
+     "11": "Ornatos geometrizados em relevo na cantaria e cabeças zoomórficas em ferro fundido com as argolas para andaimes precedem a pouco saliente cornija, onde repousa a platibanda decorada com ornatos geometrizados Déco.",
+     "12": "No seu parapeito está uma grade com desenho Arte Nova que completa a varanda do último nível em recuado.",
+     "13": "Neste conjunto de duas construções tudo se conjuga articuladamente para a definição da sua identidade arquitetónica.",
+     "14": "Nestes dois edifícios, para além do robusto desenho reticulado e decorado com ornatos geometrizados nas alvenarias e cantarias de pedra de granito, salienta-se a articulação entre o primeiro e as decorações em painéis de azulejo pintado de feição Arte Nova, os gradeamentos em ferro com desenho único e as cabeças zoomórficas em ferro fundido argoladas, entre outros pormenores.",
+     "2": "Em 1910, a Companhia Geral de Construções Económicas apresenta igual pedido para construção de outro edifício confrontante com o primeiro em terreno de Francisco Henrique Castanheira, com responsabilidade do mestre-de-obras José Pereira da Silva.",
+     "3": "Cumprindo o mesmo projeto, os dois edifícios apresentam cinco níveis com o último em recuado.",
+     "4": "De arquitetura eclética, a fachada é em alvenaria regular de pedra de granito bem aparelhada e lavrada, definindo um largo vão comercial no primeiro nível e três vãos de portas nos restantes pisos.",
+     "5": "No primeiro nível estão duas devantures tripartidas em ferro, flanqueadas por pilastras em pedra fendida e ornamentadas nos capitéis.",
+     "6": "Acima, as varandas individuais apresentam ferros de desenho Arte Nova e, entre as ombreiras dos vãos das portas, surgem painéis verticais de azulejo pintado a azul e branco com folhagem Arte Nova.",
+     "7": "Após os frisos e ornatos que decoram as padieiras surgem outros painéis azulejares em formato horizontal.",
+     "8": "No segundo nível, as portas abrem-se sobre varandas corridas com gradeamentos de desenho Arte Nova.",
+     "9": "Entre as ombreiras das portas, repetem-se os painéis verticais de azulejo pintado com folhagens e novos ornatos geometrizados surgem nas cantarias."
+    },
+    "ref": "porto-pdm:civ:550"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1916, Francisco Henrique Castanheira apresenta pedido para construção de um edifício com duas frentes de rua, dedicado a comércio, escritórios e habitações.",
+     "2": "O edifício apresenta cinco níveis para a rua da Galeria de Paris, o último em mansarda já modificada, e seis níveis para a rua de Cândido dos Reis também com o último em mansarda modificada.",
+     "3": "De arquitetura eclética com forte carácter Arte Nova, o desenho de ambas as fachadas estrutura-se em cantarias de pedra de granito lavradas estabelecendo nos primeiros níveis, através de arcos em pedra completados pelo desenho das caixilharias, o movimento das formas.",
+     "4": "Acima, nos restantes níveis, estruturam-se conjuntos de quatro vãos ou seis vãos por piso, acompanhados por aventais em cantaria lavrada ou preenchidos com painéis de azulejo pintados polícromos com motivos Arte Nova.",
+     "5": "Caixilharias em madeira e ferros acompanham em desenho a estética dominante.",
+     "6": "Nos primeiros e segundos níveis, tímpanos de arcos e molduras entre ombreiras ou vergas são decorados com painéis recortados de azulejos pintados polícromos de feição Arte Nova.",
+     "7": "Neste edifício salienta-se a articulação das formas e materiais dos seus diversos elementos que se completam mutuamente, estabelecendo o carácter Arte Nova desta construção.",
+     "8": "Painéis de azulejos pintados polícromos, ferros fundidos, caixilharias em madeira com desenho de época, cantarias ornamentadas e recortadas, entre muitos outros pormenores, definem a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:289"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício Henrique Castanheira, Rua da Galeria de Paris, 102-112",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:302",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Estátua equestre romântica de D. Pedro IV em bronze, assente sobre um pedestal em mármore Lioz.",
+     "2": "Este último decora as suas faces laterais com registos fundidos de baixos-relevos em bronze, em substituição dos originais de mármore Carrara que se encontram recolhidos no Quartel-General da Região Militar do Norte.",
+     "3": "De feição romântica, a estátua equestre ergue-se sobre um pedestal elegantemente recortado de linhas clássicas em mármore Lioz, ornamentado por painéis laterais em bronze com motivos alusivos ao relacionamento do soberano com a cidade do Porto.",
+     "4": "À frente estão as armas da Cidade em palma de carvalho e louro e no tardoz as armas dos Braganças.",
+     "5": "A estátua mostra o rei representado a cavalo, em uniforme do Regimento de Caçadores n.º 5, com polaca e chapéu bicónico.",
+     "6": "Na mão esquerda segura as rédeas e na direita apresenta a Carta Constitucional ao Porto.",
+     "7": "Em 1862, a Câmara Municipal do Porto abre concurso público para a construção de um monumento a D. Pedro IV.",
+     "8": "O projeto escolhido, do escultor Anatole Calmels, é então executado com a estátua equestre a ser fundida em bronze, em Bruxelas, e o pedestal a ser trabalhado pelo canteiro lisboeta Joaquim da Costa Lima."
+    },
+    "ref": "porto-pdm:civ:302"
+   }
+  ],
+  "legenda": null,
+  "nome": "Estátua equestre de D. Pedro IV",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:325",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1904, Francisco Xavier Esteves (1864-1944), engenheiro civil, apresenta projeto para construção de um edifício que José Pinto de Sousa Lello pretende realizar no seu terreno na Rua das Carmelitas.",
+     "10": "Nesta casa se salienta o conjunto da arquitetura com desenho de época levado ao extremo nos elementos decorativos inscritos, criando ambientes únicos e singulares.",
+     "11": "Pela sua história e pelo exotismo da sua arquitetura é considerada um dos melhores exemplares arquitetónicos neogóticos do Porto.",
+     "2": "O edifício a construir teria 7 metros de frente e cerca de 24,5 metros de profundidade, destinando-se à instalação da Livraria Lello e Irmão que aqui abriu portas em 1906.",
+     "3": "Em memória descritiva a fachada é caracterizada em «estilo ogival», pelo rigor e pureza das suas linhas que se coadunariam com a «severidade e concentração que traz o convívio dos livros».",
+     "4": "A construção foi realizada em perpianho, madeira e betão armado, com recurso ao que melhor se fazia na época, enformada numa gramática arquitetónica eclética.",
+     "5": "Em estilo neogótico, a fachada parte de um arco tudor que envolve a porta de entrada ladeada por duas janelas/vitrinas.",
+     "6": "Por cima surge o nome dos proprietários enquadrado numa banda horizontal decorada que antecede uma janela tripartida.",
+     "7": "Este vão é ladeado por duas figuras pintadas, uma a Arte e a outra a Ciência, símbolos da antropologia e da autoria de José Bielman.",
+     "8": "O conjunto é coroado por alta platibanda rendilhada com arco rematada por pináculos.",
+     "9": "O seu interior ostenta uma rica decoração realizada a estuque pintado, criando ilusões estruturais, e um vitral colorido com a inscrição «Decus in Labore», dignidade no trabalho, enlaçada no monograma da livraria."
+    },
+    "ref": "porto-pdm:civ:325"
+   }
+  ],
+  "legenda": null,
+  "nome": "Livraria Lello e Irmão",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:33",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Cerca militar, com início de construção em 1336, sob o reinado de D. Afonso IV, e conclusão no ano de 1376, sob o reinado de D. Fernando, é composta por altos muros em alvenaria de pedra bem aparelhada de paramentos duplos preenchidos.",
+     "10": "Na Ribeira surge integrada nos cais e no “novo” urbanismo, tendo-lhe sido abertos arcos para o Bairro do Barredo.",
+     "11": "Entre os tardozes de alguns edifícios ainda espreitam as suas ameias, como na rua do Dr. Barbosa de Castro.",
+     "12": "Estrutura defensiva da cidade do Porto, intimamente associada à história socioeconómica e construtiva da urbe.",
+     "2": "Ameada, o adarve incluía um caminho de ronda que era estrategicamente servido por cubelos ao longo do seu perímetro.",
+     "3": "Construção defensiva, documenta o estado da arte militar em trezentos, projetando-se sobre uma área de território à época considerado de expansão urbana.",
+     "4": "Estrutura militar, a sua construção iniciou-se no ano de 1336 sob o reinado de D. Afonso IV, e terminou no ano de 1376 sob o reinado de D. Fernando.",
+     "5": "Esta nova muralha contemplaria o alargamento da cidade provendo-a de dispositivos militares defensivos atualizados face ao armamento da época.",
+     "6": "Altos muros ergueram-se num largo perímetro com cubelos, torres e portas estrategicamente localizados.",
+     "7": "Ao longo da sua existência postigos e portas lhe foram acrescentados, transformados ou abertos, acompanhando as dinâmicas urbanas.",
+     "8": "No último quartel de setecentos, fruto das novas políticas urbanas, inicia-se a demolição de portas para abertura de ruas ou outros espaços, prolongando-se por oitocentos as modificações realizadas a esta estrutura.",
+     "9": "A muralha Fernandina continua presente no tecido construído da cidade apresentando troços visíveis, ainda compostos pelos muros e cubelos, como sejam o dos Guindais, o das escadas do Caminho Novo e o de S. João Novo."
+    },
+    "ref": "porto-pdm:civ:33"
+   }
+  ],
+  "legenda": null,
+  "nome": "Muralhas denominadas de D. Fernando e respetivo Miradouro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:334",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tem planta longitudinal com nave, capela-mor e pequena sacristia adossada, datando-se de setecentos a arquitetura que ostenta.",
+     "10": "Posteriormente, a capela foi alterada e ampliada.",
+     "11": "Em 1764, a quando da reedificação de igreja de São Martinho, este templo passa a ser designado por capela, sendo o Santíssimo Sacramento transladado para a nova matriz.",
+     "12": "Pequeno templo que constitui uma referência para o entendimento do processo histórico da navegabilidade do rio Douro até à cidade do Porto, e das vivências e crenças das populações ribeirinhas e mareantes.",
+     "2": "Em alvenaria de granito, a sua fachada principal é estreita tendo a eixo uma singela porta encimada por janela seguida de um nicho em arco de volta perfeita onde está o sino.",
+     "3": "A empena é rematada por uma cornija que nos cunhais tem dois pináculos piramidais e ao centro uma cruz sobre acrotério.",
+     "4": "As restantes paredes são simples estando o corpo da capela-mor e a sua fachada tardoz salientados de igual forma.",
+     "5": "Nesta última está um pequeno registo em azulejo cerâmico com a Sagrada Família.",
+     "6": "Por cima surge uma placa comemorativa com a inscrição «Fundação do séc. XIV régia ordem de D. João I em VIII.X.MCCCVC».",
+     "7": "Retábulo-mor em talha dourada, abóbada de caixotões e imaginária.",
+     "8": "Em 1395, D. João I doa terreno aos marinheiros para construção de uma capela no topo de um morro sobranceiro ao rio.",
+     "9": "Datando do século XIV/XV, a inicial Capela de Santa Catarina, matriz de Lordelo, era baliza para quem navegava o Douro e ocupava inicialmente a área da atual capela-mor."
+    },
+    "ref": "porto-pdm:civ:334"
+   }
+  ],
+  "legenda": null,
+  "nome": "Capela de Santa Catarina",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:341",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1954, Fernando Rocha Gonçalves apresenta pedido para construção de um bloco de habitações com projeto do arquiteto Alfredo Evangelista Viana de Lima.",
+     "10": "Este último atua como eixo de simetria repetindo-se, em espelho para a direita, os módulos já descritos.",
+     "11": "No topo um terraço com um corpo central recuado envolvido por uma pala recortada.",
+     "12": "A cobertura apresenta o típico perfil de borboleta com recolha das águas pluviais ao centro.",
+     "13": "As fachadas laterais têm as entradas de garagem e marcação horizontal de piso, definindo os módulos em tijolo que se repetem com postigo, vão de janela quadripartida e postigo.",
+     "14": "A fachada posterior associa-se ao jardim através de uma marcada porta ao centro, cumprindo os nove módulos de tijolo e vão, sendo o módulo central ocupado por varandas salientes.",
+     "2": "O projeto teve por base os princípios da Carta de Atenas, documento que nasceu em 1933 definindo os conceitos do urbanismo moderno.",
+     "3": "Redigido por Le Corbusier, concebe a cidade como um organismo funcional onde a construção deve ocupar a mínima área possível deixando a restante para espaço verde.",
+     "4": "Aplicando os conceitos, o bloco de oito pisos, um em cave, afasta-se da rua marcando a sua entrada por uma expressiva e longa pala sustentada por uma coluna ao centro.",
+     "5": "O muro de vedação é singelo e a empena do confrontante direito está revestida pelo mesmo tijolo utilizado no bloco.",
+     "6": "No piso térreo, nove módulos são definidos por uma colunata em betão mineralizado permitindo a independência estrutural da fachada do rés-do-chão.",
+     "7": "Aqui se observam nove módulos, cada com um paramento preenchidos a tijolo encimado por um vão horizontal a toda a largura com janela tripartida.",
+     "8": "Sustentado pelas colunas que a eixo dispõem de mísulas, um largo friso branco que corresponde às vigas faz a transição para o corpo avançado do bloco, onde a métrica vertical estabelecida nos pisos inferiores se repete entre estreitas pilastras brancas.",
+     "9": "As quadrículas da fachada são alternadamente preenchidas, entre o primeiro e quinto piso da esquerda para a direita, por um módulo de janela com modinatura saliente a branco centrada no paramento revestido a tijolo, um módulo de varanda muito saliente para onde abrem porta e janela, dois módulos de um vão a toda a largura de janela tripartida sobre paramento revestido a tijolo, e um módulo realizado a tijolo de vidro encimado por três postigos."
+    },
+    "ref": "porto-pdm:civ:341"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bloco da Costa Cabral",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:354",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto urbano classificado no ano de 1997 como Imóvel de Interesse Público, distingue uma área extensa que inclui o Centro Histórico da cidade do Porto, zona da sua génese, e as suas naturais extensões orientais e ocidentais.",
+     "10": "Nas camadas históricas materializadas surgem pormenores como as siglas e os baixos-relevos que documentam as medições das construções, a propriedade ou o culto exercido, como as marcas do F.CAMARA, as rodas dentadas de Santa Catarina, o S. Miguel, cruzes, calvários ou o “@”, de bombardas provenientes do Cerco do Porto, vestígios de aquedutos, caixas-de-toques, esteios da primeira iluminação pública, entre muitos outros elementos, testemunhos materiais e imateriais dos séculos de ocupação humana contínua neste território.",
+     "11": "Área territorial de ocupação antiga reúne, em si mesma, vestígios e construções de diversas épocas que documentam a arquitetura civil e militar ao longo dos séculos.",
+     "12": "Nela estão presentes as edificações mais humildes do povo e outras mais complexas, pertencentes a famílias de maior riqueza e importância social, como as casas torres ou as casas enobrecidas.",
+     "13": "Também presentes estão capelas, igrejas e edifícios institucionais que ilustram a arquitetura na sua articulação com o espaço construído, funcionalidades e hierarquias construtivas.",
+     "14": "A pedra, a madeira e o ferro acompanham os sistemas construtivos ostentando, em diversas edificações e equipamentos urbanos, o esplendor da arte decorativa associada aos seus períodos construtivos.",
+     "15": "Nas camadas históricas materializadas surgem pormenores como as siglas e os baixos-relevos que documentam as medições das construções, a propriedade ou o culto exercido, como as marcas do F.CAMARA, as rodas dentadas de Santa Catarina, o S. Miguel, cruzes, calvários ou o “@”, de bombardas provenientes do Cerco do Porto, vestígios de aquedutos, caixas-de-toques, esteios da primeira iluminação pública, entre muitos outros elementos, testemunhos materiais e imateriais dos séculos de ocupação humana contínua neste território.",
+     "16": "Área construída onde o espaço publico e privado se articulam na sua identidade histórica, proporcionando pontos de abertura à paisagem, enfiamentos urbanos que documentam hierarquias construtivas e políticas urbanísticas, sem esquecer a praça, o jardim ou o logradouro que complementam o usufruto da construção.",
+     "17": "Área construída e continuamente vivenciada desde tempos imemoriais corresponde às origens geográficas e sociais da cidade do Porto, constituindo um testemunho da memória identitária portuense.",
+     "2": "Área territorial de ocupação antiga reúne, em si mesma, vestígios, construções e urbanismo de diversas épocas que documentam a arquitetura civil e militar ao longo dos séculos.",
+     "3": "Nela estão presentes as edificações mais humildes do povo e outras mais complexas, ilustrando um percurso ocupacional desde a transição do II para o I milénio a.",
+     "4": "C, de há cerca de 3000 anos atrás, no morro da Sé.",
+     "5": "Com um tecido urbano densificado e extremamente condicionado por uma orografia marcada, nela se salientam um conjunto de diversas construções que testemunham a memória identitária portuense.",
+     "6": "Área territorial de ocupação antiga reúne, em si mesma, vestígios e construções de diversas épocas que documentam a arquitetura civil e militar ao longo dos séculos.",
+     "7": "Nela estão presentes as edificações mais humildes do povo e outras mais complexas, pertencentes a famílias de maior riqueza e importância social, como as casas torres ou as casas enobrecidas.",
+     "8": "Também presentes estão capelas, igrejas e edifícios institucionais que ilustram a arquitetura na sua articulação com o espaço construído, funcionalidades e hierarquias construtivas.",
+     "9": "A pedra, a madeira e o ferro acompanham os sistemas construtivos ostentando, em diversas edificações e equipamentos urbanos, o esplendor da arte decorativa associada aos seus períodos construtivos."
+    },
+    "ref": "porto-pdm:civ:354"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona histórica do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:392",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1899, Pedro Maria da Fonseca Araújo, Conselheiro e Vereador da Câmara Municipal do Porto, apresenta pedido de ampliação e alteração da sua casa.",
+     "10": "As modinaturas dos vãos são em granito e os diversos gradeamentos em ferro fundido.",
+     "11": "A gramática arquitetónica repete-se nos restantes alçados.",
+     "12": "O muro de vedação apresenta embasamento granítico sobre o qual corre o gradeamento em ferro.",
+     "13": "O portal de entrada de carros está entre grossos pilares de pedra trabalhada, rematados acima por dois candeeiros em ferro fundido.",
+     "14": "Pormenores como o desenho neoclássico da construção anexa a este portal, do edifício da cocheira e da cavalariça ou do jardim completam formalmente o exterior.",
+     "15": "No interior, as pinturas, estuques, madeiramentos e outros pormenores completam esta residência.",
+     "16": "Decorações em cantaria e ferro, portas encimadas por vidros gravados, estuques dos tetos, paredes decoradas, diversas pinturas salientando-se a de folha de ouro, em conjunto completam o ambiente identitário desta casa.",
+     "17": "Extensa área estruturada em jardim que contribui para a identidade deste espaço construído.",
+     "2": "Este projeto está atribuído ao arquiteto Marques da Silva que em 1917 renova as alterações nesta casa.",
+     "3": "A morada inicial de planta quadrada é prolongada para Este, adicionando-se nos terrenos uma cocheira, uma cavalariça e residências para empregados.",
+     "4": "Tem quatro pisos incluindo cave e outro amansardado.",
+     "5": "O alçado principal apresenta um corpo principal com três registos entre pilastras e outro correspondente à ampliação.",
+     "6": "A porta de entrada está disposta ao centro, precedida de pequena escada emoldurada por duas colunas cilíndricas que sustentam um pórtico e a varanda saliente em granito e abalaustrada do primeiro andar.",
+     "7": "Rematando a construção surge uma cornija que sustenta uma platibanda em granito com seções de balaustres que alternam com pedras almofadadas.",
+     "8": "Ao centro ergue-se um frontão curvo com arco interrompido por um florão.",
+     "9": "Na fachada lateral Este salienta-se a marquise em ferro e na Oeste um corpo em bow-window."
+    },
+    "ref": "porto-pdm:civ:392"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto formado por habitação e logradouro arborizado, sito na Rua do Campo Alegre, 855-1021",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:448",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De feição barroca e maneirista, a Igreja dos Carmelitas Descalços apresenta dois registos, tendo a torre do seu lado esquerdo.",
+     "10": "Nestes dois templos salientam-se as cantarias lavradas e os diversos ornatos em pedra de granito.",
+     "11": "Na igreja dos Carmelitas Descalços destacam-se os gradeamentos em ferro, os azulejos de padrão a revestir a torre, estatuária, talha dourada, estuques, figuração, madeiramentos, pavimentos a basalto e calcário, teto de caixotões com pinturas, entre muitos outras decorações e pormenores com autorias dos melhores artífices da época.",
+     "12": "À esquerda do conjunto está a Igreja dos Carmelitas Descalços que, em conjunto com o seu convento, foi iniciada no ano de 1619 e terminada em 1628.",
+     "13": "A sua decoração interior foi finalizada em 1650.",
+     "14": "Em 1754, face à construção da igreja dos Terceiros, a torre é passada para o lado esquerdo da fachada.",
+     "15": "À direita adossa-se a Igreja de Nossa Senhora do Monte do Carmo, cuja Ordem Terceira do Carmo foi constituída em 1736 com sede na Igreja dos Carmelitas.",
+     "16": "Em 1751 estes últimos cedem-lhes terrenos e umas casas para construção da sua capela e casa de secretaria.",
+     "17": "Com risco encomendado ao arquiteto, pintor e escultor, José de Figueiredo Seixas, a primeira pedra da nova igreja é lançada no ano de 1756.",
+     "18": "O projeto definitivo é aprovado depois, em 1762, e a primeira missa rezada no ano de 1768.",
+     "19": "Em 1791, a Mesa desta Ordem Terceira manda construir um edifício hospitalar para a boa continuidade da assistência que já prestava aos seus irmãos.",
+     "2": "Na fachada em cantaria lavrada e ornamentada encontram-se em nichos S. José à esquerda, Nossa Senhora do Carmo ao centro e Santa Teresa de Jesus à direita.",
+     "20": "Em 1800 estava completo o primeiro núcleo hospitalar com duas enfermarias e capela, abrindo-se em 1811 a botica do hospital, sendo sua herdeira atual a Farmácia Lemos & Filhos.",
+     "21": "Em 1855 executa-se a ligação com a sacristia da igreja, iniciando-se a construção do corpo central e depois da ala esquerda do hospital.",
+     "3": "O interior é de uma só nave com altares laterais, transepto, capela-mor e sacristia.",
+     "4": "À sua direita e com risco do arquiteto, pintor e escultor, José de Figueiredo Seixas, está a Igreja de Nossa Senhora do Monte do Carmo.",
+     "5": "De gosto rococó, é profusamente ornamentada com expressivas cantarias lavradas de pedra de granito.",
+     "6": "A fachada principal apresenta esculturas de Santo Elias e Santo Eliseu no primeiro registo, Santa Ana no segundo registo ao centro, e os quatro evangelistas coroam o remate deste alçado.",
+     "7": "Na fachada lateral, de 1911-1912, está um belo painel azulejar com o tema da imposição do escapulário no Monte Carmelo, com os escudos de dois papas e do bispo do Porto D. António Barroso.",
+     "8": "Cumprindo o desenho de Silvestre Silvestri, os azulejos foram executados nas fábricas do Senhor do Além e da Torrinha, pelo pintor Carlos Branco.",
+     "9": "A norte da igreja está o hospital de feição neoclássica."
+    },
+    "ref": "porto-pdm:civ:448"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto constituído pela Igreja dos Carmelitas Descalços e Igreja de Nossa Senhora do Monte do Carmo, Rua do Carmo / Praça de Carlos Alberto",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:483",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "É de um só corpo de dois níveis, composto por nave, capela-mor, dois corpos laterais integrados e duas torres sineiras.",
+     "10": "Templo católico de referência para a comunidade de proximidade.",
+     "2": "A fachada principal apresenta dois níveis e três registos, respeitando os laterais aos das duas torres sineiras, cada com três níveis, dois relógios, um de sol e outro mecânico, e telhado em pirâmide rematado com uma esfera sobre um pé onde repousa uma cruz de ferro.",
+     "3": "No registo central, marcado lateralmente por pilastras duplas, abre-se o portal enquadrado por cantarias com pilastras e entablamento com pequena cornija, sobre a qual dois contra-arcos que terminam em voluta dão, ao centro, lugar a um ornato em esfera.",
+     "4": "Por cima surge uma rosácea com vitral sobrepujada por um nicho de cantaria lavrada, onde está a imagem do padroeiro S. Veríssimo.",
+     "5": "Remata o corpo central um friso com cornija onde, a eixo das pilastras, estão duas imagens em louça e, ao centro, sobre pedestal e uma esfera sobre um pé, uma cruz em pedra.",
+     "6": "No seu interior, a nave liga-se à capela-mor por um arco cruzeiro em volta inteira, tendo oito altares laterais e coro alto.",
+     "7": "Neste templo salientam-se as cantarias lavradas, os vitrais, a figuração exterior e interior, a talha dourada, as pinturas no teto da capela-mor e estuques, entre outros elementos decorativos.",
+     "8": "A primeira referência à igreja matriz de Paranhos data do século XI.",
+     "9": "Desconhecendo-se a data de construção do atual templo, após o Cerco do Porto, em 1845, o mesmo foi alvo de obras de reconstrução, com trabalhos a cargo dos mestres Tomé Alves Rodrigues d’Oliveira e Manuel da Silva."
+    },
+    "ref": "porto-pdm:civ:483"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja Paroquial de São Veríssimo de Paranhos",
+  "tipo": "culto"
+ }
+]

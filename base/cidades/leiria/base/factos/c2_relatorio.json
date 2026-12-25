@@ -1,0 +1,37 @@
+{
+  "avisos_total": 6,
+  "entidades_com_factos": 34,
+  "entidades_sem_factos": [],
+  "factos_entrada": 97,
+  "factos_ok": 96,
+  "lotes_acima_20pc": [],
+  "lotes_sem_lote": [],
+  "lotes_sem_saida": [],
+  "por_faceta": {
+    "antes": 5,
+    "arquitectura": 15,
+    "curiosidade": 24,
+    "economia": 3,
+    "gente": 11,
+    "historia": 35,
+    "literatura": 1,
+    "nome": 2
+  },
+  "por_fonte": {
+    "wikipedia": 96
+  },
+  "por_metodo": {
+    "llm:haiku-5.5": 96
+  },
+  "rejeitados_por_motivo": {
+    "numero_sem_ano": 1
+  },
+  "saida_invalida": [],
+  "taxa_por_lote": {
+    "lote-001": 0.0,
+    "lote-002": 0.0,
+    "lote-003": 0.0,
+    "lote-004": 0.0,
+    "lote-005": 0.0909
+  }
+}

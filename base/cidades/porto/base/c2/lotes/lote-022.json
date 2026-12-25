@@ -1,0 +1,234 @@
+[
+ {
+  "entidade": "porto-pdm:civ:870",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1946, José do Amaral Guimarães Júnior apresenta o projeto dos arquitetos Cassiano Barbosa (que o assina) e Arménio Losa, para construção do seu prédio de habitação.",
+     "2": "Confrontando com obras de autoria, uma de António Brito e outra de José Peneda, o prédio apresenta uma solução invulgar e pioneira para a instalação de habitação coletiva.",
+     "3": "Afastando-se da frente de rua, inova na disposição interior dos apartamentos, que dispõem da zona de serviços para a frente e da privada para o interior do lote, ocupa a largura do terreno para depois propor duas alhetas laterais para iluminação e ventilação e, separado por um jardim interior, coloca as garagens no fim do lote com um terraço utilizável.",
+     "4": "Com notórias referências Corbusianas, a sua arquitetura dispõe de um rosto singular ao propor um alçado de fortes linhas horizontais criadas por varandas, quebradas por um grande volume central de vãos onde a porta de entrada ganha protagonismo."
+    },
+    "ref": "porto-pdm:civ:870"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bloco da Carvalhosa",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:872",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Frente voltada ao oceano Atlântico, o conjunto de praias que se estendem entre a foz do rio Douro e o Forte de S. Francisco Xavier apresentam um afloramento de rochas metamórficas integradas na zona de cisalhamento Porto-Tomar, datável da Idade Proterozoica média-superior.",
+     "10": "Moda facilmente seguida pela população do Porto, esta área começa a acolher as idas a banhos que se transformam num evento cultural e social que altera a sua paisagem construída estruturando-a com novas e vistosas construções burguesas, serviços, jardins e rede de transportes que encurtavam as ligações ao Porto e a Matosinhos.",
+     "11": "Paralelo ao mar sobre uma malha viária reticulada que acompanhava para o interior a avenida de Carreiros, avenida Brasil após 1910, surgem “chalets” e moradias burguesas envolvidas por jardins.",
+     "12": "Regularizando-se o anterior caminho costeiro surge em 1926 a avenida de Montevideu que se preenche de habitações inseridas em jardins privados, completando coerentemente o urbanismo do sítio dentro da tendência estética da época.",
+     "13": "Na avenida Brasil surge o seu passeio público de feição romântica que a acompanha com uma pérgula, varandins abalaustrados decorados por vasos e raros jardins de inspiração francesa.",
+     "14": "Nesta paisagem construída salienta-se o processo urbanístico que sobre origens oitocentistas estrutura uma extensa área de orla marítima socialmente contextualizada na “ida a banhos”, transformando-a num local habitacional de eleição e de lazer.",
+     "15": "Nela se destacam as arquiteturas, o passeio público de feição romântica, os jardins e molhes e um antiquíssimo afloramento rochoso classificado como património natural.",
+     "16": "Nesta paisagem humanizada salienta-se o conjunto das suas arquiteturas, jardins privados, o passeio público que acompanha a orla das praias com as suas balaustradas, pérgula e jardins de inspiração francesa.",
+     "17": "Acompanhando a frente humanizada voltada ao oceano Atlântico, o conjunto de praias que se estendem entre a foz do rio Douro e o Forte de S. Francisco Xavier apresentam um afloramento de rochas metamórficas integradas na zona de cisalhamento Porto-Tomar, datável da Idade Proterozoica média-superior.",
+     "18": "Este Complexo Metamórfico da Foz do Douro é considerado um dos raros afloramentos do Porto que reúne características únicas pela variedade de litologias, estruturas e aspetos geomorfológicos que apresenta.",
+     "19": "Está classificado como património natural.",
+     "2": "Este Complexo Metamórfico da Foz do Douro é considerado um dos raros afloramentos do Porto que reúne características únicas pela variedade de litologias, estruturas e aspetos geomorfológicos que apresenta.",
+     "20": "Acresce-lhe a paisagem construída de grande coerência estética que se alicerça na história local.",
+     "21": "Área urbana que articula o espaço natural com o construído mantendo a sua matriz estética inicial, organizando um espaço humanizado de prestígio habitacional e lúdico.",
+     "3": "A levante desta faixa litoral, a 23 metros de altitude e a 600 metros da praia localiza-se o sítio arqueológico das Areias Altas que se caracteriza por um conjunto de estruturas em negativo – fossas – de planta circular e por um conjunto de “buracos de poste”, com ocupação datável do II milénio AC.",
+     "4": "Nas primeiras foram encontrados enchimentos deliberados com artefactos e conchas.",
+     "5": "Então muito distante da cidade do Porto, em 1145 surge a referência a uma ermida na povoação de São João da Foz que, por volta de 1210, D. Mafalda doa ao Mosteiro Beneditino de Santo Tirso.",
+     "6": "Este pequeno povoado mantém séculos de existência enquanto local dedicado às artes da pesca e da agricultura de subsistência.",
+     "7": "Neste lugar documenta-se o porto de Carreiros já representado em Carta no ano de 1619 onde, entre 1838 e 1840, é erguido o Molhe de Carreiros à frente do já existente, e que depois é completado, em 1885, com o paredão que rompe o mar.",
+     "8": "A Foz do Douro passa por um curto período enquanto concelho independente e é depois, em 1835, integrada como freguesia da cidade do Porto.",
+     "9": "A moda dos banhos foi entretanto iniciada pela colónia britânica que junto de pequenas povoações marítimas construía as suas casas de férias."
+    },
+    "ref": "porto-pdm:civ:872"
+   }
+  ],
+  "legenda": null,
+  "nome": "Passeio marítimo e Avenida de Montevideu",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:88",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Paisagem construída que engloba urbanismo e arquiteturas de diversas épocas, destacando-se as singelas habitações do povo, algumas ainda junto a campos de cultivo, e as casas burguesas ou de veraneio que de forma singela ou com maior carácter se afirmam em arruamentos oitocentistas.",
+     "2": "Núcleo antigo com ocupação datável do paleolítico desenvolveu-se entre o rio e o mar com uma pequena comunidade que se dedicava às atividades, agricultura de subsistência e pastorícia.",
+     "3": "A sua posição estratégica na foz do rio Douro conduz à construção do Forte de São João da Foz em 1567, no mesmo local ocupado pela igreja renascentista de São João Batista e \"Palácios” de D. Miguel da Silva datáveis de 1527-1548, erguidos sobre uma anterior ermida do século XII.",
+     "4": "Já no século XIX, o desenvolvimento dos transportes públicos e a moda dos banhos proporcionam o crescimento e o desenvolvimento desta povoação que em torno do seu núcleo antigo vê parte do seu território regularizado por novo urbanismo e ocupado por casas, moradias e “chalets” ao gosto dos veraneantes ou da burguesia que aí se instalava."
+    },
+    "ref": "porto-pdm:civ:88"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto da Foz Velha, não aplicável",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:907",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Quinta rural, a sua casa remonta ao século XVI apresentando o brasão de António Leite em granito sobrepujando o portão de entrada da propriedade.",
+     "10": "Mais tarde, em 1809 durante as invasões francesas, a casa e a capela são incendiadas ficando o conjunto a conhecer-se por Quinta Queimada.",
+     "11": "Cerca de 1870 é iniciada a recuperação da propriedade por Pedro Henrique da Silva Fonseca de Cerveira Leite.",
+     "12": "A casa é habitada até ao ano de 1968 sendo adquirida pelo Estado em 1977 à família Távora.",
+     "13": "Aqui esteve instalado o Museu Nacional de Literatura e, após 1988, o IPPAR depois DRCN.",
+     "14": "Lote com área ajardinada de desenho estruturado associado à habitação.",
+     "2": "Solar dos Leite, a primitiva habitação foi integrada na remodelação do século XVIII feita, segundo alguns autores, pelo risco de Nicolau Nasoni.",
+     "3": "A casa é de planta retangular com dois pisos e capela anexa de uma só nave dedicada a S. Roque.",
+     "4": "A arquitetura que ainda apresenta alguns elementos integrados mais antigos, é de feição neogótica e por tal salientada.",
+     "5": "Da casa partem muros com entradas em arco abatido que encerram áreas mais reservados desta propriedade rodeada de jardim e área de terrenos agrícolas.",
+     "6": "Cantarias lavradas onde se salientam a flor-de-lis, símbolo dos Leite, caixilharias em madeira, escadaria, ameias, esgotos de águas pluviais datáveis do século XVI, pedras de armas, um túmulo brasonado com inscrição, no interior da capela, entre outros elementos.",
+     "7": "É uma das antigas quintas rurais de Ramalde, datável do século XVI, comprada por João Dias Leite à viúva e filhos de Vasco Gil de Bacelar.",
+     "8": "Solar dos Leite, o portão de entrada centrado no muro ornamentado com janelas de peito de modinaturas recortadas e ornatos de granito, ostenta o brasão de António Leite, filho do primeiro, que se destaca ao serviço da Coroa em Mazagão.",
+     "9": "A casa inicial é remodelada e engrandecida no século XVIII, segundo alguns autores pelo traço de Nicolau Nasoni."
+    },
+    "ref": "porto-pdm:civ:907"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa de Ramalde, com todas as suas pertenças",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:914",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Dispostas em lotes largos e profundos, moradias e palacetes rodeiam-se de jardins que se articulam com o construído completando-o em desenhos estruturados que enobrecem as entradas ou propiciam espaços mais recolhidos de contemplação.",
+     "2": "A arquitetura é composta por jogos de volumes dispostos ou em feição eclética ou ao gosto modernista, ornamentados por elementos em pedra, madeira, ferro e cerâmica com desenhos, cores e de composição ao gosto da época.",
+     "3": "Ecletismo, Arte Nova e Déco, modernismo e português suave sobressaem nestas frentes urbanas documentando a evolução da estética arquitetónica da primeira metade do século XX.",
+     "4": "Paisagem construída que ilustra diversas tendências estéticas onde a pedra, a cerâmica, a madeira, o ferro, as argamassas e o betão se apresentam modelados na procura do maior efeito plástico conferido à arquitetura que se completa nos jardins."
+    },
+    "ref": "porto-pdm:civ:914"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto Urbano da Avenida da Boavista entre o Pinheiro Manso e a Avenida do Marechal Gomes da Costa, não aplicável",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:1",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Nevogilde surge como Lovygildus nas Inquirições de 1258, pertencia ao Julgado de Bouças e possuía 17 casais (4 do rei, 2 do Mosteiro de Pombeiro, 5 Mosteiro de Santo Tirso, 1 da Ordem do Hospital, 1 da Igreja de Vermoim/ Maia, 2 do Mosteiro de Tarouca e 2 do Mosteiro de Macieira de Sarnes).",
+     "2": "O lugar desenvolve-se um pouco afastado da primitiva ermida, o que levou à construção de um novo templo já no séc. XVIII.",
+     "3": "Através da doação de D. João I em 1399, o primeiro alcaide-mor do Porto, João Rodrigues de Sá, o “Sá das Galés”, fica com o senhorio direto de prazos em Nevogilde, que foram passando para os seus descendentes.",
+     "4": "Estes casais ou quintas foram emprazadas e subemprazadas a famílias que as mantinham produtivas.",
+     "5": "O lugar de Nevogilde cresceu junto ao Casal da Igreja, que no século XVIII foi sendo emprazado parcelarmente, dando origem à Quinta do Padrão, prazo que passou para os descendentes de Tomás Pereira Morais, que por casamento ficaram unidos aos Andrade Vilares e depois aos Lacerda Lobo.",
+     "6": "A atual igreja, de traça barroca, foi obra impulsionada pelo abade Pedro de Barros Ribeiro e a sua construção, atribuída ao mestre Domingos da Costa, desenrolou-se entre 1729 até 1750 estando atualmente classificada como monumento de interesse público.",
+     "7": "O casario faz a envolvente à igreja e adro arborizado, estendendo-se de forma orgânica em várias direções."
+    },
+    "ref": "porto-pdm:lugares:1"
+   }
+  ],
+  "legenda": null,
+  "nome": "Nevogilde",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:2",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Entre os 3 casais regalengos e 20 Hospitalários das Inquirições de 1258 pertencentes à igreja de Aldoar do Julgado de Bouças, está o lugar ou aldeia de Vila Nova.",
+     "2": "Nas Memórias Paroquiais de 1758 surge como uma das quatro aldeias da freguesia, para no século XIX (1892) aparecer já representada na Carta Topográfica da Cidade do Porto, levantada e dirigida por Augusto Gerardo Telles Ferreira, como lugar de Vila Nova de Cima.",
+     "3": "Cercada de campos de produção agrícola, neste pequeno núcleo rural têm recentemente aparecido vestígios arqueológicos referenciados a cronologias pré-histórica e medieval."
+    },
+    "ref": "porto-pdm:lugares:2"
+   }
+  ],
+  "legenda": null,
+  "nome": "Vila Nova",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:3",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O Núcleo Histórico do Ouro abrange a zona ribeirinha da freguesia de Lordelo do Ouro.",
+     "10": "Os ofícios ligados a esta atividade crescem e agrupam-se, concentrando-se os cordoeiros na Cordoaria, os marinheiros, calafates e mestres neste lugar do Ouro.",
+     "11": "Posteriormente é criado o Arsenal ou Trem da Fazenda Nacional, mesmo em frente aos estaleiros.",
+     "2": "A vila de Loordello pertencia ao Julgado de Bouças e aparece mencionada nas Inquirições de 1258.",
+     "3": "Já durante a Romanização este lugar corresponderia a um ponto de travessia fluvial da via romana, referida em época medieval como Via Veteris, que acompanhava o litoral oceânico.",
+     "4": "No pequeno vale da foz da Ribeira da Granja implantava-se, na época medieval, uma granja cisterciense, em volta da ermida de Santa Eulália (Ovaia).",
+     "5": "A ocupação da zona ribeirinha desenvolve-se numa dupla vocação: lugar de apoio a quantos atravessavam o Douro e lugar de fixação de pescadores.",
+     "6": "Em documentos dos séculos XI e XII surgem referências a pesqueiras no lugar de São Martinho, em Lordelo, onde em 1258 já existiam 6 pinácias (pequenas embarcações em pinho), 1 caravela - outra estaria em construção - e 20 barcos savaleiros (barcos utilizados nas travessias de rio e na pesca artesanal).",
+     "7": "Em 1395, D. João I doa aos marinheiros de Lordelo do Ouro um terreno para a construção de um orago a Santa Catarina.",
+     "8": "Pela sua localização, no topo do monte, desde sempre serviu de baliza para a navegação.",
+     "9": "Zona piscatória, com areal extenso, cedo demonstrou ter as condições propícias para a construção naval, desenvolvida principalmente a partir do século XVI."
+    },
+    "ref": "porto-pdm:lugares:3"
+   }
+  ],
+  "legenda": null,
+  "nome": "Ouro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:4",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "A aldeia de Lamas vem referida no primeiro assento de óbito registado na freguesia (20 de novembro de 1588), embora a quinta de Lamas (ou da Viscondessa, no século XIX), próximo do centro do lugar, tenha sido doada pelo bispo do Porto no século XII, em conjunto com a Fonte do Outeiro, ao mosteiro de Águas Santas.",
+     "2": "Ainda no séc. XVI há registos relativos a Paranhos, que referem a \"aldeia de Lamas\" (há também referências a Bouças, Tronco, Cabo, Couto, Fonte, Regado, Agueto).",
+     "3": "O lugar de Lamas surge nas Memórias Paroquiais de 1758 com 35 vizinhos, um dos mais habitados da paróquia, o que demonstra o seu crescimento.",
+     "4": "Em 1834, o coronel Arbués Moreira, na sua Carta Topográfica das Linhas do Porto (Cerco do Porto), indica a existência do forte de Lamas.",
+     "5": "Até aos dias de hoje manteve traços da sua matriz rural, apesar das construções universitárias e da autoestrada que lhe retirou a ligação com a Fonte do Outeiro.",
+     "6": "O Lugar de Lamas é atualmente um pequeno núcleo rural composto por algumas quintas e terreiros agrícolas, onde se destaca o solar de Lamas, com a sua casa, capela e portal brasonado, construído no último quartel do século XVIII."
+    },
+    "ref": "porto-pdm:lugares:4"
+   }
+  ],
+  "legenda": null,
+  "nome": "Lamas",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:lugares:5",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Entre as muitas vilas que pertenciam às Terras da Maia estava a “villa de Paramus”.",
+     "2": "Terrenos de lavradio, organizados em núcleos de agricultores e senhores (“domini”), que ergueram as suas quintas e casais em redor de uma capela ou igreja também de sua obra, elegendo o santo padroeiro e dando origem a Paranhos, no século X. As primeiras referências documentais surgem nos séculos XI e XII, entre elas a carta de doação do Couto do Porto, pela condessa D. Teresa ao bispo D. Hugo, que refere a “ecclesia de paramios”.",
+     "3": "Um documento de 1120 do Censual do Cabido refere a existência de \"duos cassales in termino de Paramyos\".",
+     "4": "Em 1123 é realizada uma doação do padroado da Igreja de Paranhos ao Bispo do Porto, D. Hugo, por parte de D.ª Elvira Trutesindes e por parte de Pio Mendes, juntamente com vários casais e quintas.",
+     "5": "No século XIV, D. Afonso IV confirma à Mitra do Porto como sendo couto dos bispos.",
+     "6": "Desconhece-se a data de construção da primitiva igreja matriz, podendo já existir no século XI, época em que o culto a São Veríssimo se propaga.",
+     "7": "Em 1758, é referida como tendo 5 altares, mas em 1845 está em estado de ruína, sucedendo-se uma série de benefícios e acrescentos que percorreram o século XIX até meados do século XX.",
+     "8": "Na envolvente da igreja ainda existem alguns núcleos de povoamento que são testemunhos da riqueza agrícola de outrora."
+    },
+    "ref": "porto-pdm:lugares:5"
+   }
+  ],
+  "legenda": null,
+  "nome": "Paranhos",
+  "tipo": "monumento"
+ }
+]

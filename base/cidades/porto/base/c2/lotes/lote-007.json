@@ -1,0 +1,371 @@
+[
+ {
+  "entidade": "porto-pdm:civ:112",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de finais de setecentos, apresenta cinco níveis com o último em recuado.",
+     "2": "Com fachada flanqueada por pilastras em granito, no primeiro nível surgem três vãos de porta em modinaturas de pedra, coroadas nas vergas por pequenas cornijas.",
+     "3": "Acima corre um friso com três varandas individuais para onde abre um vão de porta em cada, de igual estética das anteriores.",
+     "4": "No terceiro nível apresentam-se três vãos de janela em modinaturas de granito de verga reta coroada por friso.",
+     "5": "Um friso e uma pequena cornija rematam este pano de fachada surgindo, depois, o quarto nível com três vãos de janela em modinaturas de pedra.",
+     "6": "Este nível está revestido a chapa.",
+     "7": "Alvenaria, modinaturas e cantarias em pedra de granito, caixilharias em madeira, gradeamento em ferro e desenho de composição e proporções das fenestrações, em conjunto definem a identidade desta arquitetura.",
+     "8": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1332"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, apresenta quatro níveis com o último em recuado.",
+     "2": "No primeiro nível abrem-se quatro vãos de porta em modinaturas de granito.",
+     "3": "No segundo nível, para uma varanda corrida abrem-se quatro vãos de porta, à direita dois em geminação, todos com modinaturas em granito coroadas na verga por uma pequena cornija.",
+     "4": "Acima corre um friso e uma cornija sobre a qual descansa a platibanda em pedra.",
+     "5": "Neste terceiro nível, nove vãos de janela são definidos por prumos em madeira seguindo-se o beiral do telhado no mesmo material.",
+     "6": "Acima está o último nível em recuado.",
+     "7": "Alvenaria, modinaturas e cantarias em pedra de granito, caixilharias em madeira e gradeamentos em ferro, em conjunto definem a identidade desta arquitetura.",
+     "8": "Nesta casa salientam-se os diversos gradeamentos em ferro.",
+     "9": "Arquitetura setecentista, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:112"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação e Comércio, Rua de Sá Noronha, 82-90",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1121",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável do século XVII.",
+     "10": "Tipologia arquitetónica representativa dos modelos construtivos de seiscentos.",
+     "2": "A casa é de três níveis, sendo dois à face e um recuado, e pouco profunda.",
+     "3": "Entre cunhais almofadados e decorados, a fachada principal tem dois registos separados por pilastra almofadada.",
+     "4": "Os cunhais ao nível do piso apresentam decorações com motivos em losango.",
+     "5": "No primeiro nível abrem-se porta e janela e depois porta, todas encimadas por entablamento almofadado donde nascem seis cachorros nervurados que sustentam a varanda corrida.",
+     "6": "Nesta, no segundo nível, abrem-se duas portas seguidas de outra.",
+     "7": "Acima está o entablamento, a cornija e o beiral saliente em telhão.",
+     "8": "Do telhado surge o último nível recuado com três janelas e revestido por outro tipo de material.",
+     "9": "Modinaturas e cantarias em granito, caixilharias em madeira, soletos de ardósia e gradeamentos em ferro completam a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:649"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos de época, datável da transição do século XVI para XVII.",
+     "2": "Fachada de dois níveis com duas portas no primeiro, encimadas por entablamento simples onde apoiam quatro cachorros nervurados que sustentam uma varanda corrida com perfil de papo de rola.",
+     "3": "Para esta, no segundo nível, abrem duas portas que têm por cima um entablamento e uma cornija simples com beiral.",
+     "4": "Modinaturas em granito, caixilhos em madeira e gradeamentos completam a identidade desta arquitetura.",
+     "5": "Tipologia arquitetónica representativa dos modelos construtivos, datável da transição de quinhentos para seiscentos."
+    },
+    "ref": "porto-pdm:civ:1139"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua Bela, 12",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1122",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis da transição de quinhentos para seiscentos, apresenta quatro níveis em fachada de alvenaria com modinaturas de pedra de granito.",
+     "2": "De três frentes urbanas tem, no primeiro nível voltado à rua do Cidral de Baixo, dois vãos de porta nos extremos, com um vão pequeno de janela ao centro.",
+     "3": "No segundo nível, aprumados com as portas anteriores, surgem dois vãos de janelas de peito cujas ombreiras se prolongam em quatro cachorros de perfil curvo que sustentam as varandas individuais, também em pedra.",
+     "4": "Para estas, no terceiro nível, abre em cada um vão de porta.",
+     "5": "O quarto nível, de sistema construtivo mais leve, apresenta dois vãos de janela.",
+     "6": "Remata a fachada um beiral em estrutura de madeira seguindo-se o telhado de quatro águas.",
+     "7": "Alvenaria, cantarias e modinaturas em pedra de granito, gradeamentos em ferro, caixilharia e madeiramentos definem em conjunto a identidade desta arquitetura.",
+     "8": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1654"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos com alterações posteriores, apresenta a estereotomia dos antigos sistemas construtivos em taipa e alvenaria de pedra.",
+     "2": "De quatro níveis e duas frentes urbanas, voltado à rua do Cidral de Baixo tem, no primeiro nível, dois vãos de porta e dois pequenos postigos com modinaturas atuais.",
+     "3": "Acima surge um pequeno balanço sobre a rua, outrora com o frechal revestido a madeira.",
+     "4": "Neste segundo nível, cuja estrutura construtiva seria em taipa, surgem três mísulas em granito que enquadram os dois vãos de janela em modinaturas que foram de madeira.",
+     "5": "No terceiro e quarto nível surgem três vãos de janela em cada, sem modinaturas.",
+     "6": "Remata a fachada um pequeno beiral em friso de madeira, sobre o qual repousam a telhas de beiral pouco salientes.",
+     "7": "Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1122"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Cidral de Baixo, 5-11",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1126",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de setecentos e referenciada aos “Prospectos” da Junta das Obras públicas.",
+     "2": "Em alvenaria e cantaria de pedra de granito, o edifício apresenta quatro níveis com quatro vãos por piso em modinaturas de pedra.",
+     "3": "No primeiro nível surgem vãos de verga reta encimados por outros de janela de verga em arco decorada por um fino friso.",
+     "4": "No terceiro nível apresentam-se quatro varandas gradeadas com ferro forjado, nas quais se abre um vão de porta em cada, com caixilharias em madeira, de duas folhas de abrir com bandeira fixa decorada e travessa talhada.",
+     "5": "No quarto nível surge uma varanda corrida gradeada com ferro forjado, para a qual se abrem quatro vãos de porta de verga curva.",
+     "6": "Uma cornija em pedra apoia o beiral do telhado tradicional.",
+     "7": "Nesta construção salientam-se as cantarias lavradas, os gradeamentos em ferro forjado e as caixilharias em madeira com desenho de época, de guilhotina e de duas folhas de abrir com bandeira fixa decorada e travessa talhada.",
+     "8": "Arquitetura datável de setecentos, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:402"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica datável de setecentos e referenciada aos “Prospectos” da Junta das Obras públicas.",
+     "2": "Em alvenaria e cantaria de pedra de granito, o edifício apresenta quatro níveis e um último recuado, acompanhando a pendente da rua do Almada e da rua do Dr. Ricardo Jorge.",
+     "3": "Os vãos em modinaturas de pedra de granito dispõem-se ritmadamente nas fachadas, todos de verga reta à exceção das janelas do segundo e terceiro nível voltado à rua do Almada em verga curva.",
+     "4": "Cunhais, caixilharias em madeira, varandas individuais, uma varanda corrida gradeada e uma cornija que abraçam ambas as fachadas completam a identidade desta arquitetura.",
+     "5": "Arquitetura datável de setecentos, representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:1126"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação e Comércio, Rua do Almada, 359-371",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1137",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos, referenciada aos “Prospectos” construtivos da época.",
+     "2": "Em alvenaria e cantaria de pedra de granito erguem-se três níveis flanqueados por cunhais e com marcação de piso em pedra.",
+     "3": "No primeiro nível surgem dois vãos em modinaturas de granito de verga arqueada rematada por friso, sendo um de porta e outro de janela.",
+     "4": "No segundo e terceiro nível abrem-se três vãos de janela em modinaturas de pedra com verga arqueada.",
+     "5": "A construção remata-se com um friso liso e uma cornija sobre a qual descansam as telas de beiral salientes.",
+     "6": "Após um telhado de três águas surge o último nível muito recuado e estruturado em material mais leve, com um pequeno alçado voltado à rua da Boa Viagem.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:173"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos.",
+     "2": "Entre pilastras almofadadas, a fachada principal apresenta três níveis.",
+     "3": "No primeiro surge uma pequena janela de peito e uma porta unidas pelo prolongamento das respetivas vergas.",
+     "4": "Sobrepuja-as um lintel com quatro ornatos a eixo das ombreiras e um entablamento almofadado com cachorrada nervurada, na qual assenta a varanda corrida.",
+     "5": "Para esta, no segundo nível, abrem duas portas unidas pelo prolongamento das vergas.",
+     "6": "No terceiro nível estão três janelas de lintel corrido seguido da cornija onde assenta o beiral.",
+     "7": "Modinaturas em granito e gradeamentos em ferro completam a identidade desta arquitetura.",
+     "8": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:1137"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Bicalho, 54",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1138",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos, alterado em setecentos, apresenta quatro níveis sendo os dois primeiros recuados face à rua de Miragaia.",
+     "10": "Arquitetura seiscentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "No primeiro nível abrem-se dois vãos de porta, o mais largo alterando dois anteriores, sobre os quais, no segundo nível, estão duas janelas e um óculo recortado, tudo em modinaturas de granito.",
+     "3": "Logo acima, prolonga-se para a rua de Miragaia a estrutura de piso do terceiro nível, com as vigas e o forro de piso à vista, sobre a arcaria de arcos ligeiramente abatidos em alvenaria aparelhada de pedra de granito.",
+     "4": "No terceiro nível, um friso e quatro cachorros nervurados, alternando com pedras almofadadas, sustentam a varanda em pedra engradada.",
+     "5": "Para esta abrem, nos extremos, dois vãos de porta de verga reta que se prolonga em friso, repetindo-se no quarto nível a mesma estética anterior.",
+     "6": "O entablamento desta fachada apresenta friso e seis cachorros nervurados, os dos extremos coroando as pilastras, para sustento do beiral que se projeta em pedra almofadada e com frisos.",
+     "7": "Um saliente beiral em telha remata o telhado de três águas.",
+     "8": "Muito recuado está o quinto nível em estrutura aligeirada e telhado de quatro águas.",
+     "9": "Alvenaria, cantarias lavrada e modinaturas em pedra de granito, gradeamentos em ferro forjado e caixilharias em madeira entre outros pormenores, definem a identidade desta arquitetura."
+    },
+    "ref": "porto-pdm:civ:718"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos, apresenta a estereotomia dos antigos sistemas construtivos em taipa.",
+     "10": "Muito recuado surge o quarto nível com dois vãos de janela e telhado de quatro águas.",
+     "11": "A fachada lateral direita voltada para a viela da Companhia, apresenta um alçado com disposição irregular dos vãos e um ligeiro balanço sobre a viela respeitante ao terceiro nível.",
+     "12": "Neste alçado, o quarto nível é à face.",
+     "13": "Sistema construtivo antigo, regularidade e singeleza do desenho, madeiramentos, modinaturas e caixilharias em madeira definem a identidade desta arquitetura Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico.",
+     "2": "Foi alvo de obras de reabilitação que lhe introduziram revestimentos espúrios à sua origem construtiva.",
+     "3": "De duas frentes urbanas, tem quatro níveis, o último muito recuado face à rua de Miragaia.",
+     "4": "Nesta, no primeiro nível apresenta três vãos de porta anteriormente em modinaturas de madeira.",
+     "5": "Acima surge um pequeno balanço sobre a rua, estruturado em quatro esquadros de madeira e correspondendo ao segundo nível.",
+     "6": "Aqui abrem-se três vãos de janela em modinaturas de madeira.",
+     "7": "Sobrepuja este nível, outro balanço sobre o pano de fachada inferior, correspondente ao terceiro nível.",
+     "8": "Neste abrem-se três vãos de janela em modinaturas de madeira.",
+     "9": "Remata a fachada um beiral de nível em estrutura de madeira, seguindo-se o telhado de três águas."
+    },
+    "ref": "porto-pdm:civ:254"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua de Miragaia, 110-111",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1171",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis da transição entre quinhentos e seiscentos, apresenta três níveis e telhado de três águas.",
+     "2": "No primeiro nível abre-se um vão de porta à direita e outro de janela à esquerda, inserida num anterior vão de porta.",
+     "3": "As modinaturas são em granito e as vergas retas unem-se ao centro em friso.",
+     "4": "No segundo nível surge uma varanda de sacada em pedra com perfil de papo de rola.",
+     "5": "Para esta abrem-se dois vãos de porta em modinaturas de granito com vergas retas que se unem em friso ao centro.",
+     "6": "No terceiro nível apresentam-se duas janelas em modinaturas de granito, sobrepujadas pelo beiral saliente da casa.",
+     "7": "Alvenaria, cantarias e estereotomia da pedra da sacada, em conjunto com outros pormenores, definem a identidade desta arquitetura.",
+     "8": "Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:886"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "De tipologia arquitetónica representativa dos modelos construtivos datáveis de quinhentos, apresenta três níveis, telhado de três águas e as características do sistema construtivo em taipa.",
+     "2": "No primeiro nível abrem-se duas singelas portas sobrepujadas, fora de eixo, por um conjunto de duas janelas no segundo e terceiro nível.",
+     "3": "O beiral é pouco saliente e de estrutura em madeira com os caibros salientes.",
+     "4": "Arquitetura quinhentista representativa de fenómenos históricos que marcaram a Cidade e o seu desenvolvimento urbanístico."
+    },
+    "ref": "porto-pdm:civ:423"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua dos Armazéns, 3-5",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1175",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos.",
+     "2": "Casa de fachada de três pisos,entre pilastras, correspondendo o último a uma ampliação setecentista.",
+     "3": "No primeiro piso surgem janela e porta unidas pelo prolongamento das vergas, sobrepujadas por um entablamento com três cachorros nervurados, sobre os quais assenta a varanda corrida com perfil de época.",
+     "4": "Para esta abrem duas portas.",
+     "5": "Por cima apresenta-se a cornija e o último piso com dois vãos.",
+     "6": "Modinaturas em granito, gradeamentos em ferro forjado com desenho de época e caixilhos em madeira completam a identidade desta arquitetura.",
+     "7": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de seiscentos."
+    },
+    "ref": "porto-pdm:civ:1469"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos.",
+     "2": "Casa de dois níveis apresentando janela-porta-porta no primeiro nível, sobrepujadas a eixo por três janelas de peito.",
+     "3": "Por cima surge um entablamento de cornija invertida, sobre a qual descansa o beiral do telhado.",
+     "4": "Modinaturas em granito e caixilhos em madeira completam a identidade desta construção.",
+     "5": "Tipologia arquitetónica representativa dos modelos construtivos datáveis de setecentos."
+    },
+    "ref": "porto-pdm:civ:1175"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício de Habitação, Rua do Outeiro, 18-22",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:118",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1950, a Cooperativo “O Problema da Habitação” apresenta pedido para construção de uma moradia para o seu sócio Aristides Ribeiro, com projeto do arquiteto Viana de Lima.",
+     "2": "Considerado um dos exemplares incontornáveis para a história da arquitetura modernista em Portugal, Viana de Lima desenha escultoricamente a casa partindo de uma volumetria cúbica onde cria espaços abertos e fechados que se articulam na funcionalidade da habitação.",
+     "3": "De raiz corbusiana, nela está presente o conceito de planta livre, do elemento luz nos grandes envidraçados que se rasgam horizontalmente e na racionalidade do uso dos materiais e formas."
+    },
+    "ref": "porto-pdm:civ:118"
+   }
+  ],
+  "legenda": null,
+  "nome": "Casa Aristides Ribeiro",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:1182",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1896, Francisco Rodrigues Nogueira apresenta pedido para construção de uma morada de casas com autoria do arquiteto António Alves da Silva.",
+     "10": "Acima surge um friso com cachorrada para sustento da cornija.",
+     "11": "Sobre esta repousa uma platibanda em pedra com registos centrais abalaustrados.",
+     "12": "Lateralmente apresentam-se duas altas chaminés decoradas por baixos-relevos, cornija e frisos de rolo.",
+     "13": "De igual cuidado estético dispõem a fachada lateral e posterior mas com desenho simplificado.",
+     "14": "Modinaturas e ornatos em granito, diversos gradeamentos e marquise em ferro, desenho de caixilhos, telhado em telha e jardim completam a identidade desta arquitetura.",
+     "15": "Nesta casa salientam-se as cantarias lavradas, os gradeamentos em ferro fundido, as argolas para andaimes, marquise e outros elementos decorativos.",
+     "2": "A moradia tem três frentes e quatro pisos, o primeiro sendo a cave e o último o aproveitamento do vão do telhado.",
+     "3": "Na fachada principal apresenta um registo à face da via acompanhado à direita pelo portão de entrada da propriedade.",
+     "4": "Recuada, a fachada de entrada na habitação é servida por pequena escada em pedra.",
+     "5": "Entre pilastras no alçado principal surge um embasamento onde se abrem dois postigos engradados.",
+     "6": "Acima e emolduradas por pedra apresentam-se duas janelas geminadas com bandeira e resguardo de peito em ferro.",
+     "7": "A verga é reta e recorta-se abaixo num friso que se prolonga para abraçar o alçado lateral e o outro interior frontal, onde se abre a porta de entrada protegida por uma pequena marquise em ferro.",
+     "8": "Voltando à fachada principal, na prumada vertical das descritas janelas segue um entablamento com três cachorros para suporte da varanda no terceiro nível.",
+     "9": "Nesta abrem-se duas portas geminadas com igual acabamento da verga e prolongamento estético em friso."
+    },
+    "ref": "porto-pdm:civ:541"
+   },
+   {
+    "fid": "S2",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1901, Francisco Rodrigues Nogueira apresenta pedido para construção de uma morada de casas com responsabilidade do mestre-de-obras Joaquim de Sousa Moreira.",
+     "10": "À esquerda, um friso com motivos circulares marca a passagem deste nível para o terceiro onde se repete uma janela.",
+     "11": "Ao lado, para uma varanda corrida sustentada por três mísulas geometrizadas abrem duas portas geminadas com bandeira inserida em dois arcos de ferradura inscritos num arco abatido.",
+     "12": "No entablamento corre um friso de pequenas mísulas que alternam na “torre” com um friso cerâmico.",
+     "13": "Acima segue a cornija em ambos os registos e uma pequena platibanda recortada por motivos geometrizados de estética ameada.",
+     "14": "Uma chaminé com modinaturas em granito, cornija e dentilhado sobressai do telhado.",
+     "15": "Modinatura e ornatos diversos em granito, caixilharias em madeira com travessa decorada, gradeamentos em ferro fundido, marquise, estuques e outros elementos decorativos completam em conjunto a identidade desta arquitetura.",
+     "16": "Nesta casa salientam-se as cantarias lavradas, ferros, madeiras e estuques.",
+     "2": "Face à similaridade desta arquitetura com as dos números 1059, 1081 e 1083 desta avenida, sustenta-se a tese de o projeto ser da autoria do arquiteto Joel da Silva Nunes.",
+     "3": "A moradia tem três frentes e quatro pisos, o primeiro sendo a cave e o último o aproveitamento do vão do telhado.",
+     "4": "Na sua fachada lateral apresenta dois registos, um correspondente à estética de torre e outro com três níveis.",
+     "5": "No primeiro estão dois postigos encimados por três janelas de peito em arco de ferradura com modinaturas unidas entre si ao nível do arranque dos arcos, e a porta de entrada com marquise em ferro, à qual se acede por escada.",
+     "6": "No terceiro nível, a eixo das inferiores, estão quatro janelas de peito de igual arranjo.",
+     "7": "Na fachada à face da via definem-se três níveis e dois registos, tendo o da esquerda a estética de torre.",
+     "8": "No primeiro nível os três postigos correspondem à cave.",
+     "9": "Acima e a eixo abrem-se uma e duas janelas geminadas, todas emolduradas e com bandeira inserida em arco de ferradura."
+    },
+    "ref": "porto-pdm:civ:1182"
+   }
+  ],
+  "legenda": null,
+  "nome": "Moradia Rodrigues Nogueira, Avenida da Boavista, 919",
+  "tipo": "monumento"
+ }
+]

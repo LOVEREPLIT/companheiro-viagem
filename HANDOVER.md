@@ -73,3 +73,18 @@ C0 restante (OSM por Overpass relações 6384124/6385130 a 15 s entre pedidos, p
 
 ## Como começar a próxima janela
 Ler este ficheiro e `DESENHO-BASE-CONHECIMENTO.md`; não ler `projecto/` salvo necessidade. Decidir com o João as "Decisões que só ele pode tomar" do desenho antes de construir.
+
+## Base das cinco cidades (24/12) — feita, NÃO publicada nem commitada
+- Porto, Gaia, Coimbra, Aveiro, Leiria em `docs/base/` (`t/` + `c/<slug>.json`): 1391 factos novos auditados; Lisboa igual. Ramo `marco1-geo`.
+- Fontes: Wikipédia, Carta de Património do Porto (CC0), INE (CC BY). Sem fonte local aberta nas outras quatro; DGPC sem licença declarada (não usada); sem ruas nesta volta.
+- Refazer: `base/c0_ine.py` → `c1_cidade.py` (cache em `base/cidades/cache/`, apaga os lotes) → Haiku com `base/cidades/prompt_editor.md` → `c2_junta --raiz` → `c3_amostra --n 60` → auditoria Opus → `c3_aplica` → `c4_tiles.py --modo final --cidades`.
+- Provas: `base/testes/f1|f2|f3.mjs` e `r_bateria.mjs` verdes (R7/R8 inconclusivas por fonte externa).
+- A saber: mais factos enchem `M.ditos` (limite 2000) mais depressa.
+- Menor, em aberto: um sítio com homónimo noutra terra pode ser contado duas vezes (fonte viva + base); F3 não testa injecção de HTML.
+- OK do João para publicar dado a 24/12. O filtro de privacidade recusou o commit/push feito pelo Claude: o João corre o comando.
+- Pesquisa manual do João: `base/cidades/pesquisa.json` (8 factos do Porto, porto.pt e JN, «palavras nossas» com ligação, decisão dele de 24/12); o `c4_tiles --cidades` junta-os. Prompts em `PROMPTS-PESQUISA.md`.
+
+## Em curso (24/12): fontes sem licença aberta, «palavras nossas»
+- Pedido do João. Plano em notas da sessão (plano-fontes-sem-licenca.md). Património Cultural e cm-coimbra recusam (403): fora. Haiku escreve `base/cidades/pesquisa-{leiria,aveiro,gaia}.json` (brief `base/cidades/prompt_citadas.md`); falta: geocodificar (Nominatim), `python -X utf8 base/pesquisa_copia.py`, auditoria Opus, `c4_tiles --modo final --versao 2026-12-24 --cidades`, provas f1-f3 e R.
+
+- **Feito (24/12):** 83 factos das câmaras de Leiria, Aveiro e Gaia + 8 do Porto na base local; auditoria e verificação do Opus feitas; F1 12/12, F2 9/9, F3 6/6, R1-R14 14/14. Não publicado. Os de Gaia e Aveiro são só de concelho (ficha/resumo), sem pontos no mapa. Ficaram de fora: Património Cultural e cm-coimbra (403), Agromuseu, Igreja da Misericórdia. Risco menor: ids `pesq:` iguais para homónimos do mesmo concelho.

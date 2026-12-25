@@ -1,0 +1,262 @@
+[
+ {
+  "entidade": "porto-pdm:civ:736",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto de arquiteturas delimitadas a poente pela rua de Santa Anastácia e a nascente pela Capela de Nossa Senhora da Lapa, perfazendo a frente urbana norte do jardim do Passeio Alegre.",
+     "2": "De feição eclética, casas de decoração simplificada associam-se a moradas mais ostensivas que em conjunto estabelecem a unidade estética.",
+     "3": "As cérceas equilibram-se no contexto envolvente, fazendo a transição harmoniosa entre a beira-rio e o casario que se desenvolve para norte entre ruelas apertadas.",
+     "4": "Nesta frente urbana, as moradias erguem-se na dignidade das cantarias de pedra de granito que as delimitam ou ornamentam, ostentando soluções formais e decorativas de época.",
+     "5": "O “chalet”, a casa enobrecida ou mais corrente animam-se com varandas, terraços, bow-windows, lucarnas e chaminés entre outros elementos, decorando-se com gradeamentos, varandas e caixilhos em ferro forjado ou fundido, azulejo, caixilharias de madeira decoradas com talhe ou vidraças coloridas entre outras decorações.",
+     "6": "Conjunto que documenta a estética de finais de oitocentos e inícios de novecentos, onde se destacam a pedra, o ferro e a madeira que acompanham formalmente as diversas datas construtivas.",
+     "7": "Conjunto edificado de grande unidade estética que se relaciona harmoniosamente com a sua envolvente."
+    },
+    "ref": "porto-pdm:civ:736"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto de imóveis sitos na Rua do Passeio Alegre",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:738",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Está dentro do Forte de São João Batista e é a única igreja renascentista existente em Portugal.",
+     "10": "Esta primeira estrutura foi edificada rodeando a igreja matriz e os palácios de D. Miguel da Silva.",
+     "11": "Mais tarde, com novas movimentações no Forte, a igreja matriz torna-se imprópria para o culto sendo desativada.",
+     "12": "Em 1709 iniciam-se os primeiros trabalhos para a edificação da nova igreja paroquial.",
+     "13": "Conjunto de construções integradas nas vivências e história da comunidade local, constituindo referências para a identidade deste território e da população da Foz do Douro.",
+     "14": "Conjunto de construções que testemunham os antigos processos construtivos e a ocupação do território.",
+     "15": "As mesmas fazem parte de um programa construtivo mais vasto idealizado por D. Miguel da Silva, que propôs novos e arrojados conceitos de espacialidade e elementos de decoração então considerados inovadores face à nossa tradição.",
+     "2": "Fazia parte de um projeto mais vasto da autoria de Francesco da Cremona.",
+     "3": "A sua construção foi iniciada em 1527 e terminou em 1548.",
+     "4": "Foi uma basílica com fachada principal voltada ao mar, nave única em planta retangular, composta por dois corpos quadrados e abside hexagonal coberta por cúpula.",
+     "5": "Adossada a nascente foi construída a ala residencial que se lhe ligava por uma galeria em arcos.",
+     "6": "Escavações arqueológicas no seu interior, no século XX, revelaram a primitiva ermida pré-românica do século XII e uma ara votiva romana datável de cerca do séculos II-III.",
+     "7": "Arquiteturas pré-românicas e renascentistas que apresentam elementos artísticos integrados nas construções.",
+     "8": "Sobre uma anterior ermida canonicamente orientada, já referida desde 1145, D. Miguel da Silva manda construir a Igreja de São João Batista da Foz do Douro e o seu Palácio residencial.",
+     "9": "Em 1567, a rainha regente D. Catarina encomenda ao engenheiro Simão de Ruão a construção de uma fortaleza na foz do rio Douro."
+    },
+    "ref": "porto-pdm:civ:738"
+   }
+  ],
+  "legenda": null,
+  "nome": "Antiga Igreja de São João Baptista e \"Palácios\" de D. Miguel da Silva",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:748",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Casa de habitação setecentista de arquitetura neoclássica em três pisos e com três frentes.",
+     "10": "Modinaturas e cantarias em pedra de granito, gradeamentos em ferro, soletos de ardósia e caixilharias em madeira, entre outros elementos, em conjunto definem a identidade desta arquitetura.",
+     "11": "De construção datável de setecentos e confinante com o muro da Muralha Fernandina, foi na origem a casa de repouso para os religiosos da Congregação de São Bernardo.",
+     "12": "Em 1834, é vendida ao comerciante José Alexandre Ferreira Brandão, sendo depois adquirida pelo “Oporto British Club”.",
+     "13": "Esta propriedade confina com um dos muros da Muralha Fernandina, construção de especial significado e de referência para o entendimento da evolução urbana e social da cidade do Porto.",
+     "2": "A fachada face à rua apresenta dois níveis limitados por pilastras.",
+     "3": "O primeiro nível tem um soco em aparelho de alvenaria de granito e seis largas janelas engradadas, encerradas em modinaturas de granito.",
+     "4": "Por debaixo da janela do extremo esquerdo abre-se a porta de entrada.",
+     "5": "Acima, no segundo nível, abrem-se seis portas para seis varandas de sacada engradadas a ferro forjado.",
+     "6": "As modinaturas em granito apresentam frontão triangular alternando com curvo.",
+     "7": "Remata esta fachada, bem como as outras, um entablamento composto por frisos, cachorrada e cornija saliente para apoio do beiral do telhado, onde se abrem algumas janelas trapeiras.",
+     "8": "As restantes fachadas seguem a mesma estética tendo a lateral, no último piso, uma empena em contra-arco com a cornija engradada à laia de varanda de sacada, para onde se abre uma porta centrada em duas janelas.",
+     "9": "Na fachada posterior este nível transforma-se num piso revestido por soletos de ardósia."
+    },
+    "ref": "porto-pdm:civ:748"
+   }
+  ],
+  "legenda": null,
+  "nome": "Edifício situado na Rua das Virtudes (antigo Clube dos Ingleses)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:751",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Grandes quintas foram constituídas em setecentos nos terrenos a norte da Ponte do Vilar, acompanhando o monte da Arrábida e o caminho que atualmente se denomina por rua do Campo Alegre.",
+     "2": "Delimitado pelas ruas de D. Pedro V, da Rainha D. Estefânia, do Professor Abel Salazar, do Campo Alegre e pela Via Panorâmica distingue-se um conjunto de quatro quarteirões que integram o tipo de habitação burguesa inserida em largos terrenos e ainda envoltas em frondosos jardins.",
+     "3": "As casas, algumas dispostas à face as vias, erguem-se em alvenarias de pedra de granito com vãos de disposição regular definidos por modinaturas em pedra.",
+     "4": "As fachadas ornamentam-se com cantarias lavradas em cornijas, pilastras e outras decorações, entre elas um brasão de família, telhões, caixilharias e portadas em madeira.",
+     "5": "Os telhados tradicionais em telha completam os volumes habitacionais que mantêm um relacionamento estreito com os jardins de inspiração inglesa que preenchem os terrenos.",
+     "6": "Nestes abrem-se caminhos entre relvados preenchidos por alto arvoredo e outra vegetação, pontuados por lagos ou chafarizes.",
+     "7": "Neste conjunto salienta-se a ambiência de feição romântica onde sobressaem as cantarias lavradas, ferros, madeiramentos e os frondosos jardins.",
+     "8": "Paisagem construída que contextualiza a habitação burguesa de setecentos e oitocentos no campo, servida por antigas estreitas vias.",
+     "9": "A casa de habitação, ora à face da rua ora no interior dos terrenos, articula-se e completa-se com largos espaços preenchidos por jardins de inspiração romântica, onde as árvores e a restante vegetação asseguram a intimidade familiar."
+    },
+    "ref": "porto-pdm:civ:751"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto na zona de Campo Alegre/Arrábida, junto às Ruas do Campo Alegre, da Rainha D. Estefânia, do Bom Sucesso e da Travessa do Campo Alegre, não aplicável",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:755",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Enquadrado nas políticas territoriais do Plano Diretor Municipal do Porto que se desenvolvia em 1962, foi dedicado ao Parque Residencial da Boavista um terreno de 70000m2, pertencente à fábrica de tecelagem William Graham.",
+     "10": "No conjunto edificado sobressaia a estruturação das diversas funcionalidades que se articulam em várias volumetrias que se intersetam associadas à linguagem purista das formas e materiais que as enformam.",
+     "11": "Pormenores de grande plasticidade pontuam o exterior e interior como por exemplo a sineira, a luz interior e as criações de Júlio Resende, Zulmiro de Carvalho, Manuel Aguiar e Francisco Laranjo.",
+     "2": "O Parque Residencial articula dez construções para fins habitacionais, comerciais e recreativos, servidas por uma hábil rede viária e um jardim central.",
+     "3": "As escalas humanizadas que se densificam em altura em pontos estratégicos, a ligação visual entre os diversos espaços, a cuidada pormenorização do desenho arquitetónico nas relações volumétricas que concebe, bem como os pormenores construtivos e decorativos, determinam uma identidade arquitetónica dentro dos cânones do estilo internacional.",
+     "4": "Projeto de Agostinho Ricca, de 1974 para a Paróquia Experimental de Nossa Senhora da Boavista, o Centro Paroquial de Nossa Senhora da Boavista foi o último conjunto a ser edificado neste Parque Residencial.",
+     "5": "O Centro é composto por igreja, capelas mortuárias, dois centros de convívio e uma residência paroquial.",
+     "6": "De cércea contida sobressai pela utilização do betão aparente e pelas linhas horizontais que se articulam com o volume da igreja.",
+     "7": "Nesta, ângulos salientes dispõem vitrais coloridos que conduzem a luz ao seu interior.",
+     "8": "A entrada é marcada por uma grande pala atrás da qual, à esquerda, se ergue a torre sineira.",
+     "9": "De reconhecida qualidade no âmbito da arquitetura moderna religiosa portuguesa, vários nomes contribuíram para o conjunto final salientando-se os de Júlio Resende, Zulmiro de Carvalho, Manuel Aguiar e Francisco Laranjo."
+    },
+    "ref": "porto-pdm:civ:755"
+   }
+  ],
+  "legenda": null,
+  "nome": "Igreja de Nossa Senhora da Boavista e Centro Paroquial",
+  "tipo": "culto"
+ },
+ {
+  "entidade": "porto-pdm:civ:760",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto de dois obeliscos barrocos em cantaria de granito, cada composto por um pedestal alto e largo, distinguindo-se o desenho do alçado frontal do tardoz, ambos terminando em cornija.",
+     "2": "Nesta assentam duas volutas invertidas para suporte do plinto.",
+     "3": "Quatro esferas definem a base piramidal do obelisco, que termina em pequena cornija onde assenta um castelo com catavento zoomórfico em ferro no topo.",
+     "4": "Datáveis do século XVIII, de 1743-1758, o seu desenho é atribuído a Nicolau Nasoni.",
+     "5": "Os dois obeliscos são provenientes da Quinta da Prelada, cujo projeto é atribuído a Nicolau Nasoni.",
+     "6": "Estes elementos integravam a cenografia do eixo de entrada nesta quinta, estando colocados no princípio do caminho que seguia até ao portão da Casa e jardins.",
+     "7": "Em 1898, os mesmos foram cedidos, por D. Francisco de Noronha e Menezes, ao Município do Porto, que os colocou no topo nascente da alameda dos plátanos, no Jardim do Passeio Alegre."
+    },
+    "ref": "porto-pdm:civ:760"
+   }
+  ],
+  "legenda": null,
+  "nome": "Dois obeliscos provenientes da Quinta da Prelada",
+  "tipo": "jardim"
+ },
+ {
+  "entidade": "porto-pdm:civ:762",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "A casa é datável de setecentos, erguida em alvenaria e cantaria de pedra de granito sobre uma anterior edificação que terá sido usada como sinagoga judaica.",
+     "10": "Provavelmente terá existido nas proximidades deste nicho uma mísula para apoio do “memorah” ou cálice dos sete braços.",
+     "11": "Neste edifício salientam-se os vestígios interiores da ocupação judaica, as cantarias lavradas, os gradeamentos em ferro forjado, as caixilharias em madeira.",
+     "12": "Na padieira referente ao número 11 esta uma inscrição «F.CAMARA».",
+     "13": "Nas Ordenações de 1497 de D. Manuel (édito de dezembro de 1496), é imposta a expulsão de Portugal aos judeus que não se convertessem à fé cristã.",
+     "14": "Evitando-se a saída destas gentes do País através da sua conversão à força, o judeu passa a ser designado por cristão-novo que, para segurança própria e de sua família, adota a gravação de marcas cristãs no exterior da casa que habita.",
+     "15": "O édito de dezembro de 1496 dita o fim da Judiaria do Olival sendo as casas dos judeus renitentes à conversão entregues a cristãos-velhos.",
+     "16": "Contudo, um documento do Convento de S. Domingos refere-se à casa que tinha pertencido ao abade de Pedorico “a terceira morada abaxo da casa do canto da parte do convento, a que foi sinagoga dos judeus”.",
+     "17": "Por curiosidade, à esquerda desta adossa-se a casa do Mestre-pedreiro quinhentista Manuel Luís, obreiro na Igreja da Misericórdia e na primeira de Nossa Senhora da Vitória.",
+     "18": "O atual edifício datável de setecentos alberga vestígios de uma sinagoga quinhentista, traduzidos por um nicho na alvenaria de granito de uma das suas paredes interiores.",
+     "19": "O nicho é de planta retangular e serviria para guardar os textos litúrgicos.",
+     "2": "Os vãos de porta e janela são dois por cada um dos seus quatro níveis, todos de verga reta em modinaturas de granito.",
+     "20": "Este “Ekhal” ou “Aron” documenta a persistência velada da fé judaica na área da extinta Judiaria Nova do Olival, apesar da conversão forçada dos judeus e do processo da Contra-Reforma que se lhe seguiu.",
+     "21": "Elemento inscrito na arquitetura que documenta e referência in locu momentos históricos da cidade do Porto.",
+     "3": "As varandas corridas são em pedra assentes sobre quatro cachorros nervurados e gradeadas com ferro forjado no segundo, terceiro e quarto níveis.",
+     "4": "Sobre uma cornija apoiam-se as salientes telhas de beiral do telhado tradicional.",
+     "5": "No interior desta casa está o “Hêkhal”, “Ekhal” ou “Aron” inserido numa parede em pedra na face nascente da sala interior do piso térreo, outrora resguardado por uma parede falsa.",
+     "6": "Este nicho é de planta retangular e serviria para guardar os textos litúrgicos – os rolos da “Torah”.",
+     "7": "Apresenta as dimensões de 1,82 metros de altura por 36 centímetros de profundidade, divididas por uma prateleira com um acabamento inferior em arco abatido.",
+     "8": "A secção superior serviria para guarda a “Torah” e a inferior a “Ner Tamid” ou lâmpada sagrada.",
+     "9": "O fundo estava revestido na secção superior com azulejos monocromáticos verdes e o nicho seria tradicionalmente ocultado por uma cortina “parokhet”."
+    },
+    "ref": "porto-pdm:civ:762"
+   }
+  ],
+  "legenda": null,
+  "nome": "Vestígios da Judiaria do Porto (Hêkal)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:766",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "O quiosque de inspiração romântica, ostenta desenho de influências nipónicas procurando a relação harmoniosa entre os elementos ortogonais e sinuosos.",
+     "2": "A cor utilizada reforça a identidade da sua estética.",
+     "3": "Em 1930, Alberto Teixeira Brandão apresenta pedido de substituição do anterior quiosque, de 1910, em ferro, com projeto do engenheiro Amândio Duarte Pinto.",
+     "4": "Ficando conhecido como “Quiosque Japonês” pela estética da sua cobertura, é em estilo romântico, pintado de vermelho e branco.",
+     "5": "Na época, os quiosques eram pontos de venda de jornais e tabaco propiciando, também, local de encontro e tertúlia entre artistas, escritores e mesmo aristocratas."
+    },
+    "ref": "porto-pdm:civ:766"
+   }
+  ],
+  "legenda": null,
+  "nome": "Quiosque no Largo de Mompilher (antigo Largo da Picaria)",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:767",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em 1908, Vitorino Henriques Coimbra apresenta pedido para construção de um armazém para armazenamento de cereais, voltado à rua da Galeria de Paris, números 48 a 64, completando assim o espaço do negócio que detinha voltado à rua de Cândido dos Reis.",
+     "10": "O desenho das caixilharias em madeira acompanha o conjunto, reforçado por altos-relevos florais coloridos numa platibanda em contra curva.",
+     "11": "Segue-se um varandim correspondente ao terraço do quarto nível recuado antecedendo o quinto nível em mansarda.",
+     "12": "Exemplar arquitetónico Arte Nova, onde estrutura, formas, decorações, materiais, cores, ferros, caixilharia e azulejos concorrem para a definição da sua identidade.",
+     "2": "O projeto é da responsabilidade do mestre-de-obras Manuel Ferreira da Silva Janeira.",
+     "3": "De cinco nível com os dois últimos em recuado formando mansarda, ostenta na fachada principal a linguagem Arte Nova.",
+     "4": "Em lote estreito apresenta no primeiro nível três vãos, dois de porta e um de montra, com vergas geometrizadas e ornamentadas por um estreito frisos de rolo que as circunda definindo, à altura das travessas das caixilharias, dois pequenos painéis com um azulejo Arte Nova inserido.",
+     "5": "Ao centro surge um pendente que antecede um varandim curvo para onde abre a porta central de um vão tripartido.",
+     "6": "Neste apresenta-se um intrincado desenho que se compõe por elementos florais em relevo, completado por outros em ferro forjado que se sobrepõe às caixilharias.",
+     "7": "O desenho destas, em conjunto com o desenho dos gradeamentos dos resguardos das duas janelas, da grade do varandim, dos dois painéis de azulejo em avental rodeados por relevos florais e das ombreiras, completa o registo.",
+     "8": "Acima surgem duas figuras de rosto, uma sorridente outra chorosa, decoram as mísulas da varanda do terceiro nível.",
+     "9": "Para esta abrem-se três vãos de porta de verga reta alteada em arco pelas modinaturas que se prolongam ao centro num ornato vegetalista estilizado."
+    },
+    "ref": "porto-pdm:civ:767"
+   }
+  ],
+  "legenda": null,
+  "nome": "Prédio na Rua de Cândido dos Reis, 75 a 79",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:civ:770",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Em cantaria de pedra de granito, o espaldar é baixo e curvo, rematado por uma cornija que ao centro se ergue em arco.",
+     "10": "Fontanário barroco, a sua traça está atribuída a Nicolau Nasoni.",
+     "2": "Nos extremos alinham-se sobre as pilastras duas urnas e, ao centro, de uma peanha com uma bica, verte a água sobre uma taça circular, apoiada num pé moldado por frisos.",
+     "3": "No eixo vertical estabelecido pela taça e pela bica, assente no frontão curvo está uma cártula recortada com volutas.",
+     "4": "Ao centro desta está um baixo-relevo de S. Miguel, em pedra Ançã, de escudo e espada pisando o demónio.",
+     "5": "Sobrepuja este último uma coluna interrompida por um anel com óvulos, que termina numa pequena figura esculpida de S. Miguel.",
+     "6": "Fonte setecentista atribuída ao traço de Nicolau Nasoni.",
+     "7": "O seu desenho é de composição simples, ornamentando-se nas volumetrias curvas e nos elementos em cantaria lavrada.",
+     "8": "Segundo Gabriel Pedro Velasques, a construção desta fonte datará do ano de 1737, sendo consentâneo que datará pelo menos, da segunda metade do século XVIII.",
+     "9": "Terá sido erguido no antigo largo da Sé perto da demolida Porta da Vandoma, e depois transferido para o local onde hoje se encontra."
+    },
+    "ref": "porto-pdm:civ:770"
+   }
+  ],
+  "legenda": null,
+  "nome": "Pequeno fontanário existente no Largo da Sé",
+  "tipo": "culto"
+ }
+]

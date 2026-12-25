@@ -1,0 +1,79 @@
+[
+ {
+  "concelho": "Leiria",
+  "nome": "Igreja de S. Pedro",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/igreja-de-s-pedro",
+  "titulo": "Câmara Municipal de Leiria: Igreja de S. Pedro",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Foi por aqui que D. Afonso III reuniu as Cortes de 1254, as primeiras em que o povo se sentou a par dos nobres e do clero."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "A Igreja de S. Pedro é o único templo românico da cidade, com esculturas no portal de influência meridional."
+   }
+  ],
+  "p": [
+   39.747276,
+   -8.807198
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Mercado de Santana",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/patrimonio/mercado-de-sant-ana",
+  "titulo": "Câmara Municipal de Leiria: Mercado de Sant'Ana",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Antes do mercado, houve aqui um convento de freiras dominicanas, o de Santa Ana. Já existia em 1498 e só foi extinto em 1880."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "O Mercado de Sant'Ana foi requalificado a partir de 1924 segundo um projeto de Ernesto Korrodi e inaugurado em 1931."
+   }
+  ],
+  "p": [
+   39.743336,
+   -8.807285
+  ]
+ },
+ {
+  "tipo": "concelho",
+  "concelho": "Leiria",
+  "nome": "Leiria",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/ordenamento-do-territorio/reabilitacao-urbana/centro-historico",
+  "titulo": "Câmara Municipal de Leiria: Centro Histórico",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Leiria tornou-se cidade a 13 de junho de 1545, e por essa altura a Igreja de S. Martinho deu lugar a uma praça."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "As ruas do centro antigo de Leiria ainda guardam o desenho medieval, mas as casas são mais novas: na maioria, do século XIX."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "nome": "Abrigo do Lagar Velho",
+  "url": "https://www.cm-leiria.pt/areas-de-atividade/cultura/museus/cialv-centro-de-interpretacao-do-abrigo-do-lagar-velho",
+  "titulo": "Câmara Municipal de Leiria: CIALV - Centro de Interpretação do Abrigo do Lagar Velho",
+  "recolhido": "2026-12-24",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Aqui foi encontrada a sepultura de uma criança com cerca de 29 mil anos, o primeiro enterramento do Paleolítico escavado na Península Ibérica."
+   }
+  ],
+  "p": [
+   39.755483,
+   -8.73473
+  ]
+ }
+]

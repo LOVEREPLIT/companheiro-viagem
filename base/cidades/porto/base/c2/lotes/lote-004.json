@@ -1,0 +1,204 @@
+[
+ {
+  "entidade": "porto-pdm:areas:37",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Erguido no seguimento do Plano de Melhoramentos de 1955-56.Foi construído em 1963 e ampliado em 1991.",
+     "2": "Conjunto arquitetónico residencial multifamiliar.",
+     "3": "Habitação económica de promoção pública municipal, enquadrada no Plano de Melhoramentos do Porto (1.ª fase).",
+     "4": "Conjunto de grande dimensão composto por edifícios multifamiliares em banda de quatro pisos, com fogos T1, T2, T3 e T4, formando quarteirões abertos."
+    },
+    "ref": "porto-pdm:areas:37"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro do Cerco do Porto",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:38",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "No seguimento do regime de casas económicas do Estado Novo.",
+     "2": "Bairro constituído por 240 moradias unifamiliares, distribuídas por onze quarteirões retangulares, delimitados a noroeste pela Avenida Fernão de Magalhães, importante via de acesso ao centro da cidade, e intercalados por arruamentos secundários e pedonais, praças e jardins, de toponímia ligada a nomes de freguesias do Concelho de Lisboa, como a Rua dos Anjos, Rua de Alcântara, Rua de Belém, Rua da Ajuda, Rua de Benfica, Rua dos Arroios, Rua de Carnide, Rua da Encarnação, Rua de Santa Justa, Praça do Campo Grande e Jardim de Belém.",
+     "3": "As moradias, em banda, geminadas quatro a quatro ou duas a duas, integram-se nas classes A e B, tipologia I, II e III, com dois pisos, jardim, logradouro e garagem.",
+     "4": "O tratamento dos alçados, diferente nas duas classes, também varia dentro das classes de tipologia para tipologia.",
+     "5": "A classe A, de linguagem mais simples e menores dimensões, apresenta vãos retos, em número variável, destacados por bordadura de tom diferente, apresentando as janelas do piso superior, parapeito saliente.",
+     "6": "A classe B, destaca-se pela porta principal, que apresenta moldura em cantaria de granito, rematada por arco de volta perfeita."
+    },
+    "ref": "porto-pdm:areas:38"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de Costa Cabral / Bairro de Casas Económicas de Costa Cabral",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:39",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Conjunto urbanístico que correspondem a épocas marcantes do desenvolvimento da cidade fora de muros; sec. XVIII e 1ª metade sec. XX.",
+     "2": "O lugar de Contumil fica situado entre a ancestral estrada do Porto para Guimarães (atual Rua de Costa Cabral), com a qual tinha ligação direta no cruzamento da Cruz das Regateiras (onde se situa atualmente o Hospital Conde Ferreira), e a que seguia da cidade para Valongo (atual Rua de S. Roque da Lameira)"
+    },
+    "ref": "porto-pdm:areas:39"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial de Contumil.",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:4",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Abertura do Eixo Viário que liga a Praça da República à Frente Marítima.",
+     "10": "Este novo arruamento retilíneo adotou o nome da quinta ficando a designação de Rua da Boavista.",
+     "2": "A Avenida da Boavista é um arruamento que atravessa as freguesias de Cedofeita, Massarelos, Lordelo do Ouro, Ramalde, Aldoar e Nevogilde, tem cerca de 5.500 m.",
+     "3": "Foi rasgada em meados do século XIX (1850), mas o último tramo entre a Fonte da Moura e o mar só foi concluído em 1917.",
+     "4": "Até meados do século XX a avenida era uma alameda com duas filas de frondosos plátanos e palacetes oitocentistas e novecentistas que foram dando lugar a edificado contemporâneo.",
+     "5": "Denominada na última década de oitocentos por \"Praça de Boavista\", o largo, já na altura com forma circular, passou a ser vulgarmente chamada por \"Rotunda da Boavista\" desde então.",
+     "6": "Aqui se destaca o Monumento aos Heróis da Guerra Peninsular em que a águia simboliza a França derrotada e o leão a Inglaterra (aliada de Portugal).",
+     "7": "O topónimo oficial da praça data de 1903, sendo em homenagem a Joaquim Augusto Mouzinho de Albuquerque, brilhante figura militar portuguesa de finais do século XIX .",
+     "8": "Boavista, foi o nome dado no século XVIII a uma quinta que ficava junto da atual Praça da República, conhecida como Campo de Santo Ovídio.",
+     "9": "Em 1784, a família Figueiroa cedeu gratuitamente à Câmara do Porto uma porção de terreno, a norte da sua propriedade, onde foi aberta uma rua, ligando o topo noroeste do Campo de Santo Ovídio as Águas Férreas."
+    },
+    "ref": "porto-pdm:areas:4"
+   }
+  ],
+  "legenda": null,
+  "nome": "Avenida da Boavista/Praça Mouzinho de Albuquerque/Rua da Boavista",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:40",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Decorrente do Plano de Melhoramentos 1955-56.",
+     "2": "Construído em 1960 e requalificado em 2002.",
+     "3": "Conjunto arquitetónico residencial multifamiliar.",
+     "4": "Habitação económica de promoção pública municipal, enquadrada no Plano de Melhoramentos do Porto (1.ª fase).",
+     "5": "Conjunto de média dimensão composto por edifícios multifamiliares em banda de quatro pisos, formando quarteirões abertos.",
+     "6": "É composto por 8 blocos, de 4 pisos."
+    },
+    "ref": "porto-pdm:areas:40"
+   }
+  ],
+  "legenda": null,
+  "nome": "Bairro da Agra do Amial",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:41",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com unidade arquitetónica; tipo-morfológica; volumétrica; construtiva ou outra.",
+     "2": "Conjunto urbanístico que correspondem a épocas marcantes do desenvolvimento da cidade fora de muros; sec. XVIII e 1ª metade sec. XX.",
+     "3": "Em finais do século XIX, Paranhos vai crescendo a um ritmo lento.",
+     "4": "Foram-se formando duas ruas bastante compridas que espelhavam a atração da população, sendo elas a chamada Rua da Rainha, atual Antero de Quental e Vale Formoso e a Rua de Costa Cabral.",
+     "5": "Os lugares do Covelo e Campo Lindo, seriam também integrados na cidade.",
+     "6": "Na rua do Campo Lindo edificado dos séculos XIX e XX e alguns lotes de grande dimensão de habitação unifamiliar.",
+     "7": "O Jardim de Arca d'Água localizado no centro da Praça de 9 de Abril é o pulmão verde desta zona, e o seu nome deriva dos reservatórios das águas de Paranhos que foram o sustento de muitas fontes e chafarizes do Porto até aos finais do Século XIX."
+    },
+    "ref": "porto-pdm:areas:41"
+   }
+  ],
+  "legenda": null,
+  "nome": "Zona Residencial do Campo Lindo e Arca d’Água",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:42",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Arruamento sinuoso e estreito com vestigios quase \"rurais\" com edificado de pequenas casas do século XIX a par de construções do século XX."
+    },
+    "ref": "porto-pdm:areas:42"
+   }
+  ],
+  "legenda": null,
+  "nome": "Travessa Senhora da Conceição",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:43",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Edificado de finais séc. XIX e XX.",
+     "3": "Até 1875 «teve o antigo lugar do Sério a designação de travessa do Campo Lindo; a seguir foi Rua da Rainha, e hoje é Rua de Antero Quental.",
+     "4": "Edificado do século XIX e do século XX com moradias unifamiliares e prédios de habitação multifamiliar."
+    },
+    "ref": "porto-pdm:areas:43"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto de edifícios na Rua de Antero Quental",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:44",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Áreas ou conjuntos com qualidade arquitetónica e frentes urbanas mais os menos extensas; com importância na consolidação da imagem urbana.",
+     "2": "Edificado constituído por palacetes de finais do século XIX e século XX.",
+     "3": "Grande parte do edificado de moradias unifamiliares de inícios do século XX da rua de Faria Guimarães já foram demolidos.",
+     "4": "Edificado da década de 70 com as caraterísticas estéticas que lhe são inerentes."
+    },
+    "ref": "porto-pdm:areas:44"
+   }
+  ],
+  "legenda": null,
+  "nome": "Conjunto de edifícios na Rua de António Cândido e Faria Guimarães",
+  "tipo": "monumento"
+ },
+ {
+  "entidade": "porto-pdm:areas:45",
+  "fontes": [
+   {
+    "fid": "S1",
+    "fonte": "porto-pdm",
+    "frases": {
+     "1": "Edificado em 3 fases com a primeira solução arquitetónica referenciada a anteriores processos SAAL; da autoria do arqtº Manuel Correia Fernandes, década de 80 do século XX.",
+     "2": "Da autoria do arqtº Manuel Correia Fernandes, o conjunto habitacional de Aldoar integra três diferentes fases erguidas , entre 1979 e 1996.COOPERATIVA SACHE, 1º Fase; Bloco em Aldoar, onde se destaca a presença de material que permitiu a criação de uma unidade e identidade deste complexo habitacional.",
+     "3": "O tijolo maciço aparente foi o material de eleição.",
+     "4": "Verifica-se nesta obra um processo de alteração, onde os aspectos da construção e da ciência dos materiais, da tecnologia construtiva, adquirem uma crescente importância, invadindo o projecto e o estaleiro sempre com alternativas, quer ao nível da oferta de materiais, quer ao nível da associação dos elementos, dos sistemas construtivos, e de novos métodos de construção.",
+     "5": "O Bloco de Aldoar é neste processo de alteração, um singular exemplo.",
+     "6": "Um marco na arquitetura de habitação coletiva e cooperativa portuguesa, pelo trabalho sobre a ideia de casa, um edifício colectivo, projetando o fogo e a unidade como se de uma 'moradia' se tratasse, e propondo novas relações de uso e vizinhança, fomentando o prolongamento do espaço de habitar para o exterior.",
+     "7": "Num outro sentido, promove a introdução de novos materiais em simultâneo com a utilização de soluções mais tradicionais, como são o caso das janelas que se apresentam ainda em madeira."
+    },
+    "ref": "porto-pdm:areas:45"
+   }
+  ],
+  "legenda": null,
+  "nome": "Cooperativa de Habitação de Aldoar (Edifício da Cooperativa SACHE 1ªFase)",
+  "tipo": "monumento"
+ }
+]
