@@ -101,3 +101,7 @@ Ler este ficheiro e `DESENHO-BASE-CONHECIMENTO.md`; não ler `projecto/` salvo n
 - `pesquisa_pagina.py` não carrega `fontTools` (o Windows bloqueia um módulo).
 - Opus: 8 correcções aplicadas; depois F1 12/12, F2 9/9, F3 6/6, R 10 passam e 4 sem resposta externa.
 - Falta: publicar (só com OK do João; inclui Gaia2 e Coimbra de antes); páginas da câmara de Coimbra se o João colar o texto.
+
+## 25/12 (noite): lote publicado (019400b) e ícone de app
+- Publicado e conferido no ar: fichas de Leiria, Porto, Gaia e Coimbra iguais.
+- Ícone: `docs/manifest.webmanifest`, `docs/icons/`, 3 linhas no head (sem service worker). F1 12/12; R 9 passam, 5 sem resposta externa. Falta publicar; depois o João instala no Android (Chrome > ⋮ > Adicionar ao ecrã principal > Instalar).
