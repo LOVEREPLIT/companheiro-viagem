@@ -1,0 +1,106 @@
+[
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.terrasdegaia.pt/post/de-onde-vem-a-origem-de-vilar-do-paraiso-que-da-nome-a-freguesia",
+  "titulo": "Terras de Gaia: a origem de Vilar do Paraíso",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "O Paraíso de Vilar do Paraíso não será o do céu. Há quem o faça vir da palavra parada, o sítio onde um nobre assentava acampamento."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://missionarios.boanova.pt/vilar-do-paraiso/",
+  "titulo": "Missionários da Boa Nova: Vilar do Paraíso",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Em 1299, a igreja de São Pedro de Vilar do Paraíso foi doada ao mosteiro de Grijó."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "A capela-mor manuelina da igreja de Vilar do Paraíso é monumento nacional. Tem dois arcos cruzeiros e dois altares, coisa rara, e há quem a dê como única no país."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.viladegrijo.pt/freguesia/historia",
+  "titulo": "Freguesia de Grijó: História",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "O nome Grijó é tradicionalmente ligado à palavra latina ecclesiola, que quer dizer igreja pequena."
+   },
+   {
+    "faceta": "historia",
+    "texto": "O mosteiro de Grijó já aparece em documentos do século dez, e durante séculos foi à volta dele que se organizou a vida do seu couto."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.cm-gaia.pt/pt/turismo/saborear/gastronomia/",
+  "titulo": "Câmara Municipal de Gaia: Gastronomia",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Conta-se que a broa de Avintes nasceu por causa do fogo: D. Dinis terá mandado os padeiros para fora do Porto, e eles mudaram-se para Avintes, onde os moinhos do rio Febros moíam o milho."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "A broa de Avintes leva milho e centeio. É escura, um pouco húmida e quase não tem côdea."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "Os velhotes de Valadares são um pão doce de romaria, trazido no fim do século dezanove por uma família de Braga. Porque se chamam velhotes, ninguém sabe explicar."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "O sável desova em água doce, na primavera. Em Gaia vai à mesa de escabeche, frito ou à moda dos pescadores, e até as ovas se aproveitam."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.ogaiense.pt/noticias/noticiario/sardinha-savel-velhotes-e-vinho-do-porto-sao-maravilhas-gastronomicas",
+  "titulo": "O Gaiense: maravilhas gastronómicas de Gaia",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Em 2022, um júri escolheu quatro maravilhas gastronómicas de Gaia: da Afurada a sardinha, de Arnelas o sável, de Valadares os velhotes, e ainda o vinho do Porto. O voto do público foi para a broa de Avintes."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://vive.eixoatlantico.com/pt-pt/recurso/sabores-de-gaia/",
+  "titulo": "Eixo Atlântico: Sabores de Gaia",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Nos doces de Gaia há uma sopa seca que de sopa tem pouco: é pão embebido em vinho do Porto."
+   }
+  ]
+ }
+]

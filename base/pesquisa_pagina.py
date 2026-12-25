@@ -27,6 +27,11 @@ def le(url):
             fh.write(b)
         time.sleep(1.5)
     with open(f, "rb") as fh:
+        if fh.read(5) == b"%PDF-":          # precisa de pypdf; só para conferir, nunca em runtime
+            sys.modules.setdefault("fontTools", None)   # o Windows bloqueia um módulo compilado; não o carregar
+            import pypdf
+            return " ".join((pg.extract_text() or "") for pg in pypdf.PdfReader(f).pages)
+        fh.seek(0)
         return fh.read().decode("utf-8", "replace")
 
 

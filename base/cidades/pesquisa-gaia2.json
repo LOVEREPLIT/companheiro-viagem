@@ -1,0 +1,54 @@
+[
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.cm-gaia.pt/fotos/editor2/historia_vngaia.pdf",
+  "titulo": "Câmara Municipal de Gaia: síntese histórica do concelho",
+  "recolhido": "2026-12-25",
+  "nome": "Vila Nova de Gaia",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "antes",
+    "texto": "Em Vila Nova de Gaia há sinais de presença humana com cerca de cem mil anos, do Paleolítico Médio. Muito depois vieram as mamoas, velhos túmulos, e, na Idade do Ferro, os castros no alto das elevações."
+   },
+   {
+    "faceta": "nome",
+    "texto": "A povoação baixa de Gaia, junto à travessia do Douro, chamava-se Burgo Velho do Porto. O foral que D. Dinis e D. Isabel lhe deram em 1288 já lhe chama Vila Nova."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.cm-gaia.pt/fotos/editor2/historia_vngaia.pdf",
+  "titulo": "Câmara Municipal de Gaia: síntese histórica do concelho",
+  "recolhido": "2026-12-25",
+  "nome": "Avenida da República",
+  "p": [
+   41.134056,
+   -8.607465
+  ],
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "A abertura da Avenida da República, no século vinte, puxou o centro de Gaia da beira-rio para o alto. Foi lá que se ergueu a nova Câmara, projectada em 1916 por Oliveira Ferreira, arquitecto da terra."
+   }
+  ]
+ },
+ {
+  "concelho": "Vila Nova de Gaia",
+  "url": "https://www.cm-gaia.pt/fotos/editor2/historia_vngaia.pdf",
+  "titulo": "Câmara Municipal de Gaia: síntese histórica do concelho",
+  "recolhido": "2026-12-25",
+  "nome": "Mosteiro da Serra do Pilar",
+  "p": [
+   41.138731,
+   -8.60672
+  ],
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O Mosteiro da Serra do Pilar foi peça-chave na defesa do Porto cercado em 1832, e voltou a sê-lo na guerra da Patuleia, em 1846. Foi por isso que o velho mosteiro acabou transformado em quartel."
+   }
+  ]
+ }
+]

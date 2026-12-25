@@ -1,0 +1,130 @@
+[
+ {
+  "concelho": "Porto",
+  "url": "https://repositorio-aberto.up.pt/bitstream/10216/66490/2/27971.pdf",
+  "titulo": "Universidade do Porto: A rua na construção da forma urbana medieval",
+  "recolhido": "2026-12-25",
+  "nome": "Porto",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "A Rua do Infante D. Henrique já mudou várias vezes de nome. Segundo o historiador Cunha e Freitas, D. João primeiro chamava-lhe Fermosa, e em 1794 era a Rua Nova dos Ingleses."
+   },
+   {
+    "faceta": "historia",
+    "texto": "A actual Rua do Infante D. Henrique era, como Rua Nova, a morada do poder e do dinheiro no Porto medieval: ali estavam a Alfândega, a Casa da Moeda e a Bolsa de Mercadores."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "Onde a Rua dos Caldeireiros encontra o Largo dos Lóios, sobram à vista restos do claustro de um velho hospital, o de D. Lopo, fundado com o dinheiro que D. Lopo de Almeida deixou ao morrer, em 1584."
+   }
+  ],
+  "tipo": "concelho"
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://repositorio-aberto.up.pt/server/api/core/bitstreams/c9ae957a-7459-4151-bf5a-dcb8d461a03d/content",
+  "titulo": "Universidade do Porto: A metamorfose da casa portuense",
+  "recolhido": "2026-12-25",
+  "nome": "Porto",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "A Rua dos Caldeireiros tem o nome do ofício: na Idade Média, as ruas do Porto ficavam conhecidas pelos mestres que lá se instalavam. O nome actual só lhe foi dado em 1780."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Quando se abriu a Rua das Flores, a partir de 1522, a antiga Rua do Souto ficou partida em dois pedaços."
+   }
+  ],
+  "tipo": "concelho"
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://www.e-cultura.pt/patrimonio_item/4845",
+  "titulo": "e-cultura: Casa do Infante",
+  "recolhido": "2026-12-25",
+  "nome": "Casa do Infante",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Diz a tradição que o Infante D. Henrique nasceu nesta casa. Foi por isso que, em 1894, a comissão das festas henriquinas mandou pôr uma lápide na fachada."
+   }
+  ],
+  "p": [
+   41.140693,
+   -8.614462
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://aldoarfoznevogilde.pt/autarquia/uniao-das-freguesias/",
+  "titulo": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
+  "recolhido": "2026-12-25",
+  "nome": "Porto",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "A Foz do Douro foi conhecida como terra de pescadores, virada para a barra por onde passava o comércio marítimo da região."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Nevogilde já existia como freguesia em 1258, ligada então às terras de Matosinhos. Só no fim do século dezanove, com a Estrada da Circunvalação, começou a fazer parte do Porto."
+   }
+  ],
+  "tipo": "concelho"
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://aldoarfoznevogilde.pt/autarquia/uniao-das-freguesias/",
+  "titulo": "União das Freguesias de Aldoar, Foz do Douro e Nevogilde",
+  "recolhido": "2026-12-25",
+  "nome": "Forte de São João Baptista da Foz",
+  "factos": [
+   {
+    "faceta": "arquitectura",
+    "texto": "Este forte começou a ser construído no tempo de D. Sebastião. A junta de freguesia aponta-o como uma das primeiras obras do Renascimento em Portugal."
+   }
+  ],
+  "p": [
+   41.148889,
+   -8.674444
+  ]
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://repositorio-aberto.up.pt/bitstream/10216/111846/2/264507.pdf",
+  "titulo": "Universidade do Porto: Investimento imobiliário em Cedofeita",
+  "recolhido": "2026-12-25",
+  "nome": "Porto",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "A Rua de Cedofeita vai buscar o nome à velha igreja de São Martinho de Cedofeita."
+   },
+   {
+    "faceta": "historia",
+    "texto": "A Avenida da Boavista, com perto de cinco quilómetros e meio, só ficou aberta de ponta a ponta em 1917. Começa na Rua da Boavista, que lhe deu o nome, e acaba junto ao mar."
+   }
+  ],
+  "tipo": "concelho"
+ },
+ {
+  "concelho": "Porto",
+  "url": "https://www.cm-porto.pt/historia-da-cidade",
+  "titulo": "Câmara Municipal do Porto: História da Cidade",
+  "recolhido": "2026-12-25",
+  "nome": "Porto",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Até 1583, o Porto era uma só freguesia. Nesse ano a diocese dividiu-a em quatro: Sé, São Nicolau, Vitória e São João de Belmonte, que pouco durou."
+   },
+   {
+    "faceta": "historia",
+    "texto": "A muralha fernandina começou por vontade de D. Afonso quarto e só ficou pronta com D. Fernando. Para a erguer contribuíram também terras de fora, como a Maia, Gondomar e a Feira."
+   }
+  ],
+  "tipo": "concelho"
+ }
+]

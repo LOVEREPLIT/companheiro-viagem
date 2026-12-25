@@ -1,0 +1,374 @@
+[
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/cmleiria-migrate/uploads/writer_file/document/5779/enquadramento_historico.pdf",
+  "titulo": "Câmara Municipal de Leiria: enquadramento histórico",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O coração da antiga judiaria de Leiria ficaria onde hoje se cruzam a Rua Barão de Viamonte e a Rua Miguel Bombarda, que eram então a Rua Direita e a Rua Nova."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/cmleiria/uploads/writer_file/document/5779/enquadramento_historico.pdf",
+  "titulo": "Câmara Municipal de Leiria: enquadramento histórico",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "No centro histórico de Leiria, há nomes de ruas que contam quem lá vivia e o que lá se fazia: Rua da Judiaria, Rua dos Mercadores, Travessa da Tipografia, Rua da Misericórdia."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "Durante boa parte do século vinte discutiu-se se a imprensa portuguesa teria começado em Leiria. Hoje essa ideia já não se defende, mas a cidade teve um papel importante nos primeiros tempos da tipografia em Portugal."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/uploads/document/file/914/33981.pdf",
+  "titulo": "Câmara Municipal de Leiria: caracterização industrial",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "economia",
+    "texto": "Na Maceira, a extracção e o cimento andam ligados, e um estudo da Câmara apresenta essas duas indústrias como símbolo da freguesia."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/cmleiria-migrate/uploads/writer_file/document/5371/leiria_2030___documento.pdf",
+  "titulo": "Câmara Municipal de Leiria: Leiria 2030",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "economia",
+    "texto": "Em 1923 foi construída a fábrica de cimentos Maceira-Lis, um dos marcos que um estudo da Câmara destaca na identidade industrial de Leiria."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://uf-lpbc.pt/conteudos/historia-cortes",
+  "titulo": "Junta de Freguesia de Leiria, Pousos, Barreira e Cortes: História de Cortes",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Conta-se que a aldeia de Cortes deve o nome a umas cortes do reino ali reunidas. A junta de freguesia desmente: os historiadores há muito assentaram que essa reunião foi no paço real de Leiria, junto à igreja de São Pedro."
+   },
+   {
+    "faceta": "curiosidade",
+    "texto": "Nas Cortes, a festa de Nossa Senhora da Gaiola faz-se no primeiro domingo de maio. O costume do bodo é tão velho que já em 1542 uma carta de D. João terceiro o tratava como coisa antiga."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://ufmonterealcarvide.pt/conteudos/monte-real",
+  "titulo": "Junta de Freguesia de Monte Real e Carvide: Monte Real",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Monte Real nasceu no chamado Reguengo de Ulmar e já se chamou Póvoa de Monte Real. Na parte alta sobram restos de um paço real, e é possível que ali tenham morado o rei D. Dinis e Isabel, a rainha santa."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.ufmonterealcarvide.pt/conteudos/aguas-termais",
+  "titulo": "Junta de Freguesia de Monte Real e Carvide: Águas termais",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Diz a lenda que a rainha Santa Isabel, quando estava em Monte Real com D. Dinis, dava a água termal aos doentes que a vinham procurar."
+   },
+   {
+    "faceta": "historia",
+    "texto": "Por volta de 1916, as nascentes termais de Monte Real passaram da Câmara de Leiria para um industrial da Ortigosa, Manuel da Silva Pereira, que as comprou em hasta pública."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://paroquiadabarosa.wordpress.com/historia/",
+  "titulo": "Paróquia da Barosa: História",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "A Barosa fez parte da freguesia de São Pedro de Leiria e, com Parceiros, Azoia e Barreira, formava a chamada repartição da Barosa."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.jf-monteredondo.pt/conteudos/historia",
+  "titulo": "Junta de Freguesia de Monte Redondo: História",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "Monte Redondo passou a freguesia em 1589, quando o bispo D. Pedro de Castilho separou do Souto este lugar, o Coimbrão e a Ervideira, a pedido dos moradores."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.freguesiadecoimbrao.pt/conteudos/historia",
+  "titulo": "Junta de Freguesia do Coimbrão: História",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O Coimbrão pertenceu ao Souto e, a partir de 1589, a Monte Redondo. Mas o bairrismo das suas gentes levou a melhor: o bispo de Leiria deu-lhe autonomia em 1636."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.freguesiademaceira.pt/conteudos/historia",
+  "titulo": "Junta de Freguesia de Maceira: História",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O nome da Maceira já aparece escrito em dezembro de 1211, num documento que refere ali uma ermida de Santa Maria."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.jf-maceira.pt/freguesia/historia",
+  "titulo": "Junta de Freguesia de Maceira: lenda do nome",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Conta uma lenda, que a própria junta diz ter pouca verosimilhança, que um grupo de nómadas vindo do norte acampou nas terras da Maceira e ali acabou por ficar."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/noticia/rota-d-o-crime-do-padre-amaro-aumenta-oferta-cultural",
+  "titulo": "Câmara Municipal de Leiria: Rota d'O Crime do Padre Amaro",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "literatura",
+    "texto": "Leiria tem uma rota dedicada a O Crime do Padre Amaro, de Eça de Queiroz. Começa junto à Praça Rodrigues Lobo, a antiga Praça de São Martinho, e recua a 1870, o ano em que Amaro chega a pároco da Sé."
+   },
+   {
+    "faceta": "literatura",
+    "texto": "Para seguir os amores de Amaro e Amélia, procure o Largo da Sé, a casa do sineiro, vizinha da torre que dá entrada no castelo, e as ruas da Misericórdia e Afonso de Albuquerque, além da Travessa da Tipografia."
+   },
+   {
+    "faceta": "gente",
+    "texto": "A Rota dos Escritores de Leiria junta três filhos da terra, Rodrigues Lobo, Lopes Vieira e Acácio Paiva, a dois que por cá passaram parte da vida: Torga e Eça."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.publico.pt/2023/03/07/fugas/noticia/rota-crime-padre-amaro-sucesso-leiria-vai-continuar-2041401",
+  "titulo": "Público: Rota d'O Crime do Padre Amaro",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "gente",
+    "texto": "Eça de Queiroz foi administrador do concelho de Leiria entre 1870 e 1871, e a cidade serviu-lhe de inspiração para O Crime do Padre Amaro."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cnc.pt/um-livro-por-semana-79/",
+  "titulo": "Centro Nacional de Cultura: Um livro por semana",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "literatura",
+    "texto": "O poeta Francisco Rodrigues Lobo era de Leiria e formou-se em Leis em Coimbra. Escreveu uma trilogia pastoril: A Primavera, O Pastor Peregrino e O Desenganado."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.cm-leiria.pt/municipio/comunicacao/noticias/noticia/municipio-de-leiria-celebra-400-anos-da-morte-do-poeta-francisco-rodrigues-lobo",
+  "titulo": "Câmara Municipal de Leiria: 400 anos de Rodrigues Lobo",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "literatura",
+    "texto": "Em A Corte na Aldeia, Francisco Rodrigues Lobo põe quatro pessoas à conversa sobre as qualidades de quem, na corte ou na cidade, quer ser respeitado."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://www.visiteleiria.pt/pontos-de-interesse/historias-e-tradicoes/brisas-do-liz/",
+  "titulo": "Visite Leiria: Brisas do Liz",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "As Brisas do Liz, o doce mais conhecido de Leiria, levam só ovos, amêndoa e açúcar, e ganharam fama no antigo Café Colonial."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://jornaldeleiria.pt/noticia/brisas-do-liz-uma-marca-registada-pela-ponto-rebucado-10625",
+  "titulo": "Jornal de Leiria: Brisas do Liz",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "De onde vêm as Brisas do Liz? Ninguém sabe ao certo. Há quem as ligue a um convento do Alentejo, mas isso nunca se conseguiu provar."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://turismodocentro.pt/artigo/home-cooking-and-brewery/",
+  "titulo": "Turismo Centro de Portugal: cozinha da Região de Leiria",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Na mesa da região de Leiria, o Turismo do Centro dá o lugar de honra às migas, que tanto acompanham o bacalhau como o cabrito assado."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://turismodocentro.pt/gastronomia-e-vinhos-do-centro-de-portugal/",
+  "titulo": "Turismo Centro de Portugal: gastronomia e vinhos",
+  "recolhido": "2026-12-25",
+  "nome": "Leiria",
+  "tipo": "concelho",
+  "factos": [
+   {
+    "faceta": "literatura",
+    "texto": "A sopa seca, um dos pratos da região de Leiria, chegou aos livros: Eça de Queiroz menciona-a em A Ilustre Casa de Ramires."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://freguesiademilagres.pt/index.php/historia/",
+  "titulo": "Junta de Freguesia dos Milagres: História",
+  "recolhido": "2026-12-25",
+  "nome": "Santuário do Senhor Jesus dos Milagres",
+  "p": [
+   39.790313,
+   -8.794675
+  ],
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "A freguesia dos Milagres liga o seu nascimento à lenda da cura de Manoel Francisco Mayo, em 1728, e foi daí que nasceu a devoção que ergueu o santuário."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://milagres.pt/hsantuario/",
+  "titulo": "Santuário dos Milagres: o milagre",
+  "recolhido": "2026-12-25",
+  "nome": "Santuário do Senhor Jesus dos Milagres",
+  "p": [
+   39.790313,
+   -8.794675
+  ],
+  "factos": [
+   {
+    "faceta": "curiosidade",
+    "texto": "Segundo a tradição do santuário, Manuel Francisco Maio não andava e vivia de esmolas, arrastando-se em cima de uma cortiça, até ao dia de 1728 em que se deu a sua cura."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://milagres.pt/csantuario/",
+  "titulo": "Santuário dos Milagres: história e construção",
+  "recolhido": "2026-12-25",
+  "nome": "Santuário do Senhor Jesus dos Milagres",
+  "p": [
+   39.790313,
+   -8.794675
+  ],
+  "factos": [
+   {
+    "faceta": "historia",
+    "texto": "O santuário dos Milagres começou a erguer-se em 1732, à custa de esmolas. Em 1750 o interior estava pronto, mas as torres só ficaram concluídas no fim do século dezanove, com o arquitecto Korrodi."
+   },
+   {
+    "faceta": "arquitectura",
+    "texto": "Nos Milagres, azulejos das oficinas do Juncal, colocados em 1795, contam, numa longa legenda, a história do milagre a que a tradição atribui o santuário."
+   }
+  ]
+ },
+ {
+  "concelho": "Leiria",
+  "url": "https://milagres.pt/",
+  "titulo": "Santuário dos Milagres: paróquia",
+  "recolhido": "2026-12-25",
+  "nome": "Santuário do Senhor Jesus dos Milagres",
+  "p": [
+   39.790313,
+   -8.794675
+  ],
+  "factos": [
+   {
+    "faceta": "nome",
+    "texto": "Antes de se chamar Milagres, este lugar era conhecido por Sítio. O nome novo veio de uma cura que, em 1728, foi tida por milagrosa."
+   }
+  ]
+ }
+]

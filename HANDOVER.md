@@ -88,3 +88,16 @@ Ler este ficheiro e `DESENHO-BASE-CONHECIMENTO.md`; não ler `projecto/` salvo n
 - Pedido do João. Plano em notas da sessão (plano-fontes-sem-licenca.md). Património Cultural e cm-coimbra recusam (403): fora. Haiku escreve `base/cidades/pesquisa-{leiria,aveiro,gaia}.json` (brief `base/cidades/prompt_citadas.md`); falta: geocodificar (Nominatim), `python -X utf8 base/pesquisa_copia.py`, auditoria Opus, `c4_tiles --modo final --versao 2026-12-24 --cidades`, provas f1-f3 e R.
 
 - **Feito (24/12):** 83 factos das câmaras de Leiria, Aveiro e Gaia + 8 do Porto na base local; auditoria e verificação do Opus feitas; F1 12/12, F2 9/9, F3 6/6, R1-R14 14/14. Não publicado. Os de Gaia e Aveiro são só de concelho (ficha/resumo), sem pontos no mapa. Ficaram de fora: Património Cultural e cm-coimbra (403), Agromuseu, Igreja da Misericórdia. Risco menor: ids `pesq:` iguais para homónimos do mesmo concelho.
+
+- **Publicado (25/12):** `482d9cc` em `main`; App no ar confirmada (indice 2026-12-24, 12 fontes, 5 fichas de concelho). Os «não publicado» acima ficam sem efeito.
+
+- **25/12:** 4 factos de Gaia trazidos pelo João (PDF da CM Gaia) em `base/cidades/pesquisa-gaia2.json`, aprovados pelo Opus; base 2026-12-25; F1-F3 passam, R 9 PASSOU e 5 INCONCLUSIVO (fontes externas em baixo). `pesquisa_pagina.py` lê PDF (pypdf). Por publicar: comando dado ao João.
+
+- **25/12, Coimbra:** 23 factos de juntas de freguesia, turismo e Pordata em `pesquisa-coimbra.json`, verificados (Opus). Os factos de cm-coimbra.pt do João NÃO entraram (403; esperam o texto das páginas colado por ele). Botão «Fechar» das fontes ficou fixo ao fundo. Por publicar (com os de Gaia).
+
+## 25/12 (tarde): lote Leiria + Porto + Gaia (NÃO publicado)
+- Feito: 54 factos por palavras nossas (`base/cidades/pesquisa-{leiria3,porto3,gaia3}.json`); fontes novas em `c4_tiles.py`; F1 12/12, F2 9/9, F3 6/6.
+- De fora: fontes que recusam ou não abrem (Infopédia, Britannica, várias 404, Camões, U.Minho), j-f.org (sem https), blogues/wiki/opinião, Marinha Grande (outro concelho; sexto concelho fica por decidir, recomendado não).
+- `pesquisa_pagina.py` não carrega `fontTools` (o Windows bloqueia um módulo).
+- Opus: 8 correcções aplicadas; depois F1 12/12, F2 9/9, F3 6/6, R 10 passam e 4 sem resposta externa.
+- Falta: publicar (só com OK do João; inclui Gaia2 e Coimbra de antes); páginas da câmara de Coimbra se o João colar o texto.

@@ -439,8 +439,8 @@ const F1j = async () => {
     return document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === q('#bFechaFontes'); };
   await abre(links.find(l => l.closest('#arranque')));
   const n1 = li(), t = q('#fontes').textContent, hrefs = q('#listaFontes').querySelectorAll('a[href^="https://"]').length;
-  const ok1 = visivel() && noTopo() && n1 === 13 && /património/.test(t) && /OpenStreetMap/.test(t) &&
-    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 13;
+  const ok1 = visivel() && noTopo() && n1 === 43 && /património/.test(t) && /OpenStreetMap/.test(t) &&
+    t.includes('CC BY-SA 4.0') && t.includes('inteligência artificial') && hrefs === 43;
   q('#bFechaFontes').click(); const fechou = !visivel();
   await abre(links.find(l => l.closest('nav'))); const ok2 = visivel(); q('#bFechaFontes').click();
   const ogF = window.fetch; window.fetch = () => Promise.reject(new Error('sem rede'));
